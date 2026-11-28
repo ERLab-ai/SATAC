@@ -374,3 +374,19 @@ test('Bronze Age oasis water management and chronology',async({page})=>{
  await panel.getByRole('button',{name:'أسوار خيبر: تحصين الواحة في العصر البرونزي',exact:true}).click();
  await expect(panel.getByRole('heading',{name:'أسوار خيبر: تحصين الواحة في العصر البرونزي',exact:true})).toBeVisible();
 });
+
+test('ancient polities connect Arabia and neighboring civilizations',async({page})=>{
+ await page.goto('/');
+ await page.getByLabel('الإصدار المعرفي').selectOption('a3000000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(panel.getByTestId('article-count')).toHaveText('351 مقالات');
+ await panel.getByRole('button',{name:'استكشف الخط الزمني'}).click();
+ await panel.getByRole('button',{name:'استكشف الفترات الممتدة'}).click();
+ await panel.getByLabel('المقياس الزمني').selectOption('bce');
+ await expect(panel.getByTestId('period-count')).toHaveText('21 فترة أو تقدير زمني');
+ await panel.getByRole('button',{name:/شواهد ملكات العرب في النصوص الآشورية/}).click();
+ await expect(panel.getByRole('heading',{name:'ملكات العرب في النصوص الآشورية',exact:true})).toBeVisible();
+ await panel.getByRole('button',{name:'قيدار: التنظيم السياسي في شمال الجزيرة',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'قيدار: التنظيم السياسي في شمال الجزيرة',exact:true})).toBeVisible();
+});
