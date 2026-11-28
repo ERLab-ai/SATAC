@@ -318,3 +318,27 @@ test('chronological reading filters milestones and opens their released articles
  await panel.getByRole('button',{name:'عرض قائمة المقالات'}).click();
  await expect(panel.getByTestId('article-count')).toHaveText('301 مقالات');
 });
+
+test('deep chronology separates ages, calendar periods and uncertain dating',async({page})=>{
+ await page.goto('/');
+ await page.getByLabel('الإصدار المعرفي').selectOption('a2700000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(panel.getByTestId('article-count')).toHaveText('301 مقالات');
+ await panel.getByRole('button',{name:'استكشف الخط الزمني'}).click();
+ await expect(panel.getByTestId('timeline-count')).toHaveText('70 محطة زمنية');
+ await panel.getByRole('button',{name:'استكشف الفترات الممتدة'}).click();
+ await expect(panel.getByTestId('period-count')).toHaveText('8 فترة أو تقدير زمني');
+ await expect(panel.getByRole('button',{name:/نحو 30 مليون سنة مضت/})).toBeVisible();
+ await panel.getByLabel('المقياس الزمني').selectOption('bce');
+ await expect(panel.getByTestId('period-count')).toHaveText('5 فترة أو تقدير زمني');
+ await panel.getByRole('button',{name:/تقدير تأسيس بلدة النطاة/}).click();
+ await expect(panel.getByRole('heading',{name:"النطاة في خيبر: بلدة من العصر البرونزي",exact:true})).toBeVisible();
+ await expect(panel.getByRole('checkbox',{name:'معالم الموسوعة'})).toBeChecked();
+ await panel.getByRole('button',{name:'العودة إلى الخط الزمني'}).click();
+ await expect(panel.getByLabel('المقياس الزمني')).toHaveValue('bce');
+ await panel.getByLabel('المقياس الزمني').selectOption('ce');
+ await expect(panel.getByTestId('period-count')).toHaveText('24 فترة أو تقدير زمني');
+ await panel.getByRole('button',{name:'عرض المحطات السنوية'}).click();
+ await expect(panel.getByTestId('timeline-count')).toHaveText('70 محطة زمنية');
+});

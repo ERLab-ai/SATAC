@@ -65,6 +65,24 @@ class HeritageConnectionsIntegration(unittest.TestCase):
                 self.assertTrue(all(e["article_id"] in {a["id"] for a in filtered["articles"]} for e in filtered["timeline"]))
                 from apps.api.article_timeline import article_milestones
                 self.assertEqual(article_milestones([{"id":"king_saud","title":"عنوان","summary":"نص مصحح","sections":[]}]),[])
+                self.assertNotIn("periods",get("/api/v1/articles",include_timeline="true"))
+                periods=get("/api/v1/articles",include_periods="true")["periods"]
+                self.assertEqual(len(periods),37)
+                self.assertEqual({s:sum(e["scale"]==s for e in periods) for s in ("deep","bce","ce")},{"deep":8,"bce":5,"ce":24})
+                self.assertEqual(periods[0]["start"],30000000)
+                self.assertTrue(all(e["article_id"] in by_id for e in periods))
+                natah=[e for e in periods if e["article_id"]=="khaybar_natah"]
+                self.assertEqual([e["kind"] for e in natah],["نافذة تأريخ التأسيس","حد مفتوح"])
+                self.assertEqual(natah[0]["start"],-2400)
+                older=get("/api/v1/articles",FIRST,include_periods="true")["periods"]
+                self.assertFalse(any(e["article_id"]=="faw" and e["scale"]=="deep" for e in older))
+                self.assertFalse(any(e["article_id"]=="samarkand_city" for e in older))
+                self.assertTrue(any(e["article_id"]=="samarkand_city" for e in periods))
+                filtered=get("/api/v1/articles",q="الجزيرة الخضراء",include_periods="true")
+                self.assertTrue(all(e["article_id"] in {a["id"] for a in filtered["articles"]} for e in filtered["periods"]))
+                from apps.api.article_periods import article_periods
+                self.assertEqual(article_periods([{"id":"first_saudi_state","title":"عنوان","summary":"1139هـ/1727م","sections":[]}]),[])
+
 
 
             finally:

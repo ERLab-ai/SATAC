@@ -3,12 +3,14 @@ import {get,type ArticleSummary,type ArticleDetail} from './api';
 import {eraLabels,artwork,categoryIcon} from './legacyVisuals';
 import ArticleVisuals from './ArticleVisuals';
 import ArticleTimeline,{type Milestone} from './ArticleTimeline';
+import ArticlePeriods,{type PeriodEntry} from './ArticlePeriods';
 export const symbols:Record<string,string>={rock:'◆',oasis:'✿',tomb:'▣',route:'↝',port:'⚓',fort:'▰',globe:'◎',dam:'≋',terrace:'▤',dune:'△',industry:'⚙'};
 export default function Encyclopedia({release,selected,onSelect,onClose,onAnchors,dated,showAnchors,setShowAnchors,extendedCount,onExtended,era,onEra}:{release:string;selected:string|null;onSelect:(id:string|null)=>void;onClose:()=>void;onAnchors:(rows:ArticleSummary[])=>void;dated:boolean;showAnchors:boolean;setShowAnchors:(v:boolean)=>void;extendedCount:number;onExtended:()=>void;era:string;onEra:(v:string)=>void}){
  const [q,setQ]=useState(''),[submitted,setSubmitted]=useState(''),[rows,setRows]=useState<ArticleSummary[]>([]),[detail,setDetail]=useState<ArticleDetail|null>(null),[related,setRelated]=useState<{id:string;title:string}[]>([]),[relatedFrom,setRelatedFrom]=useState<{id:string;title:string}[]>([]),[error,setError]=useState(''),[loading,setLoading]=useState(false),[category,setCategory]=useState('');
  const [relatedAnchors,setRelatedAnchors]=useState<ArticleSummary[]>([]);
  const [networkOnly,setNetworkOnly]=useState(false);
  const [timeline,setTimeline]=useState<Milestone[]>([]),[timelineMode,setTimelineMode]=useState(false),[period,setPeriod]=useState('all'),[theme,setTheme]=useState('');
+ const [periods,setPeriods]=useState<PeriodEntry[]>([]),[periodsMode,setPeriodsMode]=useState(false),[periodScale,setPeriodScale]=useState('deep');
  useEffect(()=>{setNetworkOnly(false);},[release,submitted,era,category]);
  useEffect(()=>{if(!selected)setNetworkOnly(false);},[selected]);
  const categories=useMemo(()=>Array.from(new Set(rows.map(a=>a.category))).sort((a,b)=>a.localeCompare(b,'ar')), [rows]);
@@ -17,7 +19,9 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  const availableEvents=useMemo(()=>timeline.filter(e=>visibleIds.has(e.article_id)),[timeline,visibleIds]);
  const shownEvents=useMemo(()=>availableEvents.filter(e=>(!theme||e.theme===theme)&&(period==='all'||(period==='early'?e.year<1727:period==='states'?e.year>=1727&&e.year<1932:e.year>=1932))),[availableEvents,theme,period]);
  const timelineArticles=useMemo(()=>{const ids=new Set(shownEvents.map(e=>e.article_id));return visible.filter(a=>ids.has(a.id));},[shownEvents,visible]);
- const mapBase=timelineMode?timelineArticles:visible;
+ const shownPeriods=useMemo(()=>periods.filter(p=>visibleIds.has(p.article_id)&&p.scale===periodScale),[periods,visibleIds,periodScale]);
+ const periodArticles=useMemo(()=>{const ids=new Set(shownPeriods.map(p=>p.article_id));return visible.filter(a=>ids.has(a.id));},[shownPeriods,visible]);
+ const mapBase=timelineMode?(periodsMode?periodArticles:timelineArticles):visible;
  // Preserve the article's anchor even when related reading leaves the active filter.
  const mapArticles=useMemo(()=>{
    if(!detail||detail.id!==selected)return networkOnly?[]:mapBase;
@@ -26,9 +30,9 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  },[mapBase,detail,selected,networkOnly,relatedAnchors]);
  useEffect(()=>{onAnchors(mapArticles);},[mapArticles,onAnchors]);
  useEffect(()=>{
- setRows([]);setTimeline([]);setCategory('');setTheme('');setError('');if(!release)return;
+ setRows([]);setTimeline([]);setPeriods([]);setCategory('');setTheme('');setError('');if(!release)return;
  const c=new AbortController();setLoading(true);
- get<{articles:ArticleSummary[];timeline?:Milestone[]}>('/api/v1/articles',{release,q:submitted||undefined,era,include_timeline:'true'},c.signal).then(r=>{if(!c.signal.aborted){setRows(r.articles);setTimeline(r.timeline??[]);}}).catch(()=>{if(!c.signal.aborted)setError('تعذر تحميل الموسوعة.');}).finally(()=>{if(!c.signal.aborted)setLoading(false);});
+ get<{articles:ArticleSummary[];timeline?:Milestone[];periods?:PeriodEntry[]}>('/api/v1/articles',{release,q:submitted||undefined,era,include_timeline:'true',include_periods:'true'},c.signal).then(r=>{if(!c.signal.aborted){setRows(r.articles);setTimeline(r.timeline??[]);setPeriods(r.periods??[]);}}).catch(()=>{if(!c.signal.aborted)setError('تعذر تحميل الموسوعة.');}).finally(()=>{if(!c.signal.aborted)setLoading(false);});
  return ()=>c.abort();
  },[release,submitted,era]);
  useEffect(()=>{
@@ -48,13 +52,14 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  {showAnchors&&!dated&&<p className="muted">معالم المقالات نقاط مرجعية موضوعية، وليست حدودًا جغرافية دقيقة.</p>}
  {dated&&<p className="muted">المقالات موضوعية؛ تُخفى نقاطها المرجعية عند تحديد سنة دقيقة.</p>}
  {error&&<p role="alert">{error}</p>}
- <button className="secondary" aria-pressed={timelineMode} onClick={()=>{onSelect(null);setNetworkOnly(false);setTimelineMode(!timelineMode);}}>{timelineMode?'عرض قائمة المقالات':'استكشف الخط الزمني'}</button>
+ <button className="secondary" aria-pressed={timelineMode} onClick={()=>{onSelect(null);setNetworkOnly(false);setTimelineMode(!timelineMode);setPeriodsMode(false);}}>{timelineMode?'عرض قائمة المقالات':'استكشف الخط الزمني'}</button>
+ {timelineMode&&!selected&&<button className="secondary" aria-pressed={periodsMode} onClick={()=>{setPeriodsMode(!periodsMode);setNetworkOnly(false);}}>{periodsMode?'عرض المحطات السنوية':'استكشف الفترات الممتدة'}</button>}
  {selected&&<button className="secondary" onClick={()=>onSelect(null)}>{timelineMode?'العودة إلى الخط الزمني':'العودة إلى المقالات'}</button>}
  {detail?<article className="article-reader"><p className="eyebrow">{detail.category} · {detail.eras.map(k=>eraLabels[k]).join(' · ')}</p><h3>{detail.title}</h3><p className="subtitle">{detail.subtitle}</p>{!dated&&<button className="secondary" onClick={()=>{setNetworkOnly(false);setShowAnchors(true);}}>عرض معلم المقال على الأطلس</button>}
  {!dated&&!!relatedAnchors.length&&<><button className="secondary" aria-pressed={networkOnly} onClick={()=>{setNetworkOnly(!networkOnly);setShowAnchors(true);}}>{networkOnly?'العودة إلى معالم التصنيف':'عرض شبكة المقال على الأطلس'}</button>{networkOnly&&<p className="muted" data-testid="article-network-count">{relatedAnchors.length+1} معالم للمقال وموضوعاته المرتبطة؛ ليست مسارات سفر.</p>}</>}<figure className="legacy-artwork"><img data-testid="article-artwork" src={artwork(detail.art)} alt="رسم توضيحي رمزي من الإصدار الأصلي"/><figcaption>رسم رمزي من v0.13، لا إعادة بناء أثرية</figcaption></figure>{detail.heritage_status&&<p className="note">{detail.heritage_status}</p>}<p>{detail.summary}</p>
  <ArticleVisuals id={detail.id}/>
  {detail.sections.map((s,i)=><section key={i}><h3>{s.title}</h3><p>{s.text}</p></section>)}
  {!!detail.bibliography.length&&<section><h3>مراجع المقال</h3><ul>{detail.bibliography.map(s=><li key={s.id}>{s.url.startsWith('https://')?<a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>:s.title}</li>)}</ul></section>}
- {!!related.length&&<section><h3>موضوعات مرتبطة</h3><ul className="items">{related.map(r=><li key={r.id}><button onClick={()=>onSelect(r.id)}>{r.title}</button></li>)}</ul></section>}{!!relatedFrom.length&&<section><h3>اقرأ أيضًا</h3><ul className="items">{relatedFrom.map(r=><li key={r.id}><button onClick={()=>onSelect(r.id)}>{r.title}</button></li>)}</ul></section>}</article>:timelineMode?<ArticleTimeline events={shownEvents} available={availableEvents} period={period} setPeriod={setPeriod} theme={theme} setTheme={setTheme} loading={loading} onSelect={id=>{if(!dated)setShowAnchors(true);onSelect(id);}}/>:<><p role="status" data-testid="article-count">{loading?'جارٍ التحميل…':visible.length+' مقالات'}</p>{!loading&&!visible.length&&<p className="muted">لا توجد مقالات مطابقة.</p>}<ul className="items">{visible.map(a=><li key={a.id}><button onClick={()=>onSelect(a.id)}>{categoryIcon(a.category)?<img className="legacy-sigil" src={categoryIcon(a.category)!} alt=""/>:<span className="article-sigil">{symbols[a.art]??'◆'}</span>} {a.title}<small>{a.category}</small></button></li>)}</ul></>}
+ {!!related.length&&<section><h3>موضوعات مرتبطة</h3><ul className="items">{related.map(r=><li key={r.id}><button onClick={()=>onSelect(r.id)}>{r.title}</button></li>)}</ul></section>}{!!relatedFrom.length&&<section><h3>اقرأ أيضًا</h3><ul className="items">{relatedFrom.map(r=><li key={r.id}><button onClick={()=>onSelect(r.id)}>{r.title}</button></li>)}</ul></section>}</article>:timelineMode&&periodsMode?<ArticlePeriods entries={shownPeriods} scale={periodScale} setScale={setPeriodScale} loading={loading} onSelect={id=>{if(!dated)setShowAnchors(true);onSelect(id);}}/>:timelineMode?<ArticleTimeline events={shownEvents} available={availableEvents} period={period} setPeriod={setPeriod} theme={theme} setTheme={setTheme} loading={loading} onSelect={id=>{if(!dated)setShowAnchors(true);onSelect(id);}}/>:<><p role="status" data-testid="article-count">{loading?'جارٍ التحميل…':visible.length+' مقالات'}</p>{!loading&&!visible.length&&<p className="muted">لا توجد مقالات مطابقة.</p>}<ul className="items">{visible.map(a=><li key={a.id}><button onClick={()=>onSelect(a.id)}>{categoryIcon(a.category)?<img className="legacy-sigil" src={categoryIcon(a.category)!} alt=""/>:<span className="article-sigil">{symbols[a.art]??'◆'}</span>} {a.title}<small>{a.category}</small></button></li>)}</ul></>}
  </aside>;
 }

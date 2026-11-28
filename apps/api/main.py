@@ -388,7 +388,7 @@ def search(q: str=Query(...,min_length=1,max_length=120),lang: Literal["ar","en"
 
 @app.get("/api/v1/articles")
 def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
-             era: Literal["all","deep","ancient","islamic","states","modern"]="all",include_timeline: bool=False):
+             era: Literal["all","deep","ancient","islamic","states","modern"]="all",include_timeline: bool=False,include_periods: bool=False):
     with reader() as conn:
         rid=resolve_release(conn,release)
         filters=["release_id=%s"];args=[rid]
@@ -404,6 +404,9 @@ def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
     if include_timeline:
         from apps.api.article_timeline import article_milestones
         result["timeline"]=article_milestones([r["article"] for r in rows])
+    if include_periods:
+        from apps.api.article_periods import article_periods
+        result["periods"]=article_periods([r["article"] for r in rows])
     return result
 
 
