@@ -358,3 +358,19 @@ test('deep history expansion extends the age scale and opens fossil articles',as
  await panel.getByLabel('المقياس الزمني').selectOption('bce');
  await expect(panel.getByTestId('period-count')).toHaveText('9 فترة أو تقدير زمني');
 });
+
+test('Bronze Age oasis water management and chronology',async({page})=>{
+ await page.goto('/');
+ await page.getByLabel('الإصدار المعرفي').selectOption('a2900000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(panel.getByTestId('article-count')).toHaveText('330 مقالات');
+ await panel.getByRole('button',{name:'استكشف الخط الزمني'}).click();
+ await panel.getByRole('button',{name:'استكشف الفترات الممتدة'}).click();
+ await panel.getByLabel('المقياس الزمني').selectOption('bce');
+ await expect(panel.getByTestId('period-count')).toHaveText('17 فترة أو تقدير زمني');
+ await panel.getByRole('button',{name:/منظومة حصاد المياه في قرية/}).click();
+ await expect(panel.getByRole('heading',{name:'هندسة المياه في قرية: حصاد السيول في العصر البرونزي',exact:true})).toBeVisible();
+ await panel.getByRole('button',{name:'أسوار خيبر: تحصين الواحة في العصر البرونزي',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'أسوار خيبر: تحصين الواحة في العصر البرونزي',exact:true})).toBeVisible();
+});
