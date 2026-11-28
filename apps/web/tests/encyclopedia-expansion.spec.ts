@@ -276,3 +276,24 @@ test('fourteenth expansion: archaeology and cross-category map anchors',async({p
  await expect(page.locator('.article-marker').and(page.getByRole('button',{name:/مقال منطقة عسير: من السراة/}))).toHaveCount(1);
  await page.screenshot({path:'test-results/encyclopedia-heritage-connections.png'});
 });
+
+test('article visuals and focused map network use released article anchors',async({page})=>{
+ await page.goto('/');
+ await page.getByLabel('الإصدار المعرفي').selectOption('a2700000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('301 مقالات');
+ await panel.getByLabel('البحث في المقالات').fill('خزان الساق الرملي');
+ await panel.getByRole('button',{name:'بحث المقالات'}).click();
+ await panel.getByRole('button',{name:/خزان الساق الرملي: المياه في صخور الشمال/}).click();
+ await expect(panel.getByTestId('article-topic-visual')).toBeVisible();
+ await expect(panel.getByRole('img',{name:'مقطع تعليمي لخزان رملي'})).toBeVisible();
+ await expect(panel.getByTestId('article-artwork')).toBeVisible();
+ await panel.getByRole('button',{name:'عرض شبكة المقال على الأطلس'}).click();
+ await expect(panel.getByTestId('article-network-count')).toContainText('6 معالم');
+ await expect(page.locator('.article-marker')).toHaveCount(6);
+ await expect(page.locator('.article-marker').and(page.getByRole('button',{name:/مقال حوض وادي السرحان/}))).toHaveCount(1);
+ await panel.getByRole('button',{name:'العودة إلى معالم التصنيف'}).click();
+ await expect(panel.getByTestId('article-network-count')).toHaveCount(0);
+ await page.screenshot({path:'test-results/encyclopedia-visual-reader.png'});
+});

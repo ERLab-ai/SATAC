@@ -404,7 +404,7 @@ def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
 
 
 @app.get("/api/v1/articles/{slug}")
-def article(slug: str,release: UUID | None=None,include_inbound: bool=False):
+def article(slug: str,release: UUID | None=None,include_inbound: bool=False,include_related_anchors: bool=False):
     if not re.fullmatch(r"[a-z0-9_]{1,80}",slug): raise HTTPException(404,"article_not_found")
     with reader() as conn:
         rid=resolve_release(conn,release)
@@ -414,11 +414,18 @@ def article(slug: str,release: UUID | None=None,include_inbound: bool=False):
         inbound=conn.execute("""SELECT article->>'id' AS id,article->>'title' AS title
             FROM public_read.articles WHERE release_id=%s AND article->'related' ? %s
             ORDER BY article->>'id'""",(rid,slug)).fetchall() if include_inbound else []
+        anchors=conn.execute("""SELECT article FROM public_read.articles
+            WHERE release_id=%s AND article->>'id'=ANY(%s::text[])""",
+            (rid,row["article"]["related"])).fetchall() if include_related_anchors and row["article"]["related"] else []
     a=row["article"]
     a["related"]=[s for s in a["related"] if s in titles]
     result={"release_id":str(rid),"work_id":str(row["work_id"]),"article":a,"related_topics":[{"id":s,"title":titles[s]} for s in a["related"]]}
     if include_inbound:
         result["related_from"]=[r for r in inbound if r["id"]!=slug and r["id"] not in a["related"]]
+    if include_related_anchors:
+        keys=("id","title","subtitle","category","art","eras","location","summary")
+        by_id={r["article"]["id"]:r["article"] for r in anchors if "location" in r["article"]}
+        result["related_anchors"]=[{k:by_id[s][k] for k in keys if k in by_id[s]} for s in a["related"] if s in by_id]
     return result
 
 

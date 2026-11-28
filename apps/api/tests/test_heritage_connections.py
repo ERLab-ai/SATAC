@@ -42,6 +42,17 @@ class HeritageConnectionsIntegration(unittest.TestCase):
                 self.assertIn("jurash_archaeology",{x["id"] for x in legacy["related_from"]})
                 self.assertNotIn("jurash_archaeology",{x["id"] for x in get("/api/v1/articles/region_aseer",FIRST,include_inbound="true")["related_from"]})
                 self.assertIn("jurash_archaeology",[x["id"] for x in get("/api/v1/articles",q="جرش",era="ancient")["articles"]])
+                # Opt-in anchors must use the same visible release, in editorial order.
+                plain=get("/api/v1/articles/jurash_archaeology")
+                self.assertNotIn("related_anchors",plain)
+                expanded=get("/api/v1/articles/jurash_archaeology",include_related_anchors="true")
+                self.assertEqual([x["id"] for x in expanded["related_anchors"]],plain["article"]["related"])
+                by_id={a["id"]:a for a in articles}
+                for anchor in expanded["related_anchors"]:
+                    self.assertEqual(anchor["location"],by_id[anchor["id"]]["location"])
+                old=get("/api/v1/articles/region_aseer",FIRST,include_related_anchors="true")
+                self.assertNotIn("jurash_archaeology",{x["id"] for x in old["related_anchors"]})
+
             finally:
                 conn.rollback()
                 conn.execute("UPDATE knowledge.current_release SET release_id=%s",(prior,))
