@@ -61,3 +61,22 @@ test('third expansion: ancient languages and connections to civilizations',async
  await expect(panel.getByRole('heading',{name:'لحيان: السلطة والمجتمع في شمال غرب الجزيرة'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-ancient-civilizations.png'});
 });
+
+test('fourth expansion: late antiquity and early Islamic society',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a1700000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a1700000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('100 مقالات');
+ await panel.getByLabel('المجال المعرفي').selectOption('المجتمعات');
+ await expect(page.getByTestId('article-count')).toHaveText('3 مقالات');
+ await panel.getByRole('button',{name:/يثرب: واحة الحجاز/}).click();
+ await expect(panel.getByRole('heading',{name:'يثرب: واحة الحجاز قبل الهجرة'})).toBeVisible();
+ await panel.getByRole('button',{name:'صحيفة المدينة: تنظيم المجتمع بعد الهجرة',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'صحيفة المدينة: تنظيم المجتمع بعد الهجرة'})).toBeVisible();
+ await panel.getByRole('button',{name:'صلح الحديبية: التفاوض والتحول في الحجاز',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'صلح الحديبية: التفاوض والتحول في الحجاز'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-early-islam.png'});
+});
