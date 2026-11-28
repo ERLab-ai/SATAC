@@ -23,4 +23,8 @@ def load():
     return load_collection(SOURCE,14,prior)
 
 def stage(conn):
-    return stage_collection(conn,load(),"bronze-iron-age-v1","bronze-iron-age-editorial-v1","bronze-iron-age-editorial-evidence")
+    d=load()
+    unchanged={**d,"articles":[r for r in d["articles"] if r["article"]["id"]!="umm_an_nar_culture"]}
+    corrected={**d,"articles":[r for r in d["articles"] if r["article"]["id"]=="umm_an_nar_culture"]}
+    return (stage_collection(conn,unchanged,"bronze-iron-age-v1","bronze-iron-age-editorial-v1","bronze-iron-age-editorial-evidence")
+            +stage_collection(conn,corrected,"bronze-iron-age-v2","bronze-iron-age-editorial-v2","bronze-iron-age-editorial-evidence-v2"))
