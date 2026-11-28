@@ -215,3 +215,22 @@ test('eleventh expansion: living heritage, crafts and architecture',async({page}
  await expect(panel.getByRole('heading',{name:'الأبواب التراثية: النجارة والنقوش المحلية'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-cultural-heritage.png'});
 });
+
+test('twelfth expansion: geologic provinces and aquifers',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a2500000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a2500000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('256 مقالات');
+ await panel.getByRole('button',{name:'استكشف الأقاليم الجيولوجية'}).click();
+ await expect(panel.getByLabel('المجال المعرفي')).toHaveValue('الأقاليم الجيولوجية');
+ await expect(page.getByTestId('article-count')).toHaveText('6 مقالات');
+ await panel.getByRole('button',{name:/حوض وادي السرحان: الجيولوجيا/}).click();
+ await expect(panel.getByRole('heading',{name:'حوض وادي السرحان: الجيولوجيا تحت الواحات'})).toBeVisible();
+ await panel.getByRole('button',{name:'خزان الساق الرملي: المياه في صخور الشمال',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'خزان الساق الرملي: المياه في صخور الشمال'})).toBeVisible();
+ await panel.getByRole('button',{name:'خزانا البياض والوسيع: المياه في الطبقات الرسوبية',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'خزانا البياض والوسيع: المياه في الطبقات الرسوبية'})).toBeVisible();
+});

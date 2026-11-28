@@ -24,6 +24,7 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  <label>المجال المعرفي<select aria-label="المجال المعرفي" value={category} onChange={e=>{onSelect(null);setCategory(e.target.value);}}><option value="">جميع المجالات</option>{categories.map(c=><option key={c} value={c}>{c}</option>)}</select></label>
  {categories.includes('المحميات الطبيعية')&&<button className="secondary" onClick={()=>{onSelect(null);setCategory('المحميات الطبيعية');setShowAnchors(true);}}>استكشف المحميات على الأطلس</button>}
  {categories.includes('التراث الحي')&&<button className="secondary" onClick={()=>{onSelect(null);setCategory('التراث الحي');setShowAnchors(true);}}>استكشف التراث الحي</button>}
+ {categories.includes('الأقاليم الجيولوجية')&&<button className="secondary" onClick={()=>{onSelect(null);setCategory('الأقاليم الجيولوجية');setShowAnchors(true);}}>استكشف الأقاليم الجيولوجية</button>}
  <label className="article-toggle"><input type="checkbox" checked={showAnchors} onChange={e=>setShowAnchors(e.target.checked)}/> معالم الموسوعة</label>
  {showAnchors&&!dated&&<p className="muted">معالم المقالات نقاط مرجعية موضوعية، وليست حدودًا جغرافية دقيقة.</p>}
  {dated&&<p className="muted">المقالات موضوعية؛ تُخفى نقاطها المرجعية عند تحديد سنة دقيقة.</p>}
