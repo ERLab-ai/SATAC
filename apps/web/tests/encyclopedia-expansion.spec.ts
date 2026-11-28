@@ -80,3 +80,22 @@ test('fourth expansion: late antiquity and early Islamic society',async({page})=
  await expect(panel.getByRole('heading',{name:'صلح الحديبية: التفاوض والتحول في الحجاز'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-early-islam.png'});
 });
+
+test('fifth expansion: scientific works and knowledge transmission',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a1800000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a1800000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('116 مقالات');
+ await panel.getByLabel('المجال المعرفي').selectOption('العلوم والمعارف');
+ await expect(page.getByTestId('article-count')).toHaveText('7 مقالات');
+ await panel.getByRole('button',{name:/الخوارزمي: الجبر والحساب/}).click();
+ await expect(panel.getByRole('heading',{name:'الخوارزمي: الجبر والحساب والجغرافيا'})).toBeVisible();
+ await panel.getByRole('button',{name:'الإدريسي ونزهة المشتاق: جغرافيا العالم في صقلية',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الإدريسي ونزهة المشتاق: جغرافيا العالم في صقلية'})).toBeVisible();
+ await panel.getByRole('button',{name:'ابن جبير: الحجاز في رحلة أندلسية',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'ابن جبير: الحجاز في رحلة أندلسية'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-islamic-knowledge.png'});
+});
