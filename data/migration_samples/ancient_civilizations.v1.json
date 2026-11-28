@@ -1,6 +1,6 @@
 {
   "collection": "satac-ancient-civilizations-v1",
-  "anchor_note": "المعالم نقاط موضوعية عامة؛ مراجع دادان ولحيان ووادي العلا من مقال الحِجر، ونجران من الدليل، ومأرب والبحرين وظفار من خرائط التراث العالمي المقربة، وثاج من مرجع المنطقة الشرقية لا موضع المدينة. لا تمثل حدودًا سياسية أو مسارات مؤكدة.",
+  "anchor_note": "المعالم نقاط موضوعية عامة؛ مراجع دادان ولحيان ووادي العلا من مقال الحِجر، ونجران من الدليل، ومأرب والبحرين وظفار من خرائط التراث العالمي المقربة، وثاج من إحداثيات منشورة مقربة. لا تمثل حدودًا سياسية أو مسارات مؤكدة.",
   "sources": {
     "dadan": [
       "الهيئة الملكية لمحافظة العلا — مجموعات دادان ولحيان",
@@ -73,6 +73,10 @@
     "southart": [
       "Metropolitan Museum of Art — Standing bull, ancient South Arabia",
       "https://www.metmuseum.org/art/collection/search/324027"
+    ],
+    "thaj_study": [
+      "Thāj through the course of its history and the Saudi work there — JKAU Arts and Humanities (2017)",
+      "https://marz.kau.edu.sa/Files/320/Researches/70515_43488.pdf"
     ]
   },
   "articles": [
@@ -351,14 +355,14 @@
           "ancient"
         ],
         "location": [
-          50.127294,
-          26.320917
+          48.75,
+          26.83
         ],
         "summary": "تعد ثاج من أبرز المواقع الأثرية التي تحفظ آثار العمران في شرق المملكة خلال العصر الهلنستي. ويكشف سورها وبقايا مبانيها عن مركز استيطان متصل بممرات التجارة في المنطقة الشرقية.",
         "sections": [
           {
             "title": "موقع المدينة",
-            "text": "تقع ثاج إلى الغرب من الجبيل. ويتيح موقعها دراسة الصلة بين مناطق الداخل والمنافذ البحرية، وبين طرق تتجه نحو جنوب العراق والأحساء. ولا ينبغي استخدام نقطة عرض المنطقة الشرقية بوصفها إحداثيات مدينة ثاج؛ فهي نقطة مرجعية عامة."
+            "text": "تقع ثاج إلى الغرب من الجبيل. ويتيح موقعها دراسة الصلة بين مناطق الداخل والمنافذ البحرية، وبين طرق تتجه نحو جنوب العراق والأحساء. وتعرض الخريطة نقطة تقريبية عامة مستندة إلى الموضع المنشور للمدينة، لا حدودها أو مواقع الحفريات."
           },
           {
             "title": "آثار المجتمع",
@@ -371,7 +375,8 @@
         ],
         "sources": [
           "thaj",
-          "east"
+          "east",
+          "thaj_study"
         ],
         "related": [
           "dilmun_civilization",
@@ -382,7 +387,7 @@
         ],
         "keywords": "ثاج الشرقية الجبيل جرّهاء جرهاء هلنستي المدينة المسورة التجارة"
       },
-      "anchor": "article:oil_well; regional reference to eastern Saudi Arabia, not Thaj"
+      "anchor": "Thāj through the course of its history and the Saudi work there, JKAU Arts and Humanities 25(1), 2017; published approximate coordinates rounded."
     },
     {
       "article": {

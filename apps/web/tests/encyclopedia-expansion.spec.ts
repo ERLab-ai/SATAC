@@ -42,3 +42,22 @@ test('second expansion: prehistoric topics and inbound reading links',async({pag
  await expect(panel.getByRole('heading',{name:'الوسطى: شاهد بشري من العصر الحجري القديم'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-prehistory.png'});
 });
+
+test('third expansion: ancient languages and connections to civilizations',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a1600000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a1600000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('85 مقالات');
+ await panel.getByLabel('المجال المعرفي').selectOption('اللغات والنقوش');
+ await expect(page.getByTestId('article-count')).toHaveText('2 مقالات');
+ await panel.getByRole('button',{name:/الكتابة الدادانية: أصوات الواحة/}).click();
+ await expect(panel.getByRole('heading',{name:'الكتابة الدادانية: أصوات الواحة القديمة'})).toBeVisible();
+ await panel.getByRole('button',{name:'دادان: الواحة التي أصبحت مركزًا حضريًا',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'دادان: الواحة التي أصبحت مركزًا حضريًا'})).toBeVisible();
+ await panel.getByRole('button',{name:'لحيان: السلطة والمجتمع في شمال غرب الجزيرة',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'لحيان: السلطة والمجتمع في شمال غرب الجزيرة'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-ancient-civilizations.png'});
+});
