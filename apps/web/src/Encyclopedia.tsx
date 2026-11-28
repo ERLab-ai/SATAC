@@ -22,6 +22,7 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  <form className="article-search" onSubmit={e=>{e.preventDefault();onSelect(null);setSubmitted(q.trim());}}><label htmlFor="article-search">البحث في المقالات</label><div className="search-row"><input id="article-search" value={q} onChange={e=>setQ(e.target.value)} maxLength={120}/><button>بحث المقالات</button></div></form>
  <label>الحقبة الموضوعية<select aria-label="الحقبة الموضوعية" value={era} onChange={e=>{onSelect(null);onEra(e.target.value);}}>{Object.entries(eraLabels).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label>
  <label>المجال المعرفي<select aria-label="المجال المعرفي" value={category} onChange={e=>{onSelect(null);setCategory(e.target.value);}}><option value="">جميع المجالات</option>{categories.map(c=><option key={c} value={c}>{c}</option>)}</select></label>
+ {categories.includes('المحميات الطبيعية')&&<button className="secondary" onClick={()=>{onSelect(null);setCategory('المحميات الطبيعية');setShowAnchors(true);}}>استكشف المحميات على الأطلس</button>}
  <label className="article-toggle"><input type="checkbox" checked={showAnchors} onChange={e=>setShowAnchors(e.target.checked)}/> معالم الموسوعة</label>
  {showAnchors&&!dated&&<p className="muted">معالم المقالات نقاط مرجعية موضوعية، وليست حدودًا جغرافية دقيقة.</p>}
  {dated&&<p className="muted">المقالات موضوعية؛ تُخفى نقاطها المرجعية عند تحديد سنة دقيقة.</p>}

@@ -175,3 +175,22 @@ test('ninth expansion: regional atlas beyond 200 articles',async({page})=>{
  await expect(panel.getByRole('heading',{name:'منطقة القصيم: الواحات والزراعة والأسواق'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-regional-atlas.png'});
 });
+
+test('tenth expansion: explore protected landscapes and biodiversity',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a2300000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a2300000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('220 مقالات');
+ await panel.getByRole('button',{name:'استكشف المحميات على الأطلس'}).click();
+ await expect(panel.getByLabel('المجال المعرفي')).toHaveValue('المحميات الطبيعية');
+ await expect(page.getByTestId('article-count')).toHaveText('8 مقالات');
+ await expect(panel.getByRole('checkbox',{name:'معالم الموسوعة'})).toBeChecked();
+ await panel.getByRole('button',{name:/محمية جرف ريدة/}).click();
+ await expect(panel.getByRole('heading',{name:'محمية جرف ريدة: غابات الضباب في عسير'})).toBeVisible();
+ await panel.getByRole('button',{name:'غابات السروات: العرعر والعتم وتدرج الارتفاع',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'غابات السروات: العرعر والعتم وتدرج الارتفاع'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-biodiversity.png'});
+});
