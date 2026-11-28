@@ -194,3 +194,24 @@ test('tenth expansion: explore protected landscapes and biodiversity',async({pag
  await expect(panel.getByRole('heading',{name:'غابات السروات: العرعر والعتم وتدرج الارتفاع'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-biodiversity.png'});
 });
+
+test('eleventh expansion: living heritage, crafts and architecture',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a2400000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a2400000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('240 مقالات');
+ await panel.getByRole('button',{name:'استكشف التراث الحي'}).click();
+ await expect(panel.getByLabel('المجال المعرفي')).toHaveValue('التراث الحي');
+ await expect(page.getByTestId('article-count')).toHaveText('10 مقالات');
+ await expect(panel.getByRole('checkbox',{name:'معالم الموسوعة'})).toBeChecked();
+ await panel.getByRole('button',{name:/القط العسيري: زخرفة داخلية/}).click();
+ await expect(panel.getByRole('heading',{name:'القط العسيري: زخرفة داخلية ومعرفة نسائية'})).toBeVisible();
+ await panel.getByRole('button',{name:'البيت النجدي التقليدي: الفناء والطين',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'البيت النجدي التقليدي: الفناء والطين'})).toBeVisible();
+ await panel.getByRole('button',{name:'الأبواب التراثية: النجارة والنقوش المحلية',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الأبواب التراثية: النجارة والنقوش المحلية'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-cultural-heritage.png'});
+});
