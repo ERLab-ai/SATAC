@@ -99,3 +99,22 @@ test('fifth expansion: scientific works and knowledge transmission',async({page}
  await expect(panel.getByRole('heading',{name:'ابن جبير: الحجاز في رحلة أندلسية'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-islamic-knowledge.png'});
 });
+
+test('sixth expansion: Najd history and eastern Arabia connections',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a1900000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a1900000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('130 مقالات');
+ await panel.getByLabel('البحث في المقالات').fill('مانع المريدي');
+ await panel.getByRole('button',{name:'بحث المقالات'}).click();
+ await panel.getByRole('button',{name:/تأسيس الدرعية سنة 1446م/}).click();
+ await expect(panel.getByRole('heading',{name:'تأسيس الدرعية سنة 1446م: مانع المريدي ووادي حنيفة'})).toBeVisible();
+ await panel.getByRole('button',{name:'بنو خالد والأحساء: السلطة المحلية قبيل العصر السعودي',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'بنو خالد والأحساء: السلطة المحلية قبيل العصر السعودي'})).toBeVisible();
+ await panel.getByRole('button',{name:'الدول المحلية في الأحساء: العيونيون والعصفوريون والجبريون',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الدول المحلية في الأحساء: العيونيون والعصفوريون والجبريون'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-medieval-arabia.png'});
+});

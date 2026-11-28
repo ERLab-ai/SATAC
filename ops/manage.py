@@ -77,14 +77,14 @@ def digest_projection(conn,ids):
 
 def stage(conn):
     from pipelines.import_genesis_places import import_sample
-    from pipelines import import_encyclopedia,import_editorial_network,import_directory,import_routes,import_snapshots,import_geology,import_cells,import_extended_topics,import_natural_history,import_landscape_prehistory,import_ancient_civilizations,import_late_antiquity_early_islam,import_islamic_knowledge
+    from pipelines import import_encyclopedia,import_editorial_network,import_directory,import_routes,import_snapshots,import_geology,import_cells,import_extended_topics,import_natural_history,import_landscape_prehistory,import_ancient_civilizations,import_late_antiquity_early_islam,import_islamic_knowledge,import_medieval_late_arabia
     ids=[]
     with conn.transaction():
         for importer in (import_sample,import_encyclopedia.stage,import_editorial_network.stage,import_directory.stage,
-                         import_routes.stage,import_snapshots.stage,import_geology.stage,import_cells.stage,import_extended_topics.stage,import_natural_history.stage,import_landscape_prehistory.stage,import_ancient_civilizations.stage,import_late_antiquity_early_islam.stage,import_islamic_knowledge.stage):
+                         import_routes.stage,import_snapshots.stage,import_geology.stage,import_cells.stage,import_extended_topics.stage,import_natural_history.stage,import_landscape_prehistory.stage,import_ancient_civilizations.stage,import_late_antiquity_early_islam.stage,import_islamic_knowledge.stage,import_medieval_late_arabia.stage):
             ids.extend(importer(conn))
         ids=sorted(ids)
-        if len(ids)!=3375 or len(set(ids))!=len(ids):
+        if len(ids)!=3389 or len(set(ids))!=len(ids):
             raise ValueError("unexpected restored candidate membership")
         return {"format":"satac-initial-proposal-v1","version_ids":[str(x) for x in ids],
                 "projection_sha256":digest_projection(conn,ids)}
@@ -97,7 +97,7 @@ def publish_initial(conn,args):
     if proposal.get("format")!="satac-initial-proposal-v1":
         raise ValueError("invalid proposal")
     ids=[UUID(x) for x in proposal["version_ids"]]
-    if len(ids)!=3375 or ids!=sorted(set(ids)):
+    if len(ids)!=3389 or ids!=sorted(set(ids)):
         raise ValueError("invalid initial membership")
     # Acquire the session lock before taking a repeatable-read snapshot.
     conn.autocommit=True
