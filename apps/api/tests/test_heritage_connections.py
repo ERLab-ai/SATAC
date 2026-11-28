@@ -52,6 +52,20 @@ class HeritageConnectionsIntegration(unittest.TestCase):
                     self.assertEqual(anchor["location"],by_id[anchor["id"]]["location"])
                 old=get("/api/v1/articles/region_aseer",FIRST,include_related_anchors="true")
                 self.assertNotIn("jurash_archaeology",{x["id"] for x in old["related_anchors"]})
+                self.assertNotIn("timeline",get("/api/v1/articles"))
+                events=get("/api/v1/articles",include_timeline="true")["timeline"]
+                self.assertEqual(len(events),70)
+                self.assertEqual([e["year"] for e in events],sorted(e["year"] for e in events))
+                self.assertEqual(len({e["id"] for e in events}),len(events))
+                self.assertTrue(all(e["article_id"] in by_id for e in events))
+                self.assertTrue(any(e["year"]==610 and e["precision"]=="تقريبية" for e in events))
+                old_events=get("/api/v1/articles",FIRST,include_timeline="true")["timeline"]
+                self.assertFalse(any(e["article_id"]=="hejaz_railway" for e in old_events))
+                filtered=get("/api/v1/articles",q="خزان الساق الرملي",include_timeline="true")
+                self.assertTrue(all(e["article_id"] in {a["id"] for a in filtered["articles"]} for e in filtered["timeline"]))
+                from apps.api.article_timeline import article_milestones
+                self.assertEqual(article_milestones([{"id":"king_saud","title":"عنوان","summary":"نص مصحح","sections":[]}]),[])
+
 
             finally:
                 conn.rollback()

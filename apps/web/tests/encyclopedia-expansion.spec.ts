@@ -297,3 +297,24 @@ test('article visuals and focused map network use released article anchors',asyn
  await expect(panel.getByTestId('article-network-count')).toHaveCount(0);
  await page.screenshot({path:'test-results/encyclopedia-visual-reader.png'});
 });
+
+test('chronological reading filters milestones and opens their released articles',async({page})=>{
+ await page.goto('/');
+ await page.getByLabel('الإصدار المعرفي').selectOption('a2700000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(panel.getByTestId('article-count')).toHaveText('301 مقالات');
+ await panel.getByRole('button',{name:'استكشف الخط الزمني'}).click();
+ await expect(panel.getByTestId('timeline-count')).toHaveText('70 محطة زمنية');
+ await panel.getByLabel('الفترة الزمنية').selectOption('states');
+ await panel.getByLabel('موضوع المحطة').selectOption('الدولة السعودية');
+ await expect(panel.getByRole('button',{name:/1727م — تأسيس الدولة السعودية الأولى/})).toBeVisible();
+ await expect(panel.getByRole('button',{name:/1932م — إعلان اسم المملكة/})).toHaveCount(0);
+ await panel.getByRole('button',{name:/1727م — تأسيس الدولة السعودية الأولى/}).click();
+ await expect(panel.getByRole('heading',{name:"الدولة السعودية الأولى: التأسيس والتوسع",exact:true})).toBeVisible();
+ await expect(panel.getByRole('checkbox',{name:'معالم الموسوعة'})).toBeChecked();
+ await panel.getByRole('button',{name:'العودة إلى الخط الزمني'}).click();
+ await expect(panel.getByLabel('الفترة الزمنية')).toHaveValue('states');
+ await panel.getByRole('button',{name:'عرض قائمة المقالات'}).click();
+ await expect(panel.getByTestId('article-count')).toHaveText('301 مقالات');
+});

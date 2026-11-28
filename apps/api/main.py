@@ -388,7 +388,7 @@ def search(q: str=Query(...,min_length=1,max_length=120),lang: Literal["ar","en"
 
 @app.get("/api/v1/articles")
 def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
-             era: Literal["all","deep","ancient","islamic","states","modern"]="all"):
+             era: Literal["all","deep","ancient","islamic","states","modern"]="all",include_timeline: bool=False):
     with reader() as conn:
         rid=resolve_release(conn,release)
         filters=["release_id=%s"];args=[rid]
@@ -400,7 +400,11 @@ def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
             filters.append("strpos(public_read.search_key(concat_ws(' ',article->>'title',article->>'subtitle',article->>'summary',article->>'keywords',article->>'sections')),%s)>0");args.append(key)
         rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(filters)+" ORDER BY article->>'id' LIMIT 500",args).fetchall()
     keys=("id","title","subtitle","category","art","eras","location","summary","short_name","heritage_status")
-    return {"release_id":str(rid),"articles":[{k:r["article"][k] for k in keys if k in r["article"]} for r in rows]}
+    result={"release_id":str(rid),"articles":[{k:r["article"][k] for k in keys if k in r["article"]} for r in rows]}
+    if include_timeline:
+        from apps.api.article_timeline import article_milestones
+        result["timeline"]=article_milestones([r["article"] for r in rows])
+    return result
 
 
 @app.get("/api/v1/articles/{slug}")
