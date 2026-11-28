@@ -118,3 +118,22 @@ test('sixth expansion: Najd history and eastern Arabia connections',async({page}
  await expect(panel.getByRole('heading',{name:'الدول المحلية في الأحساء: العيونيون والعصفوريون والجبريون'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-medieval-arabia.png'});
 });
+
+test('seventh expansion: Saudi state history and modern institutions',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a2000000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a2000000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('148 مقالات');
+ await panel.getByLabel('البحث في المقالات').fill('قصر سلوى');
+ await panel.getByRole('button',{name:'بحث المقالات'}).click();
+ await panel.getByRole('button',{name:/قصر سلوى: مقر الحكم/}).click();
+ await expect(panel.getByRole('heading',{name:'قصر سلوى: مقر الحكم في الطريف'})).toBeVisible();
+ await panel.getByRole('button',{name:'الدولة السعودية الأولى: التأسيس والتوسع',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الدولة السعودية الأولى: التأسيس والتوسع'})).toBeVisible();
+ await panel.getByRole('button',{name:'الدولة السعودية الثانية: الرياض مركزًا للحكم',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الدولة السعودية الثانية: الرياض مركزًا للحكم'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-saudi-state-history.png'});
+});
