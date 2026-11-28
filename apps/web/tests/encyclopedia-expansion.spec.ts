@@ -234,3 +234,24 @@ test('twelfth expansion: geologic provinces and aquifers',async({page})=>{
  await panel.getByRole('button',{name:'خزانا البياض والوسيع: المياه في الطبقات الرسوبية',exact:true}).click();
  await expect(panel.getByRole('heading',{name:'خزانا البياض والوسيع: المياه في الطبقات الرسوبية'})).toBeVisible();
 });
+
+test('thirteenth expansion: cross-continental ports and exchange',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a2600000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a2600000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('271 مقالات');
+ await panel.getByRole('button',{name:'استكشف الموانئ عبر القارات'}).click();
+ await expect(panel.getByLabel('المجال المعرفي')).toHaveValue('الموانئ التاريخية');
+ await expect(page.getByTestId('article-count')).toHaveText('10 مقالات');
+ await expect(panel.getByRole('checkbox',{name:'معالم الموسوعة'})).toBeChecked();
+ await panel.getByRole('button',{name:/دارين: مرفأ العطور/}).click();
+ await expect(panel.getByRole('heading',{name:'دارين: مرفأ العطور واللؤلؤ'})).toBeVisible();
+ await panel.getByRole('button',{name:'سيراف: ميناء الخليج وتجارة الخزف',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'سيراف: ميناء الخليج وتجارة الخزف'})).toBeVisible();
+ await panel.getByRole('button',{name:'الخزف الصيني في غرب آسيا: شواهد انتقال التقنية',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الخزف الصيني في غرب آسيا: شواهد انتقال التقنية'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-cross-continental.png'});
+});
