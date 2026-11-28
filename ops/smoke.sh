@@ -38,6 +38,7 @@ if docker compose run --rm -T --no-deps ops publish-initial --manifest-sha256 in
 docker compose run --rm -T --no-deps ops publish-initial --manifest-sha256 "$hash" --release "$release" < "$work/proposal.json"
 curl -fsS http://127.0.0.1:18080/ready
 curl -fsS http://127.0.0.1:18080/api/v1/articles | python -c 'import sys,json;assert len(json.load(sys.stdin)["articles"])==60'
+curl -fsS http://127.0.0.1:18080/api/v1/articles/green_arabia | python -c 'import sys,json;d=json.load(sys.stdin);assert len(d["article"]["sections"])==3 and len(d["article"]["bibliography"])==2 and len(d["related_topics"])==4'
 curl -fsS http://127.0.0.1:18080/api/v1/cells | python -c 'import sys,json;assert len(json.load(sys.stdin)["cells"])==2480'
 curl -fsS 'http://127.0.0.1:18080/api/v1/routes/path?start=MAKKA_398E213N_S_JAZI&end=MADINA_396E244N_S_JAZI' | python -c 'import sys,json;assert json.load(sys.stdin)["meters"]==392496'
 curl -fsS http://127.0.0.1:18080/physical/manifest.json | python -c 'import sys,json;assert len(json.load(sys.stdin)["files"])==52'
