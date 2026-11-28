@@ -1,9 +1,9 @@
 export type PeriodEntry={id:string;article_id:string;scale:'deep'|'bce'|'ce';start:number;end:number;label:string;kind:string;title:string;article_title:string;evidence_excerpts:string[]};
 const scales=[['deep','تاريخ الأرض والإنسان المبكر'],['bce','قبل الميلاد'],['ce','العصور الميلادية']];
 export default function ArticlePeriods({entries,scale,setScale,loading,onSelect}:{entries:PeriodEntry[];scale:string;setScale:(s:string)=>void;loading:boolean;onSelect:(id:string)=>void}){
- const axis=scale==='deep'?[Math.log10(30000000),Math.log10(10000)]:scale==='bce'?[-3000,-1]:[1,2025];
+ const axis=scale==='deep'?[Math.log10(900000000),Math.log10(10000)]:scale==='bce'?[-7000,-1]:[1,2025];
  const pos=(n:number)=>{const v=scale==='deep'?Math.log10(n):n;return Math.max(0,Math.min(100,(v-axis[0])/(axis[1]-axis[0])*100));};
- const axisLabels=scale==='deep'?['30 مليون سنة','10 آلاف سنة']:scale==='bce'?['3000 ق.م','1 ق.م']:['1م','2025م'];
+ const axisLabels=scale==='deep'?['900 مليون سنة','10 آلاف سنة']:scale==='bce'?['7000 ق.م','1 ق.م']:['1م','2025م'];
  return <section aria-label="الفترات الزمنية الممتدة">
   <h3>الفترات الزمنية الممتدة</h3>
   <p className="muted">تُقرأ الأعمار قبل الحاضر على مقياس لوغاريتمي مستقل عن التقويم. أشرطة القرون والألفيات حدود اصطلاحية، لا تواريخ بداية ونهاية مؤكدة. نوافذ التأريخ ليست مدة الاستيطان، والمعالم نقاط المقالات العامة.</p>

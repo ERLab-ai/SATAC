@@ -342,3 +342,19 @@ test('deep chronology separates ages, calendar periods and uncertain dating',asy
  await panel.getByRole('button',{name:'عرض المحطات السنوية'}).click();
  await expect(panel.getByTestId('timeline-count')).toHaveText('70 محطة زمنية');
 });
+
+test('deep history expansion extends the age scale and opens fossil articles',async({page})=>{
+ await page.goto('/');
+ await page.getByLabel('الإصدار المعرفي').selectOption('a2800000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(panel.getByTestId('article-count')).toHaveText('316 مقالات');
+ await panel.getByRole('button',{name:'استكشف الخط الزمني'}).click();
+ await panel.getByRole('button',{name:'استكشف الفترات الممتدة'}).click();
+ await expect(panel.getByTestId('period-count')).toHaveText('13 فترة أو تقدير زمني');
+ await panel.getByRole('button',{name:/نحو 75 مليون سنة مضت/}).click();
+ await expect(panel.getByRole('heading',{name:'ديناصورات السعودية: شواهد من العصر الطباشيري',exact:true})).toBeVisible();
+ await panel.getByRole('button',{name:'العودة إلى الخط الزمني'}).click();
+ await panel.getByLabel('المقياس الزمني').selectOption('bce');
+ await expect(panel.getByTestId('period-count')).toHaveText('9 فترة أو تقدير زمني');
+});
