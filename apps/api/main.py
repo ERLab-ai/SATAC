@@ -398,7 +398,7 @@ def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
             key=conn.execute("SELECT public_read.search_key(%s) AS key",(q,)).fetchone()["key"]
             if not key: raise HTTPException(422,"empty_search")
             filters.append("strpos(public_read.search_key(concat_ws(' ',article->>'title',article->>'subtitle',article->>'summary',article->>'keywords',article->>'sections')),%s)>0");args.append(key)
-        rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(filters)+" ORDER BY article->>'id' LIMIT 200",args).fetchall()
+        rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(filters)+" ORDER BY article->>'id' LIMIT 500",args).fetchall()
     keys=("id","title","subtitle","category","art","eras","location","summary","short_name","heritage_status")
     return {"release_id":str(rid),"articles":[{k:r["article"][k] for k in keys if k in r["article"]} for r in rows]}
 

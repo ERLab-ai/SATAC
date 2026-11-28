@@ -156,3 +156,22 @@ test('eighth expansion: contemporary Saudi knowledge and infrastructure',async({
  await expect(panel.getByRole('heading',{name:'تحلية المياه: من الكنداسة إلى شبكات الإمداد'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-contemporary-saudi.png'});
 });
+
+test('ninth expansion: regional atlas beyond 200 articles',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a2200000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a2200000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('201 مقالات');
+ await panel.getByLabel('المجال المعرفي').selectOption('المناطق الإدارية');
+ await expect(page.getByTestId('article-count')).toHaveText('13 مقالات');
+ await panel.getByRole('button',{name:/منطقة القصيم: الواحات والزراعة والأسواق/}).click();
+ await expect(panel.getByRole('heading',{name:'منطقة القصيم: الواحات والزراعة والأسواق'})).toBeVisible();
+ await panel.getByRole('button',{name:'الرس: العمران والتبادل في جنوب القصيم',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الرس: العمران والتبادل في جنوب القصيم'})).toBeVisible();
+ await panel.getByRole('button',{name:'منطقة القصيم: الواحات والزراعة والأسواق',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'منطقة القصيم: الواحات والزراعة والأسواق'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-regional-atlas.png'});
+});
