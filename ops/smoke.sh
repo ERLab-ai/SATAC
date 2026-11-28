@@ -37,7 +37,7 @@ release="dddd0000-0000-4000-8000-000000000001"
 if docker compose run --rm -T --no-deps ops publish-initial --manifest-sha256 invalid --release "$release" < "$work/proposal.json"; then exit 1; fi
 docker compose run --rm -T --no-deps ops publish-initial --manifest-sha256 "$hash" --release "$release" < "$work/proposal.json"
 curl -fsS http://127.0.0.1:18080/ready
-curl -fsS http://127.0.0.1:18080/api/v1/articles | python -c 'import sys,json;assert len(json.load(sys.stdin)["articles"])==50'
+curl -fsS http://127.0.0.1:18080/api/v1/articles | python -c 'import sys,json;assert len(json.load(sys.stdin)["articles"])==60'
 curl -fsS http://127.0.0.1:18080/api/v1/cells | python -c 'import sys,json;assert len(json.load(sys.stdin)["cells"])==2480'
 curl -fsS 'http://127.0.0.1:18080/api/v1/routes/path?start=MAKKA_398E213N_S_JAZI&end=MADINA_396E244N_S_JAZI' | python -c 'import sys,json;assert json.load(sys.stdin)["meters"]==392496'
 curl -fsS http://127.0.0.1:18080/physical/manifest.json | python -c 'import sys,json;assert len(json.load(sys.stdin)["files"])==52'
@@ -82,9 +82,9 @@ docker compose exec -T db pg_dump -U satac_admin -d satac -Fc > "$work/backup.du
 test -s "$work/backup.dump"
 docker compose exec -T db createdb -U satac_admin satac_restore
 docker compose exec -T db pg_restore -U satac_admin -d satac_restore --exit-on-error < "$work/backup.dump"
-check="SELECT (SELECT count(*) FROM satac_ops.schema_migrations)=21 AND (SELECT count(*) FROM knowledge.release_member)=3309 AND knowledge.verify_release('$release') AND (SELECT release_id FROM knowledge.current_release)='$release';"
+check="SELECT (SELECT count(*) FROM satac_ops.schema_migrations)=21 AND (SELECT count(*) FROM knowledge.release_member)=3319 AND knowledge.verify_release('$release') AND (SELECT release_id FROM knowledge.current_release)='$release';"
 test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON_ERROR_STOP=1 -c "$check")" = t
-test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON_ERROR_STOP=1 -c "SET ROLE satac_runtime; SELECT count(*) FROM public_read.release_claims;" | tail -n1)" = 3309
+test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON_ERROR_STOP=1 -c "SET ROLE satac_runtime; SELECT count(*) FROM public_read.release_claims;" | tail -n1)" = 3319
 test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON_ERROR_STOP=1 -c "SET ROLE satac_runtime; SELECT NOT public_read.asset_allowed('/physical/labels.json') AND public_read.asset_allowed('/physical/relief/0/0/0.webp');" | tail -n1)" = t
 test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON_ERROR_STOP=1 -c "SELECT (SELECT count(*) FROM knowledge.identity_decision WHERE candidate_id='$candidate')=2 AND (SELECT verification_status FROM knowledge.claim_review_state WHERE version_id='$ev')='disputed';")" = t
 docker compose exec -T db dropdb -U satac_admin satac_restore
