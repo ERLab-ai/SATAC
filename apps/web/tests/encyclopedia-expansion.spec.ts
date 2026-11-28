@@ -390,3 +390,17 @@ test('ancient polities connect Arabia and neighboring civilizations',async({page
  await panel.getByRole('button',{name:'قيدار: التنظيم السياسي في شمال الجزيرة',exact:true}).click();
  await expect(panel.getByRole('heading',{name:'قيدار: التنظيم السياسي في شمال الجزيرة',exact:true})).toBeVisible();
 });
+
+test('watersheds and coasts connect scientific topics',async({page})=>{
+ await page.goto('/');
+ await page.getByLabel('الإصدار المعرفي').selectOption('a3200000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(panel.getByTestId('article-count')).toHaveText('376 مقالات');
+ await panel.getByLabel('البحث في المقالات').fill('منصة الوجه الكربوناتية');
+ await panel.getByRole('button',{name:'بحث المقالات'}).click();
+ await panel.getByRole('button',{name:/بحيرة منصة الوجه الكربوناتية/}).click();
+ await expect(panel.getByRole('heading',{name:'بحيرة منصة الوجه الكربوناتية',exact:true})).toBeVisible();
+ await panel.getByRole('button',{name:'شيبارة: الستروماتوليت الحي في نطاق المد والجزر',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'شيبارة: الستروماتوليت الحي في نطاق المد والجزر',exact:true})).toBeVisible();
+});

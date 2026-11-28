@@ -1,0 +1,692 @@
+{
+  "collection": "satac-watersheds-coasts-biodiversity-v1",
+  "anchor_note": "معالم موروثة إقليمية أو للموئل العام؛ ليست حدود أحواض أو مواقع عينات أو أنواع حساسة. النصوص مسودات تحريرية عربية تستند إلى صفحات الدراسات والملخصات المتاحة.",
+  "sources": {
+    "fatima": [
+      "Investigation of groundwater potential using gravity data in Wadi Fatimah and its surroundings, Western Saudi Arabia",
+      "https://doi.org/10.3389/feart.2023.1225992"
+    ],
+    "fatima2": [
+      "Groundwater Potentiality of Wadi Fatimah, Western Saudi Arabia",
+      "https://www.mdpi.com/2073-4441/15/10/1828"
+    ],
+    "fatima3": [
+      "Groundwater Suitability for Drinking and Irrigation Using Water Quality Indices and Multivariate Modeling in Makkah Al-Mukarramah Province",
+      "https://www.mdpi.com/2073-4441/14/3/483"
+    ],
+    "baysh": [
+      "Soil Erosion Modelling and Accumulation Using RUSLE and Remote Sensing Techniques: Case Study Wadi Baysh",
+      "https://www.mdpi.com/2071-1050/15/4/3218"
+    ],
+    "south": [
+      "Water resources of wadi systems of Southern Saudi Arabia",
+      "https://research-repository.st-andrews.ac.uk/handle/10023/15212"
+    ],
+    "bishah": [
+      "المناطق المعرضة لخطر السيول بحوض وادي بيشة في المملكة العربية السعودية",
+      "https://journals.ajsrp.com/index.php/jnslas/en/article/view/5957"
+    ],
+    "bishah2": [
+      "Hydraulic Design of Sediment-Trapping Basin in Wadis Using Empirical Equations and Deposition Processes",
+      "https://www.mdpi.com/2227-9717/11/9/2729"
+    ],
+    "reservoir": [
+      "Sedimentation in Saudi Arabia’s 574 reservoirs: Nationwide assessment using remote sensing and erosion modeling",
+      "https://www.sciencedirect.com/science/article/pii/S0301479725031755"
+    ],
+    "fish": [
+      "Geographical distribution of freshwater fishes in Saudi Arabia",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11642914/"
+    ],
+    "farasan": [
+      "Improving geological mapping of the Farasan Islands using remote sensing and ground-truth data",
+      "https://doi.org/10.1080/17445647.2017.1401492"
+    ],
+    "farasan2": [
+      "Geomorphological changes in the coastal area of Farasan Al-Kabir Island since mid Holocene",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1040618217312223"
+    ],
+    "terraces": [
+      "Dating Quaternary raised coral terraces along the Saudi Arabian Red Sea coast",
+      "https://www.sciencedirect.com/science/article/pii/S0025322716300160"
+    ],
+    "wajh": [
+      "Holocene sediment distribution in the Al Wajh platform lagoon",
+      "https://doi.org/10.1111/sed.12955"
+    ],
+    "wajh2": [
+      "Red Sea Holocene carbonates; windward platform margin and lagoon near Al-Wajh",
+      "https://scholarship.miami.edu/esploro/outputs/journalArticle/Red-Sea-Holocene-carbonates-windward-platform/991031660130302976"
+    ],
+    "sheybarah": [
+      "Discovery of modern living intertidal stromatolites on Sheybarah Island, Red Sea, Saudi Arabia",
+      "https://pubs.geoscienceworld.org/gsa/geology/article/52/5/347/634859/Discovery-of-modern-living-intertidal"
+    ],
+    "tarut": [
+      "Environmental assessment of coastal surface sediments at Tarut Island, Arabian Gulf (Saudi Arabia)",
+      "https://pubmed.ncbi.nlm.nih.gov/25963571/"
+    ],
+    "tihama": [
+      "Vegetation-soil relationships in Tihamah coastal plains of Jazan region, Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S0140196305800679"
+    ],
+    "tihama2": [
+      "Distribution of the plant communities in Tihamah coastal plains of Jazan region, Saudi Arabia",
+      "https://doi.org/10.1007/BF00044688"
+    ],
+    "baha": [
+      "Main vegetation types and plant species diversity along an altitudinal gradient of Al Baha region, Saudi Arabia",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5109499/"
+    ],
+    "dunes": [
+      "Ecology of inland sand dunes “nafuds” as a hyper-arid habitat, Saudi Arabia",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7938194/"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "wadi_fatimah_aquifers",
+        "title": "حوض وادي فاطمة: المياه الجوفية والرواسب الغرينية",
+        "subtitle": "الجيوفيزياء وتغير المخزون",
+        "category": "المياه والأحواض",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "تدرس أبحاث وادي فاطمة امتداد الطبقات الحاملة للمياه وتغير المخزون الجوفي في غرب المملكة.",
+        "sections": [
+          {
+            "title": "بنية الخزان",
+            "text": "تساعد المقاطع الجيوفيزيائية على تمييز الرواسب عن الصخر القاعدي وتقدير عمق الطبقات الحاملة للمياه."
+          },
+          {
+            "title": "تغير المخزون",
+            "text": "استُخدمت بيانات الجاذبية الفضائية GRACE ومخرجات GLDAS لدراسة تغير التخزين في نطاق مكة ووادي فاطمة خلال 2002–2021؛ الدقة الإقليمية تختلف عن قياس بئر."
+          },
+          {
+            "title": "النوعية",
+            "text": "تتطلب صلاحية المياه تحاليل كيميائية بحسب الاستعمال. معلم مكة مرجع إقليمي."
+          }
+        ],
+        "sources": [
+          "fatima",
+          "fatima2",
+          "fatima3"
+        ],
+        "related": [
+          "region_makkah",
+          "wadi_recharge_process",
+          "khulais_groundwater_quality",
+          "groundwater_resources"
+        ],
+        "keywords": "وادي فاطمة الخزان الجوفي"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "wadi_baysh_sediments",
+        "title": "حوض وادي بيش: التعرية ونقل الرواسب",
+        "subtitle": "من السفوح إلى خزان السد",
+        "category": "المياه والأحواض",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "يتجه وادي بيش نحو البحر الأحمر، وتبحث الدراسات أثر التعرية وترسب المواد في منشآت تخزين المياه.",
+        "sections": [
+          {
+            "title": "الحوض",
+            "text": "تؤثر السفوح والغطاء الأرضي والمطر في قابلية التربة للانجراف."
+          },
+          {
+            "title": "النمذجة",
+            "text": "استُخدم نموذج RUSLE مع الاستشعار عن بعد لتقدير الفقد الترابي؛ لا تعادل تقديراته قياس الترسيب الفعلي."
+          },
+          {
+            "title": "الإدارة",
+            "text": "تستفيد إدارة السدود من المسح الميداني ونماذج التعرية. معلم جازان إقليمي وليس موضع السد."
+          }
+        ],
+        "sources": [
+          "baysh",
+          "south",
+          "reservoir"
+        ],
+        "related": [
+          "region_jazan",
+          "wadi_recharge_process",
+          "reservoir_sedimentation",
+          "wadi_habawnah_water"
+        ],
+        "keywords": "وادي بيش الرواسب"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "wadi_habawnah_water",
+        "title": "وادي حبونا: التصريف نحو الداخل",
+        "subtitle": "مقارنة الأحواض الشرقية والغربية",
+        "category": "المياه والأحواض",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "قارنت أطروحة النظام المائي في حبونا المتجه شرقًا نحو الربع الخالي ووادي بيش المتجه غربًا، وأبرزت اختلاف الدورة الهيدرولوجية.",
+        "sections": [
+          {
+            "title": "الأساس الصخري",
+            "text": "يمر النظامان بأقاليم الصخور النارية والمتحولة في الدرع العربي."
+          },
+          {
+            "title": "البحث الميداني",
+            "text": "شملت الدراسة وسائل جيوفيزيائية واختبارات ضخ وتحاليل المياه لدراسة موارد الأودية وتغذيتها."
+          },
+          {
+            "title": "الحدود",
+            "text": "المقارنة مرتبطة ببيانات الدراسة. معلم نجران إقليمي ولا يمثل خط التصريف."
+          }
+        ],
+        "sources": [
+          "south",
+          "fish"
+        ],
+        "related": [
+          "region_najran",
+          "arabian_shield",
+          "rub_al_khali",
+          "wadi_baysh_sediments"
+        ],
+        "keywords": "حبونا نجران تصريف"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "wadi_bishah_hydrology",
+        "title": "حوض وادي بيشة: الجريان والسدود",
+        "subtitle": "خصائص التصريف ونقل الرواسب",
+        "category": "المياه والأحواض",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.6065,
+          20.0074
+        ],
+        "summary": "تناولت دراسات حوض بيشة الخصائص المورفومترية ومخاطر السيول، وإدارة الرواسب المتجهة إلى سد الملك فهد.",
+        "sections": [
+          {
+            "title": "شكل الحوض",
+            "text": "تساعد دراسة الانحدار وشبكة التصريف في تحليل انتقال الجريان."
+          },
+          {
+            "title": "الرواسب",
+            "text": "بحثت دراسة هندسية تصميم منشأة لحجز الرواسب؛ وهو اقتراح تصميمي وليس دليلًا على التنفيذ."
+          },
+          {
+            "title": "الاستعمال",
+            "text": "لا تغني النماذج عن رصد المطر والتدفق. معلم بيشة للمدينة لا للسد."
+          }
+        ],
+        "sources": [
+          "bishah",
+          "bishah2"
+        ],
+        "related": [
+          "bishah_local",
+          "region_aseer",
+          "reservoir_sedimentation",
+          "wadi_baysh_sediments"
+        ],
+        "keywords": "وادي بيشة سد الملك فهد"
+      },
+      "anchor": "article:bishah_local"
+    },
+    {
+      "article": {
+        "id": "reservoir_sedimentation",
+        "title": "ترسب الطمي في خزانات السدود",
+        "subtitle": "التعرية والمسح الميداني",
+        "category": "المياه والأحواض",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "بحث تقييم وطني ترسيب المواد في خزانات السدود السعودية بالنمذجة والاستشعار عن بعد مع معاينة حوض بيش في 2024.",
+        "sections": [
+          {
+            "title": "الآلية",
+            "text": "قد تترسب المواد المحمولة بالماء عند انخفاض سرعة الجريان، فيتغير الحيز المتاح للتخزين."
+          },
+          {
+            "title": "القياس",
+            "text": "تتطلب تقديرات الترسيب بيانات عن التدفق وخصائص الحوض والخزان؛ وتفيد المعاينة في تقييم النماذج."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تقدم المقالة أعمارًا تشغيلية مؤكدة للسدود. معلم جازان مرجع للحوض المدروس."
+          }
+        ],
+        "sources": [
+          "reservoir",
+          "baysh",
+          "bishah2"
+        ],
+        "related": [
+          "wadi_baysh_sediments",
+          "wadi_bishah_hydrology",
+          "wadi_recharge_process",
+          "region_jazan"
+        ],
+        "keywords": "ترسيب الطمي السدود"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "farasan_coastal_evolution",
+        "title": "فرسان الكبرى: تطور الساحل والرواسب",
+        "subtitle": "تحولات منذ منتصف الهولوسين",
+        "category": "البحار والبيئات الساحلية",
+        "art": "port",
+        "eras": [
+          "deep",
+          "modern"
+        ],
+        "location": [
+          42.1269,
+          16.7091
+        ],
+        "summary": "دُرس الساحل الجنوبي الشرقي لفرسان الكبرى باستخدام خرائط الأشكال الأرضية وتحليل الرواسب والتأريخ بالكربون المشع.",
+        "sections": [
+          {
+            "title": "الشواهد",
+            "text": "تساعد أحجام الحبيبات والمعادن وبقايا الكائنات القاعية في تمييز بيئات الترسيب."
+          },
+          {
+            "title": "العوامل",
+            "text": "يتصل شكل الساحل بمستوى البحر والعمليات الرسوبية وحركة القشرة؛ وتحتاج مساهمة كل عامل إلى أدلة مستقلة."
+          },
+          {
+            "title": "الأطلس",
+            "text": "لا يرسم المقال خط ساحل قديمًا. المعلم موروث ولا يحدد موضع اللب الرسوبي."
+          }
+        ],
+        "sources": [
+          "farasan2",
+          "farasan",
+          "terraces"
+        ],
+        "related": [
+          "farasan_archipelago",
+          "farasan_biosphere",
+          "red_sea_coral",
+          "raised_coral_terraces"
+        ],
+        "keywords": "فرسان الهولوسين الساحل"
+      },
+      "anchor": "article:farasan_archipelago"
+    },
+    {
+      "article": {
+        "id": "raised_coral_terraces",
+        "title": "المصاطب المرجانية المرتفعة شمال البحر الأحمر",
+        "subtitle": "شواهد العصر الرباعي",
+        "category": "البحار والبيئات الساحلية",
+        "art": "rock",
+        "eras": [
+          "deep",
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "توثق دراسة تأريخ المصاطب المرجانية بقايا شعاب تعلو سطح البحر الحالي، وتفاوت الرفع باتجاه خليج العقبة.",
+        "sections": [
+          {
+            "title": "الدلالة",
+            "text": "يمكن أن ينتج ارتفاع المرجان الأحفوري عن حركة اليابسة أو تغير مستوى البحر أو اجتماعهما."
+          },
+          {
+            "title": "التأريخ",
+            "text": "تربط الدراسة بعض مصاطب الشمال بمرحلة تعود إلى نحو 108–120 ألف سنة مضت."
+          },
+          {
+            "title": "التمثيل",
+            "text": "لا تعمم ارتفاعات الشمال على بقية الساحل. معلم تبوك مرجع إقليمي."
+          }
+        ],
+        "sources": [
+          "terraces"
+        ],
+        "related": [
+          "region_tabuk",
+          "red_sea_rift",
+          "farasan_coastal_evolution",
+          "aqaba_deep_water"
+        ],
+        "keywords": "مصاطب مرجانية العصر الرباعي"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "al_wajh_carbonate_lagoon",
+        "title": "بحيرة منصة الوجه الكربوناتية",
+        "subtitle": "توزيع الرواسب داخل الحاجز الشعابي",
+        "category": "البحار والبيئات الساحلية",
+        "art": "port",
+        "eras": [
+          "deep",
+          "modern"
+        ],
+        "location": [
+          36.473,
+          26.2402
+        ],
+        "summary": "تبحث دراسات منصة الوجه على البحر الأحمر توزيع الرواسب الكربوناتية داخل حوض بحري تحيط به حواجز شعابية في بيئة جافة.",
+        "sections": [
+          {
+            "title": "الترسيب",
+            "text": "تختلف خصائص الرواسب تبعًا لشكل القاع وطاقة المياه ومصادر الحبيبات الحيوية."
+          },
+          {
+            "title": "المنهج",
+            "text": "تجمع الدراسات بين عينات الرواسب والمقاطع المائية وتحليل الأشكال البحرية."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تفيد المنصة في فهم بيئات الترسيب القديمة دون افتراض التطابق. معلم الوجه للمدينة لا محطة عينة."
+          }
+        ],
+        "sources": [
+          "wajh",
+          "wajh2"
+        ],
+        "related": [
+          "al_wajh_local",
+          "red_sea_coral",
+          "sheybarah_stromatolites",
+          "red_sea_water_circulation"
+        ],
+        "keywords": "الوجه منصة كربوناتية بحيرة"
+      },
+      "anchor": "article:al_wajh_local"
+    },
+    {
+      "article": {
+        "id": "sheybarah_stromatolites",
+        "title": "شيبارة: الستروماتوليت الحي في نطاق المد والجزر",
+        "subtitle": "بنيات رسوبية ميكروبية",
+        "category": "البحار والبيئات الساحلية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.473,
+          26.2402
+        ],
+        "summary": "وثقت دراسة منشورة في Geology عام 2024 وجود ستروماتوليت حي في نطاق المد والجزر بجزيرة شيبارة.",
+        "sections": [
+          {
+            "title": "البنية",
+            "text": "الستروماتوليت بنيات رسوبية متطبقة يمكن أن تتكون بتفاعل المجتمعات الميكروبية مع الترسيب."
+          },
+          {
+            "title": "السياق",
+            "text": "تضم المنصة سطوحًا شعابية ورواسب شاطئية وموائل مانغروف متفاوتة الظروف."
+          },
+          {
+            "title": "الدلالة",
+            "text": "يفيد الاكتشاف في مقارنة البنيات الحديثة بالسجل القديم. معلم الوجه إقليمي لا موقع المستعمرات."
+          }
+        ],
+        "sources": [
+          "sheybarah",
+          "wajh"
+        ],
+        "related": [
+          "al_wajh_carbonate_lagoon",
+          "red_sea_mangroves",
+          "red_sea_coral",
+          "al_wajh_local"
+        ],
+        "keywords": "شيبارة ستروماتوليت"
+      },
+      "anchor": "article:al_wajh_local"
+    },
+    {
+      "article": {
+        "id": "tarut_coastal_sediment",
+        "title": "تاروت: نوعية الرواسب الساحلية",
+        "subtitle": "العمران والأنشطة البشرية في الخليج",
+        "category": "البحار والبيئات الساحلية",
+        "art": "port",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          49.96159,
+          26.53966
+        ],
+        "summary": "تناولت دراسة الرواسب السطحية حول جزيرة تاروت تقييم الخصائص البيئية والملوثات وعلاقتها بالأنشطة البشرية.",
+        "sections": [
+          {
+            "title": "الرواسب",
+            "text": "تساعد العينات السطحية في وصف المواد المتراكمة في القاع."
+          },
+          {
+            "title": "الضغوط",
+            "text": "ناقشت الدراسة الردم والتجريف والصرف والتلوث النفطي ضمن الضغوط المؤثرة."
+          },
+          {
+            "title": "الحدود",
+            "text": "نتائج 2015 ليست تقييمًا آنيًا لكل الشواطئ. معلم القطيف وتاروت إقليمي."
+          }
+        ],
+        "sources": [
+          "tarut"
+        ],
+        "related": [
+          "qatif_tarout",
+          "arabian_gulf_water_exchange",
+          "coastal_sabkhas",
+          "dugong_habitats"
+        ],
+        "keywords": "تاروت رواسب تلوث"
+      },
+      "anchor": "article:qatif_tarout"
+    },
+    {
+      "article": {
+        "id": "tihama_plant_communities",
+        "title": "مجتمعات نباتات تهامة جازان",
+        "subtitle": "التربة والملوحة والموائل الساحلية",
+        "category": "التنوع النباتي والبيئات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "بحثت دراسات ميدانية توزيع التجمعات النباتية بسهل تهامة في جازان وعلاقتها بالتربة وأشكال السطح.",
+        "sections": [
+          {
+            "title": "تنوع الموائل",
+            "text": "يتفاوت الغطاء بين الأودية والرمال والأراضي الملحية والمناطق الصخرية."
+          },
+          {
+            "title": "الأنواع",
+            "text": "ترد نباتات مثل الأراك والسنط والسويداء، وتتغير درجة حضورها بحسب الموئل."
+          },
+          {
+            "title": "المقارنة",
+            "text": "المسوح السابقة مرجع للمقارنة وليست جردًا معاصرًا كاملًا. معلم جازان إقليمي."
+          }
+        ],
+        "sources": [
+          "tihama",
+          "tihama2"
+        ],
+        "related": [
+          "region_jazan",
+          "desert_wadi_woodlands",
+          "coastal_sabkhas",
+          "baha_vegetation_gradient"
+        ],
+        "keywords": "تهامة جازان الأراك نباتات"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "baha_vegetation_gradient",
+        "title": "نباتات الباحة عبر تدرج الارتفاع",
+        "subtitle": "المجتمعات بين السهل والجبل",
+        "category": "التنوع النباتي والبيئات",
+        "art": "terrace",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "summary": "تبحث دراسة للغطاء النباتي في الباحة تغير تركيب الأنواع والمجتمعات مع الارتفاع واختلاف المناخ والتربة.",
+        "sections": [
+          {
+            "title": "التدرج",
+            "text": "لا يكفي الارتفاع وحده لتفسير التوزيع؛ تشارك عوامل الرطوبة والتربة والسطح."
+          },
+          {
+            "title": "التنوع",
+            "text": "تختلف أشكال الحياة النباتية بين البيئات الصحراوية والمرتفعات."
+          },
+          {
+            "title": "حدود الأطلس",
+            "text": "لا تتحول نتائج العينات إلى حدود نباتية دقيقة دون مسح مستقل. معلم الباحة إقليمي."
+          }
+        ],
+        "sources": [
+          "baha"
+        ],
+        "related": [
+          "region_baha",
+          "sarawat_forests",
+          "shada_reserve",
+          "tihama_plant_communities"
+        ],
+        "keywords": "الباحة نباتات ارتفاع"
+      },
+      "anchor": "article:region_baha"
+    },
+    {
+      "article": {
+        "id": "nafud_dune_vegetation",
+        "title": "نباتات الكثبان الرملية الداخلية",
+        "subtitle": "التجمعات النباتية والموئل الرملي",
+        "category": "التنوع النباتي والبيئات",
+        "art": "dune",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "درست أبحاث بحار الرمال في وسط المملكة التركيب النباتي وتنوع التجمعات في موائل شديدة الجفاف بعد فترة من الحماية.",
+        "sections": [
+          {
+            "title": "التجمعات",
+            "text": "تختلف تجمعات الأنواع بين المواضع، وترد أنواع الغضا والرمث والأرطى."
+          },
+          {
+            "title": "خصائص الرمل",
+            "text": "يتصل النمو بثبات السطح وعمق الرمال وتوافر الماء."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم النفود الكبير مرجع للموئل الصحراوي لا منطقة عينات الدراسة بوسط المملكة."
+          }
+        ],
+        "sources": [
+          "dunes"
+        ],
+        "related": [
+          "great_nafud",
+          "dahna_geography",
+          "urayq_reserve",
+          "desert_wadi_woodlands"
+        ],
+        "keywords": "الكثبان الغضا الرمث"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "saudi_freshwater_fish",
+        "title": "أسماك المياه العذبة في أودية المملكة",
+        "subtitle": "التوزيع الحيوي وأحواض التصريف",
+        "category": "التنوع الحيوي والبيئات",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "جمع بحث سجلات أدبية وعينات ميدانية لتحديث المعرفة بتوزيع أسماك المياه العذبة في السعودية.",
+        "sections": [
+          {
+            "title": "الأحواض",
+            "text": "تختلف مجموعات الأودية المتجهة إلى البحر الأحمر عن تلك المتجهة شرقًا أو شمال شرق."
+          },
+          {
+            "title": "الموائل",
+            "text": "لا تعني تسمية الوادي وجود مياه دائمة في كل أجزائه؛ يلزم توصيف الموضع والوقت."
+          },
+          {
+            "title": "الحماية",
+            "text": "لا تعرض الموسوعة إحداثيات تجمعات الأنواع الحساسة. معلم عسير إقليمي لا يثبت وجود نوع بعينه."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "region_aseer",
+          "wadi_habawnah_water",
+          "wadi_bishah_hydrology",
+          "wadi_baysh_sediments"
+        ],
+        "keywords": "أسماك المياه العذبة الأودية"
+      },
+      "anchor": "article:region_aseer"
+    }
+  ]
+}
