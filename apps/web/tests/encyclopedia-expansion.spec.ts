@@ -137,3 +137,22 @@ test('seventh expansion: Saudi state history and modern institutions',async({pag
  await expect(panel.getByRole('heading',{name:'الدولة السعودية الثانية: الرياض مركزًا للحكم'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-saudi-state-history.png'});
 });
+
+test('eighth expansion: contemporary Saudi knowledge and infrastructure',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a2100000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a2100000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('174 مقالات');
+ await panel.getByLabel('البحث في المقالات').fill('الطاقة المتجددة');
+ await panel.getByRole('button',{name:'بحث المقالات'}).click();
+ await panel.getByRole('button',{name:/الطاقة المتجددة: سكاكا ودومة الجندل/}).click();
+ await expect(panel.getByRole('heading',{name:'الطاقة المتجددة: سكاكا ودومة الجندل'})).toBeVisible();
+ await panel.getByRole('button',{name:'الكهرباء في السعودية: من التوليد المحلي إلى الشبكات',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الكهرباء في السعودية: من التوليد المحلي إلى الشبكات'})).toBeVisible();
+ await panel.getByRole('button',{name:'تحلية المياه: من الكنداسة إلى شبكات الإمداد',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'تحلية المياه: من الكنداسة إلى شبكات الإمداد'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-contemporary-saudi.png'});
+});
