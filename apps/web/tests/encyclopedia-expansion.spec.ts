@@ -23,3 +23,22 @@ test('new encyclopedia: thematic browsing, sources, map anchors and related arti
  await expect(panel.getByRole('button',{name:/الجزيرة العربية الخضراء/})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-expansion.png'});
 });
+
+test('second expansion: prehistoric topics and inbound reading links',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a1500000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a1500000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('72 مقالات');
+ await panel.getByLabel('المجال المعرفي').selectOption('ما قبل التاريخ');
+ await expect(page.getByTestId('article-count')).toHaveText('2 مقالات');
+ await panel.getByRole('button',{name:/الوسطى: شاهد بشري/}).click();
+ await expect(panel.getByRole('heading',{name:'الوسطى: شاهد بشري من العصر الحجري القديم'})).toBeVisible();
+ await panel.getByRole('button',{name:'الجزيرة العربية الخضراء: البحيرات والهجرات القديمة',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'اقرأ أيضًا',exact:true})).toBeVisible();
+ await panel.getByRole('button',{name:'الوسطى: شاهد بشري من العصر الحجري القديم',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'الوسطى: شاهد بشري من العصر الحجري القديم'})).toBeVisible();
+ await page.screenshot({path:'test-results/encyclopedia-prehistory.png'});
+});
