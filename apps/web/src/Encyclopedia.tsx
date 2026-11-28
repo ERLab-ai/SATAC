@@ -6,7 +6,9 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  const [q,setQ]=useState(''),[submitted,setSubmitted]=useState(''),[rows,setRows]=useState<ArticleSummary[]>([]),[detail,setDetail]=useState<ArticleDetail|null>(null),[related,setRelated]=useState<{id:string;title:string}[]>([]),[relatedFrom,setRelatedFrom]=useState<{id:string;title:string}[]>([]),[error,setError]=useState(''),[loading,setLoading]=useState(false),[category,setCategory]=useState('');
  const categories=useMemo(()=>Array.from(new Set(rows.map(a=>a.category))).sort((a,b)=>a.localeCompare(b,'ar')), [rows]);
  const visible=useMemo(()=>category?rows.filter(a=>a.category===category):rows,[rows,category]);
- useEffect(()=>{onAnchors(visible);},[visible,onAnchors]);
+ // Preserve the article's anchor even when related reading leaves the active filter.
+ const mapArticles=useMemo(()=>detail&&detail.id===selected&&!visible.some(a=>a.id===detail.id)?[...visible,detail]:visible,[visible,detail,selected]);
+ useEffect(()=>{onAnchors(mapArticles);},[mapArticles,onAnchors]);
  useEffect(()=>{
  setRows([]);setCategory('');setError('');if(!release)return;
  const c=new AbortController();setLoading(true);
@@ -31,7 +33,7 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  {dated&&<p className="muted">المقالات موضوعية؛ تُخفى نقاطها المرجعية عند تحديد سنة دقيقة.</p>}
  {error&&<p role="alert">{error}</p>}
  {selected&&<button className="secondary" onClick={()=>onSelect(null)}>العودة إلى المقالات</button>}
- {detail?<article className="article-reader"><p className="eyebrow">{detail.category} · {detail.eras.map(k=>eraLabels[k]).join(' · ')}</p><h3>{detail.title}</h3><p className="subtitle">{detail.subtitle}</p><figure className="legacy-artwork"><img data-testid="article-artwork" src={artwork(detail.art)} alt="رسم توضيحي رمزي من الإصدار الأصلي"/><figcaption>رسم رمزي من v0.13، لا إعادة بناء أثرية</figcaption></figure>{detail.heritage_status&&<p className="note">{detail.heritage_status}</p>}<p>{detail.summary}</p>
+ {detail?<article className="article-reader"><p className="eyebrow">{detail.category} · {detail.eras.map(k=>eraLabels[k]).join(' · ')}</p><h3>{detail.title}</h3><p className="subtitle">{detail.subtitle}</p>{!dated&&<button className="secondary" onClick={()=>setShowAnchors(true)}>عرض معلم المقال على الأطلس</button>}<figure className="legacy-artwork"><img data-testid="article-artwork" src={artwork(detail.art)} alt="رسم توضيحي رمزي من الإصدار الأصلي"/><figcaption>رسم رمزي من v0.13، لا إعادة بناء أثرية</figcaption></figure>{detail.heritage_status&&<p className="note">{detail.heritage_status}</p>}<p>{detail.summary}</p>
  {detail.sections.map((s,i)=><section key={i}><h3>{s.title}</h3><p>{s.text}</p></section>)}
  {!!detail.bibliography.length&&<section><h3>مراجع المقال</h3><ul>{detail.bibliography.map(s=><li key={s.id}>{s.url.startsWith('https://')?<a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>:s.title}</li>)}</ul></section>}
  {!!related.length&&<section><h3>موضوعات مرتبطة</h3><ul className="items">{related.map(r=><li key={r.id}><button onClick={()=>onSelect(r.id)}>{r.title}</button></li>)}</ul></section>}{!!relatedFrom.length&&<section><h3>اقرأ أيضًا</h3><ul className="items">{relatedFrom.map(r=><li key={r.id}><button onClick={()=>onSelect(r.id)}>{r.title}</button></li>)}</ul></section>}</article>:<><p role="status" data-testid="article-count">{loading?'جارٍ التحميل…':visible.length+' مقالات'}</p>{!loading&&!visible.length&&<p className="muted">لا توجد مقالات مطابقة.</p>}<ul className="items">{visible.map(a=><li key={a.id}><button onClick={()=>onSelect(a.id)}>{categoryIcon(a.category)?<img className="legacy-sigil" src={categoryIcon(a.category)!} alt=""/>:<span className="article-sigil">{symbols[a.art]??'◆'}</span>} {a.title}<small>{a.category}</small></button></li>)}</ul></>}

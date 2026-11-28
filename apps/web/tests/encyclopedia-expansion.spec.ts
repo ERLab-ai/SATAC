@@ -255,3 +255,24 @@ test('thirteenth expansion: cross-continental ports and exchange',async({page})=
  await expect(panel.getByRole('heading',{name:'الخزف الصيني في غرب آسيا: شواهد انتقال التقنية'})).toBeVisible();
  await page.screenshot({path:'test-results/encyclopedia-cross-continental.png'});
 });
+
+test('fourteenth expansion: archaeology and cross-category map anchors',async({page})=>{
+ await page.goto('/');
+ const release=page.getByLabel('الإصدار المعرفي');
+ await expect(release.locator('option[value="a2700000-0000-4000-8000-000000000001"]')).toHaveCount(1);
+ await release.selectOption('a2700000-0000-4000-8000-000000000001');
+ await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(page.getByTestId('article-count')).toHaveText('301 مقالات');
+ await panel.getByLabel('المجال المعرفي').selectOption('الآثار والاستيطان');
+ await expect(page.getByTestId('article-count')).toHaveText('13 مقالات');
+ await panel.getByRole('button',{name:/جرش الأثرية: عمران جنوب غرب الجزيرة/}).click();
+ await expect(panel.getByRole('heading',{name:'جرش الأثرية: عمران جنوب غرب الجزيرة'})).toBeVisible();
+ await panel.getByRole('button',{name:'عرض معلم المقال على الأطلس'}).click();
+ await expect(panel.getByRole('checkbox',{name:'معالم الموسوعة'})).toBeChecked();
+ await panel.getByRole('button',{name:/منطقة عسير: من السراة/}).click();
+ await expect(panel.getByRole('heading',{name:/منطقة عسير: من السراة/})).toBeVisible();
+ await expect(panel.getByLabel('المجال المعرفي')).toHaveValue('الآثار والاستيطان');
+ await expect(page.locator('.article-marker').and(page.getByRole('button',{name:/مقال منطقة عسير: من السراة/}))).toHaveCount(1);
+ await page.screenshot({path:'test-results/encyclopedia-heritage-connections.png'});
+});
