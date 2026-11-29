@@ -41,3 +41,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Bounded H3 viewport planning — XXXII-C2a](docs/inception/h3-viewport-planning-ar.md). Run `python -m pipelines.h3_viewport --bounds 38 20 40 22 --zoom 4 --plan-only` without H3. Sample preview only; no map integration or exhaustive coverage.
 
 [Resource-isolated H3 overlap candidates — XXXII-C2b](docs/inception/h3-coverage-candidate-ar.md). Pinned CI wheel hash and bounded worker; actual H3 runtime verification and map integration still required.
+
+[H3 CI recovery — XXXII-C2c](docs/inception/h3-ci-recovery-ar.md): corrected invalid YAML plain scalar; verify all push-triggered foundation jobs before atlas integration.

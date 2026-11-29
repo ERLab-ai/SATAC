@@ -19,7 +19,8 @@ jobs:
         with:
           python-version: '3.13.5'
       - name: Install pinned H3 reference dependency
-        run: python -m pip install --require-hashes --only-binary=:all: --no-deps -r pipelines/requirements-h3-ci.lock.txt
+        run: |
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r pipelines/requirements-h3-ci.lock.txt
       - name: Require actual pinned H3 runtime
         run: python -c "import h3; assert h3.versions()['python'] == '4.3.1'"
       - run: python -m unittest discover -s tests -v
