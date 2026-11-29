@@ -47,3 +47,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Optional H3 atlas reference outlines — XXXII-D1](docs/inception/h3-atlas-overlay-ar.md). Off by default, candidate outlines only, no knowledge transfer or replacement of legacy atlas.
 
 [H3 place exploration — XXXII-D2](docs/inception/h3-place-card-ar.md). Release-specific reference anchors and layer-panel control; no local factual attribution.
+
+[H3 sparse knowledge growth planning — XXXII-E1](docs/inception/h3-growth-planning-ar.md). Offline task generation, no search execution or publication. Explicit Docker context repair.
