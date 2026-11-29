@@ -53,3 +53,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Recorded H3 discovery and article enrichment preview — XXXII-E2](docs/inception/h3-discovery-bukhara-ar.md). `python -m pipelines.h3_discovery_replay` previews two sourced sections for Bukhara without canonical writes.
 
 [Editorial successor staging and directory-grounded discovery — XXXII-E3](docs/inception/h3-editorial-growth-ar.md). Stage-only enrichment and scoped place-name hints; no production publication.
+
+[Recorded regional discovery — Wasit and Hatra (XXXII-E4)](docs/inception/h3-regional-discovery-ar.md). Replay scoped discoveries and stage the Hatra editorial successor without production publication.

@@ -17,8 +17,11 @@ def payload(article, sources):
 
 def stage(conn, expected_version):
     # Replay validates the exact catalog, scope and source manifest.
-    preview = replay()
-    manifest = json.loads(MANIFEST.read_bytes())
+    return _stage_preview(conn, expected_version, replay(), json.loads(MANIFEST.read_bytes()))
+
+
+def _stage_preview(conn, expected_version, preview, manifest):
+    """Internal shared staging primitive; callers must validate recorded previews."""
     key = preview["target_article"]
     original, bibliography = next((a, d["sources"]) for _, d, rows in iter_catalog()
                                   for a in rows if a["id"] == key)
