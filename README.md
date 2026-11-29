@@ -33,3 +33,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Place exploration and candidate comparison — XXXI-G/H](docs/inception/place-exploration-v1-ar.md): release-scoped place card and internal discovery comparison; no production release.
 
 [Parallel multiscale geographic index — XXXII-A](docs/inception/multiscale-grid-v1-ar.md). Run `python -m pipelines.multiscale_grid`; indexing envelope only, no land/sea classification or publication.
+
+[Owner-approved hierarchical H3 direction — XXXII-B](docs/inception/h3-spatial-foundation-ar.md). Install `pipelines/requirements-h3.txt`, then run `python -m pipelines.h3_foundation --resolution 4`. Angular grid is comparison-only; legacy map unchanged.

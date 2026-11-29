@@ -15,3 +15,6 @@ Scope: entire repository. Apply the owner's v1.2 knowledge publication policy; o
 
 ## SATAC II — XXXI
 Read the [29 November inception reference](docs/inception/SATAC_Inception_Strategy_Architecture_Roadmap_v1.2_2026-11-29_AR.md) and [reconciliation and inventory](docs/inception/spatial-knowledge-foundation-ar.md). Cultural media first; cells are spatial indices, not articles or entities. Grow by reusable definitions and scoped discovery; no fabricated local presence or completion. Preserve existing publication/correction policy and authorized release controls: do not add a source/review completeness gate or a sensitivity-based hold; no external veto. The newer document contains conflicting source/review wording; record it for owner resolution rather than silently replacing executable policy. No production release in this slice.
+
+## SATAC II — XXXII (owner-approved H3 direction)
+Use [STKGA-H3-001](docs/inception/h3-spatial-foundation-ar.md): support H3 resolutions 0–15 on demand, keep legacy hexagons and map appearance until tested replacement, treat angular grid as comparison only. Logical hierarchy is not exact geographic containment. Never transfer legacy metrics or assert local knowledge from center links or reference anchors. Keep marine classification unknown until backed by a verified mask.
