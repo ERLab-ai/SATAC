@@ -18,3 +18,6 @@ Read the [29 November inception reference](docs/inception/SATAC_Inception_Strate
 
 ## SATAC II — XXXII (owner-approved H3 direction)
 Use [STKGA-H3-001](docs/inception/h3-spatial-foundation-ar.md): support H3 resolutions 0–15 on demand, keep legacy hexagons and map appearance until tested replacement, treat angular grid as comparison only. Logical hierarchy is not exact geographic containment. Never transfer legacy metrics or assert local knowledge from center links or reference anchors. Keep marine classification unknown until backed by a verified mask.
+
+## SATAC II — XXXII-E8: discovery scope correction
+Use [scope correction](docs/inception/h3-scope-correction-ar.md) and Strategy v1.2 §§2.2–2.3 for active discovery. Saudi reference geography first; external topics require a documented topic-specific relationship path, not merely a shared place or H3 cell. Treat earlier E2–E7 search records as audit history, with scope dispositions preserved; do not automatically stage them. Use `pipelines.h3_growth_cycle` for active reviewed plans; do not dispatch `--historical-replay` output. This does not change publication authority or require source/review completeness for all publications.
