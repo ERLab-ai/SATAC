@@ -59,3 +59,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [External geographic discovery — XXXII-E5](docs/inception/h3-external-geographic-discovery-ar.md). Attributed reference-point sample, deferred-task planning and geographic scope validation.
 
 [Cumulative H3 growth cycle — XXXII-E6](docs/inception/h3-growth-cycle-ar.md). Scoped research history, bounded next-cycle priorities and coastal observation replay.
+
+[Recorded discovery batch and editorial candidates — XXXII-E7](docs/inception/h3-discovery-batch-ar.md). Scoped Kut architecture and coastal sediment research, cumulative history and lexical catalog comparison.
