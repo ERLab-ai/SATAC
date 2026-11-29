@@ -95,9 +95,12 @@
           "evidence": {
             "url": "https://whc.unesco.org/en/tentativelists/6577/",
             "locator": "Description: Darb Zubaydah linking Kufa to Makkah; infrastructure and Abbasid pilgrimage route"
-          }
+          },
+          "topic_id": "kufa-pilgrimage",
+          "definition_id": "pilgrimage"
         }
-      ]
+      ],
+      "target_key": "kufa"
     },
     {
       "id": "san-francisco-diplomacy",
@@ -122,9 +125,12 @@
           "evidence": {
             "url": "https://research.un.org/en/unmembers/founders",
             "locator": "Founding Members: San Francisco Conference and Saudi Arabia, 26 June 1945"
-          }
+          },
+          "topic_id": "san-francisco-diplomacy",
+          "definition_id": "global_connections"
         }
-      ]
+      ],
+      "target_key": "san_francisco_conference_1945"
     }
   ],
   "historical_runs": [
@@ -158,5 +164,9 @@
       "disposition": "out_of_current_scope",
       "reason": "نقل الرواسب؛ الصلة الدبلوماسية ليست مسارًا لهذا الموضوع."
     }
+  ],
+  "internal_path_roots": [
+    "makkah",
+    "saudi_arabia"
   ]
 }
