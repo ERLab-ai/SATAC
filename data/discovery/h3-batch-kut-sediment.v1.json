@@ -1,0 +1,147 @@
+{
+  "version": "h3-discovery-batch-v1",
+  "batch_id": "h3-20261129-e7-01",
+  "baseline_commit": "3685a4e87d3df48ef5ba8de750740b288aef0bd2",
+  "date": "2026-11-29",
+  "scope": "regional",
+  "cost": null,
+  "runs": [
+    {
+      "run_id": "h3-20261129-kut-architecture-01",
+      "definition_id": "architecture",
+      "original_task_id": "14284bb9ab4d0af37d53685e352cc7f78e1a9216fb4d9a7539c78b24152c379e",
+      "reference_key": "iq-wasit-kut",
+      "intent": "priority_gap",
+      "binding_policy": "bind_only_if_eligible_otherwise_unlinked_context",
+      "queries": [
+        "Kut barrage Iraq construction 1939 irrigation architecture Wasit FAO historic engineering",
+        "Wasit Iraq Al Kut architecture heritage buildings Kut barrage historical Iraq engineering structure study"
+      ],
+      "sources": [
+        {
+          "id": "kut_nature",
+          "title": "The Kut Barrage Irrigation Scheme",
+          "url": "https://doi.org/10.1038/143018c0",
+          "published": "1939-01-07",
+          "access": "readable_abstract",
+          "locator": "Abstract, paragraphs 1–5"
+        },
+        {
+          "id": "kut_ice",
+          "title": "Water infrastructure in the Middle East",
+          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/water-infrastructure-in-the-middle-east",
+          "published": null,
+          "access": "readable_institutional_report",
+          "locator": "Project year; Irrigate new areas; How the work was done"
+        },
+        {
+          "id": "kut_urban",
+          "title": "Urban Landscape Resilience: Reconnecting the River with Al-Kut’s Traditional City Centre",
+          "url": "https://doi.org/10.31185/ejuow.Vol12.Iss4.590",
+          "published": "2024-12-01",
+          "access": "readable_abstract",
+          "locator": "Abstract; journal publication metadata"
+        }
+      ],
+      "title": "الكوت: منشآت الماء وعلاقة المدينة بدجلة",
+      "place_aliases": [
+        "الكوت",
+        "Al-Kut",
+        "Kut Barrage"
+      ],
+      "sections": [
+        {
+          "title": "السدة والري والملاحة",
+          "text": "عرضت مجلة Nature في يناير 1939 مشروع سدة الكوت على دجلة، مع قناة ومنظم لإمداد الغراف بالمياه خارج مواسم الفيضان. وتصف المادة بوابات للتحكم في التدفق وهويسًا للملاحة. وتورد مؤسسة المهندسين المدنيين توسعة الطريق أعلى المنشأة في 1967، بما يعكس تكامل الوظيفة المائية والعبور.",
+          "source_ids": [
+            "kut_nature",
+            "kut_ice"
+          ]
+        },
+        {
+          "title": "العمران وضفة النهر",
+          "text": "تناولت دراسة منشورة في مجلة واسط للعلوم الهندسية عام 2024 إعادة وصل المركز التقليدي للكوت بضفة دجلة، واقترحت تحسين الفراغات العامة وأولوية حركة المشاة والدراجات وصون الجوانب التاريخية. وهذه توصيات تخطيطية، لا دليل على تنفيذها.",
+          "source_ids": [
+            "kut_urban"
+          ]
+        }
+      ],
+      "comparison_note": "تصف المصادر الكوت الحديثة والسدة؛ ليست واسط الإسلامية. تقرير Nature يذكر اكتمال العمل في نهاية 1938، وصفحة ICE تسند المشروع إلى 1939؛ تختلف الأطوال المبلغ عنها أيضًا. لا توحيد للأرقام أو افتراض سبب الفرق.",
+      "scope_note": "نطاق المدينة ومشروع الماء، لا مضلع الخلية، ولا إحداثيات للسدة مستنبطة من نقطة المدينة.",
+      "access_limits": [
+        "Nature: abstract/preview, full text subscription; Wasit journal: abstract only.",
+        "Muthanna Journal page returned cache miss; not used."
+      ],
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261129-sf-sediment-01",
+      "definition_id": "coasts",
+      "original_task_id": "e47c480d38b7ec2013fa2d17d6547cabeaea968ec9d2775fde7068efa825183e",
+      "reference_key": "us-ca-golden-gate",
+      "intent": "explicit_followup",
+      "binding_policy": "require_eligible",
+      "followup_reason": "E6 addressed circulation/mixing in 1985–1987; E7 examines sediment pathways and geomorphology using 2013 studies, with a different query.",
+      "queries": [
+        "San Francisco Bay Golden Gate USGS sediment transport bathymetry coastal geomorphology Golden Gate study"
+      ],
+      "sources": [
+        {
+          "id": "sf_overview",
+          "title": "Sediment transport in the San Francisco Bay Coastal System: An overview",
+          "url": "https://doi.org/10.1016/j.margeo.2013.04.005",
+          "published": "2013",
+          "access": "readable_abstract",
+          "locator": "USGS publication summary, system extent, anthropogenic impacts and Golden Gate inlet"
+        },
+        {
+          "id": "sf_bedforms",
+          "title": "Sediment transport patterns in the San Francisco Bay Coastal System from cross-validation of bedform asymmetry and modeled residual flux",
+          "url": "https://doi.org/10.1016/j.margeo.2012.10.011",
+          "published": "2013",
+          "access": "readable_abstract",
+          "locator": "USGS publication summary, bedform asymmetry and modeled transport"
+        }
+      ],
+      "title": "خليج سان فرانسيسكو: دوران المياه ونقل الرواسب",
+      "place_aliases": [
+        "خليج سان فرانسيسكو",
+        "San Francisco Bay",
+        "Golden Gate",
+        "البوابة الذهبية"
+      ],
+      "sections": [
+        {
+          "title": "من الدلتا إلى المحيط",
+          "text": "تتعامل مراجعة بحثية منشورة عام 2013 مع الدلتا والخليج والساحل الخارجي كنظام متصل. يشكل مضيق البوابة الذهبية منفذ الخليج إلى الهادئ، ويعبره الماء والرواسب. وتناقش المراجعة أثر التجريف وتحويل المياه وغيرها من التدخلات البشرية في النظام.",
+          "source_ids": [
+            "sf_overview"
+          ]
+        },
+        {
+          "title": "قراءة أشكال قاع الخليج",
+          "text": "استعملت دراسة منشورة في 2013 أشكالًا رسوبية قاعية رصدتها مسوح متعددة الحزم، وقارنت عدم تماثل الأشكال بنموذج لحركة الرواسب. أشارت النتائج إلى اتجاه صاف نحو البحر في أجزاء من النظام، وإلى أهمية مراعاة إمداد الشواطئ بالرمال عند إدارة الرواسب. هذه نتائج الدراسة لا قياس راهن لكل موضع.",
+          "source_ids": [
+            "sf_bedforms"
+          ]
+        }
+      ],
+      "comparison_note": "متابعة مستقلة لملاحظة E6 عن دوران المياه والخلط؛ لا تعديل لمقال الأمم المتحدة.",
+      "scope_note": "نظام المصب والساحل الخارجي، لا تحديد لامتداد الساحل داخل الخلية.",
+      "access_limits": [
+        "Used readable USGS abstracts, not full texts."
+      ],
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ],
+  "unallocated_queries": [
+    {
+      "query": "Numaniyah Iraq Wasit architecture heritage mosque buildings historical site",
+      "reason": "Exploratory result not read and not used; no knowledge result claimed."
+    }
+  ]
+}
