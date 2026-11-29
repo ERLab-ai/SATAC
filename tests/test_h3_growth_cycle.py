@@ -13,6 +13,10 @@ class GrowthCycleTests(unittest.TestCase):
         self.assertEqual(r["unique_research_runs"],4)
         self.assertEqual(r["regional_original_tasks_addressed"],5)
         self.assertEqual(len(r["history"]),5)
+        self.assertEqual(r["recorded_distinct_query_texts"],9)
+        self.assertEqual(r["recorded_scoped_query_links"],12)
+        self.assertEqual(len(r["unaddressed_original_task_ids"]),1)
+        self.assertEqual(r["candidate_count"],len(r["selected"])+len(r["suppressed"])+len(r["budget_deferred"]))
         self.assertEqual(len(r["original_gaps"]),6)
         self.assertEqual(r["local_tasks_completed"],0)
         self.assertEqual(r["new_searches_executed_by_planner"],0)
@@ -27,6 +31,7 @@ class GrowthCycleTests(unittest.TestCase):
         self.assertEqual(len(selected),len(r["selected"]))
         self.assertTrue(any(s["reason"]=="prior_scoped_plan" for s in r["suppressed"]))
         self.assertTrue(all(not s["executed"] for s in r["selected"]))
+        self.assertTrue(all(s["reference"]["kind"] in {"directory_reference","external_geographic_reference"} for s in r["selected"]))
         self.assertEqual(r["selected"],report(limit=6)["selected"][:3])
 
     def test_exact_scope_query_duplicate_guard(self):
