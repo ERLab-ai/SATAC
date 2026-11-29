@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from pipelines.h3_growth_cycle import COAST, normalized, query_key, record, report
+from pipelines.h3_growth_cycle import COAST, normalized, query_key, record, historical_report as report
 
 
 class GrowthCycleTests(unittest.TestCase):
