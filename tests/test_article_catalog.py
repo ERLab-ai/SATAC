@@ -49,3 +49,10 @@ class ArticleCatalogTest(unittest.TestCase):
         with patch.object(catalog, "_read", duplicate):
             with self.assertRaisesRegex(ValueError, "invalid expansion inventory"):
                 catalog.load_registered(catalog.ROOT / name)
+
+    def test_shared_stage_helper_defined(self):
+        import ast
+        path = catalog.ROOT.parents[1] / "pipelines/import_natural_history.py"
+        tree = ast.parse(path.read_text(encoding="utf-8"))
+        names = {node.name for node in tree.body if isinstance(node, ast.FunctionDef)}
+        self.assertTrue({"load", "load_collection", "stage_collection", "stage"} <= names)
