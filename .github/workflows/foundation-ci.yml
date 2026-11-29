@@ -23,6 +23,8 @@ jobs:
         run: python -m pipelines.audit_article_catalog
       - name: Spatial foundation candidate inventory
         run: python -m pipelines.audit_spatial_foundation
+      - name: Knowledge definition and spatial reference index
+        run: python -m pipelines.spatial_knowledge_index
   database:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
