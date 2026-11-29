@@ -55,3 +55,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Editorial successor staging and directory-grounded discovery — XXXII-E3](docs/inception/h3-editorial-growth-ar.md). Stage-only enrichment and scoped place-name hints; no production publication.
 
 [Recorded regional discovery — Wasit and Hatra (XXXII-E4)](docs/inception/h3-regional-discovery-ar.md). Replay scoped discoveries and stage the Hatra editorial successor without production publication.
+
+[External geographic discovery — XXXII-E5](docs/inception/h3-external-geographic-discovery-ar.md). Attributed reference-point sample, deferred-task planning and geographic scope validation.
