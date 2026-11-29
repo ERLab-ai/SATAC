@@ -11,6 +11,10 @@ class DiscoveryBatchTests(unittest.TestCase):
         r = replay()
         self.assertEqual(r, replay())
         self.assertEqual(r["batch_research_runs"], 2)
+        self.assertEqual(r["planning_status"],"historical_replay_only")
+        self.assertEqual(r["remaining_selected_plans"],[])
+        self.assertTrue(all(not x["eligible_for_active_discovery"] for x in r["results"]))
+        self.assertEqual(r["results"][1]["scope_review"]["disposition"],"out_of_current_scope")
         self.assertEqual(len(r["results"]), 2)
         kut, coast = r["results"]
         self.assertIn(kut["binding"], {"selected_plan","eligible_regional_context","unlinked_regional_context"})

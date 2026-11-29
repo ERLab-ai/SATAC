@@ -61,3 +61,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Cumulative H3 growth cycle — XXXII-E6](docs/inception/h3-growth-cycle-ar.md). Scoped research history, bounded next-cycle priorities and coastal observation replay.
 
 [Recorded discovery batch and editorial candidates — XXXII-E7](docs/inception/h3-discovery-batch-ar.md). Scoped Kut architecture and coastal sediment research, cumulative history and lexical catalog comparison.
+
+[Saudi-centered discovery scope correction — XXXII-E8](docs/inception/h3-scope-correction-ar.md). `python -m pipelines.h3_growth_cycle --limit 6 --resolution 4` is now the active reviewed-topic planner; E6/E7 historical output is for audit only.

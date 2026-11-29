@@ -1,0 +1,172 @@
+{
+  "version": "satac-discovery-scope-v1",
+  "strategy": "docs/inception/SATAC_Inception_Strategy_Architecture_Roadmap_v1.2_2026-11-29_AR.md",
+  "sections": [
+    "1.1",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4"
+  ],
+  "review_basis": "Manually scoped seed topics; not a national boundary mask, not a general publication gate.",
+  "domestic": [
+    {
+      "id": "rabigh-coasts",
+      "scope": "domestic",
+      "anchor_article_id": "rabigh_local",
+      "definition_id": "coasts",
+      "place_terms": [
+        "رابغ",
+        "Rabigh"
+      ],
+      "query": "Rabigh Saudi Red Sea coastal sediment transport shoreline geomorphology",
+      "topic_basis": "تعميق الجغرافيا الطبيعية للساحل السعودي في نطاق رابغ"
+    },
+    {
+      "id": "tayma-palaeoclimate",
+      "scope": "domestic",
+      "anchor_article_id": "tayma_holocene_lake",
+      "definition_id": "palaeoclimate",
+      "place_terms": [
+        "تيماء",
+        "Tayma"
+      ],
+      "query": "Tayma Saudi Arabia Holocene palaeoclimate lake sediment chronology",
+      "topic_basis": "تاريخ المناخ الطبيعي داخل النطاق المرجعي"
+    },
+    {
+      "id": "ahsa-water",
+      "scope": "domestic",
+      "anchor_article_id": "ahsa_reused_irrigation",
+      "definition_id": "water_management",
+      "place_terms": [
+        "الأحساء",
+        "Al-Ahsa"
+      ],
+      "query": "Al Ahsa Saudi Arabia oasis irrigation drainage water management historical and modern studies",
+      "topic_basis": "تاريخ وإدارة المياه في الواحة السعودية"
+    },
+    {
+      "id": "jeddah-architecture",
+      "scope": "domestic",
+      "anchor_article_id": "jeddah_coral_masonry",
+      "definition_id": "architecture",
+      "place_terms": [
+        "جدة",
+        "Jeddah"
+      ],
+      "query": "Historic Jeddah coral stone construction conservation materials research",
+      "topic_basis": "تعميق تقنيات العمارة المحلية"
+    },
+    {
+      "id": "rabadhah-archaeology",
+      "scope": "domestic",
+      "anchor_article_id": "rabadhah_station",
+      "definition_id": "archaeology",
+      "place_terms": [
+        "الربذة",
+        "Al-Rabadhah"
+      ],
+      "query": "Al Rabadhah Saudi Arabia archaeology Abbasid settlement water facilities research",
+      "topic_basis": "تاريخ الاستيطان المحلي وطرق الحج"
+    }
+  ],
+  "external": [
+    {
+      "id": "kufa-pilgrimage",
+      "scope": "regional",
+      "anchor_article_id": "zub",
+      "definition_id": "pilgrimage",
+      "place_terms": [
+        "الكوفة",
+        "Kufa",
+        "درب زبيدة"
+      ],
+      "query": "Kufa Makkah Darb Zubaydah Abbasid Hajj route infrastructure historical research",
+      "topic_basis": "البحث في منشآت طريق الحج المرتبط بمكة، لا جميع موضوعات العراق",
+      "path": [
+        {
+          "from": "makkah",
+          "to": "kufa",
+          "type": "RELIGIOUS",
+          "direction": "bidirectional",
+          "time": "العصر العباسي",
+          "topic": "طريق الحج من الكوفة إلى مكة ومنشآته",
+          "evidence": {
+            "url": "https://whc.unesco.org/en/tentativelists/6577/",
+            "locator": "Description: Darb Zubaydah linking Kufa to Makkah; infrastructure and Abbasid pilgrimage route"
+          },
+          "topic_id": "kufa-pilgrimage",
+          "definition_id": "pilgrimage"
+        }
+      ],
+      "target_key": "kufa"
+    },
+    {
+      "id": "san-francisco-diplomacy",
+      "scope": "global",
+      "anchor_article_id": "un",
+      "definition_id": "global_connections",
+      "place_terms": [
+        "سان فرانسيسكو",
+        "San Francisco",
+        "Saudi Arabia"
+      ],
+      "query": "Saudi Arabia delegation United Nations San Francisco Conference 1945 Charter signature archival documents",
+      "topic_basis": "مشاركة السعودية في مؤتمر تأسيس الأمم المتحدة فقط",
+      "path": [
+        {
+          "from": "saudi_arabia",
+          "to": "san_francisco_conference_1945",
+          "type": "DIPLOMATIC",
+          "direction": "outbound",
+          "time": "1945",
+          "topic": "مشاركة السعودية وتوقيع ميثاق الأمم المتحدة",
+          "evidence": {
+            "url": "https://research.un.org/en/unmembers/founders",
+            "locator": "Founding Members: San Francisco Conference and Saudi Arabia, 26 June 1945"
+          },
+          "topic_id": "san-francisco-diplomacy",
+          "definition_id": "global_connections"
+        }
+      ],
+      "target_key": "san_francisco_conference_1945"
+    }
+  ],
+  "historical_runs": [
+    {
+      "run_id": "h3-20261129-bukhara-01",
+      "disposition": "needs_topic_link",
+      "reason": "الحفريات والتوابل في بخارى؛ لم يثبت مسار الصلة المحدد لكل إضافة بالسعودية."
+    },
+    {
+      "run_id": "h3-20261129-wasit-01",
+      "disposition": "needs_topic_link",
+      "reason": "الري والحرف في محافظة واسط؛ لا تكفي صلة العراق العامة بدرب الحج."
+    },
+    {
+      "run_id": "h3-20261129-hatra-01",
+      "disposition": "needs_topic_link",
+      "reason": "جيولوجيا الحضر ومواد البناء؛ الهوية العربية للمملكة التاريخية لا تثبت صلة موضوعية بالنطاق الداخلي."
+    },
+    {
+      "run_id": "h3-20261129-san-francisco-coasts-01",
+      "disposition": "out_of_current_scope",
+      "reason": "دوران المياه؛ علاقة مؤتمر 1945 لا تشمل هيدرولوجيا الخليج."
+    },
+    {
+      "run_id": "h3-20261129-kut-architecture-01",
+      "disposition": "needs_topic_link",
+      "reason": "الكوت الحديثة والسدة؛ لا مسار موثق يربط هذا الموضوع بالسعودية."
+    },
+    {
+      "run_id": "h3-20261129-sf-sediment-01",
+      "disposition": "out_of_current_scope",
+      "reason": "نقل الرواسب؛ الصلة الدبلوماسية ليست مسارًا لهذا الموضوع."
+    }
+  ],
+  "internal_path_roots": [
+    "makkah",
+    "saudi_arabia"
+  ]
+}

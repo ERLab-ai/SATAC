@@ -11,7 +11,7 @@ from pathlib import Path
 from pipelines.article_catalog import ROOT, iter_catalog
 from pipelines.discovery_pilot import source_key
 from pipelines.h3_external_discovery import report as external_report
-from pipelines.h3_growth_cycle import report as cycle_report, record, normalized
+from pipelines.h3_growth_cycle import historical_report as cycle_report, record, normalized
 from pipelines.h3_growth import digest
 
 MANIFEST = Path(__file__).resolve().parents[1] / "data/discovery/h3-batch-kut-sediment.v1.json"
@@ -155,12 +155,17 @@ def replay(root=ROOT, path=MANIFEST):
     gaps = [{**g,"regional_runs":sorted({r["run_id"] for r in history
                                          if r["original_task_id"]==g["original_task_id"]})}
             for g in cycle["original_gaps"]]
-    return {"batch_id":batch["batch_id"],"baseline_history_fingerprint":cycle["history_fingerprint"],
+    from pipelines.h3_scoped_growth import POLICY, read
+    reviews = {r["run_id"]:r for r in read(POLICY)["historical_runs"]}
+    for row in results:
+        row["scope_review"] = reviews[row["run_id"]]
+        row["eligible_for_active_discovery"] = False
+    return {"planning_status":"historical_replay_only","batch_id":batch["batch_id"],"baseline_history_fingerprint":cycle["history_fingerprint"],
             "history":history,"history_fingerprint":digest(history),"results":results,
             "batch_research_runs":len(results),"unique_linked_research_runs":len({r["run_id"] for r in history}),
             "regional_original_tasks_addressed":len(completed),
             "unaddressed_original_task_ids":sorted(set(original_gaps)-completed),
-            "remaining_selected_plans":remaining,"original_gaps":gaps,
+            "remaining_selected_plans":[],"historical_remaining_selected_plans":remaining,"original_gaps":gaps,
             "local_tasks_completed":0,"canonical_writes":0,"publication_decision":None}
 
 
