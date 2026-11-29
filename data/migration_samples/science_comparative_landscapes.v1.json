@@ -1,0 +1,1193 @@
+{
+  "collection": "satac-science-comparative-landscapes-v1",
+  "anchor_note": "المعالم موروثة وموضوعية أو إقليمية؛ لا تعني مواقع العينات أو المنشآت أو الآثار، ولا حدودًا تاريخية. مسودات عربية استنادًا إلى الملخصات والصفحات المفهرسة؛ تحتاج مراجعة مستقلة.",
+  "sources": {
+    "qasim": [
+      "Qasim Formation: Ordovician Storm- and Tide-Dominated Shallow-Marine Siliciclastic Sequences, Central Saudi Arabia",
+      "https://doi.org/10.2113/geoarabia0602233"
+    ],
+    "saq": [
+      "The Ediacaran–Cambrian and Ordovician rocks of Al Qasim Province, Saudi Arabia: Facies, depositional history and regional correlation",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1464343X14004105"
+    ],
+    "hanadir": [
+      "Middle Ordovician acritarchs and problematic organic-walled microfossils from the Saq-Hanadir transitional beds in the QSIM-801 well, Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0035159817300685"
+    ],
+    "dammam": [
+      "Biodiversity and paleoenvironments of vertebrate-rich Eocene marine deposits (Lutetian) of the tropical western Neotethys: New insights from the Arabian Platform",
+      "https://www.sciencedirect.com/science/article/pii/S1367912025001191"
+    ],
+    "miocene": [
+      "Fauna of fossil mammals from the Miocene of Saudi Arabia",
+      "https://www.nature.com/articles/274248a0"
+    ],
+    "himar": [
+      "Paleocene Vertebrates from Jabal Umm Himar, Kingdom of Saudi Arabia",
+      "https://digital.library.unt.edu/ark%3A/67531/metadc1115084/m1/22/"
+    ],
+    "wajid": [
+      "Integrated geomechanical, petrographical and petrophysical study of the sandstones of the Wajid Group, SW Saudi Arabia",
+      "https://pure.kfupm.edu.sa/en/publications/integrated-geomechanical-petrographical-and-petrophysical-study-o/"
+    ],
+    "isotope": [
+      "Hydrochemical and Isotopic Investigation of the Groundwater from Wajid Aquifer in Wadi Al-Dawasir, Southern Saudi Arabia",
+      "https://www.mdpi.com/2073-4441/13/13/1855"
+    ],
+    "juniper": [
+      "Elevation, climate, and soil characteristics influence Juniperus procera dieback and restoration efforts in Southwestern Saudi Arabia",
+      "https://www.nature.com/articles/s41598-025-13677-x"
+    ],
+    "mangrove": [
+      "Rapid diversification of grey mangroves (Avicennia marina) driven by geographic isolation and extreme environmental conditions in the Arabian Peninsula",
+      "https://pubmed.ncbi.nlm.nih.gov/38197286/"
+    ],
+    "coral": [
+      "Contrasting heat stress response patterns of coral holobionts across the Red Sea suggest distinct mechanisms of thermal tolerance",
+      "https://doi.org/10.1111/mec.16064"
+    ],
+    "gazelle": [
+      "Revisiting the radiation of Gazella arabica on the Arabian Peninsula and testing the suitability of captive breeding stock for reintroduction, using mitochondrial and nuclear markers",
+      "https://www.sciencedirect.com/science/article/pii/S1319562X23002681"
+    ],
+    "gazelle2": [
+      "The conservation status of the threatened gazelles of Ar Rub’ al-Khālī, Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S0140196325000801"
+    ],
+    "kites": [
+      "Kites of AlUla County and the Ḥarrat ʿUwayriḍ, Saudi Arabia",
+      "https://doi.org/10.1111/aae.12214"
+    ],
+    "plans": [
+      "The oldest plans to scale of humanmade mega-structures",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10191280/"
+    ],
+    "qattar": [
+      "Beyond the Levant: first evidence of a pre-pottery Neolithic incursion into the Nefud Desert, Saudi Arabia",
+      "https://pubmed.ncbi.nlm.nih.gov/23894294/"
+    ],
+    "tombs": [
+      "The Bronze Age Tombs of Northwest Arabia: A Chrono-Typological Study From AlUla and Khaybar, Saudi Arabia",
+      "https://doi.org/10.1111/aae.12267"
+    ],
+    "avenues": [
+      "The Middle Holocene ‘funerary avenues’ of north-west Arabia",
+      "https://doi.org/10.1177/09596836211060497"
+    ],
+    "rock": [
+      "An Overview of the Rock Art of AlUla: Tracing Changes in Content and Form Across 12,000 Years of Human History",
+      "https://doi.org/10.1111/aae.70015"
+    ],
+    "qdl": [
+      "Finding Aid: Astronomy and Astrology in the Islamic World — Qatar Digital Library",
+      "https://qdl.qa/finding-aid-astronomy-and-astrology-islamic-world"
+    ],
+    "sufi": [
+      "ʽAbd al-Raḥmān al-Ṣūfī and the Revision of Ptolemy’s Star Catalogue — Qatar Digital Library",
+      "https://qdl.qa/en/%CA%BDabd-al-ra%E1%B8%A5m%C4%81n-al-%E1%B9%A3%C5%ABf%C4%AB-and-revision-ptolemy%E2%80%99s-star-catalogue"
+    ],
+    "loc": [
+      "Astronomical Innovation in the Islamic World — Library of Congress",
+      "https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/modeling-the-cosmos/astronomical-innovation-in-the-islamic-world"
+    ],
+    "jazari": [
+      "Design for the Water Clock of the Peacocks — The Metropolitan Museum of Art",
+      "https://www.metmuseum.org/art/collection/search/451302"
+    ],
+    "elephant": [
+      "Design for a Clock in the Form of an Elephant with an Indian Driver — The Metropolitan Museum of Art",
+      "https://www.metmuseum.org/art/collection/search/451300"
+    ],
+    "book": [
+      "Reading, transmitting, and making books: The personal touch of Muḥammad Ibn Abī al-Fatḥ al-Ṣūfī, astronomer of Cairo — Qatar Digital Library",
+      "https://qdl.qa/en/reading-transmitting-and-making-books-personal-touch-muhammad-ibn-abi-al-fath-al-sufi-astronomer"
+    ],
+    "faya": [
+      "Faya Palaeolandscape — UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/1735/"
+    ],
+    "fayadec": [
+      "World Heritage Committee decision on Faya Palaeolandscape — UNESCO",
+      "https://whc.unesco.org/en/decisions/8946"
+    ],
+    "aflaj": [
+      "Aflaj Irrigation Systems of Oman — UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/1207/"
+    ],
+    "bahrain": [
+      "Qal’at al-Bahrain – Ancient Harbour and Capital of Dilmun — UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/1192"
+    ],
+    "socotra": [
+      "Socotra Archipelago — UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/1263/"
+    ],
+    "salut": [
+      "Cultural Landscape of Bisya & Salut and its Archaeological Remains — UNESCO tentative list",
+      "https://whc.unesco.org/en/tentativelists/5939/"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "qasim_formation_ordinal",
+        "title": "تكوين القصيم: البحار الأردوفيسية الضحلة",
+        "subtitle": "تعاقب الرواسب البحرية",
+        "category": "الجيولوجيا والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "تصف دراسة تكوين القصيم تتابعات فتاتية بحرية ارتبط ترسيبها بتأثير المد والعواصف في وسط الجزيرة.",
+        "sections": [
+          {
+            "title": "الطبقات",
+            "text": "تتبادل في التكوين الصخور الرملية والطينية ضمن وحدات تختلف خصائصها الرسوبية."
+          },
+          {
+            "title": "التأريخ",
+            "text": "تساعد أحافير الغرابتوليت وثلاثيات الفصوص في مقارنة أعمار الطبقات."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يمثل معلم القصيم موضع مقطع طبقي بعينه."
+          }
+        ],
+        "sources": [
+          "qasim",
+          "saq"
+        ],
+        "related": [
+          "region_qassim",
+          "saq_aquifer",
+          "hanadir_microfossils",
+          "arabian_platform"
+        ],
+        "keywords": "تكوين القصيم: البحار الأردوفيسية الضحلة تعاقب الرواسب البحرية"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "hanadir_microfossils",
+        "title": "الساق والحنادر: الأحافير المجهرية والانتقال الرسوبي",
+        "subtitle": "مقارنة عينات لبية من القصيم",
+        "category": "الجيولوجيا والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "تتناول دراسة الأحافير العضوية المجهرية في عينات لبية من بئر في وسط المملكة انتقال الرواسب بين الساق والحنادر.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "تربط الدراسة الحجر الرملي ببيئة مدية، والرواسب الطينية ببيئات بحرية مختلفة."
+          },
+          {
+            "title": "المنهج",
+            "text": "تتيح الأحافير المجهرية مقارنة الطبقات ضمن نطاقات حيوية محددة."
+          },
+          {
+            "title": "الحدود",
+            "text": "يقتصر الاستنتاج المباشر على العينات المدروسة."
+          }
+        ],
+        "sources": [
+          "hanadir",
+          "qasim"
+        ],
+        "related": [
+          "qasim_formation_ordinal",
+          "saq_aquifer",
+          "arabian_platform",
+          "jurassic_tuwaiq_fossils"
+        ],
+        "keywords": "الساق والحنادر: الأحافير المجهرية والانتقال الرسوبي مقارنة عينات لبية من القصيم"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "dammam_eocene_vertebrates",
+        "title": "تكوين الدمام: فقاريات البحار الإيوسينية",
+        "subtitle": "أسنان القروش والشفانين",
+        "category": "الجيولوجيا والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          50.127294,
+          26.320917
+        ],
+        "summary": "توثق دراسة لتكوين الدمام تنوع بقايا الفقاريات البحرية، ولا سيما أسنان القروش والشفانين، في رواسب الإيوسين الأوسط.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "تتصل الطبقات ببيئات بحرية ضحلة ومناطق المد والجزر."
+          },
+          {
+            "title": "التأريخ",
+            "text": "جمع الباحثون بين التأريخ الحيوي ونسب نظائر السترونشيوم."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يساوي عدد الأسنان المكتشفة عدد الحيوانات القديمة أو حجم تجمعاتها."
+          }
+        ],
+        "sources": [
+          "dammam"
+        ],
+        "related": [
+          "arabian_platform",
+          "jurassic_tuwaiq_fossils",
+          "dam_miocene_mammals",
+          "umm_himar_vertebrates"
+        ],
+        "keywords": "تكوين الدمام: فقاريات البحار الإيوسينية أسنان القروش والشفانين"
+      },
+      "anchor": "article:arabian_platform"
+    },
+    {
+      "article": {
+        "id": "dam_miocene_mammals",
+        "title": "تكوين الدم: ثدييات الميوسين في شرق الجزيرة",
+        "subtitle": "شواهد أحفورية من محيط الظهران",
+        "category": "الجيولوجيا والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          50.127294,
+          26.320917
+        ],
+        "summary": "أفادت دراسة منشورة عام 1978 عن تجمعات أحفورية لثدييات الميوسين في شرق السعودية.",
+        "sections": [
+          {
+            "title": "السجل",
+            "text": "تضيف مكتشفات محيط الظهران شواهد عن الحياة البرية في فترات جيولوجية أقدم من المشهد الحالي."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تساعد هوية الأحافير وسياقاتها في المقارنة بتجمعات أخرى من الجزيرة."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم إقليمي ولا يحدد مواضع الحفريات أو التوزع الحيواني القديم."
+          }
+        ],
+        "sources": [
+          "miocene"
+        ],
+        "related": [
+          "arabian_platform",
+          "dammam_eocene_vertebrates",
+          "arabian_speleothem_long_record",
+          "tigh_ghadah_fauna"
+        ],
+        "keywords": "تكوين الدم: ثدييات الميوسين في شرق الجزيرة شواهد أحفورية من محيط الظهران"
+      },
+      "anchor": "article:arabian_platform"
+    },
+    {
+      "article": {
+        "id": "umm_himar_vertebrates",
+        "title": "جبل أم حمار: فقاريات الباليوسين",
+        "subtitle": "الأحافير وتفسير البيئات القديمة",
+        "category": "الجيولوجيا والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "يصف تقرير علمي فقاريات أحفورية من تكوين أم حمار المنسوب إلى الباليوسين.",
+        "sections": [
+          {
+            "title": "الشواهد",
+            "text": "تتضمن المواد بقايا أسماك غضروفية وغيرها من الفقاريات."
+          },
+          {
+            "title": "المنهج",
+            "text": "تُقارن هوية الأحافير وحالة حفظها بالسياق الصخري لتفسير البيئة القديمة."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم مرجعي للغرب السعودي؛ ليس تحديدًا لموضع الجبل أو العينات."
+          }
+        ],
+        "sources": [
+          "himar"
+        ],
+        "related": [
+          "dammam_eocene_vertebrates",
+          "saadanius_hijazensis",
+          "arabian_shield",
+          "arabian_platform"
+        ],
+        "keywords": "جبل أم حمار: فقاريات الباليوسين الأحافير وتفسير البيئات القديمة"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "wajid_aquifer_isotopes",
+        "title": "خزان الواجد: الصخور ونظائر المياه الجوفية",
+        "subtitle": "دراسة التكوينات في وادي الدواسر",
+        "category": "الموارد والتنوع الحيوي",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.783,
+          20.4697
+        ],
+        "summary": "تعد الصخور الرملية لمجموعة الواجد خزانات مائية مهمة في وادي الدواسر ونجران، وقد درست خصائصها الصخرية والمائية.",
+        "sections": [
+          {
+            "title": "الصخور",
+            "text": "تتأثر خواص الخزان بحجم الحبيبات والمسامية والمادة اللاحمة."
+          },
+          {
+            "title": "النظائر",
+            "text": "تساعد القياسات الكيميائية والنظيرية في بحث منشأ المياه وعمليات التغذية والتبخر."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تعطي العينات وحدها تقديرًا لمخزون المياه المتجدد على مستوى الحوض."
+          }
+        ],
+        "sources": [
+          "wajid",
+          "isotope"
+        ],
+        "related": [
+          "wadi_dawasir_local",
+          "groundwater_resources",
+          "saq_aquifer",
+          "wasia_biyadh_aquifer"
+        ],
+        "keywords": "خزان الواجد: الصخور ونظائر المياه الجوفية دراسة التكوينات في وادي الدواسر"
+      },
+      "anchor": "article:wadi_dawasir_local"
+    },
+    {
+      "article": {
+        "id": "juniper_dieback",
+        "title": "تراجع حيوية العرعر في السروات",
+        "subtitle": "العلاقة بين الارتفاع والمناخ والتربة",
+        "category": "الموارد والتنوع الحيوي",
+        "art": "terrace",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "قارنت دراسة مواقع للعرعر في الطائف والباحة وعسير لفهم العوامل المرتبطة بتدهور الأشجار.",
+        "sections": [
+          {
+            "title": "المتغيرات",
+            "text": "تناولت القياسات خصائص التربة والارتفاع والظروف المناخية."
+          },
+          {
+            "title": "الدلالة",
+            "text": "تساعد العلاقات المرصودة على اختيار مواضع الاستعادة البيئية ومراقبتها."
+          },
+          {
+            "title": "الحدود",
+            "text": "الارتباط الإحصائي ليس إثباتًا لسبب وحيد لتدهور الغابات."
+          }
+        ],
+        "sources": [
+          "juniper"
+        ],
+        "related": [
+          "sarawat_forests",
+          "sarawat_terrace_hydrology",
+          "orographic_rainfall",
+          "baha_vegetation_gradient"
+        ],
+        "keywords": "تراجع حيوية العرعر في السروات العلاقة بين الارتفاع والمناخ والتربة"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "arabian_mangrove_genetics",
+        "title": "المانغروف الرمادي: التنوع الوراثي في الجزيرة",
+        "subtitle": "العزلة والملوحة والتكيف المحلي",
+        "category": "الموارد والتنوع الحيوي",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "تبحث دراسة وراثية تجمعات القرم الرمادي في الجزيرة العربية في ضوء تغير الاتصال البحري والظروف البيئية.",
+        "sections": [
+          {
+            "title": "التاريخ",
+            "text": "تقترح النماذج السكانية أثر تغير الاتصال أثناء الدورات الجليدية."
+          },
+          {
+            "title": "التكيف",
+            "text": "رصدت الدراسة إشارات وراثية مرتبطة بالملوحة والحرارة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تثبت النماذج الوراثية مواقع ملاجئ قديمة على نحو قطعي."
+          }
+        ],
+        "sources": [
+          "mangrove"
+        ],
+        "related": [
+          "red_sea_mangroves",
+          "arabian_gulf_water_exchange",
+          "red_sea_water_circulation",
+          "coral_thermal_tolerance"
+        ],
+        "keywords": "المانغروف الرمادي: التنوع الوراثي في الجزيرة العزلة والملوحة والتكيف المحلي"
+      },
+      "anchor": "article:red_sea_mangroves"
+    },
+    {
+      "article": {
+        "id": "coral_thermal_tolerance",
+        "title": "مرجان البحر الأحمر: اختلاف الاستجابة للإجهاد الحراري",
+        "subtitle": "مقارنة وسط البحر وخليج العقبة",
+        "category": "الموارد والتنوع الحيوي",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39,
+          19
+        ],
+        "summary": "قارنت تجربة استجابات مستعمرات من نوع مرجاني واحد للإجهاد الحراري في وسط البحر الأحمر وخليج العقبة.",
+        "sections": [
+          {
+            "title": "المنهج",
+            "text": "استعمل الباحثون اختبارات حرارية قصيرة الأمد قابلة للمقارنة."
+          },
+          {
+            "title": "التفسير",
+            "text": "تشير النتائج إلى اختلاف آليات التحمل بين البيئات المدروسة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تثبت التجربة أن كل الشعاب ستنجو من الاحترار طويل الأمد."
+          }
+        ],
+        "sources": [
+          "coral"
+        ],
+        "related": [
+          "red_sea_coral",
+          "aqaba_deep_water",
+          "red_sea_water_circulation",
+          "arabian_mangrove_genetics"
+        ],
+        "keywords": "مرجان البحر الأحمر: اختلاف الاستجابة للإجهاد الحراري مقارنة وسط البحر وخليج العقبة"
+      },
+      "anchor": "article:red_sea_rift"
+    },
+    {
+      "article": {
+        "id": "arabian_gazelle_conservation",
+        "title": "الغزال العربي: الوراثة وإعادة التوطين",
+        "subtitle": "اختيار المجموعات المناسبة للحفظ",
+        "category": "الموارد والتنوع الحيوي",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50,
+          19.5
+        ],
+        "summary": "تستخدم دراسات الغزال العربي مؤشرات وراثية لدراسة المجموعات وتقييم ملاءمة حيوانات الإكثار لإعادة التوطين.",
+        "sections": [
+          {
+            "title": "الوراثة",
+            "text": "تقارن الدراسات مؤشرات نووية ومتقدّرية لدراسة التباين."
+          },
+          {
+            "title": "الرصد",
+            "text": "تبحث دراسات ميدانية أيضًا اختلاف النشاط مع الفصول والحرارة."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم صحراوي عام ولا يكشف مواضع المجموعات الحساسة أو يقدّر أعدادها الحالية."
+          }
+        ],
+        "sources": [
+          "gazelle",
+          "gazelle2"
+        ],
+        "related": [
+          "arabian_oryx",
+          "conservation_reintroduction",
+          "rub_al_khali",
+          "desert_wadi_woodlands"
+        ],
+        "keywords": "الغزال العربي: الوراثة وإعادة التوطين اختيار المجموعات المناسبة للحفظ"
+      },
+      "anchor": "article:rub_al_khali"
+    },
+    {
+      "article": {
+        "id": "uwayrid_desert_kites",
+        "title": "المنشآت الحجرية المعروفة بالمصائد الصحراوية في عويرض",
+        "subtitle": "المسح الأثري عن بعد",
+        "category": "الآثار والمشهد البشري",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9099,
+          26.6348
+        ],
+        "summary": "وثق مسح أثري منشآت حجرية تُعرف بالمصائد الصحراوية في نطاق العلا وحرة عويرض.",
+        "sections": [
+          {
+            "title": "الأدلة",
+            "text": "تُدرس الأشكال الحجرية من خلال التصوير الجوي والمسوحات الأرضية."
+          },
+          {
+            "title": "التفسير",
+            "text": "يربط الباحثون عددًا منها بالصيد الجماعي، مع الحاجة إلى فحص كل سياق."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تُنشر هنا هندسة المنشآت أو إحداثياتها الدقيقة."
+          }
+        ],
+        "sources": [
+          "kites"
+        ],
+        "related": [
+          "uwayrid_biosphere",
+          "mustatils_landscape",
+          "neolithic_herding",
+          "neolithic_scaled_engravings"
+        ],
+        "keywords": "المنشآت الحجرية المعروفة بالمصائد الصحراوية في عويرض المسح الأثري عن بعد"
+      },
+      "anchor": "article:uwayrid_biosphere"
+    },
+    {
+      "article": {
+        "id": "neolithic_scaled_engravings",
+        "title": "نقوش المخططات الحجرية القديمة في الجزيرة",
+        "subtitle": "التمثيل المكاني قبل الكتابة",
+        "category": "الآثار والمشهد البشري",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9099,
+          26.6348
+        ],
+        "summary": "تتناول دراسة نقوشًا من السعودية والأردن فسّرها الباحثون بأنها تمثيلات بمقياس نسبي لمنشآت حجرية كبيرة.",
+        "sections": [
+          {
+            "title": "المقارنة",
+            "text": "قارنت الدراسة أشكال النقوش بالمنشآت في المشهد المحيط."
+          },
+          {
+            "title": "الدلالة",
+            "text": "تطرح النتائج أسئلة عن التخطيط المكاني والتواصل في المجتمعات القديمة."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم للعلا بوصفها مرجعًا إقليميًا، ولا يحدد موقع النقوش المدروسة."
+          }
+        ],
+        "sources": [
+          "plans"
+        ],
+        "related": [
+          "uwayrid_desert_kites",
+          "jubbah_rock_art_sequence",
+          "mustatils_landscape",
+          "alula_rock_art_survey"
+        ],
+        "keywords": "نقوش المخططات الحجرية القديمة في الجزيرة التمثيل المكاني قبل الكتابة"
+      },
+      "anchor": "article:uwayrid_biosphere"
+    },
+    {
+      "article": {
+        "id": "jebel_qattar_neolithic",
+        "title": "جبل قطار 101: صناعة الأدوات في الهولوسين المبكر",
+        "subtitle": "مقارنة النفود بجنوب بلاد الشام",
+        "category": "الآثار والمشهد البشري",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "وثقت دراسة أدوات حجرية قرب بحيرة قديمة في جبة، بينها أشكال تقارن بصناعات العصر الحجري الحديث قبل الفخار في بلاد الشام.",
+        "sections": [
+          {
+            "title": "التقنية",
+            "text": "أظهرت دراسة الصناعة الحجرية خصائص محلية في تشكيل الأدوات."
+          },
+          {
+            "title": "التفسير",
+            "text": "طرح الباحثون الهجرة أو التفاعل الثقافي ضمن احتمالات تفسير التشابه."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يحسم التشابه التقني أصل الجماعات أو مسار هجرتها."
+          }
+        ],
+        "sources": [
+          "qattar"
+        ],
+        "related": [
+          "great_nafud",
+          "jubbah_lake_cycles",
+          "al_rabyah_paleoenvironment",
+          "neolithic_herding"
+        ],
+        "keywords": "جبل قطار 101: صناعة الأدوات في الهولوسين المبكر مقارنة النفود بجنوب بلاد الشام"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "khaybar_funerary_avenues",
+        "title": "الممرات الجنائزية في خيبر وشمال غرب الجزيرة",
+        "subtitle": "تاريخ المشهد العمراني في العصر البرونزي",
+        "category": "الآثار والمشهد البشري",
+        "art": "tomb",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "summary": "تصف دراسات ممرات قديمة تحاذيها مدافن حجرية في نطاق خيبر والعلا، وتبحث صلتها بواحات المنطقة.",
+        "sections": [
+          {
+            "title": "التصنيف",
+            "text": "تختلف المدافن في أشكالها ومراحل بنائها."
+          },
+          {
+            "title": "التأريخ",
+            "text": "تساعد الحفريات والتأريخ الإشعاعي في تمييز مراحل المنشآت."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تمثل النقطة مسارًا أو خريطة للمدافن؛ لا تعني المحاذاة وحدها وحدة زمن البناء."
+          }
+        ],
+        "sources": [
+          "tombs",
+          "avenues"
+        ],
+        "related": [
+          "khaybar_natah",
+          "khaybar_ramparts",
+          "mustatils_landscape",
+          "neolithic_herding"
+        ],
+        "keywords": "الممرات الجنائزية في خيبر وشمال غرب الجزيرة تاريخ المشهد العمراني في العصر البرونزي"
+      },
+      "anchor": "article:khaybar_natah"
+    },
+    {
+      "article": {
+        "id": "alula_rock_art_survey",
+        "title": "الفنون الصخرية في العلا: توثيق تغير الموضوعات",
+        "subtitle": "المسح وتصنيف الشواهد عبر الزمن",
+        "category": "الآثار والمشهد البشري",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9099,
+          26.6348
+        ],
+        "summary": "حللت دراسة واسعة للفنون الصخرية في العلا تغير محتوى النقوش وأشكالها عبر فترات من التاريخ البشري.",
+        "sections": [
+          {
+            "title": "التوثيق",
+            "text": "تستفيد الدراسة من مسح ألواح صخرية في مواقع متعددة."
+          },
+          {
+            "title": "المنهج",
+            "text": "تُدرس الموضوعات والتقنيات والتراكب والسياق لتقدير التعاقب."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يتحدد عمر كل نقش بدقة من الأسلوب وحده."
+          }
+        ],
+        "sources": [
+          "rock"
+        ],
+        "related": [
+          "jubbah_rock_art_sequence",
+          "musayqira_rock_art",
+          "uwayrid_desert_kites",
+          "neolithic_scaled_engravings"
+        ],
+        "keywords": "الفنون الصخرية في العلا: توثيق تغير الموضوعات المسح وتصنيف الشواهد عبر الزمن"
+      },
+      "anchor": "article:uwayrid_biosphere"
+    },
+    {
+      "article": {
+        "id": "islamic_astrolabe_history",
+        "title": "الأسطرلاب في التراث العلمي الإسلامي",
+        "subtitle": "الأداة الفلكية والمخطوطات",
+        "category": "العلوم والتقنيات التاريخية",
+        "art": "industry",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "تضم فهارس المخطوطات العربية رسائل عن استعمال الأسطرلاب وأدوات القياس الفلكية.",
+        "sections": [
+          {
+            "title": "الوظيفة",
+            "text": "استُخدمت أدوات الرصد والحساب في مسائل الزمن والموضع السماوي."
+          },
+          {
+            "title": "المصادر",
+            "text": "تتيح مقارنة الرسائل بالأدوات المحفوظة دراسة انتقال المعرفة التقنية."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم بغداد موضوعي لبيئة العلم؛ لا يحدد ورشة تصنيع."
+          }
+        ],
+        "sources": [
+          "qdl",
+          "loc"
+        ],
+        "related": [
+          "al_khwarizmi",
+          "al_biruni",
+          "al_sufi_fixed_stars",
+          "islamic_sundials"
+        ],
+        "keywords": "الأسطرلاب في التراث العلمي الإسلامي الأداة الفلكية والمخطوطات"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "al_sufi_fixed_stars",
+        "title": "عبد الرحمن الصوفي: كتاب صور الكواكب الثابتة",
+        "subtitle": "تقاليد الرصد ومراجعة فهرس بطليموس",
+        "category": "العلوم والتقنيات التاريخية",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "جمع عبد الرحمن الصوفي في كتاب صور الكواكب الثابتة بين الموروث الفلكي البطلمي والرصد والتقاليد العربية.",
+        "sections": [
+          {
+            "title": "المنهج",
+            "text": "تظهر مقارنة وصف الكواكب والفهارس كيف راجع العلماء النصوص السابقة."
+          },
+          {
+            "title": "المخطوطات",
+            "text": "تتيح النسخ المصورة دراسة انتقال الرسوم والمعلومات الفلكية."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم موضوعي ولا يحدد مواضع أرصاد الصوفي."
+          }
+        ],
+        "sources": [
+          "sufi",
+          "loc"
+        ],
+        "related": [
+          "islamic_astrolabe_history",
+          "al_biruni",
+          "translation_movement",
+          "astronomy_manuscript_craft"
+        ],
+        "keywords": "عبد الرحمن الصوفي: كتاب صور الكواكب الثابتة تقاليد الرصد ومراجعة فهرس بطليموس"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "al_jazari_water_clocks",
+        "title": "الجزري: الساعات المائية والحيل الهندسية",
+        "subtitle": "رسوم الآلات في المخطوطات",
+        "category": "العلوم والتقنيات التاريخية",
+        "art": "industry",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "تحفظ المجموعات المتحفية أوراقًا مصورة من كتاب الجزري في الحيل الهندسية، تتضمن تصميمات ساعات مائية.",
+        "sections": [
+          {
+            "title": "التصميم",
+            "text": "تُقرأ الرسوم مع النصوص لفهم تصور الآلة وعناصرها."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تظهر أشكال الساعة ذات الطواويس وساعة الفيل تنوع التعبير البصري."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يثبت رسم آلة وحده أنها نفذت أو انتشرت؛ معلم بغداد مرجع علمي عام."
+          }
+        ],
+        "sources": [
+          "jazari",
+          "elephant"
+        ],
+        "related": [
+          "translation_movement",
+          "islamic_astrolabe_history",
+          "al_khwarizmi",
+          "astronomy_manuscript_craft"
+        ],
+        "keywords": "الجزري: الساعات المائية والحيل الهندسية رسوم الآلات في المخطوطات"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "astronomy_manuscript_craft",
+        "title": "صناعة المخطوط الفلكي: النسخ والتجليد والتوضيح",
+        "subtitle": "شهادة من مكتبة قطر الرقمية",
+        "category": "العلوم والتقنيات التاريخية",
+        "art": "industry",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "تدرس مكتبة قطر الرقمية مخطوطًا يرتبط بفلكي من القاهرة، وتوضح كيف يجمع ذيل المخطوط بين أدوار التأليف والنسخ والزخرفة والتجليد.",
+        "sections": [
+          {
+            "title": "الشهادة",
+            "text": "تتيح بيانات النسخة التعرف على بعض مراحل صناعة الكتاب."
+          },
+          {
+            "title": "المنهج",
+            "text": "ينبغي الفصل بين المؤلف والناسخ وصانع الرسوم، ولو اجتمعت وظائف في شخص واحد."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تمثل حالة واحدة جميع ورش المخطوطات؛ المعلم موضوعي للتراث العلمي."
+          }
+        ],
+        "sources": [
+          "book",
+          "qdl"
+        ],
+        "related": [
+          "hejaz_waqf_libraries",
+          "hejaz_manuscript_lending",
+          "al_sufi_fixed_stars",
+          "al_jazari_water_clocks"
+        ],
+        "keywords": "صناعة المخطوط الفلكي: النسخ والتجليد والتوضيح شهادة من مكتبة قطر الرقمية"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "islamic_sundials",
+        "title": "المزاول الشمسية في المخطوطات العربية",
+        "subtitle": "علم الظلال وقياس الزمن",
+        "category": "العلوم والتقنيات التاريخية",
+        "art": "industry",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          13.36,
+          38.12
+        ],
+        "summary": "تضم الفهارس الرقمية مؤلفات عربية عن علم المزاول الشمسية، منها أعمال منسوبة لابن الرقام.",
+        "sections": [
+          {
+            "title": "المبدأ",
+            "text": "تعتمد المزاول على تغير اتجاه الظل وطوله تبعًا لحركة الشمس الظاهرية."
+          },
+          {
+            "title": "المصادر",
+            "text": "تساعد الرسائل والرسوم على مقارنة تقاليد الحساب والتصميم."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم موضوعي للجغرافيا الرياضية؛ لا يحدد موضع مزولة أو مؤلف."
+          }
+        ],
+        "sources": [
+          "qdl"
+        ],
+        "related": [
+          "islamic_astrolabe_history",
+          "al_idrisi",
+          "al_biruni",
+          "al_sufi_fixed_stars"
+        ],
+        "keywords": "المزاول الشمسية في المخطوطات العربية علم الظلال وقياس الزمن"
+      },
+      "anchor": "article:al_idrisi"
+    },
+    {
+      "article": {
+        "id": "faya_palaeolandscape",
+        "title": "مشهد الفاية القديم: الاستيطان المتقطع في جنوب شرق الجزيرة",
+        "subtitle": "مقارنة سجلات التكيف مع الجفاف",
+        "category": "الجغرافيا الحضارية المقارنة",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          69,
+          5
+        ],
+        "summary": "يحفظ موقع الفاية في الإمارات شواهد استيطان من العصر الحجري الأوسط والحديث، ضمن نطاق زمني يصفه ملف التراث العالمي.",
+        "sections": [
+          {
+            "title": "الطبقات",
+            "text": "تساعد الطبقات الرسوبية واللقى في مقارنة مراحل التردد البشري."
+          },
+          {
+            "title": "البيئة",
+            "text": "يربط قرار اللجنة بين سجل الموقع ودراسة التكيف مع اختلاف المناخ."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم للمجال الإقليمي العام، وليس موقع الفاية أو مسار هجرة."
+          }
+        ],
+        "sources": [
+          "faya",
+          "fayadec"
+        ],
+        "related": [
+          "al_wusta",
+          "green_arabia",
+          "jebel_qattar_neolithic",
+          "alathar_lake_ecology"
+        ],
+        "keywords": "مشهد الفاية القديم: الاستيطان المتقطع في جنوب شرق الجزيرة مقارنة سجلات التكيف مع الجفاف"
+      },
+      "anchor": "article:ocean"
+    },
+    {
+      "article": {
+        "id": "oman_aflaj_irrigation",
+        "title": "أفلاج عمان: إدارة المياه والمشهد الزراعي",
+        "subtitle": "المقارنة بين الواحات العربية",
+        "category": "الجغرافيا الحضارية المقارنة",
+        "art": "dam",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "summary": "يشمل موقع التراث العالمي خمسة نظم أفلاج عمانية تحفظ العلاقة بين قنوات الري والزراعة والاستيطان والإدارة التقليدية.",
+        "sections": [
+          {
+            "title": "النظام",
+            "text": "ينقل الفلج الماء إلى الأراضي المنتفعة وفق خصائص المصدر والتضاريس."
+          },
+          {
+            "title": "المجتمع",
+            "text": "يشمل التراث قواعد إدارة الماء وتوزيعه وصيانة المنشآت."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم لصحار مرجع عماني، وليس موضع الأفلاج الخمسة؛ لا تُعمم النظم على جميع واحات الجزيرة."
+          }
+        ],
+        "sources": [
+          "aflaj"
+        ],
+        "related": [
+          "sohar_port",
+          "aflaj_local",
+          "ahsa",
+          "qurayyah_water_system"
+        ],
+        "keywords": "أفلاج عمان: إدارة المياه والمشهد الزراعي المقارنة بين الواحات العربية"
+      },
+      "anchor": "article:sohar_port"
+    },
+    {
+      "article": {
+        "id": "qal_at_bahrain_tell",
+        "title": "قلعة البحرين: التل الأثري والمرفأ القديم",
+        "subtitle": "تعاقب الاستيطان وتجارة الخليج",
+        "category": "الجغرافيا الحضارية المقارنة",
+        "art": "port",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.52,
+          26.23
+        ],
+        "summary": "يصف ملف التراث العالمي قلعة البحرين باعتبارها تلًا من طبقات الاستيطان المتعاقبة ومركزًا تجاريًا مرتبطًا بدلمون.",
+        "sections": [
+          {
+            "title": "التراكم",
+            "text": "تتيح قراءة الطبقات تمييز مراحل العمران المختلفة."
+          },
+          {
+            "title": "التبادل",
+            "text": "تربط الشواهد تاريخ المرفأ بالاتصال بين بلاد الرافدين ووادي السند في الفترات القديمة."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم دلمون عام ولا يرسم حدود التل أو المرفأ."
+          }
+        ],
+        "sources": [
+          "bahrain"
+        ],
+        "related": [
+          "dilmun_civilization",
+          "dilmun_burial_mounds",
+          "dilmun_faw_corridor",
+          "east_arabian_coinage"
+        ],
+        "keywords": "قلعة البحرين: التل الأثري والمرفأ القديم تعاقب الاستيطان وتجارة الخليج"
+      },
+      "anchor": "article:dilmun_civilization"
+    },
+    {
+      "article": {
+        "id": "socotra_island_endemism",
+        "title": "أرخبيل سقطرى: العزلة والتنوع الحيوي",
+        "subtitle": "صلة الجغرافيا بالتطور الحيوي في المحيط الهندي",
+        "category": "الجغرافيا الحضارية المقارنة",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          45.03942,
+          12.79365
+        ],
+        "summary": "يتألف أرخبيل سقطرى من جزر وجزيرات صخرية في شمال غرب المحيط الهندي، ويتميز بتنوعه الحيوي وتوطن أنواع فيه.",
+        "sections": [
+          {
+            "title": "الجغرافيا",
+            "text": "تساهم العزلة الجزرية واختلاف البيئات في دراسة التوطن الحيوي."
+          },
+          {
+            "title": "المقارنة",
+            "text": "يمكن مقارنة البيئات الجزرية مع فرسان دون افتراض تشابه تاريخها الجيولوجي."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم عدن مرجع لمجال خليج عدن وليس موضع سقطرى."
+          }
+        ],
+        "sources": [
+          "socotra"
+        ],
+        "related": [
+          "aden_port",
+          "farasan_archipelago",
+          "farasan_biosphere",
+          "arabian_mangrove_genetics"
+        ],
+        "keywords": "أرخبيل سقطرى: العزلة والتنوع الحيوي صلة الجغرافيا بالتطور الحيوي في المحيط الهندي"
+      },
+      "anchor": "article:aden_port"
+    },
+    {
+      "article": {
+        "id": "bisya_salut_oasis_landscape",
+        "title": "بسيا وسلوت: تطور مشهد الواحات في عمان",
+        "subtitle": "الاستيطان وإدارة الماء والاتصال الإقليمي",
+        "category": "الجغرافيا الحضارية المقارنة",
+        "art": "oasis",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "summary": "يصف ملف القائمة التمهيدية للتراث العالمي مشهد بسيا وسلوت وآثاره بوصفه شاهدًا على العلاقة بين الواحات والموارد المائية والاستيطان.",
+        "sections": [
+          {
+            "title": "الآثار",
+            "text": "تجمع الدراسة بين بقايا العمارة والمدافن والمنشآت المائية."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تتيح مقارنة المشهد ببات ومواقع أخرى في الجزيرة اختبار اختلاف مسارات تطور الواحات."
+          },
+          {
+            "title": "الحدود",
+            "text": "الإدراج في القائمة التمهيدية ليس تسجيلًا نهائيًا، ومعلم بات مرجعي لعمان."
+          }
+        ],
+        "sources": [
+          "salut",
+          "aflaj"
+        ],
+        "related": [
+          "bat_bronze_age",
+          "oman_aflaj_irrigation",
+          "magan_copper",
+          "qurayyah_water_system"
+        ],
+        "keywords": "بسيا وسلوت: تطور مشهد الواحات في عمان الاستيطان وإدارة الماء والاتصال الإقليمي"
+      },
+      "anchor": "article:bat_bronze_age"
+    }
+  ]
+}
