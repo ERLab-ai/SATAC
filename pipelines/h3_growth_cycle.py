@@ -46,7 +46,7 @@ def record(ledger, original_id, plan, run_id, date, queries, disposition):
                    "local_coverage":"not_explored"})
 
 
-def report(root=ROOT, limit=6, coast_path=COAST):
+def historical_report(root=ROOT, limit=6, coast_path=COAST):
     if type(limit) is not int or not 1 <= limit <= 24:
         raise ValueError("limit must be 1..24")
     index = build(root)
@@ -142,7 +142,7 @@ def report(root=ROOT, limit=6, coast_path=COAST):
             selected.append({**candidate,"query_key":k,"executed":False})
         else:
             budget_deferred.append({"regional_task_id":p["task_id"],"query_key":k})
-    return {"version":"h3-growth-cycle-v1","catalog_fingerprint":index["catalog_fingerprint"],
+    return {"version":"h3-growth-cycle-v1","planning_status":"historical_replay_only","catalog_fingerprint":index["catalog_fingerprint"],
             "registry_fingerprint":index["registry_fingerprint"],"history":ledger,
             "history_fingerprint":digest(ledger),"unique_research_runs":len({r["run_id"] for r in ledger}),
             "regional_original_tasks_addressed":len(addressed),
@@ -157,8 +157,19 @@ def report(root=ROOT, limit=6, coast_path=COAST):
             "canonical_writes":0,"publication_decision":None}
 
 
+def report(root=ROOT, limit=6, resolution=4):
+    """Active discovery entry point: topic-bound scope policy (E8)."""
+    from pipelines.h3_scoped_growth import report as scoped_report
+    return scoped_report(root=root, limit=limit, resolution=resolution)
+
+
 if __name__ == "__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--limit",type=int,default=6)
+    p.add_argument("--resolution",type=int,default=4)
+    p.add_argument("--historical-replay",action="store_true",help="Audit legacy E6 history; never dispatch its plans")
     a=p.parse_args()
-    print(json.dumps(report(limit=a.limit),ensure_ascii=False,indent=2,sort_keys=True))
+    if a.historical_replay and a.resolution != 4:
+        p.error("historical replay uses resolution 4")
+    result=historical_report(limit=a.limit) if a.historical_replay else report(limit=a.limit,resolution=a.resolution)
+    print(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True))
