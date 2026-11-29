@@ -32,6 +32,7 @@ COLLECTIONS = (
     ("watersheds_coasts_biodiversity.v1.json", 14),
     ("agriculture_environmental_history.v1.json", 24),
     ("civilizational_institutions.v1.json", 25),
+    ("global_maritime_connections.v1.json", 25),
 )
 
 def _read(path):

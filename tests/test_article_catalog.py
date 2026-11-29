@@ -13,9 +13,9 @@ class ArticleCatalogTest(unittest.TestCase):
             return original(path)
         with patch.object(Path, "read_bytes", counted):
             rows = list(catalog.iter_catalog())
-        self.assertEqual(sum(len(articles) for _, _, articles in rows), 425)
+        self.assertEqual(sum(len(articles) for _, _, articles in rows), 450)
         self.assertEqual(reads, [catalog.LEGACY_NAME] + [n for n, _ in catalog.COLLECTIONS])
-        self.assertEqual(len(set(reads)), 22)
+        self.assertEqual(len(set(reads)), 23)
 
     def test_prefix_and_fresh_mutable_result(self):
         path = catalog.ROOT / catalog.COLLECTIONS[1][0]
