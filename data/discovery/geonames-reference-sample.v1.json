@@ -1,0 +1,87 @@
+{
+  "version": "geonames-reference-sample-v1",
+  "retrieved_date": "2026-11-29",
+  "provider": "GeoNames",
+  "attribution": "Contains geographic name and reference-coordinate data from GeoNames (https://www.geonames.org/), CC BY 4.0; Arabic display labels and SATAC record keys added.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence_url": "https://www.geonames.org/about.html",
+  "crs": "EPSG:4326",
+  "scope": "Manual bounded selection from public GeoNames search results, not a full dump or a completeness survey. Coordinates are reference points, not feature extents.",
+  "queries": [
+    "GeoNames Al Kut Iraq coordinates Numaniyah Iraq GeoNames",
+    "site:geonames.org An Nu‘mānīyah Iraq coordinates",
+    "site:geonames.org Al Ḩayy Iraq coordinates",
+    "site:geonames.org East River New York coordinates",
+    "site:geonames.org East River 40.7870456 5116040",
+    "site:geonames.org/search.html Al-Kut 45.818 Iraq Wasit",
+    "GeoNames data license CC BY 4.0 geographic database attribution"
+  ],
+  "records": [
+    {
+      "key": "iq-wasit-kut",
+      "provider_id": 99131,
+      "name": "Al-Kut",
+      "label_ar": "الكوت",
+      "feature_kind": "populated_place",
+      "country": "IQ",
+      "region": "Wasit",
+      "point": [
+        45.81817,
+        32.5128
+      ],
+      "source_url": "https://www.geonames.org/99131/al-kut.html",
+      "locator": "Search result for Al-Kut, coordinates 32.51280, 45.81817"
+    },
+    {
+      "key": "iq-wasit-numaniyah",
+      "provider_id": null,
+      "name": "An Nu‘mānīyah",
+      "label_ar": "النعمانية",
+      "feature_kind": "populated_place",
+      "country": "IQ",
+      "region": "Wasit",
+      "point": [
+        45.412934,
+        32.556211
+      ],
+      "source_url": "https://www.geonames.org/advanced-search.html?country=IQ&q=An-Nu%E2%80%98m%C4%81n%C4%AByah",
+      "locator": "Result 1, seat of a second-order administrative division"
+    },
+    {
+      "key": "iq-wasit-hayy",
+      "provider_id": null,
+      "name": "Al Ḩayy",
+      "label_ar": "الحي",
+      "feature_kind": "populated_place",
+      "country": "IQ",
+      "region": "Wasit",
+      "point": [
+        46.043454,
+        32.174191
+      ],
+      "source_url": "https://www.geonames.org/search.html?country=IQ&q=Iraq&startRow=50",
+      "locator": "Result Al Ḩayy, Wasit, reference coordinates 32.174191 46.043454"
+    },
+    {
+      "key": "us-ny-east-river",
+      "provider_id": null,
+      "name": "East River",
+      "label_ar": "إيست ريفر",
+      "feature_kind": "waterway",
+      "country": "US",
+      "region": "New York",
+      "point": [
+        -73.917637,
+        40.7870456
+      ],
+      "source_url": "https://www.geonames.org/advanced-search.html?country=US&q=New+York&startRow=2450",
+      "locator": "Result East River (2456), New York, coordinates 40.7870456 -73.917637"
+    }
+  ],
+  "limitations": [
+    "Search result snippets and search tables supplied coordinates; interactive GeoNames record views did not reliably return coordinates in the text reader.",
+    "Provider IDs omitted where not independently confirmed; SATAC keys identify this snapshot only.",
+    "No external historical presence, coverage, coastal extent, or article relationship is asserted."
+  ]
+}
