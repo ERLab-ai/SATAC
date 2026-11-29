@@ -1,27 +1,53 @@
-# SATAC — السعودية عبر الزمن، عبر القارات
+# SATAC — P0 contract review candidate
 
-**Saudi Arabia: Across Time, Across Continents**
+Independent foundation track, not a P1 release. The owner-directed [knowledge publication and correction policy v1.2](docs/editorial/knowledge-publication-policy-v1.2-ar.md) supersedes conflicting source/review publication gates. [Revised inception v1.2](docs/SATAC_Inception_Strategy_Architecture_Roadmap_v1.2_AR.md). See [domain contracts](docs/inception/domain-contract.md), [proposed ADRs](docs/adr/ADR-001-to-009.md), [legacy inventory](docs/inception/legacy-inventory.md), and [predicate registry](ontology/predicates.json). Run the dependency-free reference checks using `python -m unittest discover -s tests -v` (Python 3.13.5 tested). The legacy app remains in its own branch. Owner review is required before closing P0 or beginning production P1.
 
-منصة معرفية حضارية مكانية وزمنية، عربية أولًا، تنطلق من جغرافية المملكة المعاصرة لدراسة تاريخ الأرض والإنسان وعلاقات المجتمعات والحضارات عبر القارات، وفق الأدلة المتاحة.
+Executable P0 reference: [publication and correction contract](docs/inception/publication-reference.md). Foundation CI runs the temporal and publication reference tests. Database candidate: [persistent knowledge core](docs/inception/database-candidate.md). [Public API candidate](docs/inception/api-candidate.md) — read-only, no production deployment.
 
-## حالة المشروع
+[Entity names and Arabic search candidate](docs/inception/entity-search-candidate.md): three-place legacy sample, stage-only importer and release-scoped search.
 
-- المرحلة: تأسيس P0 والتحضير لنواة P1؛ لم تُغلق أي منهما بعد.
-- الإصدار المرجعي السابق: Geology v0.13 (نموذج استكشافي، غير مستورد إلى هذا المستودع).
-- المعمارية المستهدفة المقترحة: React/TypeScript + MapLibre، FastAPI، PostgreSQL/PostGIS؛ modular monolith.
-- SATAC رمز تطوير داخلي؛ لا يمثل اعتمادًا حكوميًا أو علامة تجارية محققة.
+[Web atlas candidate](docs/inception/web-atlas-candidate.md): Arabic React/MapLibre interface, read-only API, actual sample and browser integration.
 
-## مبادئ العمل
+[Legacy visual and feature parity register](docs/inception/atlas-parity.md): owner-approved product direction, incremental recovery; not replacement release.
 
-- المكان والزمن والكيان والادعاء والدليل أجزاء من قاعدة معرفة واحدة.
-- نطاق زمني مفتوح، مع دعم BCE والتواريخ التقريبية والعميقة والمجهولة.
-- فصل الحدود المرجعية المعاصرة عن الكيانات والسيادة التاريخية.
-- لا نشر لادعاءات غير مراجعة، ولا استيراد أو توزيع لأصول مجهولة الحقوق.
-- الوكلاء يقترحون مسودات فقط؛ المنتج الأساسي يعمل دون LLM.
+[Encyclopedia candidate](docs/inception/encyclopedia-candidate.md): 50 original main articles, article-level bibliography, release-scoped thematic search and map navigation.
 
-## البدء
+[Editorial network candidate](docs/inception/editorial-network-candidate.md): original 13 connections and 8 ordered journeys, release-scoped schematic map layers.
 
-- [خطة الانتقال P0/P1](docs/inception/transition-plan.md)
-- [تعليمات الوكلاء والمساهمين](AGENTS.md)
+[Directory candidate](docs/inception/directory-candidate.md): original 190 historical and 323 modern records, release-scoped reference directory.
 
-لا يتضمن المستودع حتى الآن تطبيقًا قابلًا للتشغيل أو بيانات معتمدة. تراخيص الشيفرة والبيانات ستحدد منفصلة بعد المراجعة؛ لا يفترض أن إتاحة المستودع للعامة تمنح ترخيص إعادة الاستخدام.
+[Historical snapshots candidate](docs/inception/snapshots-candidate.md): original 27 approximate territories, four event markers, exact-year navigation and comparison.
+
+[Geology candidate](docs/inception/geology-candidate.md): original 44 geological provinces and 12 volcano reference records, release-scoped spatial associations.
+
+[Operational readiness candidate](docs/inception/operational-readiness-candidate.md): localhost Compose runtime, atomic migration ledger, explicit initial release proposal, isolated backup/restore drill. No public deployment.
+
+## SATAC II — XXXI-A/B
+
+[Inception v1.2, 2026-11-29 (exact owner-provided reference)](docs/inception/SATAC_Inception_Strategy_Architecture_Roadmap_v1.2_2026-11-29_AR.md) and [spatial foundation inventory and contract reconciliation](docs/inception/spatial-knowledge-foundation-ar.md). Run `python -m pipelines.audit_spatial_foundation` for the offline candidate inventory; add `--include-cells --output /tmp/satac-grid.json` for per-cell derived geometry. Existing owner-directed publication/correction policy remains operational pending explicit reconciliation of conflicting wording; no publication or migration in this slice.
+
+[Knowledge definition registry and spatial reference index — XXXI-C/D](docs/inception/knowledge-definitions-v1-ar.md). Run `python -m pipelines.spatial_knowledge_index` for the offline report; no publication or actual discovery runs.
+
+[Cell-directed discovery pilot — XXXI-E/F](docs/inception/discovery-pilot-v1-ar.md). Replay the recorded external search candidates and local index lookup with `python -m pipelines.discovery_pilot`; no network or publication side effects.
+
+[Place exploration and candidate comparison — XXXI-G/H](docs/inception/place-exploration-v1-ar.md): release-scoped place card and internal discovery comparison; no production release.
+
+[Parallel multiscale geographic index — XXXII-A](docs/inception/multiscale-grid-v1-ar.md). Run `python -m pipelines.multiscale_grid`; indexing envelope only, no land/sea classification or publication.
+
+[Owner-approved hierarchical H3 direction — XXXII-B](docs/inception/h3-spatial-foundation-ar.md). Install `pipelines/requirements-h3.txt`, then run `python -m pipelines.h3_foundation --resolution 4`. Angular grid is comparison-only; legacy map unchanged.
+
+[Inherited coastal center-mask audit — XXXII-C1](docs/inception/coastal-reference-audit-ar.md). Owner archive required for reproduction; optional H3 grouping is sample-only, not land/sea polygon classification. H3 runtime and viewport integration remain pending verification.
+
+[Bounded H3 viewport planning — XXXII-C2a](docs/inception/h3-viewport-planning-ar.md). Run `python -m pipelines.h3_viewport --bounds 38 20 40 22 --zoom 4 --plan-only` without H3. Sample preview only; no map integration or exhaustive coverage.
+
+[Resource-isolated H3 overlap candidates — XXXII-C2b](docs/inception/h3-coverage-candidate-ar.md). Pinned CI wheel hash and bounded worker; actual H3 runtime verification and map integration still required.
+
+[H3 CI recovery — XXXII-C2c](docs/inception/h3-ci-recovery-ar.md): corrected invalid YAML plain scalar; verify all push-triggered foundation jobs before atlas integration.
+
+[Optional H3 atlas reference outlines — XXXII-D1](docs/inception/h3-atlas-overlay-ar.md). Off by default, candidate outlines only, no knowledge transfer or replacement of legacy atlas.
+
+[H3 place exploration — XXXII-D2](docs/inception/h3-place-card-ar.md). Release-specific reference anchors and layer-panel control; no local factual attribution.
+
+[H3 sparse knowledge growth planning — XXXII-E1](docs/inception/h3-growth-planning-ar.md). Offline task generation, no search execution or publication. Explicit Docker context repair.
+
+[Recorded H3 discovery and article enrichment preview — XXXII-E2](docs/inception/h3-discovery-bukhara-ar.md). `python -m pipelines.h3_discovery_replay` previews two sourced sections for Bukhara without canonical writes.

@@ -1,0 +1,769 @@
+{
+  "collection": "satac-deep-history-v1",
+  "anchor_note": "المعالم الإقليمية من المقالات ودليل المستوطنات الموروث، لا مواضع حفريات أو لقى أو نقوش منفردة. المراجع من نتائج البحث الفعلية، والنصوص صياغة تعليمية أصلية.",
+  "sources": {
+    "shield": [
+      "USGS — Geology of the Arabian Peninsula; shield area of western Saudi Arabia",
+      "https://pubs.usgs.gov/publication/pp560A"
+    ],
+    "tectonics": [
+      "Proterozoic tectonism of the Arabian Shield",
+      "https://www.sciencedirect.com/science/article/pii/S030192680200061X"
+    ],
+    "dino": [
+      "First Dinosaurs from Saudi Arabia (PLOS ONE)",
+      "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0084041"
+    ],
+    "uppsala": [
+      "Uppsala University — First dinosaur remains discovered in Saudi Arabia",
+      "https://www.uu.se/en/news/2014/2014-01-08-first-dinosaur-remains-discovered-in-saudi-arabia"
+    ],
+    "primate": [
+      "New Oligocene primate from Saudi Arabia and the divergence of apes and Old World monkeys",
+      "https://pubmed.ncbi.nlm.nih.gov/20631798/"
+    ],
+    "museum": [
+      "University of Michigan — Saadanius",
+      "https://umorf.ummp.lsa.umich.edu/wp/saadanius/"
+    ],
+    "tuwaiq": [
+      "Paleoecology and paleoenvironment of the Middle–Upper Jurassic sedimentary succession, central Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S0016787817300226"
+    ],
+    "gastropods": [
+      "Jurassic Gastropod Faunas of Central Saudi Arabia",
+      "https://pubs.geoscienceworld.org/gpl/geoarabia/article/6/1/63/566718/Jurassic-Gastropod-Faunas-of-Central-Saudi-Arabia"
+    ],
+    "marrat": [
+      "Stratigraphy and macrofauna of the Lower Jurassic (Toarcian) Marrat Formation, central Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1464343X17302868"
+    ],
+    "tigh": [
+      "Middle Pleistocene vertebrate fossils from the Nefud Desert, Saudi Arabia: Implications for biogeography and palaeoecology",
+      "https://kclpure.kcl.ac.uk/portal/en/publications/middle-pleistocene-vertebrate-fossils-from-the-nefud-desert-saudi/"
+    ],
+    "taph": [
+      "Taphonomic and zooarchaeological investigations at the middle Pleistocene site of Ti's al Ghadah, western Nefud Desert, Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S0277379118308138"
+    ],
+    "nasim": [
+      "The expansion of Acheulean hominins into the Nefud Desert of Arabia",
+      "https://www.nature.com/articles/s41598-021-89489-6"
+    ],
+    "spa": [
+      "واس — اكتشاف موقع النسيم الآشولي في النفود",
+      "https://www.spa.gov.sa/2227745"
+    ],
+    "saffaqah": [
+      "The expansion of later Acheulean hominins into the Arabian Peninsula",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6265249/"
+    ],
+    "dawadmi": [
+      "Acheulean technology and landscape use at Dawadmi, central Arabia",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6063418/"
+    ],
+    "jirsan": [
+      "First evidence for human occupation of a lava tube in Arabia: The archaeology of Umm Jirsan Cave and its surroundings",
+      "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0299292"
+    ],
+    "jirsan_spa": [
+      "واس — نتائج الدراسة الأثرية لكهف أم جرسان",
+      "https://spa.gov.sa/en/N2085613"
+    ],
+    "jubbah": [
+      "An illustrated prehistory of the Jubbah oasis: reconstructing Holocene occupation patterns",
+      "https://ora.ox.ac.uk/objects/uuid%3A49f0014a-b397-44b2-9ddd-55855b3ed2be"
+    ],
+    "jubbah_sp": [
+      "سعوديبيديا — الفنون الصخرية في جبة",
+      "https://saudipedia.com/en/rock-art-in-jubbah"
+    ],
+    "musayqira": [
+      "Iconographic and archaeometric studies on the rock art at Musayqira, Al-Quwaiyah Governorate",
+      "https://onlinelibrary.wiley.com/doi/10.1111/aae.12191"
+    ],
+    "duma": [
+      "Marking the sacral landscape of a north Arabian oasis: a sixth-millennium BC monumental stone platform and surrounding burials",
+      "https://www.cambridge.org/core/journals/antiquity/article/abs/marking-the-sacral-landscape-of-a-north-arabian-oasis-a-sixthmillennium-bc-monumental-stone-platform-and-surrounding-burials/E1E0BB6B88D2F6025935F8587633E9FA"
+    ],
+    "oases": [
+      "UNESCO — The Ancient Walled Oases of Northern Arabia (Tentative List)",
+      "https://whc.unesco.org/en/tentativelists/6575"
+    ],
+    "ware": [
+      "Qurayyah Painted Ware outside the Hejaz: Evidence of a Community of Practice in the Late Bronze and Early Iron Ages?",
+      "https://onlinelibrary.wiley.com/doi/10.1111/ojoa.12307"
+    ],
+    "taymanitic": [
+      "OCIANA — Taymanitic",
+      "https://ociana.osu.edu/scripts_taymanitic"
+    ],
+    "hismaic": [
+      "OCIANA — Hismaic",
+      "https://ociana.osu.edu/scripts_hismaic"
+    ],
+    "ociana": [
+      "OCIANA — About this project",
+      "https://ociana.osu.edu/about"
+    ],
+    "oxford": [
+      "University of Oxford — Online Corpus of the Inscriptions of Ancient North Arabia",
+      "https://krc.site.ox.ac.uk/article/ociana"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "shield_assembly",
+        "title": "تشكل القشرة العربية: التحام الأقواس الصخرية",
+        "subtitle": "الدرع العربي في أواخر ما قبل الكامبري",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "summary": "تتكون مساحة واسعة من غرب الجزيرة من صخور نشأت قبل استقرار القشرة القارية الحديثة. وتوضح دراسات التأريخ والبنية أن الدرع العربي جزء من نطاق جيولوجي يتصل بصخور الدرع النوبي في أفريقيا.",
+        "sections": [
+          {
+            "title": "الأقواس والالتحام",
+            "text": "تكوّنت تجمعات من الصخور النارية والرسوبية في بيئات متعددة، ثم التحمت وحدات القشرة بفعل العمليات التكتونية. وتحفظ بعض المناطق صخورًا متحولة وتشوهات تشير إلى هذه المراحل."
+          },
+          {
+            "title": "أعمار الصخور",
+            "text": "تتراوح أعمار نظيرية موثوقة في دراسة USGS الإقليمية بين نحو 900 و560 مليون سنة مضت. وهذا نطاق أعمار صخور مدروسة، وليس تاريخ نشأة موحدًا لكل الدرع."
+          },
+          {
+            "title": "من القشرة إلى المعادن",
+            "text": "يساعد فهم العلاقات بين الوحدات والفوالق والتداخلات النارية على تفسير توزيع بعض المعادن. ويمثل الدرع العربي المعلم الإقليمي للمقال، لا حدود كل وحدة صخرية."
+          }
+        ],
+        "sources": [
+          "shield",
+          "tectonics"
+        ],
+        "related": [
+          "arabian_shield",
+          "red_sea_rift",
+          "mahd_gold_geology",
+          "jabal_sayid_sulfides"
+        ],
+        "keywords": "الدرع العربي النوبي ما قبل الكامبري القشرة الأقواس التكتونية"
+      },
+      "anchor": "article:arabian_shield"
+    },
+    {
+      "article": {
+        "id": "jurassic_tuwaiq_fossils",
+        "title": "أحافير طويق: سجل البحار الجوراسية",
+        "subtitle": "الأمونيت واللافقاريات وبيئات الترسيب",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          46.57,
+          24.73
+        ],
+        "summary": "تحتفظ صخور طويق الرسوبية بسجل لحياة بحرية قديمة. ويدرس الباحثون تجمعات الأحافير وخواص الصخور لتحديد أعمار الطبقات وبيئات الترسيب.",
+        "sections": [
+          {
+            "title": "البحر القديم",
+            "text": "تكون حجر طويق الجيري في الجوراسي الأوسط، ومنه طبقات ترجع إلى الكالوفي. وتكشف الصخور الكربوناتية عن بيئات بحرية تتفاوت من مناطق ضحلة إلى مناطق أعمق نسبيًا."
+          },
+          {
+            "title": "الأحافير المرشدة",
+            "text": "تتيح دراسة الأمونيت ومجتمعات الرخويات مقارنة التتابعات الصخرية بين مواقع مختلفة. وتختلف فائدة الأحفورة في التأريخ عن فائدتها في استنتاج البيئة."
+          },
+          {
+            "title": "صخر ومشهد",
+            "text": "تشكّل الحافة الجبلية الحديثة بعد مراحل لاحقة من رفع الصخور وتعرّضها للتعرية. فلا يساوي عمر الصخر عمر شكل الجبل الحالي. ويستخدم الأطلس نقطة طويق الإقليمية."
+          }
+        ],
+        "sources": [
+          "tuwaiq",
+          "gastropods"
+        ],
+        "related": [
+          "tuwaiq_geography",
+          "arabian_platform",
+          "north_riyadh_geopark",
+          "marrat_formation",
+          "red_sea_coral"
+        ],
+        "keywords": "طويق الجوراسي الكالوفي الأمونيت الأحافير الحجر الجيري"
+      },
+      "anchor": "article:tuwaiq_geography"
+    },
+    {
+      "article": {
+        "id": "marrat_formation",
+        "title": "تكوين مرات: بداية السجل الجوراسي في وسط المملكة",
+        "subtitle": "تعاقب الرواسب البحرية والقارية",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "يمثل تكوين مرات وحدة صخرية في تتابع الجوراسي الأدنى بوسط السعودية. وتكشف الاختلافات بين طبقاته عن بيئات ترسيب متباينة، وتسمح الأحافير بمقارنته مع الوحدات المجاورة.",
+        "sections": [
+          {
+            "title": "التتابع",
+            "text": "تضم أجزاء من التكوين صخورًا تحتوي على أحافير بحرية، بينما تظهر في بعض الصخور الرملية آثار نباتية دون تجمعات بحرية. وتعكس هذه الاختلافات تغير ظروف الترسيب."
+          },
+          {
+            "title": "الحياة البحرية",
+            "text": "من مجموعات الأحافير الموصوفة في الدراسة الأمونيت وذوات المصراعين وبطنيات القدم وقنافذ البحر. ويختلف توزيعها بين مستويات التكوين."
+          },
+          {
+            "title": "قراءة العمود الطبقي",
+            "text": "يُدرس ترتيب الطبقات وتلامسها ومحتواها الأحفوري معًا. وترتبط المقالة بطويق والرصيف العربي، وتستخدم مرجع الرياض الإقليمي، لا موقع جمع عينة."
+          }
+        ],
+        "sources": [
+          "marrat"
+        ],
+        "related": [
+          "jurassic_tuwaiq_fossils",
+          "arabian_platform",
+          "tuwaiq_geography",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين مرات Marrat Formation الجوراسي الأدنى الأحافير"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "arabian_dinosaurs",
+        "title": "ديناصورات السعودية: شواهد من العصر الطباشيري",
+        "subtitle": "أحافير الفقاريات في شمال غرب الجزيرة",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "وصفت دراسة منشورة في PLOS ONE بقايا ديناصورات من شمال غرب المملكة، ذات أهمية لندرة أحافير الديناصورات القابلة للتصنيف في شبه الجزيرة.",
+        "sections": [
+          {
+            "title": "العمر الجيولوجي",
+            "text": "تعود الرواسب الحاوية للبقايا إلى نحو 75 مليون سنة مضت، في أواخر العصر الطباشيري. ويحدد العمر زمن الرواسب والأحافير، لا ظهور الديناصورات لأول مرة."
+          },
+          {
+            "title": "طبيعة المكتشفات",
+            "text": "شملت المادة الموصوفة فقرات ذيلية من ديناصور طويل العنق وأسنانًا من ديناصورات لاحمة. ويعتمد التصنيف على الصفات التشريحية المقارنة، ولا يعني توفر هياكل كاملة."
+          },
+          {
+            "title": "المغزى الجغرافي",
+            "text": "تضيف اللقى شواهد عن فقاريات حافة غوندوانا الشمالية في زمن كانت فيه الجغرافيا مختلفة عن الحاضر. نقطة تبوك مرجع إقليمي، لا إحداثية الأحافير."
+          }
+        ],
+        "sources": [
+          "dino",
+          "uppsala"
+        ],
+        "related": [
+          "region_tabuk",
+          "jurassic_tuwaiq_fossils",
+          "arabian_platform",
+          "shield_assembly"
+        ],
+        "keywords": "الديناصورات الطباشيري 75 مليون سنة Sauropoda Theropoda"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "saadanius_hijazensis",
+        "title": "سعدانيوس الحجاز: رئيسيات الأوليغوسين",
+        "subtitle": "أحفورة توضح تاريخ تطور الرئيسيات",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "حفظت رواسب تكوين الشميسي في غرب المملكة جمجمة جزئية لرئيسي أحفوري سمي Saadanius hijazensis. ويقدم الاكتشاف مادة لدراسة تطور المجموعة التي تضم قرود العالم القديم والقردة العليا.",
+        "sections": [
+          {
+            "title": "العمر",
+            "text": "قدرت الدراسة عمر الأحفورة بين 29 و28 مليون سنة مضت. واعتمد تقدير العمر على تأريخ صخور بركانية مصاحبة ومقارنة الأحافير الحيوانية."
+          },
+          {
+            "title": "التشريح",
+            "text": "تضم الجمجمة أجزاء من الوجه والفك العلوي والأسنان والعظم الصدغي. وتساعد هذه الأجزاء على مقارنة صفات الرئيسيات القديمة بالأشكال اللاحقة."
+          },
+          {
+            "title": "التطور",
+            "text": "لا يعني تصنيف الأحفورة قرب أصل مجموعة تطورية إثبات أنها سلف مباشر لأي نوع حي. وتتيح المقالة مقارنة الزمن الأحفوري بتطور البحر الأحمر، مع مرجع إقليمي في مكة لا موضع الحفر."
+          }
+        ],
+        "sources": [
+          "primate",
+          "museum"
+        ],
+        "related": [
+          "red_sea_rift",
+          "arabian_dinosaurs",
+          "region_makkah",
+          "tigh_ghadah_fauna"
+        ],
+        "keywords": "سعدانيوس الحجاز Saadanius hijazensis الأوليغوسين الرئيسيات الشميسي"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "tigh_ghadah_fauna",
+        "title": "طِعْس الغضا: فقاريات النفود القديمة",
+        "subtitle": "الأحافير والبيئة في البليستوسين الأوسط",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "تقدم حفريات موقع Ti's al Ghadah في جنوب غرب النفود سجلًا لفقاريات من البليستوسين الأوسط. وتشمل البقايا ثدييات وطيورًا وزواحف، تكشف عن بيئات ماضية تختلف عن الصحراء الحالية.",
+        "sections": [
+          {
+            "title": "تجمع الأحافير",
+            "text": "تسهم معرفة الأنواع الحيوانية وارتباطها بالطبقات في إعادة بناء البيئات. وتساعد دراسة التراكم في تمييز بقايا الحيوانات التي عاشت قرب الماء عن المواد التي أعيد نقلها."
+          },
+          {
+            "title": "البيئة القديمة",
+            "text": "تشير رواسب البحيرات وأدلة الحيوانات إلى تغير توفر الماء على فترات. ولا يمكن تعميم ظروف مرحلة رطبة على جميع أجزاء النفود أو زمن البليستوسين كله."
+          },
+          {
+            "title": "علم التراكم الأحفوري",
+            "text": "تبحث التافونوميا في تغير العظام بين الموت والدفن والاكتشاف. وتتيح مقارنة الكسر والتجوية والسياق فهم أسباب وجود البقايا. النقطة من مرجع النفود العام."
+          }
+        ],
+        "sources": [
+          "tigh",
+          "taph"
+        ],
+        "related": [
+          "great_nafud",
+          "green_arabia",
+          "al_wusta",
+          "an_nasim_acheulean"
+        ],
+        "keywords": "طعس الغضا Ti's al Ghadah الفقاريات البليستوسين النفود"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "an_nasim_acheulean",
+        "title": "النسيم في النفود: أدوات آشولية قرب بحيرة قديمة",
+        "subtitle": "الإنسان المبكر وتغير المناخ",
+        "category": "عصور ما قبل التاريخ",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "كشفت دراسة منشورة سنة 2021 عن موقع آشولي مؤرخ في النفود، يتصل بحوض بحيرة قديمة. ويضيف الموقع شاهدًا على انتقال أشباه البشر إلى داخل الجزيرة في مراحل أقل جفافًا.",
+        "sections": [
+          {
+            "title": "العمر والبيئة",
+            "text": "أعلن عن الموقع بتقدير عمر يقارب 350 ألف سنة مضت. وتدعم الرواسب وجود بحيرة عميقة نسبيًا يُرجح أنها عذبة، في إطار البيئات المتغيرة للبليستوسين الأوسط."
+          },
+          {
+            "title": "الأدوات",
+            "text": "تتميز الصناعة الآشولية بأدوات حجرية كبيرة منها الفؤوس اليدوية. وتتيح المادة الخام وتقنيات التشكيل مقارنة نشاط البشر في مواقع الجزيرة المختلفة."
+          },
+          {
+            "title": "السجل البشري",
+            "text": "وجود أدوات لا يحدد النوع البشري الذي صنعها دون شواهد مستقلة. وترتبط المقالة بالجزيرة الخضراء والوسطى وصفاقة، وتستخدم النقطة الإقليمية للنفود."
+          }
+        ],
+        "sources": [
+          "nasim",
+          "spa"
+        ],
+        "related": [
+          "green_arabia",
+          "great_nafud",
+          "al_wusta",
+          "saffaqah_acheulean",
+          "tigh_ghadah_fauna"
+        ],
+        "keywords": "النسيم النفود الآشولي 350 ألف سنة بحيرة"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "saffaqah_acheulean",
+        "title": "صفاقة في الدوادمي: الصناعة الآشولية في نجد",
+        "subtitle": "الأدوات الحجرية والمواد الخام وتأريخ الرواسب",
+        "category": "عصور ما قبل التاريخ",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          44.3811,
+          24.5013
+        ],
+        "summary": "تحفظ صفاقـة في نطاق الدوادمي أحد أبرز التجمعات الآشولية المدروسة في وسط المملكة، حيث اتصل النشاط البشري بصخور مناسبة لصناعة الأدوات. وتميز الدراسات بين الأدوات الموجودة على السطح والمواد المحفوظة داخل طبقات.",
+        "sections": [
+          {
+            "title": "الصخر والتقنية",
+            "text": "استفاد صانعو الأدوات من الأنديزيت المتاح في قواطع صخرية محلية. وتشمل اللقى رقائق كبيرة وفؤوسًا يدوية وقواطع حجرية، تساعد دراستها في فهم اختيار المادة الخام."
+          },
+          {
+            "title": "حدود التأريخ",
+            "text": "أوردت دراسة عمرًا بنحو 188 ± 11 ألف سنة لطبقة تقع أسفل بعض اللقى. وهذا حد تأريخي للسياق الطبقي، لا عمر مؤكد لكل أداة في الموقع."
+          },
+          {
+            "title": "المشهد",
+            "text": "تُقرأ صفاقـة مع مواقع النفود لمقارنة استخدام البيئات المختلفة خلال البليستوسين. نقطة الدوادمي مرجع مكاني عام وليس موضع الحفريات."
+          }
+        ],
+        "sources": [
+          "saffaqah",
+          "dawadmi"
+        ],
+        "related": [
+          "an_nasim_acheulean",
+          "green_arabia",
+          "arabian_shield",
+          "region_riyadh"
+        ],
+        "keywords": "صفاقة الدوادمي الآشولي الأنديزيت Saffaqah"
+      },
+      "anchor": "directory-modern:669"
+    },
+    {
+      "article": {
+        "id": "umm_jirsan_cave",
+        "title": "كهف أم جرسان: الاستقرار المتقطع في أنبوب حممي",
+        "subtitle": "الجيولوجيا والرعي والآثار في حرة خيبر",
+        "category": "عصور ما قبل التاريخ",
+        "art": "rock",
+        "eras": [
+          "deep",
+          "ancient"
+        ],
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "summary": "أظهرت دراسة أثرية منشورة في 2024 أن كهف أم جرسان في حرة خيبر احتفظ بمواد تدل على استخدام الإنسان للحماية والمبيت في فترات من الهولوسين. ويجمع الموقع بين تاريخ الحرات وتاريخ المجتمعات الرعوية.",
+        "sections": [
+          {
+            "title": "الأنبوب الحممي",
+            "text": "قد يتكون تجويف طويل عندما يتصلب سطح تدفق الحمم بينما تستمر الحركة تحته. وبعد توقف الجريان يبقى فراغ يمكن أن يحفظ رواسب وآثارًا."
+          },
+          {
+            "title": "استخدام الكهف",
+            "text": "تشير النتائج إلى استخدام بشري متقطع منذ نحو عشرة آلاف سنة، وتضم الشواهد مواد أثرية وعظامًا ودلائل على استعمالات لاحقة. ولا تثبت وجود سكن مستمر طوال هذه المدة."
+          },
+          {
+            "title": "المشهد الرعوي",
+            "text": "يمكن أن توفر الكهوف مأوى في التنقل عبر الحرات. وتربط المقالة أم جرسان بخيبر والمستطيلات، دون نشر إحداثيات الكهف أو توجيهات الوصول."
+          }
+        ],
+        "sources": [
+          "jirsan",
+          "jirsan_spa"
+        ],
+        "related": [
+          "stones_khaybar",
+          "mustatils_landscape",
+          "khaybar_natah",
+          "harrat_rahat_volcanism"
+        ],
+        "keywords": "أم جرسان الكهف الأنبوب الحممي الهولوسين الرعي"
+      },
+      "anchor": "article:stones_khaybar"
+    },
+    {
+      "article": {
+        "id": "jubbah_rock_art_sequence",
+        "title": "جبة: تعاقب الفنون الصخرية عبر الهولوسين",
+        "subtitle": "الإنسان والحيوانات والكتابات في واحة النفود",
+        "category": "عصور ما قبل التاريخ",
+        "art": "rock",
+        "eras": [
+          "deep",
+          "ancient"
+        ],
+        "location": [
+          41.7,
+          27.5
+        ],
+        "summary": "تعرض رسوم جبة الصخرية مشاهد متنوعة من البشر والحيوانات والكتابات، وتساعد دراسة تراكبها وأسلوبها وسياقها في تمييز مراحل النشاط الإنساني.",
+        "sections": [
+          {
+            "title": "الصور والبيئة",
+            "text": "تظهر في بعض الرسوم حيوانات مثل الأبقار، وتقدم مشاهد الرعي قرائن على أنشطة بشرية مختلفة عن أنماط معيشة الصحراء الحديثة."
+          },
+          {
+            "title": "التسلسل",
+            "text": "تربط دراسات بعض الرسوم بالعصر الحجري الحديث؛ وتورد سعوديبيديا نطاق 7000–5000 قبل الميلاد لمواضع من الفن الصخري المبكر. وتبقى أعمار الرسوم المنفردة مرتبطة بأدلة التأريخ."
+          },
+          {
+            "title": "الكتابة والذاكرة",
+            "text": "تضيف النقوش الكتابية سجلًا مختلفًا من الصور التصويرية. ويتيح جمع الأدلة فهم تغير استخدام الواحة عبر الزمن؛ المعلم من مقال حائل الموروث وليس موضع اللوحات الصخرية."
+          }
+        ],
+        "sources": [
+          "jubbah",
+          "jubbah_sp"
+        ],
+        "related": [
+          "hail",
+          "great_nafud",
+          "green_arabia",
+          "musayqira_rock_art",
+          "north_arabian_scripts"
+        ],
+        "keywords": "جبة أم سنمان الهولوسين الرسوم الصخرية الأبقار"
+      },
+      "anchor": "article:hail"
+    },
+    {
+      "article": {
+        "id": "musayqira_rock_art",
+        "title": "المسيقرة: رسوم الأبقار في وسط الجزيرة",
+        "subtitle": "تأريخ الفن الصخري والتغير البيئي",
+        "category": "عصور ما قبل التاريخ",
+        "art": "rock",
+        "eras": [
+          "deep",
+          "ancient"
+        ],
+        "location": [
+          45.2657,
+          24.0507
+        ],
+        "summary": "تناولت دراسة أثرية قياس خصائص رسوم صخرية في المسيقرة بمحافظة القويعية، بما يتيح مقارنة شواهد وسط الجزيرة بمواقع شمالها.",
+        "sections": [
+          {
+            "title": "الرسوم",
+            "text": "تقدم صور الأبقار مادة لدراسة انتشار موضوعات الرعي والحيوان في الفن الصخري. لكن تحديد كون الحيوان بريًا أو مستأنسًا يحتاج إلى قراءة الشكل والسياق."
+          },
+          {
+            "title": "التأريخ النسبي",
+            "text": "تبحث الدراسة في إعادة تكوّن الورنيش الصحراوي فوق الرسوم. وتربط تقديرات لبعض الصور بمرحلة الانتقال من العصر الحجري الحديث إلى البرونزي، دون أن تمنح كل نقش تاريخًا تقويميًا ثابتًا."
+          },
+          {
+            "title": "البيئة",
+            "text": "تساعد مقارنة تواتر الصور في مواقع متعددة على مناقشة أثر ازدياد الجفاف في الرعي. نقطة القويعية إقليمية، ولا تحدد سطحًا صخريًا بعينه."
+          }
+        ],
+        "sources": [
+          "musayqira"
+        ],
+        "related": [
+          "jubbah_rock_art_sequence",
+          "hail",
+          "mustatils_landscape",
+          "region_riyadh"
+        ],
+        "keywords": "المسيقرة القويعية الفن الصخري الورنيش الصحراوي الأبقار"
+      },
+      "anchor": "directory-modern:880"
+    },
+    {
+      "article": {
+        "id": "duma_neolithic_platform",
+        "title": "دومة الجندل: منصة حجرية من العصر الحجري الحديث",
+        "subtitle": "العمارة الجماعية والممارسات الجنائزية",
+        "category": "عصور ما قبل التاريخ",
+        "art": "rock",
+        "eras": [
+          "deep",
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "تكشف حفريات دومة الجندل عن منشأة حجرية كبيرة تسبق مراحل المدينة التاريخية. وتقدم دراسة منشورة في Antiquity مثالًا على أعمال البناء الجماعية عند الواحات الشمالية.",
+        "sections": [
+          {
+            "title": "المنشأة",
+            "text": "بلغ طول المنصة المدروسة نحو 35 مترًا، وبدأ تشييدها في منتصف الألف السادس قبل الميلاد. ولا يمثل هذا العمر كل المباني الموجودة في الواحة."
+          },
+          {
+            "title": "الاستعمال",
+            "text": "تدل علاقة المنصة بالمقابر المجاورة على استخدامات جنائزية وشعائرية امتدت على مراحل، مع تغير طبيعة النشاط عبر الزمن."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تربط الموسوعة المنصة بالمستطيلات والرَجاجيل والواحات المسورة، دون افتراض وظيفة واحدة لجميع الآثار الحجرية. المعلم مرجع دومة الجندل الموروث."
+          }
+        ],
+        "sources": [
+          "duma",
+          "oases"
+        ],
+        "related": [
+          "oasis_duma",
+          "stones_rajajil",
+          "mustatils_landscape",
+          "walled"
+        ],
+        "keywords": "دومة الجندل منصة حجرية الألف السادس الحجري الحديث"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "qurayyah_painted_ware",
+        "title": "فخار قرية الملون: اتصال الحجاز بجنوب الشام",
+        "subtitle": "تقنية الخزف وشبكات التبادل في البرونزي والحديدي",
+        "category": "النقوش والفخار القديم",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          36.0139,
+          28.786219
+        ],
+        "summary": "تطلق الدراسات تسمية Qurayyah Painted Ware على أوانٍ فخارية ذات زخارف مميزة ظهرت في واحات شمال غرب الجزيرة في الألف الثاني قبل الميلاد. وتوجد شواهد على انتقال هذا النمط إلى جنوب بلاد الشام.",
+        "sections": [
+          {
+            "title": "المادة والزخرف",
+            "text": "يتيح تحليل شكل الأواني والطينة والزخارف مقارنة القطع من مواقع مختلفة. وقد يساعد فحص المكونات المعدنية على التمييز بين الإنتاج المحلي والمواد الواردة."
+          },
+          {
+            "title": "التبادل",
+            "text": "يدل انتشار أوانٍ متشابهة على صلات بين المجتمعات، لكنه لا يكفي وحده لإثبات انتماء جميع المستخدمين إلى جماعة سياسية أو إثنية واحدة."
+          },
+          {
+            "title": "المشهد الأثري",
+            "text": "تتكامل دراسة الأواني مع آثار الاستيطان والزراعة والتحصينات في قرية وتيماء. وتستخدم الموسوعة معلم قرية الموروث، لا موضع جمع اللقى."
+          }
+        ],
+        "sources": [
+          "ware"
+        ],
+        "related": [
+          "oasis_qurayyah",
+          "oasis_tayma",
+          "walled",
+          "traditional_pottery",
+          "khaybar_natah"
+        ],
+        "keywords": "فخار قرية الملون Qurayyah Painted Ware العصر البرونزي الحديدي"
+      },
+      "anchor": "article:oasis_qurayyah"
+    },
+    {
+      "article": {
+        "id": "taymanitic_script",
+        "title": "الكتابة التيمائية: نصوص الواحة في الألف الأول قبل الميلاد",
+        "subtitle": "النقوش واللغة والتأريخ المقارن",
+        "category": "النقوش والفخار القديم",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          38.549847,
+          27.627411
+        ],
+        "summary": "التيمائية تسمية لنظام كتابة قديم استُعمل في واحة تيماء شمال غرب الجزيرة. وتتيح النقوش دراسة الأسماء واللغة والاتصالات التاريخية، إلى جانب الشواهد المسمارية في الواحة.",
+        "sections": [
+          {
+            "title": "التصنيف",
+            "text": "تندرج التيمائية ضمن تصنيفات الكتابات العربية الشمالية القديمة. وتختلف تسمية الخط عن تحديد هوية كل من كتبه؛ كما أن تسمية ثمودي أ القديمة اصطلاح بحثي سابق."
+          },
+          {
+            "title": "نابونيد",
+            "text": "تذكر قاعدة OCIANA نصين تيمائيين يمكن ربطهما بمنتصف القرن السادس قبل الميلاد لذكر نابونيد، مما يقدم شواهد للتأريخ التاريخي إلى جانب التحليل الخطي."
+          },
+          {
+            "title": "قراءة النقش",
+            "text": "يفيد فحص أشكال الحروف والقراءة والترجمة والسياق في المقارنة مع الدادانية والحسمائية. تستخدم المقالة مرجع الواحة لا إحداثية النقوش المنفردة."
+          }
+        ],
+        "sources": [
+          "taymanitic",
+          "oxford"
+        ],
+        "related": [
+          "oasis_tayma",
+          "tayma_nabonidus",
+          "north_arabian_scripts",
+          "dadanitic_writing",
+          "hismaic_script"
+        ],
+        "keywords": "التيمائية Taymanitic تيماء نابونيد ثمودي أ"
+      },
+      "anchor": "article:oasis_tayma"
+    },
+    {
+      "article": {
+        "id": "hismaic_script",
+        "title": "الحسمائية: نصوص البادية في شمال غرب الجزيرة",
+        "subtitle": "الكتابات الصخرية وصلاتها بالإقليم",
+        "category": "النقوش والفخار القديم",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          35.730589,
+          28.423208
+        ],
+        "summary": "تطلق الدراسات اسم الحسمائية على نصوص نُقشت في مناطق حسمى وما حولها في شمال غرب السعودية وجنوب الأردن. وتتيح قراءة هذه النصوص دراسة حياة مجتمعات التنقل واللغة القديمة.",
+        "sections": [
+          {
+            "title": "الانتشار",
+            "text": "تظهر النقوش في نطاق الصحراء الرملية والصخرية، وتوجد أمثلة خارج حسمى أيضًا. ولا يحدد توزيع النصوص حدودًا سياسية أو منطقة استعمال حصرية."
+          },
+          {
+            "title": "الزمن",
+            "text": "تقترح قاعدة OCIANA نطاقًا تقريبيًا من القرن الأول قبل الميلاد إلى القرن الرابع الميلادي، مع الإشارة إلى محدودية الأدلة المباشرة للتأريخ."
+          },
+          {
+            "title": "التوثيق",
+            "text": "يحتاج الباحث إلى صورة أو نسخة دقيقة وقراءة وترجمة وبيانات عن السياق. وتساعد مقارنة النقوش الحسمائية بالتيمائية والصفائية والكتابات العربية المبكرة في دراسة التنوع اللغوي."
+          }
+        ],
+        "sources": [
+          "hismaic",
+          "ociana",
+          "oxford"
+        ],
+        "related": [
+          "stones_hisma",
+          "taymanitic_script",
+          "north_arabian_scripts",
+          "dadanitic_writing",
+          "early_arabic_writing"
+        ],
+        "keywords": "الحسمائية Hismaic حسمى النقوش ثمودي هـ"
+      },
+      "anchor": "article:stones_hisma"
+    }
+  ]
+}

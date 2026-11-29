@@ -1,0 +1,543 @@
+{
+  "collection": "satac-physical-environments-v1",
+  "anchor_note": "جميع المعالم موروثة من مقالات سابقة وتستخدم مرجعًا إقليميًا فقط؛ لا تمثل حدود الأحواض أو مواقع القياس أو مسارات التيارات. المصادر إحالات إلى صفحات الدراسات وملخصاتها، والنصوص صياغة عربية أصلية للمراجعة.",
+  "sources": {
+    "rain": [
+      "Rainfall: Features and Variations over Saudi Arabia, A Review",
+      "https://www.mdpi.com/2225-1154/3/3/578"
+    ],
+    "altitude": [
+      "Rainfall-Altitude Relationship in Saudi Arabia",
+      "https://doi.org/10.1155/2013/363029"
+    ],
+    "extremes": [
+      "Rainfall Trends and Extremes in Saudi Arabia in Recent Decades",
+      "https://www.mdpi.com/2073-4433/11/9/964"
+    ],
+    "dust": [
+      "KAUST — Major changes in extreme dust events dynamics over the Arabian Peninsula during 2003–2017",
+      "https://climatics.kaust.edu.sa/old/major-changes-in-extreme-dust-events-dynamics-over-the-arabian-peninsula-during-2003-2017-driven-by-atmospheric-conditions"
+    ],
+    "fog": [
+      "KFUPM — Exploring fog water harvesting potential and quality in the Asir region",
+      "https://pure.kfupm.edu.sa/en/publications/exploring-fog-water-harvesting-potential-and-quality-in-the-asir-/"
+    ],
+    "fog2": [
+      "The coastal fog and ecological balance for plants in the Jizan region, Saudi Arabia",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9677205/"
+    ],
+    "recharge": [
+      "Anthropogenic-Induced Changes in the Mechanism of Drylands Ephemeral Stream Recharge, Western Saudi Arabia",
+      "https://www.mdpi.com/2073-4441/8/4/136"
+    ],
+    "yalamlam": [
+      "Hydrochemical identification and salinity problem of ground-water in Wadi Yalamlam basin",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0140196304000916"
+    ],
+    "khulais": [
+      "Geo-Temporal Signatures of Physicochemical and Heavy Metals Pollution in Groundwater of Khulais Region",
+      "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2021.800517/full"
+    ],
+    "flood": [
+      "Reconstruction of flood characteristics in urbanized arid regions: Jeddah 2009",
+      "https://doi.org/10.1080/02626667.2012.665995"
+    ],
+    "flood2": [
+      "Analysis on causes of flash flood in Jeddah city of 2009 and 2011",
+      "https://doi.org/10.1080/19475705.2015.1012750"
+    ],
+    "aqaba": [
+      "Importance of the Gulf of Aqaba for the formation of bottom water in the Red Sea",
+      "https://doi.org/10.1029/2000JC000342"
+    ],
+    "mixed": [
+      "Processes Governing the Seasonal Evolution of Mixed Layers in the Red Sea",
+      "https://doi.org/10.1029/2021JC017369"
+    ],
+    "exchange": [
+      "Interannual Variability of the Exchange Flow Through the Strait of Bab-al-Mandeb",
+      "https://doi.org/10.1029/2018JC014478"
+    ],
+    "gulf": [
+      "Water Mass Transformation and Overturning Circulation in the Arabian Gulf",
+      "https://doi.org/10.1175/JPO-D-20-0249.1"
+    ],
+    "salinity": [
+      "FAO — Combating the root cause: tackling soil salinity for advancing agriculture in Saudi Arabia",
+      "https://www.fao.org/countryprofiles/news-archive/detail-news/en/c/1726327/"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "saudi_rainfall_seasonality",
+        "title": "موسمية الأمطار في السعودية",
+        "subtitle": "تباين الأقاليم ومواسم الهطول",
+        "category": "المناخ والأقاليم البيئية",
+        "art": "globe",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تتباين مواسم الهطول بين داخل المملكة وجبال الجنوب الغربي؛ وتبين مراجعات سجلات الرصد أن الربيع والشتاء مهمان في المتوسط العام، بينما يختلف النمط المحلي في المرتفعات.",
+        "sections": [
+          {
+            "title": "التباين المكاني",
+            "text": "لا يمثل المتوسط الوطني كل الأقاليم. تستمر فرص الهطول في الجنوب الغربي في الصيف أكثر من معظم الداخل."
+          },
+          {
+            "title": "القياس",
+            "text": "تختلف تقديرات الأقمار الاصطناعية عن المحطات الأرضية؛ وتؤثر مدة السجل وكثافة المحطات في المقارنة."
+          },
+          {
+            "title": "الارتباط",
+            "text": "تساعد دراسة الموسم على تفسير فرص الجريان والزراعة؛ ولا يجوز تحويل المتوسط إلى توقع لسنة بعينها. المعلم مرجع للداخل."
+          }
+        ],
+        "sources": [
+          "rain",
+          "extremes"
+        ],
+        "related": [
+          "region_riyadh",
+          "sarawat_geography",
+          "orographic_rainfall",
+          "wadi_recharge_process"
+        ],
+        "keywords": "الأمطار المناخ الهطول الفصول"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "orographic_rainfall",
+        "title": "أمطار التضاريس في السروات",
+        "subtitle": "ارتفاع الجبال وتوزيع الهطول",
+        "category": "المناخ والأقاليم البيئية",
+        "art": "terrace",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6,
+          18.8
+        ],
+        "summary": "تبحث الدراسات العلاقة بين الارتفاع والهطول في المملكة، وتبرز المرتفعات الجنوبية الغربية باعتبارها مجالًا له نمط مطري متميز.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "يؤثر صعود الهواء فوق الجبال في تكاثف الرطوبة، لكن الارتفاع وحده لا يفسر جميع اختلافات الهطول."
+          },
+          {
+            "title": "المواسم",
+            "text": "تسهم الكتل الهوائية الرطبة القادمة من المحيط الهندي في أمطار الجنوب في الصيف، بينما تختلف مصادر الرطوبة الموسمية الأخرى."
+          },
+          {
+            "title": "حدود التعميم",
+            "text": "لا يعبر معلم السروات عن كامل مجال الأمطار، ولا يصح استنتاج قيم محلية من علاقة إحصائية عامة."
+          }
+        ],
+        "sources": [
+          "altitude",
+          "rain"
+        ],
+        "related": [
+          "sarawat_geography",
+          "sarawat_forests",
+          "saudi_rainfall_seasonality",
+          "asir_fog_harvest"
+        ],
+        "keywords": "أمطار التضاريس السروات الارتفاع"
+      },
+      "anchor": "article:sarawat_geography"
+    },
+    {
+      "article": {
+        "id": "shamal_dust_transport",
+        "title": "رياح الشمال وانتقال الغبار",
+        "subtitle": "هباء معدني عابر للأقاليم",
+        "category": "المناخ والأقاليم البيئية",
+        "art": "dune",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "توضح دراسة منشورة عن أحداث الغبار الشديدة في الجزيرة العربية خلال 2003–2017 دور رياح الشمال في نقل الهباء المعدني من المناطق الجافة المحيطة.",
+        "sections": [
+          {
+            "title": "المصدر والنقل",
+            "text": "يمكن أن ينشأ الغبار محليًا أو ينتقل من مناطق أخرى؛ ولا يكفي رصده في محطة لتحديد مصدره."
+          },
+          {
+            "title": "الرصد",
+            "text": "تساعد بيانات الأقمار الاصطناعية على مقارنة انتشار الغبار، مع ضرورة التمييز بين العمود الجوي والتركيز قرب سطح الأرض."
+          },
+          {
+            "title": "الامتداد",
+            "text": "يعرض المقال اتصال الأقاليم بواسطة حركة الغلاف الجوي، ومعلم الشرقية مرجع إقليمي لا مسار رياح مرسوم."
+          }
+        ],
+        "sources": [
+          "dust"
+        ],
+        "related": [
+          "region_eastern",
+          "dahna_geography",
+          "great_nafud",
+          "saudi_rainfall_seasonality"
+        ],
+        "keywords": "رياح الشمال الشمال الغبار الهباء"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "asir_fog_harvest",
+        "title": "ضباب عسير وحصاد مياهه",
+        "subtitle": "الرطوبة الجبلية والموارد التكميلية",
+        "category": "المناخ والأقاليم البيئية",
+        "art": "terrace",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "بحثت دراسات في عسير إمكان جمع مياه الضباب واستخدامها موردًا تكميليًا، مع اختلاف الإنتاج تبعًا للموقع والظروف الجوية.",
+        "sections": [
+          {
+            "title": "آلية الجمع",
+            "text": "تلتقط أسطح شبكية قطرات الماء المحمولة في الهواء، ثم تجمعها بعد تكاثفها على السطح."
+          },
+          {
+            "title": "البيئة",
+            "text": "يتصل الضباب بظروف الرطوبة والتضاريس، وتفيد دراسة الغطاء النباتي في فهم قيمته البيئية."
+          },
+          {
+            "title": "حدود الاستفادة",
+            "text": "لا تعني نتائج التجارب توفر مورد دائم أو صلاحية مباشرة للشرب؛ تتطلب الجودة والجدوى قياسات محلية. معلم عسير إقليمي."
+          }
+        ],
+        "sources": [
+          "fog",
+          "fog2"
+        ],
+        "related": [
+          "region_aseer",
+          "raydah_reserve",
+          "sarawat_forests",
+          "orographic_rainfall"
+        ],
+        "keywords": "ضباب عسير حصاد الضباب"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "wadi_recharge_process",
+        "title": "تغذية خزانات الأودية الموسمية",
+        "subtitle": "تسرب السيول إلى الرواسب",
+        "category": "المياه والأحواض",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "تبحث دراسة وادي قديد في غرب السعودية تغير آلية تغذية الخزان الغريني مع انخفاض منسوب المياه، وتبين أهمية العلاقة بين المجرى والخزان.",
+        "sections": [
+          {
+            "title": "العملية",
+            "text": "قد يتسرب جزء من مياه الجريان المتقطع عبر قاع الوادي إلى الرواسب، ولا يصل كل الجريان إلى المياه الجوفية."
+          },
+          {
+            "title": "الاستدلال",
+            "text": "جمعت الدراسة ملاحظات ميدانية وقياسات للمناسيب ومقاطع جيوفيزيائية ونمذجة لتفسير التغذية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تعمم نتائج وادي واحد على جميع الأحواض. المعلم عند منطقة مكة مرجع وليس تحديدًا للخزان المدروس."
+          }
+        ],
+        "sources": [
+          "recharge",
+          "yalamlam"
+        ],
+        "related": [
+          "groundwater_resources",
+          "wadi_rummah",
+          "saudi_rainfall_seasonality",
+          "khulais_groundwater_quality"
+        ],
+        "keywords": "تغذية الخزانات الغرينية وادي قديد"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "khulais_groundwater_quality",
+        "title": "مياه خليص الجوفية: النوعية والملوحة",
+        "subtitle": "أثر الجريان المتقطع والاستعمال البشري",
+        "category": "المياه والأحواض",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "تتناول دراسة سهل خليص التباين المكاني والزمني في الخصائص الكيميائية للمياه الجوفية؛ ويقع السهل ضمن منظومة أودية غرب المملكة.",
+        "sections": [
+          {
+            "title": "الحوض",
+            "text": "تصل عدة أودية إلى السهل، وتتصف التغذية المرتبطة بالأمطار الغزيرة بالتقطع."
+          },
+          {
+            "title": "النوعية",
+            "text": "يختلف تقييم المياه باختلاف مواقع العينات والخصائص المقيسة؛ ولا يمكن استنتاج صلاحيتها للشرب من وجود خزان مائي."
+          },
+          {
+            "title": "المراقبة",
+            "text": "تساعد العينات المتكررة على تمييز تغير النوعية عن التفاوت المكاني. نقطة منطقة مكة مرجع إقليمي لا موقع بئر."
+          }
+        ],
+        "sources": [
+          "khulais",
+          "yalamlam"
+        ],
+        "related": [
+          "groundwater_resources",
+          "wadi_recharge_process",
+          "region_makkah",
+          "irrigated_soil_salinity"
+        ],
+        "keywords": "خليص جودة المياه الجوفية الملوحة"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "jeddah_flash_flood_hydrology",
+        "title": "سيول جدة: الحوض والعمران",
+        "subtitle": "دراسات الجريان الحضري في 2009 و2011",
+        "category": "المياه والأحواض",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "درست أبحاث السيول في جدة عامي 2009 و2011 صلة خصائص أحواض التصريف وتغير استعمال الأرض والأمطار بتجمع المياه في المدينة.",
+        "sections": [
+          {
+            "title": "من السفوح إلى الساحل",
+            "text": "تتصل المدينة بمسارات تصريف قادمة من المرتفعات الشرقية، وتؤثر هندسة الأحواض في انتقال الجريان."
+          },
+          {
+            "title": "النمذجة",
+            "text": "أعيد بناء منحنى التصريف لحدث 2009 باستخدام نماذج هيدرولوجية وهيدروليكية؛ وهي تقديرات مرتبطة بمدخلاتها."
+          },
+          {
+            "title": "التخطيط",
+            "text": "يساعد تحليل التصريف واستعمال الأرض على دراسة المخاطر، لكن المعلم الموروث لجدة لا يرسم نطاق الغمر ولا يحدد خطرًا آنيًا."
+          }
+        ],
+        "sources": [
+          "flood",
+          "flood2"
+        ],
+        "related": [
+          "region_makkah",
+          "wadi_recharge_process",
+          "saudi_rainfall_seasonality",
+          "red_sea_mangroves"
+        ],
+        "keywords": "جدة السيول 2009 2011 التصريف الحضري"
+      },
+      "anchor": "article:red_sea_mangroves"
+    },
+    {
+      "article": {
+        "id": "red_sea_water_circulation",
+        "title": "دوران المياه في البحر الأحمر",
+        "subtitle": "التبادل عند باب المندب وتكوّن المياه الكثيفة",
+        "category": "البحار والبيئات الساحلية",
+        "art": "globe",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39,
+          19
+        ],
+        "summary": "البحر الأحمر حوض بحري شبه مغلق؛ وتدرس الأبحاث تغير طبقة الخلط وتكوّن المياه الكثيفة في الشمال والتبادل مع خليج عدن.",
+        "sections": [
+          {
+            "title": "الدوران",
+            "text": "تؤثر الحرارة والتبخر والملوحة في كثافة الماء، وتتغير طبقات الخلط موسميًا."
+          },
+          {
+            "title": "باب المندب",
+            "text": "يصل التبادل عبر المضيق مياه البحر الأحمر بالمحيط الهندي من خلال خليج عدن، ويتغير التدفق بين الفصول والسنوات."
+          },
+          {
+            "title": "الأطلس",
+            "text": "يمثل المعلم نقطة بحرية موروثة لا مسارًا للتيارات، وتحتاج خرائط التدفق إلى قياسات أو نماذج مستقلة."
+          }
+        ],
+        "sources": [
+          "mixed",
+          "exchange"
+        ],
+        "related": [
+          "red_sea_rift",
+          "red_sea_coral",
+          "farasan_archipelago",
+          "aqaba_deep_water"
+        ],
+        "keywords": "البحر الأحمر دوران المياه باب المندب"
+      },
+      "anchor": "article:red_sea_rift"
+    },
+    {
+      "article": {
+        "id": "aqaba_deep_water",
+        "title": "خليج العقبة وتكوّن المياه العميقة",
+        "subtitle": "الاتصال الهيدروغرافي بشمال البحر الأحمر",
+        "category": "البحار والبيئات الساحلية",
+        "art": "globe",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "تبحث قياسات هيدروغرافية من شمال البحر الأحمر مساهمة مياه خليج العقبة في تكوين المياه العميقة، إلى جانب عمليات الحمل الحراري في البحر المفتوح.",
+        "sections": [
+          {
+            "title": "الاتصال",
+            "text": "يرتبط الخليج بالبحر الأحمر عبر مضيق تيران، وهو حوض عميق مقارنة بخليج السويس."
+          },
+          {
+            "title": "الدليل",
+            "text": "تستند إحدى الدراسات إلى قياسات الحرارة والملوحة والتيارات خلال فبراير ومارس 1999؛ ولا تمثل تلك الحملة كل السنوات."
+          },
+          {
+            "title": "المعلم",
+            "text": "تبوك مرجع للساحل السعودي الشمالي وليست نقطة أخذ عينة أو تمثيلًا لحدود الخليج."
+          }
+        ],
+        "sources": [
+          "aqaba",
+          "mixed"
+        ],
+        "related": [
+          "region_tabuk",
+          "red_sea_rift",
+          "red_sea_water_circulation",
+          "red_sea_coral"
+        ],
+        "keywords": "العقبة المياه العميقة تيران"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "arabian_gulf_water_exchange",
+        "title": "الخليج العربي: التبخر والتبادل المائي",
+        "subtitle": "ملوحة المياه ومضيق هرمز",
+        "category": "البحار والبيئات الساحلية",
+        "art": "globe",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "يصف بحث في دوران الخليج العربي حوضًا ضحلًا شديد التبخر يتصل ببحر عمان عبر مضيق هرمز، مع تشكل مياه كثيفة مالحة تتبادل مع المياه الخارجية.",
+        "sections": [
+          {
+            "title": "تباين الأعماق",
+            "text": "يختلف الحوض الضحل عن بحر عمان الأعمق؛ وتؤثر محدودية الاتصال في خصائص مياهه."
+          },
+          {
+            "title": "الدوران",
+            "text": "تبحث النماذج أثر التبخر وتبادل الطفو والخلط في حركة الكتل المائية؛ ولا تعطي الدراسة وحدها تيارًا ثابتًا لكل موقع."
+          },
+          {
+            "title": "البيئات",
+            "text": "يساعد السياق الفيزيائي على دراسة الموائل الساحلية. نقطة الشرقية مرجع للساحل السعودي لا موقع عينة بحرية."
+          }
+        ],
+        "sources": [
+          "gulf"
+        ],
+        "related": [
+          "region_eastern",
+          "dugong_habitats",
+          "seagrass_meadows",
+          "coastal_sabkhas"
+        ],
+        "keywords": "الخليج العربي هرمز الملوحة التبخر"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "irrigated_soil_salinity",
+        "title": "ملوحة التربة في الزراعة المروية",
+        "subtitle": "المياه والصرف وإدارة الأملاح",
+        "category": "الزراعة والموارد",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          47.327,
+          24.1587
+        ],
+        "summary": "تتناول منظمة الأغذية والزراعة تحديات ملوحة التربة في السعودية في سياق استدامة الإنتاج الزراعي وإدارة الموارد المائية.",
+        "sections": [
+          {
+            "title": "تراكم الأملاح",
+            "text": "قد تزداد الملوحة في الأراضي المروية عندما تتراكم الأملاح ولا يكفي الصرف؛ وتختلف حساسية المحاصيل."
+          },
+          {
+            "title": "الإدارة",
+            "text": "يشير برنامج التنمية الزراعية الريفية إلى الري الدقيق وتحسين الصرف وترشيد التسميد بوصفها ممارسات ذات صلة."
+          },
+          {
+            "title": "الحدود",
+            "text": "تحتاج المعالجة إلى فحص التربة والمياه محليًا؛ نقطة الخرج مرجع زراعي ولا تثبت مستوى ملوحة معينًا فيه."
+          }
+        ],
+        "sources": [
+          "salinity",
+          "khulais"
+        ],
+        "related": [
+          "al_kharj_local",
+          "groundwater_resources",
+          "khulais_groundwater_quality",
+          "wadi_dawasir_local"
+        ],
+        "keywords": "ملوحة التربة الري الصرف الزراعة"
+      },
+      "anchor": "article:al_kharj_local"
+    }
+  ]
+}

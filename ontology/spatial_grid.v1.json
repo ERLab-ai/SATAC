@@ -1,0 +1,25 @@
+{
+  "version": "satac-angular-v1",
+  "status": "candidate_index_only",
+  "crs": "EPSG:4326",
+  "origin": [
+    -180,
+    -90
+  ],
+  "extent": [
+    32,
+    10,
+    64,
+    38
+  ],
+  "level_steps_degrees": [
+    2,
+    1,
+    0.5
+  ],
+  "geometry_semantics": "meridian_parallel_index_rectangles",
+  "spatial_domain": "unclassified",
+  "legacy_grid": "cells-v0.13",
+  "edge_ownership": "west_south_inclusive_east_north_exclusive",
+  "note": "Proposed regional indexing envelope only, not sovereignty, land mask or historical boundary."
+}

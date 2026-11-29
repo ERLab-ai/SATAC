@@ -1,0 +1,2 @@
+# Ubuntu x86_64 / CPython 3.13; SHA-256 published by PyPI for the pinned wheel.
+h3==4.3.1 --hash=sha256:4b4885dd55ae5bc1848334981f1593eea098133c13bedc66bca1dac624cefe2c

@@ -1,0 +1,1203 @@
+{
+  "collection": "satac-global-maritime-connections-v1",
+  "anchor_note": "معالم موروثة ومرجعية أو موضوعية عامة، لا تمثل مواقع الموانئ الخارجية أو حطام السفن أو حدود السلطة أو المسالك التاريخية. المسودات مبنية على وصف المصادر والملخصات المتاحة؛ مراجعة بشرية وعلمية لازمة.",
+  "sources": {
+    "periplus": [
+      "The Voyage around the Erythraean Sea — University of Washington",
+      "https://depts.washington.edu/silkroad/texts/periplus/periplus.html"
+    ],
+    "athens": [
+      "The Periplus of the Red Sea — University of Athens",
+      "https://periplus.arch.uoa.gr/texts/peripl_erythr/intro_en.html"
+    ],
+    "aynuna": [
+      "The port of Aynuna in pre-Islamic period: nautical and topographical considerations on the location of Leuke Kome",
+      "https://doi.org/10.5604/01.3001.0012.1819"
+    ],
+    "redsea": [
+      "The Archaeological Record of Indian Ocean Engagements in the Red Sea",
+      "https://academic.oup.com/edited-volume/43506/chapter/364132532"
+    ],
+    "eastern": [
+      "The Ports of the Eastern Red Sea Before Islam: A Historical and Cultural Study",
+      "https://doi.org/10.1163/29501768-20240104"
+    ],
+    "berenike": [
+      "Trade in Roman Berenike",
+      "https://academic.oup.com/california-scholarship-online/book/18828/chapter-abstract/177118108"
+    ],
+    "transactions": [
+      "Everyday transactions in transit: Contextualizing coins in the ports of Berenike and Myos Hormos",
+      "https://www.cambridge.org/core/journals/journal-of-roman-archaeology/article/everyday-transactions-in-transit-contextualizing-coins-in-the-ports-of-berenike-and-myos-hormos/7B2DFED328126B2AB4E97797128A0B37"
+    ],
+    "adulis": [
+      "The Ancient Red Sea Port of Adulis, Eritrea — University of Southampton",
+      "https://eprints.soton.ac.uk/49094/"
+    ],
+    "adulisres": [
+      "The organic residues of lining in transport vessels from the Red Sea coast of Eritrea",
+      "https://www.nature.com/articles/s40494-022-00801-7"
+    ],
+    "ports": [
+      "Ports of the Red Sea",
+      "https://academic.oup.com/cairo-scholarship-online/book/35526/chapter-abstract/305751237"
+    ],
+    "quseir": [
+      "Red Sea trade — Ashmolean Museum",
+      "https://jameelcentre.ashmolean.org/collection/7Z10232/10236/10318"
+    ],
+    "suakin": [
+      "Ottoman Suakin 1541–1865: Lost and Found",
+      "https://doi.org/10.5871/BACAD%2F9780197264423.003.0024"
+    ],
+    "geniza": [
+      "Indian Ocean Documents from the Cairo Geniza — Princeton",
+      "https://genizalab.princeton.edu/projects/indian-ocean-documents-cairo-geniza"
+    ],
+    "aden": [
+      "Aden and the Indian Ocean Trade — Princeton",
+      "https://nes.princeton.edu/publications/aden-and-indian-ocean-trade-150-years-life-medieval-arabian-port"
+    ],
+    "karimi": [
+      "The India trade and the Genizah documents — Ashmolean Museum",
+      "https://jameelcentre.ashmolean.org/collection/7Z10232/10236/10333"
+    ],
+    "merchant": [
+      "Portrait of a medieval India trader: three letters from the Cairo Geniza",
+      "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/portrait-of-a-medieval-india-trader-three-letters-from-the-cairo-geniza1/219CCB203855FE535A602ADDE0B4F91A"
+    ],
+    "belitung": [
+      "A ninth-century AD Arab or Indian shipwreck in Indonesia: First evidence for direct trade with China",
+      "https://www.tandfonline.com/doi/abs/10.1080/00438240120048662"
+    ],
+    "smith": [
+      "Shipwrecked: Tang Treasures and Monsoon Winds — Smithsonian",
+      "https://asia.si.edu/research/publications/shipwrecked-tang-treasures-and-monsoon-winds/"
+    ],
+    "ceramic": [
+      "The China–Abbasid Ceramics Trade during the Ninth and Tenth Centuries",
+      "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119069218.ch8"
+    ],
+    "ordinary": [
+      "An Ordinary Ship and Its Stories of Early Globalism",
+      "https://online.ucpress.edu/jmw/article/1/1/11/51038/An-Ordinary-Ship-and-Its-Stories-of-Early"
+    ],
+    "kilwa": [
+      "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara — UNESCO",
+      "https://whc.unesco.org/en/list/144"
+    ],
+    "gedi": [
+      "The Historic Town and Archaeological Site of Gedi — UNESCO",
+      "https://whc.unesco.org/en/list/1720/"
+    ],
+    "mombasa": [
+      "Fort Jesus, Mombasa — UNESCO",
+      "https://whc.unesco.org/en/list/1295/"
+    ],
+    "qalhat": [
+      "Ancient City of Qalhat — UNESCO",
+      "https://whc.unesco.org/en/list/1537"
+    ],
+    "negev": [
+      "Incense Route - Desert Cities in the Negev — UNESCO",
+      "https://whc.unesco.org/en/list/1107"
+    ],
+    "petra": [
+      "Petra — UNESCO",
+      "https://whc.unesco.org/en/list/326"
+    ],
+    "majid": [
+      "Kitāb al-fawāʼid fī maʻrifat ʻilm al-baḥr wa-al-qawāʻid — Library of Congress",
+      "https://www.loc.gov/item/2008401696/"
+    ],
+    "nuniya": [
+      "UNESCO Memory of the World Register — 2025",
+      "https://www.unesco.org/en/memory-world/register2025?hub=67098"
+    ],
+    "mahri": [
+      "Melaka in the Arabic, Persian and Turkish sources",
+      "https://doi.org/10.1080/13639811.2024.2373582"
+    ],
+    "piri": [
+      "Book on Navigation — Library of Congress",
+      "https://www.loc.gov/item/2021667235/"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "aynuna_leuke_kome",
+        "title": "عينونة ولوكي كومي: فرضية تحديد المرفأ النبطي",
+        "subtitle": "أدلة أثرية وملاحية متباينة",
+        "category": "التجارة والملاحة القديمة",
+        "art": "port",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "تدعم دراسات عينونة فرضية مطابقة منشأة تجارية نبطية في شمال غرب الجزيرة مع لوكي كومي المذكور في المصادر القديمة.",
+        "sections": [
+          {
+            "title": "القرائن",
+            "text": "تبحث الدراسات الآثار والظروف الملاحية وإمكان الاتصال بالبتراء."
+          },
+          {
+            "title": "الخلاف",
+            "text": "ظل تعيين لوكي كومي محل نقاش؛ لا تُعرض المطابقة بوصفها يقينًا."
+          },
+          {
+            "title": "الجغرافيا",
+            "text": "معلم تبوك مرجع إقليمي وليس إحداثية الميناء."
+          }
+        ],
+        "sources": [
+          "aynuna",
+          "redsea",
+          "eastern"
+        ],
+        "related": [
+          "region_tabuk",
+          "petra",
+          "nabataean_kingdom",
+          "periplus_erythraean"
+        ],
+        "keywords": "عينونة ولوكي كومي: فرضية تحديد المرفأ النبطي أدلة أثرية وملاحية متباينة"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "periplus_erythraean",
+        "title": "الطواف حول البحر الإريتري: دليل التجارة القديم",
+        "subtitle": "قراءة النص اليوناني ومصطلحاته الجغرافية",
+        "category": "التجارة والملاحة القديمة",
+        "art": "route",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          69,
+          5
+        ],
+        "summary": "يصف نص الطواف من العصر الروماني المبكر الموانئ والسلع ومسالك الإبحار بين مصر والجزيرة وشرق أفريقيا والهند.",
+        "sections": [
+          {
+            "title": "المصطلح",
+            "text": "كان نطاق البحر الإريتري في الاستعمال القديم أوسع من البحر الأحمر الحديث."
+          },
+          {
+            "title": "المصدر",
+            "text": "تتيح مقارنة الترجمة بالنص والدراسات النقدية اختبار قراءة الأسماء."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يرسم النص حدود دول حديثة ولا يقدم إحداثيات دقيقة لكل ميناء."
+          }
+        ],
+        "sources": [
+          "periplus",
+          "athens"
+        ],
+        "related": [
+          "ocean",
+          "aynuna_leuke_kome",
+          "berenike_trade",
+          "ocelis_anchorage"
+        ],
+        "keywords": "الطواف حول البحر الإريتري: دليل التجارة القديم قراءة النص اليوناني ومصطلحاته الجغرافية"
+      },
+      "anchor": "article:ocean"
+    },
+    {
+      "article": {
+        "id": "berenike_trade",
+        "title": "برنيكي المصرية: تجارة المحيط الهندي في العصر الروماني",
+        "subtitle": "أدلة نباتية ومادية من الميناء",
+        "category": "التجارة والملاحة القديمة",
+        "art": "port",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          69,
+          5
+        ],
+        "summary": "توثق حفريات برنيكي على ساحل مصر مواد مستوردة من مجال المحيط الهندي، منها الفلفل والأرز وجوز الهند.",
+        "sections": [
+          {
+            "title": "التبادل",
+            "text": "يُدرس الميناء ضمن صلات البحر الأحمر بالداخل المصري والمتوسط والجزيرة."
+          },
+          {
+            "title": "المنهج",
+            "text": "تساعد البقايا النباتية والأوعية والسياقات الطبقية على معرفة الاستعمال والتبادل."
+          },
+          {
+            "title": "المعلم",
+            "text": "معلم المحيط الهندي موضوعي عام وليس موضع برنيكي."
+          }
+        ],
+        "sources": [
+          "berenike",
+          "transactions",
+          "redsea"
+        ],
+        "related": [
+          "periplus_erythraean",
+          "ocean",
+          "myos_hormos_transactions",
+          "adulis_port_trade"
+        ],
+        "keywords": "برنيكي المصرية: تجارة المحيط الهندي في العصر الروماني أدلة نباتية ومادية من الميناء"
+      },
+      "anchor": "article:ocean"
+    },
+    {
+      "article": {
+        "id": "myos_hormos_transactions",
+        "title": "ميوس هورموس: النقود والتعاملات اليومية",
+        "subtitle": "اقتصاد الموانئ المصرية القديمة",
+        "category": "التجارة والملاحة القديمة",
+        "art": "industry",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          69,
+          5
+        ],
+        "summary": "تدرس مقارنة برنيكي وميوس هورموس المسكوكات في سياقاتها الأثرية لفهم التعاملات في موانئ التجارة البعيدة.",
+        "sections": [
+          {
+            "title": "المواد",
+            "text": "تتصل النقود بالأنشطة المحلية وبالبضائع الواردة عبر البحر."
+          },
+          {
+            "title": "التفسير",
+            "text": "لا تكفي قطعة نقدية منفردة لتحديد حجم التجارة أو منشأ كل تاجر."
+          },
+          {
+            "title": "المكان",
+            "text": "المعلم موضوعي للمحيط الهندي، ولا يحدد موضع الميناء."
+          }
+        ],
+        "sources": [
+          "transactions",
+          "periplus"
+        ],
+        "related": [
+          "berenike_trade",
+          "periplus_erythraean",
+          "nabataean_coinage",
+          "ocean"
+        ],
+        "keywords": "ميوس هورموس: النقود والتعاملات اليومية اقتصاد الموانئ المصرية القديمة"
+      },
+      "anchor": "article:ocean"
+    },
+    {
+      "article": {
+        "id": "adulis_port_trade",
+        "title": "عدوليس: ميناء أكسوم على البحر الأحمر",
+        "subtitle": "صلات القرن الأفريقي بالجزيرة والمتوسط",
+        "category": "التجارة والملاحة القديمة",
+        "art": "port",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          19,
+          4
+        ],
+        "summary": "يُعرف عدوليس في إريتريا الحالية بدوره في تجارة أكسوم، ولا سيما بين القرنين الرابع والسابع الميلاديين.",
+        "sections": [
+          {
+            "title": "الدليل",
+            "text": "تجمع الأبحاث بين التنقيب والنصوص ومقارنة الأواني."
+          },
+          {
+            "title": "الشبكات",
+            "text": "يربط الميناء داخل القرن الأفريقي بمجالات البحر الأحمر والمحيط الهندي."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم أفريقيا عام، ولا يمثل موضع الموقع الأثري أو حدوده."
+          }
+        ],
+        "sources": [
+          "adulis",
+          "redsea",
+          "adulisres"
+        ],
+        "related": [
+          "africa",
+          "himyar_aksum",
+          "berenike_trade",
+          "adulis_transport_wares"
+        ],
+        "keywords": "عدوليس: ميناء أكسوم على البحر الأحمر صلات القرن الأفريقي بالجزيرة والمتوسط"
+      },
+      "anchor": "article:africa"
+    },
+    {
+      "article": {
+        "id": "adulis_transport_wares",
+        "title": "أوعية النقل في عدوليس: البقايا العضوية والتجارة",
+        "subtitle": "تحليل المواد المبطنة للأوعية",
+        "category": "التجارة والملاحة القديمة",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          19,
+          4
+        ],
+        "summary": "بحثت دراسة البقايا العضوية لمواد تبطين أوعية نقل على ساحل إريتريا لتفسير العلاقات التجارية القديمة.",
+        "sections": [
+          {
+            "title": "التحليل",
+            "text": "يفيد فحص البقايا في دراسة المواد المستعملة إلى جانب شكل الإناء."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تُقارن الأوعية المكتشفة في عدوليس بمواد من الجزيرة والمحيط الهندي."
+          },
+          {
+            "title": "الحدود",
+            "text": "نوع الإناء أو مادة التبطين لا يحددان وحدهما منشأ الحمولة. المعلم موضوعي لأفريقيا."
+          }
+        ],
+        "sources": [
+          "adulisres"
+        ],
+        "related": [
+          "adulis_port_trade",
+          "africa",
+          "chinese_ceramics_trade",
+          "berenike_trade"
+        ],
+        "keywords": "أوعية النقل في عدوليس: البقايا العضوية والتجارة تحليل المواد المبطنة للأوعية"
+      },
+      "anchor": "article:africa"
+    },
+    {
+      "article": {
+        "id": "ocelis_anchorage",
+        "title": "أوكيليس: مرسى ومورد ماء عند مضيق البحر الأحمر",
+        "subtitle": "الملاحة في النصوص الكلاسيكية",
+        "category": "التجارة والملاحة القديمة",
+        "art": "port",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          45.03942,
+          12.79365
+        ],
+        "summary": "يصف نص الطواف موضع أوكيليس على الساحل العربي قرب المضيق بوصفه مرسى ومكانًا للتزود بالماء أكثر منه سوقًا كبيرًا.",
+        "sections": [
+          {
+            "title": "الوظيفة",
+            "text": "تميز رواية النص بين خدمة السفن ووظيفة المراكز التجارية."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تساعد دراسة النص مع آثار الساحل على اختبار التعيينات الجغرافية."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم عدن مرجع للساحل الجنوبي ولا يحدد موضع أوكيليس."
+          }
+        ],
+        "sources": [
+          "periplus",
+          "athens"
+        ],
+        "related": [
+          "aden_port",
+          "periplus_erythraean",
+          "aynuna_leuke_kome",
+          "adulis_port_trade"
+        ],
+        "keywords": "أوكيليس: مرسى ومورد ماء عند مضيق البحر الأحمر الملاحة في النصوص الكلاسيكية"
+      },
+      "anchor": "article:aden_port"
+    },
+    {
+      "article": {
+        "id": "negev_incense_cities",
+        "title": "مدن النقب النبطية: الطرف المتوسطي لطريق البخور",
+        "subtitle": "القوافل والعمران الصحراوي",
+        "category": "التجارة والملاحة القديمة",
+        "art": "route",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          35.45,
+          30.33
+        ],
+        "summary": "تضم مجموعة التراث العالمي أربع مدن نبطية في النقب ومنشآت مرتبطة بالمسالك الواصلة إلى موانئ المتوسط.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "تضم الشواهد محطات قوافل وتحصينات ومشاهد زراعية."
+          },
+          {
+            "title": "الاتصال",
+            "text": "تُقرأ هذه المدن ضمن المسالك المتصلة بالبتراء وتجارة البخور القادم من جنوب الجزيرة."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم البتراء مرجع للشبكة لا إحداثية أي مدينة من مدن النقب."
+          }
+        ],
+        "sources": [
+          "negev",
+          "petra"
+        ],
+        "related": [
+          "petra",
+          "incense_network",
+          "nabataean_kingdom",
+          "aynuna_leuke_kome"
+        ],
+        "keywords": "مدن النقب النبطية: الطرف المتوسطي لطريق البخور القوافل والعمران الصحراوي"
+      },
+      "anchor": "article:petra"
+    },
+    {
+      "article": {
+        "id": "aydhab_redsea_port",
+        "title": "عيذاب: ميناء بين النيل والحجاز",
+        "subtitle": "التجارة والحج في البحر الأحمر الوسيط",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "port",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "ازدهرت عيذاب في العصور الوسطى ضمن شبكة تربط مصر بالجزيرة والمحيط الهندي رغم طول المسلك البري إلى النيل.",
+        "sections": [
+          {
+            "title": "المجال",
+            "text": "توضح الدراسات تغير أهمية الموانئ المصرية على البحر الأحمر عبر العصور."
+          },
+          {
+            "title": "الملاحة",
+            "text": "تؤثر شروط الملاحة والمسالك البرية في اختيار موانئ العبور."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم جدة للضفة المقابلة وليس موضع عيذاب."
+          }
+        ],
+        "sources": [
+          "ports",
+          "quseir"
+        ],
+        "related": [
+          "jeddah",
+          "egyptian_hajj",
+          "quseir_medieval_trade",
+          "suakin_ottoman_port"
+        ],
+        "keywords": "عيذاب: ميناء بين النيل والحجاز التجارة والحج في البحر الأحمر الوسيط"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "quseir_medieval_trade",
+        "title": "القصير: شواهد اتصال مصر بالمحيط الهندي",
+        "subtitle": "مواد مستوردة وكتابات في الميناء",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "port",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "يعرض متحف الأشموليان شواهد مادية من القصير تتصل بالتجارة عبر البحر الأحمر وجنوب الهند.",
+        "sections": [
+          {
+            "title": "المواد",
+            "text": "تساعد اللقى وكتابات الزوار في بحث انتقال السلع والأشخاص."
+          },
+          {
+            "title": "الطرق",
+            "text": "تتكامل دراسة الساحل مع مسالك النقل بين النيل وموانئ البحر."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم جدة مرجع للاتصال عبر البحر وليس موقع القصير."
+          }
+        ],
+        "sources": [
+          "ports",
+          "quseir"
+        ],
+        "related": [
+          "jeddah",
+          "aydhab_redsea_port",
+          "redsea_mediterranean_trade",
+          "cairo_geniza_indian_ocean"
+        ],
+        "keywords": "القصير: شواهد اتصال مصر بالمحيط الهندي مواد مستوردة وكتابات في الميناء"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "suakin_ottoman_port",
+        "title": "سواكن في العهد العثماني",
+        "subtitle": "العمران الساحلي وتجارة البحر الأحمر",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "port",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "تناول مشروع أثري سوداني بريطاني تاريخ استيطان سواكن وآثار عمارتها وصون موقعها الثقافي.",
+        "sections": [
+          {
+            "title": "التاريخ",
+            "text": "تبحث الدراسة المرحلة العثمانية بين 1541 و1865."
+          },
+          {
+            "title": "المنهج",
+            "text": "يُدرس تطور المدينة بالجمع بين آثار المباني والحفريات والوثائق."
+          },
+          {
+            "title": "المكان",
+            "text": "معلم جدة للصلة البحرية الإقليمية ولا يمثل موقع سواكن."
+          }
+        ],
+        "sources": [
+          "suakin",
+          "redsea"
+        ],
+        "related": [
+          "jeddah",
+          "aydhab_redsea_port",
+          "ottoman_hejaz",
+          "hajj_steamship_era"
+        ],
+        "keywords": "سواكن في العهد العثماني العمران الساحلي وتجارة البحر الأحمر"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "cairo_geniza_indian_ocean",
+        "title": "وثائق الجنيزة وتجارة المحيط الهندي",
+        "subtitle": "الأرشيف التجاري بين مصر وعدن والهند",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "route",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          45.03942,
+          12.79365
+        ],
+        "summary": "يعيد مشروع بجامعة برنستون تحرير وثائق الجنيزة وترجمتها لدراسة شبكات التجارة البحرية في العصور الوسطى.",
+        "sections": [
+          {
+            "title": "الوثائق",
+            "text": "تشمل المواد مراسلات وسجلات تجارية محفوظة في مجموعات متعددة."
+          },
+          {
+            "title": "الدلالة",
+            "text": "تكشف الوثائق عن معاملات وشراكات وعلاقات عبر الموانئ."
+          },
+          {
+            "title": "الحدود",
+            "text": "هذه عينة أرشيفية لا إحصاء لجميع تجار المحيط؛ معلم عدن مرجعي."
+          }
+        ],
+        "sources": [
+          "geniza",
+          "aden"
+        ],
+        "related": [
+          "aden_port",
+          "aden_merchant_institutions",
+          "ben_yiju_letters",
+          "quseir_medieval_trade"
+        ],
+        "keywords": "وثائق الجنيزة وتجارة المحيط الهندي الأرشيف التجاري بين مصر وعدن والهند"
+      },
+      "anchor": "article:aden_port"
+    },
+    {
+      "article": {
+        "id": "aden_merchant_institutions",
+        "title": "عدن: مؤسسات الميناء وشبكات التجار",
+        "subtitle": "قراءة عمرانية ووثائقية للمدينة الوسيطة",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "port",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          45.03942,
+          12.79365
+        ],
+        "summary": "تجمع دراسة تاريخ عدن بين البيئة والآثار والشهادات التجارية في وثائق الجنيزة لفهم اقتصاد الميناء.",
+        "sections": [
+          {
+            "title": "المنهج",
+            "text": "تُقارن الوثائق التجارية مع الشواهد المادية للمدينة."
+          },
+          {
+            "title": "المجتمع",
+            "text": "تبرز المراسلات علاقات التجار والوكلاء عبر البحر."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تعكس وثائق مجموعة واحدة كامل التركيب الاجتماعي للميناء."
+          }
+        ],
+        "sources": [
+          "aden",
+          "geniza"
+        ],
+        "related": [
+          "aden_port",
+          "cairo_geniza_indian_ocean",
+          "ben_yiju_letters",
+          "karimi_merchants"
+        ],
+        "keywords": "عدن: مؤسسات الميناء وشبكات التجار قراءة عمرانية ووثائقية للمدينة الوسيطة"
+      },
+      "anchor": "article:aden_port"
+    },
+    {
+      "article": {
+        "id": "ben_yiju_letters",
+        "title": "رسائل إبراهيم بن يجو: التجارة بين عدن والهند",
+        "subtitle": "شهادات من الجنيزة عن المعاملات البحرية",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "route",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          45.03942,
+          12.79365
+        ],
+        "summary": "تدرس أبحاث الجنيزة مراسلات التاجر إبراهيم بن يجو ضمن شبكات عدن والهند في العصور الوسطى.",
+        "sections": [
+          {
+            "title": "السلع",
+            "text": "تورد بعض الرسائل معلومات عن تداول الحديد وغيره من البضائع."
+          },
+          {
+            "title": "العلاقات",
+            "text": "تفيد الرسائل في دراسة الوكلاء والأسعار والائتمان."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تمثل مراسلات شخص واحد جميع التجار؛ معلم عدن مرجعي."
+          }
+        ],
+        "sources": [
+          "merchant",
+          "geniza"
+        ],
+        "related": [
+          "cairo_geniza_indian_ocean",
+          "aden_merchant_institutions",
+          "malabar_trade",
+          "karimi_merchants"
+        ],
+        "keywords": "رسائل إبراهيم بن يجو: التجارة بين عدن والهند شهادات من الجنيزة عن المعاملات البحرية"
+      },
+      "anchor": "article:aden_port"
+    },
+    {
+      "article": {
+        "id": "karimi_merchants",
+        "title": "تجار الكارم: شبكات التجارة بين مصر والجزيرة والهند",
+        "subtitle": "التوابل وتنظيم التجارة في العصور الوسطى",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "route",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "يتناول العرض البحثي في متحف الأشموليان بروز تجار الكارم في التجارة الدولية خلال القرن الثالث عشر وتغير دورهم لاحقًا.",
+        "sections": [
+          {
+            "title": "الشبكة",
+            "text": "ارتبط النشاط بالتبادل بين مصر والجزيرة والهند."
+          },
+          {
+            "title": "التحول",
+            "text": "تغيرت تسميات التجار وأشكال التنظيم في السجلات التاريخية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تُستنتج حصة سوقية دقيقة من الوصف التاريخي؛ معلم جدة مرجعي."
+          }
+        ],
+        "sources": [
+          "karimi",
+          "geniza"
+        ],
+        "related": [
+          "redsea_mediterranean_trade",
+          "cairo_geniza_indian_ocean",
+          "aden_merchant_institutions",
+          "jeddah"
+        ],
+        "keywords": "تجار الكارم: شبكات التجارة بين مصر والجزيرة والهند التوابل وتنظيم التجارة في العصور الوسطى"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "belitung_shipwreck",
+        "title": "حطام بيليتونغ: سفينة من القرن التاسع الميلادي",
+        "subtitle": "الآثار البحرية والاتصال بين الخليج والصين",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "port",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          110,
+          -7.5
+        ],
+        "summary": "كُشف عن حطام سفينة قرب جزيرة بيليتونغ بإندونيسيا يحمل خزفًا صينيًا من القرن التاسع الميلادي.",
+        "sections": [
+          {
+            "title": "البنية",
+            "text": "تدعم دراسة البناء والأخشاب صلة السفينة بتقاليد غرب المحيط الهندي."
+          },
+          {
+            "title": "الحمولة",
+            "text": "غلب على الحمولة الخزف الصيني، بما يشهد على التجارة بعيدة المدى."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يحسم الحطام هوية الطاقم أو الميناء النهائي؛ معلم جاوة إقليمي."
+          }
+        ],
+        "sources": [
+          "belitung",
+          "smith"
+        ],
+        "related": [
+          "java",
+          "siraf_port",
+          "belitung_sewn_hull",
+          "changsha_export_wares"
+        ],
+        "keywords": "حطام بيليتونغ: سفينة من القرن التاسع الميلادي الآثار البحرية والاتصال بين الخليج والصين"
+      },
+      "anchor": "article:java"
+    },
+    {
+      "article": {
+        "id": "belitung_sewn_hull",
+        "title": "السفن المخيطة: تقنية البناء في حطام بيليتونغ",
+        "subtitle": "الأدلة المادية على تقاليد الملاحة",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "industry",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          110,
+          -7.5
+        ],
+        "summary": "وثقت دراسة الحطام بناء السفينة بتقنية ربط ألواح البدن، وتقارنه بتقاليد سفن عربية وهندية.",
+        "sections": [
+          {
+            "title": "الدليل",
+            "text": "تتيح طريقة الربط والأخشاب دراسة تقاليد الصناعة."
+          },
+          {
+            "title": "المقارنة",
+            "text": "لا يقتضي تشابه التقنية أن جميع السفن بُنيت في ورشة واحدة."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم جاوة مرجع لمجال الاكتشاف لا موضع الحطام."
+          }
+        ],
+        "sources": [
+          "belitung",
+          "smith"
+        ],
+        "related": [
+          "belitung_shipwreck",
+          "qallafa_shipbuilding",
+          "indian_ocean_monsoon",
+          "java"
+        ],
+        "keywords": "السفن المخيطة: تقنية البناء في حطام بيليتونغ الأدلة المادية على تقاليد الملاحة"
+      },
+      "anchor": "article:java"
+    },
+    {
+      "article": {
+        "id": "changsha_export_wares",
+        "title": "خزف تشانغشا في حطام بيليتونغ",
+        "subtitle": "الإنتاج الصيني لأسواق التبادل البحري",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "industry",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          110,
+          -7.5
+        ],
+        "summary": "تضم حمولة بيليتونغ كمية كبيرة من أواني الخزف المنتجة في أفران تشانغشا خلال عصر تانغ.",
+        "sections": [
+          {
+            "title": "التجارة",
+            "text": "تتيح مجموعة الحمولة دراسة الإنتاج الموجه للتبادل الخارجي."
+          },
+          {
+            "title": "المقارنة",
+            "text": "يفيد ربط الأواني بلقى غرب آسيا في اختبار أنماط الانتشار."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يحدد وجود الأواني مستهلكيها النهائيين؛ معلم جاوة إقليمي."
+          }
+        ],
+        "sources": [
+          "belitung",
+          "smith",
+          "ceramic"
+        ],
+        "related": [
+          "belitung_shipwreck",
+          "chinese_ceramics_trade",
+          "quanzhou_port",
+          "java"
+        ],
+        "keywords": "خزف تشانغشا في حطام بيليتونغ الإنتاج الصيني لأسواق التبادل البحري"
+      },
+      "anchor": "article:java"
+    },
+    {
+      "article": {
+        "id": "sulayman_merchant_routes",
+        "title": "سليمان التاجر: وصف المسالك البحرية إلى الصين",
+        "subtitle": "قراءة أخبار التجارة في النصوص العربية",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "route",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          52.34306,
+          27.69666
+        ],
+        "summary": "تناقش دراسة حديثة رواية من القرن التاسع مرتبطة باسم سليمان التاجر في وصف طرق الخليج إلى الصين.",
+        "sections": [
+          {
+            "title": "المسالك",
+            "text": "تورد الرواية مراحل عبر عمان والهند وجنوب شرق آسيا."
+          },
+          {
+            "title": "النص",
+            "text": "انتقلت الرواية ضمن مدونة لاحقة مرتبطة بأبي زيد السيرافي."
+          },
+          {
+            "title": "الحدود",
+            "text": "المسار وصف نصي لا تتبع موثق لسفينة بعينها؛ معلم سيراف مرجعي."
+          }
+        ],
+        "sources": [
+          "ordinary",
+          "smith"
+        ],
+        "related": [
+          "siraf_port",
+          "belitung_shipwreck",
+          "malabar_trade",
+          "indian_ocean_monsoon"
+        ],
+        "keywords": "سليمان التاجر: وصف المسالك البحرية إلى الصين قراءة أخبار التجارة في النصوص العربية"
+      },
+      "anchor": "article:siraf_port"
+    },
+    {
+      "article": {
+        "id": "gedi_swahili_exchange",
+        "title": "غيدي: العمران السواحلي والتجارة البعيدة",
+        "subtitle": "اللقى المستوردة وشبكات المحيط الهندي",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "port",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          40.8525,
+          -2.2844444444444445
+        ],
+        "summary": "تُظهر بقايا غيدي في كينيا صلات تجارية عبر المحيط الهندي، بما فيها مواد مستوردة من الصين وفارس والهند وأوروبا.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "يتيح الموقع دراسة التخطيط والعمارة السواحلية."
+          },
+          {
+            "title": "الاقتصاد",
+            "text": "تتصل التجارة بالموارد المحلية وبشبكات التبادل، ويشمل سجلها أيضًا الاتجار بالبشر."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم لامو مرجع للساحل السواحلي وليس موضع غيدي."
+          }
+        ],
+        "sources": [
+          "gedi",
+          "kilwa"
+        ],
+        "related": [
+          "lamu_port",
+          "kilwa_swahili",
+          "mombasa_fort_trade",
+          "zanzibar_port"
+        ],
+        "keywords": "غيدي: العمران السواحلي والتجارة البعيدة اللقى المستوردة وشبكات المحيط الهندي"
+      },
+      "anchor": "article:lamu_port"
+    },
+    {
+      "article": {
+        "id": "mombasa_fort_trade",
+        "title": "حصن يسوع في مومباسا: تنافس على الطرق البحرية",
+        "subtitle": "تحول موازين السيطرة في المحيط الهندي",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          40.8525,
+          -2.2844444444444445
+        ],
+        "summary": "شيد البرتغاليون الحصن في أواخر القرن السادس عشر، وتوالت عليه سلطات مختلفة في التاريخ اللاحق.",
+        "sections": [
+          {
+            "title": "الموقع",
+            "text": "يرتبط الحصن بميناء مومباسا وشبكات التجارة البحرية."
+          },
+          {
+            "title": "التحول",
+            "text": "تظهر تغيرات السيطرة تعدد الأطراف الأوروبية والعربية والسواحلية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تُستنتج السيطرة على كل المحيط من حيازة الحصن؛ معلم لامو إقليمي."
+          }
+        ],
+        "sources": [
+          "mombasa",
+          "gedi"
+        ],
+        "related": [
+          "lamu_port",
+          "gedi_swahili_exchange",
+          "qalhat_port",
+          "zanzibar_port"
+        ],
+        "keywords": "حصن يسوع في مومباسا: تنافس على الطرق البحرية تحول موازين السيطرة في المحيط الهندي"
+      },
+      "anchor": "article:lamu_port"
+    },
+    {
+      "article": {
+        "id": "hormuz_qalhat_network",
+        "title": "هرمز وقلهات: الموانئ على ضفتي الخليج",
+        "subtitle": "السلطة التجارية والاتصال البحري",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "port",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          59.37811111111111,
+          22.695222222222224
+        ],
+        "summary": "يصف ملف قلهات لدى اليونسكو المدينة بوصفها ميناء مرتبطًا بمملكة هرمز وشبكات التجارة مع الهند وشرق آسيا.",
+        "sections": [
+          {
+            "title": "الشبكة",
+            "text": "تفيد دراسة المدينة في فهم اتصال الساحل العماني بالخليج والمحيط الهندي."
+          },
+          {
+            "title": "المادة",
+            "text": "تكشف الآثار والمخطط العمراني سمات المدينة التجارية."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم قلهات لا يمثل نطاق السلطة التاريخية لهرمز."
+          }
+        ],
+        "sources": [
+          "qalhat"
+        ],
+        "related": [
+          "qalhat_port",
+          "sohar_port",
+          "siraf_port",
+          "mombasa_fort_trade"
+        ],
+        "keywords": "هرمز وقلهات: الموانئ على ضفتي الخليج السلطة التجارية والاتصال البحري"
+      },
+      "anchor": "article:qalhat_port"
+    },
+    {
+      "article": {
+        "id": "ibn_majid_navigation",
+        "title": "أحمد بن ماجد: علم الملاحة في المحيط الهندي",
+        "subtitle": "المخطوطات البحرية العربية",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "route",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "summary": "تضم مؤلفات أحمد بن ماجد في القرن الخامس عشر رسائل في علم البحر والملاحة، ومنها كتاب الفوائد والنونية الكبرى.",
+        "sections": [
+          {
+            "title": "المصدر",
+            "text": "تتيح فهارس المخطوطات ومشروعات الحفظ دراسة انتقال هذا العلم."
+          },
+          {
+            "title": "المقارنة",
+            "text": "يجب التفريق بين مضمون المؤلفات والروايات اللاحقة عن رحلات المؤلف."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم صحار مرجع عماني وليس تحديدًا لمولد الملاح أو رحلاته."
+          }
+        ],
+        "sources": [
+          "majid",
+          "nuniya"
+        ],
+        "related": [
+          "sohar_port",
+          "indian_ocean_monsoon",
+          "al_mahri_sailing_windows",
+          "piri_reis_navigation"
+        ],
+        "keywords": "أحمد بن ماجد: علم الملاحة في المحيط الهندي المخطوطات البحرية العربية"
+      },
+      "anchor": "article:sohar_port"
+    },
+    {
+      "article": {
+        "id": "al_mahri_sailing_windows",
+        "title": "سليمان المهري: مواسم الإبحار إلى ملقا",
+        "subtitle": "توقيت الرحلات في المصادر الملاحية",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "route",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          102.2625,
+          2.1916666666666664
+        ],
+        "summary": "تستعرض دراسة عن ملقا نصوص سليمان المهري التي تربط الإبحار من الموانئ العربية والهندية بمواعيد موسمية.",
+        "sections": [
+          {
+            "title": "المسالك",
+            "text": "تورد النصوص موانئ في جنوب الجزيرة وعمان والهند وجنوب شرق آسيا."
+          },
+          {
+            "title": "المواسم",
+            "text": "تفيد مقارنة المواعيد في دراسة معرفة الملاحين بتغير الظروف البحرية."
+          },
+          {
+            "title": "الحدود",
+            "text": "المواعيد التاريخية ليست إرشادات ملاحة معاصرة؛ معلم ملقا مرجعي."
+          }
+        ],
+        "sources": [
+          "mahri"
+        ],
+        "related": [
+          "melaka_port",
+          "ibn_majid_navigation",
+          "indian_ocean_monsoon",
+          "sulayman_merchant_routes"
+        ],
+        "keywords": "سليمان المهري: مواسم الإبحار إلى ملقا توقيت الرحلات في المصادر الملاحية"
+      },
+      "anchor": "article:melaka_port"
+    },
+    {
+      "article": {
+        "id": "piri_reis_navigation",
+        "title": "بيري ريس: كتاب البحرية والخرائط الملاحية",
+        "subtitle": "المخطوط العثماني وتمثيل السواحل",
+        "category": "الاتصال الحضاري والملاحة",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          69,
+          5
+        ],
+        "summary": "تصف مكتبة الكونغرس كتاب البحرية الذي ألفه بيري ريس في القرن السادس عشر، ونسخة مخطوطة لاحقة تضم خرائط ومخططات ملاحية.",
+        "sections": [
+          {
+            "title": "المخطوط",
+            "text": "ينبغي تمييز تاريخ التأليف عن تاريخ النسخ والتوسعات."
+          },
+          {
+            "title": "الخرائط",
+            "text": "تساعد رسوم السواحل والموانئ على دراسة تاريخ المعرفة المكانية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تُعامل الرسوم التاريخية كخرائط حديثة؛ المعلم موضوعي ولا يحدد نطاق المخطوط."
+          }
+        ],
+        "sources": [
+          "piri"
+        ],
+        "related": [
+          "ocean",
+          "ibn_majid_navigation",
+          "al_idrisi",
+          "al_mahri_sailing_windows"
+        ],
+        "keywords": "بيري ريس: كتاب البحرية والخرائط الملاحية المخطوط العثماني وتمثيل السواحل"
+      },
+      "anchor": "article:ocean"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "version": "pilot-comparison-v1",
+  "baseline": "135fd4ea164762b2e6efc7b4481ed5f8660e925c",
+  "date": "2026-11-29",
+  "scope": "مقارنة يدوية بمواد محددة وفحص الصفحات المتاحة؛ الجدة على مستوى كامل المستودع غير محسومة. لا نشر.",
+  "corrections": [
+    {
+      "run_id": "pilot-20261129-02",
+      "field": "publication_year",
+      "previous": "2024",
+      "value": "2023",
+      "basis": "Springer first online 29 December 2023; book volume 2023",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-44296-4_24"
+    }
+  ],
+  "entries": [
+    {
+      "run_id": "pilot-20261129-01",
+      "comparison_articles": [
+        "riyadh"
+      ],
+      "access": "repository_abstract",
+      "decision": "potential_enrichment",
+      "draft": "تصف رسالة جامعية أُعدت عام 1976 مصادر مياه الرياض ووادي حنيفة قبل توسع المدينة؛ منها شقوق وتجاويف حجر الجبيلة الجيري ورواسب مجرى الوادي. وتربط ازدياد الطلب بالتوسع العمراني والزراعي.",
+      "locator": "Durham repository abstract, paragraphs 3–5",
+      "limit": "تاريخ وصف الدراسة؛ ليس قياسًا حاليًا ولا إثباتًا داخل الخلية. المقارنة بالمقال المحدد لا بجميع المعرفة.",
+      "url": "https://etheses.durham.ac.uk/id/eprint/10170/",
+      "cell_id": "583,145",
+      "spatial_role": "regional_context",
+      "publication_status": "candidate_only",
+      "catalog_novelty": "not_confirmed"
+    },
+    {
+      "run_id": "pilot-20261129-02",
+      "comparison_articles": [
+        "alula_old_town",
+        "hegra"
+      ],
+      "access": "readable_section",
+      "decision": "potential_enrichment",
+      "draft": "بحث منشور إلكترونيًا في ديسمبر 2023 درس الشقوق الصخرية واستقرار المنحدرات في مواقع العلا الأثرية، ومنها دادان والبلدة القديمة، لفهم أثر تجوية الصخور وتساقط الكتل في صون التراث.",
+      "locator": "Springer chapter abstract; §5.2–5.3",
+      "limit": "تقييم مواقع الدراسة وليس حكمًا على جميع منحدرات العلا أو سلامة الزيارة الآن.",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-44296-4_24",
+      "cell_id": "560,141",
+      "spatial_role": "regional_context",
+      "publication_status": "candidate_only",
+      "catalog_novelty": "not_confirmed"
+    },
+    {
+      "run_id": "pilot-20261129-03",
+      "comparison_articles": [
+        "jeddah",
+        "jeddah_flash_flood_hydrology"
+      ],
+      "access": "publisher_abstract",
+      "decision": "potential_enrichment",
+      "draft": "حللت دراسة نُشرت عام 2017 ستًا وعشرين عينة من الرواسب السطحية في الكورنيش الجنوبي لجدة. ووجدت أن الرواسب الدقيقة شاعت في المناطق المحمية خلف الشعاب والبحيرة الساحلية، بينما كان الحصى أكثر شيوعًا أمام الشعاب.",
+      "locator": "JGEET abstract, paragraphs 1–2",
+      "limit": "العينات محددة بالكورنيش الجنوبي؛ ليست مواضع جدة التاريخية أو الخلية كلها.",
+      "url": "https://journal.uir.ac.id/index.php/JGEET/article/view/19",
+      "cell_id": "564,153",
+      "spatial_role": "regional_context",
+      "publication_status": "candidate_only",
+      "catalog_novelty": "not_confirmed"
+    },
+    {
+      "run_id": "pilot-20261129-04",
+      "comparison_articles": [
+        "jubbah_lake_cycles",
+        "al_rabyah_paleoenvironment",
+        "hail"
+      ],
+      "access": "readable_section",
+      "decision": "overlapping_possible_detail",
+      "draft": "وصفت دراسة عام 2012 ثلاثة مواقع طبقية من العصر الحجري القديم الأوسط في النفود، ووجدت ارتباطًا بين الاستيطان على شواطئ بحيرة جبة القديمة وفترات الرطوبة. وتحتاج التفاصيل التقنية والتأريخية إلى مقارنة أوسع بالموسوعة.",
+      "locator": "PLOS ONE abstract and discussion",
+      "limit": "سياق حوض جبة؛ لا تحديد للنوع البشري أو إسناد مواضع الحفريات إلى معلم المقال.",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049840",
+      "cell_id": "568,136",
+      "spatial_role": "regional_context",
+      "publication_status": "candidate_only",
+      "catalog_novelty": "not_confirmed"
+    },
+    {
+      "run_id": "pilot-20261129-05",
+      "comparison_articles": [
+        "ahsa_reused_irrigation"
+      ],
+      "access": "unavailable_429",
+      "decision": "duplicate_reference_existing_topic",
+      "draft": null,
+      "locator": "مطابقة رابط MDPI مع قائمة مراجع المقال",
+      "limit": "لم يُفتح المصدر مجددًا؛ لا استخلاص جديد.",
+      "url": "https://www.mdpi.com/2073-4441/15/13/2488",
+      "cell_id": "590,144",
+      "spatial_role": "regional_context",
+      "publication_status": "candidate_only",
+      "catalog_novelty": "not_confirmed"
+    },
+    {
+      "run_id": "pilot-20261129-06",
+      "comparison_articles": [
+        "sarawat_terrace_hydrology"
+      ],
+      "access": "unavailable_cache_miss",
+      "decision": "duplicate_reference_existing_topic",
+      "draft": null,
+      "locator": "مطابقة رابط Academic Journals مع قائمة مراجع المقال",
+      "limit": "لم يُفتح المصدر مجددًا؛ لا استخلاص جديد.",
+      "url": "https://academicjournals.org/articles/3088",
+      "cell_id": "572,160",
+      "spatial_role": "regional_context",
+      "publication_status": "candidate_only",
+      "catalog_novelty": "not_confirmed"
+    }
+  ]
+}

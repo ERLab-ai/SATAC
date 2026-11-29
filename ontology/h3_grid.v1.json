@@ -1,0 +1,45 @@
+{
+  "version": "satac-h3-v1",
+  "status": "owner_approved_direction_candidate_implementation",
+  "system": "H3",
+  "python_dependency": "h3==4.3.1",
+  "resolution_min": 0,
+  "resolution_max": 15,
+  "default_reference_resolution": 4,
+  "operating_groups": [
+    {
+      "min": 0,
+      "max": 3,
+      "role": "global_continental"
+    },
+    {
+      "min": 4,
+      "max": 6,
+      "role": "regional_local"
+    },
+    {
+      "min": 7,
+      "max": 9,
+      "role": "detailed"
+    },
+    {
+      "min": 10,
+      "max": 12,
+      "role": "site"
+    },
+    {
+      "min": 13,
+      "max": 15,
+      "role": "future_high_resolution"
+    }
+  ],
+  "generation": "on_demand",
+  "max_neighbor_radius": 2,
+  "child_expansion": "one_level_per_request",
+  "legacy_grid": "cells-v0.13",
+  "legacy_crosswalk_role": "center_reference_only",
+  "angular_grid": "comparison_only",
+  "area_model": "H3_authalic_sphere",
+  "classification": "unclassified",
+  "public_display": "unchanged"
+}

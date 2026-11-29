@@ -1,0 +1,2194 @@
+{
+  "version": "kdb-v1",
+  "description": "قواعد بحث وفهرسة موضوعية أولية، لا ادعاءات عن وجود الظواهر أو اكتمال المعرفة",
+  "definitions": [
+    {
+      "id": "natural_history",
+      "version": 1,
+      "labels": {
+        "ar": "التاريخ الطبيعي العميق",
+        "en": "Deep natural history"
+      },
+      "parents": [],
+      "lens": "الأرض",
+      "temporal_scope": "deep",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "التاريخ الطبيعي العميق"
+        ],
+        "en": [
+          "Deep natural history"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "earth_history",
+      "version": 1,
+      "labels": {
+        "ar": "تاريخ الأرض",
+        "en": "Earth history"
+      },
+      "parents": [
+        "natural_history"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "deep",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "تطور القشرة؛الأحافير؛البيئات القديمة"
+        ],
+        "en": [
+          "crustal evolution",
+          "fossils",
+          "palaeoenvironments"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "fossil_record",
+      "version": 1,
+      "labels": {
+        "ar": "السجل الأحفوري",
+        "en": "Fossil record"
+      },
+      "parents": [
+        "natural_history"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "deep",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "أحافير؛فقاريات؛أحياء قديمة"
+        ],
+        "en": [
+          "fossils",
+          "vertebrates",
+          "palaeobiology"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "palaeolandscape",
+      "version": 1,
+      "labels": {
+        "ar": "المشاهد الطبيعية القديمة",
+        "en": "Palaeolandscapes"
+      },
+      "parents": [
+        "natural_history"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "deep",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "بحيرات قديمة؛أنهار قديمة؛رواسب"
+        ],
+        "en": [
+          "palaeolakes",
+          "palaeorivers",
+          "sediments"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "geology",
+      "version": 1,
+      "labels": {
+        "ar": "الجيولوجيا",
+        "en": "Geology"
+      },
+      "parents": [],
+      "lens": "الأرض",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "الجيولوجيا"
+        ],
+        "en": [
+          "Geology"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "rock_units",
+      "version": 1,
+      "labels": {
+        "ar": "التكوينات والوحدات الصخرية",
+        "en": "Rock units"
+      },
+      "parents": [
+        "geology"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "تكوين جيولوجي؛طبقات صخرية؛خرائط جيولوجية"
+        ],
+        "en": [
+          "geological formation",
+          "stratigraphy",
+          "geological mapping"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "tectonics",
+      "version": 1,
+      "labels": {
+        "ar": "التكتونية والصدوع",
+        "en": "Tectonics"
+      },
+      "parents": [
+        "geology"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "صدوع؛درع عربي؛تكتونية"
+        ],
+        "en": [
+          "faults",
+          "Arabian Shield",
+          "tectonics"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "volcanism",
+      "version": 1,
+      "labels": {
+        "ar": "البراكين والحرات",
+        "en": "Volcanism"
+      },
+      "parents": [
+        "geology"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "حرة؛بازلت؛براكين"
+        ],
+        "en": [
+          "volcanic field",
+          "basalt",
+          "volcanism"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "geography",
+      "version": 1,
+      "labels": {
+        "ar": "الجغرافيا",
+        "en": "Geography"
+      },
+      "parents": [],
+      "lens": "الأرض",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "الجغرافيا"
+        ],
+        "en": [
+          "Geography"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "landforms",
+      "version": 1,
+      "labels": {
+        "ar": "التضاريس",
+        "en": "Landforms"
+      },
+      "parents": [
+        "geography"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "جبال؛هضاب؛كثبان"
+        ],
+        "en": [
+          "mountains",
+          "plateaus",
+          "dunes"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "coasts",
+      "version": 1,
+      "labels": {
+        "ar": "السواحل والجزر",
+        "en": "Coasts and islands"
+      },
+      "parents": [
+        "geography"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "ساحل؛جزر؛سبخة"
+        ],
+        "en": [
+          "coast",
+          "islands",
+          "sabkha"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "regions",
+      "version": 1,
+      "labels": {
+        "ar": "الأقاليم والأماكن",
+        "en": "Regions and places"
+      },
+      "parents": [
+        "geography"
+      ],
+      "lens": "الأرض",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "إقليم؛واحة؛جغرافيا محلية"
+        ],
+        "en": [
+          "region",
+          "oasis",
+          "local geography"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "water",
+      "version": 1,
+      "labels": {
+        "ar": "المياه",
+        "en": "Water"
+      },
+      "parents": [],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "المياه"
+        ],
+        "en": [
+          "Water"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "watercourses",
+      "version": 1,
+      "labels": {
+        "ar": "الأودية والمجاري المائية",
+        "en": "Watercourses"
+      },
+      "parents": [
+        "water"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "وادي؛حوض تصريف؛جريان سطحي"
+        ],
+        "en": [
+          "wadi",
+          "drainage basin",
+          "surface runoff"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "groundwater",
+      "version": 1,
+      "labels": {
+        "ar": "المياه الجوفية",
+        "en": "Groundwater"
+      },
+      "parents": [
+        "water"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "خزان جوفي؛عين؛تغذية جوفية"
+        ],
+        "en": [
+          "aquifer",
+          "spring",
+          "groundwater recharge"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "water_management",
+      "version": 1,
+      "labels": {
+        "ar": "إدارة المياه",
+        "en": "Water management"
+      },
+      "parents": [
+        "water"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "ري؛سدود؛قنوات"
+        ],
+        "en": [
+          "irrigation",
+          "dams",
+          "canals"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "climate",
+      "version": 1,
+      "labels": {
+        "ar": "المناخ",
+        "en": "Climate"
+      },
+      "parents": [],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "المناخ"
+        ],
+        "en": [
+          "Climate"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "palaeoclimate",
+      "version": 1,
+      "labels": {
+        "ar": "المناخ القديم",
+        "en": "Palaeoclimate"
+      },
+      "parents": [
+        "climate"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "مناخ قديم؛تأريخ رواسب؛رطوبة"
+        ],
+        "en": [
+          "palaeoclimate",
+          "sediment dating",
+          "humid phases"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "weather_patterns",
+      "version": 1,
+      "labels": {
+        "ar": "الأنماط المناخية",
+        "en": "Climate patterns"
+      },
+      "parents": [
+        "climate"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "أمطار؛رياح؛حرارة"
+        ],
+        "en": [
+          "rainfall",
+          "wind",
+          "temperature"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "environment_change",
+      "version": 1,
+      "labels": {
+        "ar": "التحولات البيئية",
+        "en": "Environmental change"
+      },
+      "parents": [
+        "climate"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "جفاف؛تصحر؛تغير بيئي"
+        ],
+        "en": [
+          "aridity",
+          "desertification",
+          "environmental change"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "biodiversity",
+      "version": 1,
+      "labels": {
+        "ar": "الحياة الفطرية",
+        "en": "Biodiversity"
+      },
+      "parents": [],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "الحياة الفطرية"
+        ],
+        "en": [
+          "Biodiversity"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "flora",
+      "version": 1,
+      "labels": {
+        "ar": "النباتات",
+        "en": "Flora"
+      },
+      "parents": [
+        "biodiversity"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "نباتات؛غطاء نباتي؛توزع"
+        ],
+        "en": [
+          "flora",
+          "vegetation",
+          "distribution"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "fauna",
+      "version": 1,
+      "labels": {
+        "ar": "الحيوانات",
+        "en": "Fauna"
+      },
+      "parents": [
+        "biodiversity"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "حياة فطرية؛ثدييات؛طيور"
+        ],
+        "en": [
+          "wildlife",
+          "mammals",
+          "birds"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "habitats",
+      "version": 1,
+      "labels": {
+        "ar": "الموائل والحفظ",
+        "en": "Habitats and conservation"
+      },
+      "parents": [
+        "biodiversity"
+      ],
+      "lens": "الطبيعة",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "موائل؛محميات؛نظم بيئية"
+        ],
+        "en": [
+          "habitats",
+          "protected areas",
+          "ecosystems"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "human",
+      "version": 1,
+      "labels": {
+        "ar": "الإنسان والاستيطان",
+        "en": "People and settlement"
+      },
+      "parents": [],
+      "lens": "الإنسان",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "الإنسان والاستيطان"
+        ],
+        "en": [
+          "People and settlement"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "settlement",
+      "version": 1,
+      "labels": {
+        "ar": "الاستيطان البشري",
+        "en": "Human settlement"
+      },
+      "parents": [
+        "human"
+      ],
+      "lens": "الإنسان",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "استيطان؛تنقيب؛أدوات حجرية"
+        ],
+        "en": [
+          "settlement",
+          "excavation",
+          "lithic tools"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "population",
+      "version": 1,
+      "labels": {
+        "ar": "السكان والمجتمعات",
+        "en": "Population and communities"
+      },
+      "parents": [
+        "human"
+      ],
+      "lens": "الإنسان",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "سكان؛مجتمعات؛تعداد"
+        ],
+        "en": [
+          "population",
+          "communities",
+          "census"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "migration",
+      "version": 1,
+      "labels": {
+        "ar": "الهجرات والحركة البشرية",
+        "en": "Migration"
+      },
+      "parents": [
+        "human"
+      ],
+      "lens": "الإنسان",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "هجرة؛رحلات؛تنقل"
+        ],
+        "en": [
+          "migration",
+          "travel",
+          "mobility"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "civilization",
+      "version": 1,
+      "labels": {
+        "ar": "الحضارات",
+        "en": "Civilizations"
+      },
+      "parents": [],
+      "lens": "الحضارة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "الحضارات"
+        ],
+        "en": [
+          "Civilizations"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "polities",
+      "version": 1,
+      "labels": {
+        "ar": "الكيانات السياسية",
+        "en": "Polities"
+      },
+      "parents": [
+        "civilization"
+      ],
+      "lens": "الحضارة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "ممالك؛إدارة؛دول تاريخية"
+        ],
+        "en": [
+          "kingdoms",
+          "administration",
+          "historical polities"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "archaeology",
+      "version": 1,
+      "labels": {
+        "ar": "الآثار والشواهد",
+        "en": "Archaeology"
+      },
+      "parents": [
+        "civilization"
+      ],
+      "lens": "الحضارة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "آثار؛مدافن؛منشآت حجرية"
+        ],
+        "en": [
+          "archaeology",
+          "tombs",
+          "stone structures"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "events",
+      "version": 1,
+      "labels": {
+        "ar": "الأحداث والمؤسسات التاريخية",
+        "en": "Historical events and institutions"
+      },
+      "parents": [
+        "civilization"
+      ],
+      "lens": "الحضارة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "أحداث؛مؤسسات؛تاريخ محلي"
+        ],
+        "en": [
+          "events",
+          "institutions",
+          "local history"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "culture",
+      "version": 1,
+      "labels": {
+        "ar": "اللغات والثقافة",
+        "en": "Languages and culture"
+      },
+      "parents": [],
+      "lens": "المعرفة والثقافة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "اللغات والثقافة"
+        ],
+        "en": [
+          "Languages and culture"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "scripts",
+      "version": 1,
+      "labels": {
+        "ar": "اللغات والنقوش",
+        "en": "Languages and inscriptions"
+      },
+      "parents": [
+        "culture"
+      ],
+      "lens": "المعرفة والثقافة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "نقوش؛كتابات؛لغات"
+        ],
+        "en": [
+          "inscriptions",
+          "scripts",
+          "languages"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "crafts",
+      "version": 1,
+      "labels": {
+        "ar": "الحرف والفنون",
+        "en": "Crafts and arts"
+      },
+      "parents": [
+        "culture"
+      ],
+      "lens": "المعرفة والثقافة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "حرف؛فنون؛عمارة زخرفية"
+        ],
+        "en": [
+          "crafts",
+          "arts",
+          "decorative architecture"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "living_heritage",
+      "version": 1,
+      "labels": {
+        "ar": "التراث والممارسات",
+        "en": "Living heritage"
+      },
+      "parents": [
+        "culture"
+      ],
+      "lens": "المعرفة والثقافة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "تراث؛عادات؛ممارسات"
+        ],
+        "en": [
+          "heritage",
+          "customs",
+          "practices"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "science",
+      "version": 1,
+      "labels": {
+        "ar": "العلم والتقنية",
+        "en": "Science and technology"
+      },
+      "parents": [],
+      "lens": "المعرفة والثقافة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "العلم والتقنية"
+        ],
+        "en": [
+          "Science and technology"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "manuscripts",
+      "version": 1,
+      "labels": {
+        "ar": "المخطوطات والمؤلفات",
+        "en": "Manuscripts and works"
+      },
+      "parents": [
+        "science"
+      ],
+      "lens": "المعرفة والثقافة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "مخطوطات؛مؤلفات؛نسخ"
+        ],
+        "en": [
+          "manuscripts",
+          "works",
+          "copies"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "education",
+      "version": 1,
+      "labels": {
+        "ar": "التعليم والمعارف",
+        "en": "Education and knowledge"
+      },
+      "parents": [
+        "science"
+      ],
+      "lens": "المعرفة والثقافة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "مدارس؛تعليم؛علماء"
+        ],
+        "en": [
+          "schools",
+          "education",
+          "scholars"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "technology",
+      "version": 1,
+      "labels": {
+        "ar": "التقنيات والأدوات",
+        "en": "Technology and instruments"
+      },
+      "parents": [
+        "science"
+      ],
+      "lens": "المعرفة والثقافة",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "تقنيات؛أدوات؛هندسة"
+        ],
+        "en": [
+          "technology",
+          "instruments",
+          "engineering"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "economy",
+      "version": 1,
+      "labels": {
+        "ar": "الاقتصاد والموارد",
+        "en": "Economy and resources"
+      },
+      "parents": [],
+      "lens": "الموارد والاقتصاد",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "الاقتصاد والموارد"
+        ],
+        "en": [
+          "Economy and resources"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "agriculture",
+      "version": 1,
+      "labels": {
+        "ar": "الزراعة والتربة",
+        "en": "Agriculture and soils"
+      },
+      "parents": [
+        "economy"
+      ],
+      "lens": "الموارد والاقتصاد",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "زراعة؛محاصيل؛تربة"
+        ],
+        "en": [
+          "agriculture",
+          "crops",
+          "soils"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "minerals_energy",
+      "version": 1,
+      "labels": {
+        "ar": "المعادن والطاقة",
+        "en": "Minerals and energy"
+      },
+      "parents": [
+        "economy"
+      ],
+      "lens": "الموارد والاقتصاد",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "تعدين؛معادن؛طاقة"
+        ],
+        "en": [
+          "mining",
+          "minerals",
+          "energy"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "trade",
+      "version": 1,
+      "labels": {
+        "ar": "التجارة والإنتاج",
+        "en": "Trade and production"
+      },
+      "parents": [
+        "economy"
+      ],
+      "lens": "الموارد والاقتصاد",
+      "temporal_scope": "all",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "أسواق؛تجارة؛صناعة"
+        ],
+        "en": [
+          "markets",
+          "trade",
+          "industry"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "urbanism",
+      "version": 1,
+      "labels": {
+        "ar": "العمران",
+        "en": "Built environment"
+      },
+      "parents": [],
+      "lens": "الموارد والاقتصاد",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "العمران"
+        ],
+        "en": [
+          "Built environment"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "architecture",
+      "version": 1,
+      "labels": {
+        "ar": "العمارة والمباني",
+        "en": "Architecture"
+      },
+      "parents": [
+        "urbanism"
+      ],
+      "lens": "الموارد والاقتصاد",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "عمارة؛مبان؛مواد بناء"
+        ],
+        "en": [
+          "architecture",
+          "buildings",
+          "building materials"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "urban_development",
+      "version": 1,
+      "labels": {
+        "ar": "المدن والتحولات العمرانية",
+        "en": "Urban development"
+      },
+      "parents": [
+        "urbanism"
+      ],
+      "lens": "الموارد والاقتصاد",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "مدينة؛تخطيط؛عمران"
+        ],
+        "en": [
+          "city",
+          "planning",
+          "urban development"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "version": 1,
+      "labels": {
+        "ar": "البنية التحتية والنقل",
+        "en": "Infrastructure and transport"
+      },
+      "parents": [
+        "urbanism"
+      ],
+      "lens": "الموارد والاقتصاد",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "طرق؛سكك؛موانئ"
+        ],
+        "en": [
+          "roads",
+          "railways",
+          "ports"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "global_connections",
+      "version": 1,
+      "labels": {
+        "ar": "الاتصال العالمي",
+        "en": "Global connections"
+      },
+      "parents": [],
+      "lens": "العلاقات",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "الاتصال العالمي"
+        ],
+        "en": [
+          "Global connections"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "maritime",
+      "version": 1,
+      "labels": {
+        "ar": "الاتصال البحري",
+        "en": "Maritime connections"
+      },
+      "parents": [
+        "global_connections"
+      ],
+      "lens": "العلاقات",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "ملاحة؛موانئ؛تبادل بحري"
+        ],
+        "en": [
+          "navigation",
+          "ports",
+          "maritime exchange"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "pilgrimage",
+      "version": 1,
+      "labels": {
+        "ar": "الحج والطرق العابرة للأقاليم",
+        "en": "Pilgrimage and transregional routes"
+      },
+      "parents": [
+        "global_connections"
+      ],
+      "lens": "العلاقات",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "حج؛قوافل؛مسالك"
+        ],
+        "en": [
+          "pilgrimage",
+          "caravans",
+          "routes"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    },
+    {
+      "id": "exchange",
+      "version": 1,
+      "labels": {
+        "ar": "التبادل عبر القارات",
+        "en": "Cross-continental exchange"
+      },
+      "parents": [
+        "global_connections"
+      ],
+      "lens": "العلاقات",
+      "temporal_scope": "historical",
+      "applicability": "potential_not_asserted",
+      "spatial_scopes": [
+        "cell",
+        "neighbor",
+        "regional",
+        "external"
+      ],
+      "aliases": {
+        "ar": [
+          "انتقال المعرفة؛تجارة؛علاقات دولية"
+        ],
+        "en": [
+          "knowledge transfer",
+          "trade",
+          "international relations"
+        ]
+      },
+      "relation_types": [
+        "related"
+      ],
+      "source_hints": [
+        "catalog",
+        "research",
+        "institutional"
+      ]
+    }
+  ],
+  "category_roots": {
+    "التاريخ الطبيعي": [
+      "natural_history"
+    ],
+    "الجيولوجيا العميقة والأحافير": [
+      "natural_history",
+      "geology"
+    ],
+    "الجيولوجيا والأحافير": [
+      "natural_history",
+      "geology"
+    ],
+    "الجيولوجيا والتاريخ الطبيعي العميق": [
+      "natural_history",
+      "geology"
+    ],
+    "الأقاليم الجيولوجية": [
+      "geology"
+    ],
+    "البراكين والحرات": [
+      "geology"
+    ],
+    "الجيولوجيا": [
+      "geology"
+    ],
+    "البحار والبيئات الساحلية": [
+      "geography",
+      "biodiversity"
+    ],
+    "الجغرافيا": [
+      "geography"
+    ],
+    "الجغرافيا الحضارية المقارنة": [
+      "geography",
+      "global_connections"
+    ],
+    "الجغرافيا الزراعية التاريخية": [
+      "geography",
+      "economy"
+    ],
+    "الجغرافيا المحلية": [
+      "geography"
+    ],
+    "الجغرافيا والموارد والحياة الفطرية": [
+      "geography",
+      "biodiversity",
+      "economy"
+    ],
+    "المناطق الإدارية": [
+      "geography"
+    ],
+    "الواحات": [
+      "geography",
+      "water"
+    ],
+    "هندسة المياه": [
+      "water",
+      "science"
+    ],
+    "المياه الجوفية": [
+      "water"
+    ],
+    "المياه والأحواض": [
+      "water"
+    ],
+    "المناخ القديم والتاريخ البيئي": [
+      "climate"
+    ],
+    "المناخ والأقاليم البيئية": [
+      "climate"
+    ],
+    "التنوع الحيوي": [
+      "biodiversity"
+    ],
+    "التنوع الحيوي والبيئات": [
+      "biodiversity"
+    ],
+    "التنوع النباتي والبيئات": [
+      "biodiversity"
+    ],
+    "الطبيعة": [
+      "biodiversity"
+    ],
+    "المحميات الطبيعية": [
+      "biodiversity"
+    ],
+    "الموارد والتنوع الحيوي": [
+      "biodiversity",
+      "economy"
+    ],
+    "الآثار والاستيطان": [
+      "human",
+      "civilization"
+    ],
+    "الآثار والتاريخ الاجتماعي": [
+      "human",
+      "civilization"
+    ],
+    "الآثار والمشهد البشري": [
+      "human",
+      "civilization"
+    ],
+    "التاريخ الاجتماعي والمؤسسي": [
+      "human",
+      "civilization"
+    ],
+    "المجتمعات": [
+      "human"
+    ],
+    "عصور ما قبل التاريخ": [
+      "human"
+    ],
+    "ما قبل التاريخ": [
+      "human"
+    ],
+    "مجتمعات الواحات القديمة": [
+      "human",
+      "civilization"
+    ],
+    "الرحلات": [
+      "human",
+      "global_connections"
+    ],
+    "الآثار": [
+      "civilization"
+    ],
+    "الأحداث": [
+      "civilization"
+    ],
+    "التاريخ الإسلامي": [
+      "civilization"
+    ],
+    "التاريخ المحلي": [
+      "civilization"
+    ],
+    "الحضارات": [
+      "civilization"
+    ],
+    "الدولة السعودية": [
+      "civilization"
+    ],
+    "المدن والمراكز القديمة": [
+      "civilization",
+      "urbanism"
+    ],
+    "الممالك والكيانات القديمة": [
+      "civilization"
+    ],
+    "المنشآت الحجرية": [
+      "civilization"
+    ],
+    "مدن الحضارة الإسلامية": [
+      "civilization",
+      "urbanism"
+    ],
+    "التراث": [
+      "culture"
+    ],
+    "التراث الحي": [
+      "culture"
+    ],
+    "التراث الصناعي": [
+      "culture",
+      "economy"
+    ],
+    "الحرف التقليدية": [
+      "culture"
+    ],
+    "اللغات والنقوش": [
+      "culture"
+    ],
+    "النقوش والفخار القديم": [
+      "culture"
+    ],
+    "العمران والتراث": [
+      "culture",
+      "urbanism"
+    ],
+    "الاقتصاد والكتابات القديمة": [
+      "culture",
+      "economy"
+    ],
+    "الاتصال الثقافي عبر القارات": [
+      "culture",
+      "global_connections"
+    ],
+    "الاقتصاد والتقنيات القديمة": [
+      "science",
+      "economy"
+    ],
+    "الشخصيات والمؤلفات": [
+      "science"
+    ],
+    "العلوم والتقنيات التاريخية": [
+      "science"
+    ],
+    "العلوم والمعارف": [
+      "science"
+    ],
+    "المؤسسات العلمية والاجتماعية": [
+      "science"
+    ],
+    "الاقتصاد": [
+      "economy"
+    ],
+    "التجارة والملاحة القديمة": [
+      "economy",
+      "global_connections"
+    ],
+    "الزراعة والتربة والموارد": [
+      "economy"
+    ],
+    "الزراعة والموارد": [
+      "economy"
+    ],
+    "الطاقة": [
+      "economy"
+    ],
+    "الموارد الطبيعية": [
+      "economy"
+    ],
+    "الموارد المعدنية": [
+      "economy"
+    ],
+    "شبكات التبادل": [
+      "economy",
+      "global_connections"
+    ],
+    "العمارة المحلية": [
+      "urbanism"
+    ],
+    "العمران الريفي": [
+      "urbanism"
+    ],
+    "العمران والمؤسسات الحديثة": [
+      "urbanism"
+    ],
+    "النقل": [
+      "urbanism"
+    ],
+    "الموانئ التاريخية": [
+      "urbanism",
+      "global_connections"
+    ],
+    "طرق الحج والنقل": [
+      "urbanism",
+      "global_connections"
+    ],
+    "الاتصال الحضاري والملاحة": [
+      "global_connections"
+    ],
+    "الحج": [
+      "global_connections"
+    ],
+    "العلاقات الدولية": [
+      "global_connections"
+    ],
+    "المؤسسات والاتصال الحضاري": [
+      "global_connections"
+    ],
+    "عبر القارات": [
+      "global_connections"
+    ]
+  }
+}
