@@ -27,6 +27,8 @@ jobs:
         run: python -m pipelines.spatial_knowledge_index
       - name: Recorded cell-directed discovery pilot
         run: python -m pipelines.discovery_pilot
+      - name: Multiscale spatial index and legacy crosswalk
+        run: python -m pipelines.multiscale_grid
   database:
     runs-on: ubuntu-24.04
     timeout-minutes: 20

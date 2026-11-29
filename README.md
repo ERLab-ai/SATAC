@@ -31,3 +31,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Cell-directed discovery pilot — XXXI-E/F](docs/inception/discovery-pilot-v1-ar.md). Replay the recorded external search candidates and local index lookup with `python -m pipelines.discovery_pilot`; no network or publication side effects.
 
 [Place exploration and candidate comparison — XXXI-G/H](docs/inception/place-exploration-v1-ar.md): release-scoped place card and internal discovery comparison; no production release.
+
+[Parallel multiscale geographic index — XXXII-A](docs/inception/multiscale-grid-v1-ar.md). Run `python -m pipelines.multiscale_grid`; indexing envelope only, no land/sea classification or publication.
