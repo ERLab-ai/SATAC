@@ -98,7 +98,12 @@ def report(root=ROOT, limit=6, coast_path=COAST):
     for t in ext["deferred_tasks"]:
         for p in t["regional_plans"]:
             query = " ".join([p["place_terms"][-1],p["terms"]["en"][0]])
+            ref = next(r for r in t["assessments"] if r["eligible_search_hint"]
+                       and p["place_terms"] == [r["label_ar"],r["name"]])
             candidates.append({"original_task_id":t["original_task_id"],"plan":p,"query":query,
+                "reference":{"kind":"external_geographic_reference","key":ref["key"],
+                             "source_url":ref["source_url"],"relation":ref["relation"],
+                             "snapshot_fingerprint":ext["source_snapshot_fingerprint"]},
                 "priority":0 if t["original_task_id"] not in addressed else 1,
                 "reason":"unaddressed_regional_gap" if t["original_task_id"] not in addressed else "regional_followup"})
     # Expand within the existing sparse selection without changing original task identities.
@@ -118,8 +123,12 @@ def report(root=ROOT, limit=6, coast_path=COAST):
         p = task(index,h["cell_id"],h["definition_id"],"regional",original["temporal_scope"],terms)
         query = " ".join([terms[0],p["terms"]["ar"][0]])
         candidates.append({"original_task_id":ident,"plan":p,"query":query,"priority":2,
-                           "reason":"new_sparse_task_directory_hint"})
-    selected, suppressed = [], []
+                           "reason":"new_sparse_task_directory_hint",
+                           "reference":{"kind":"directory_reference","collection":r["collection"],
+                                        "record_id":r["record_id"],"blob":r["blob"],"file":r["file"],
+                                        "source_point_cell":r["source_point_cell"],
+                                        "relation":"same_cell_reference_point" if h["direct_directory_hints"] else "neighbor_reference_point"}})
+    selected, suppressed, budget_deferred = [], [], []
     seen = set(used)
     for candidate in sorted(candidates,key=lambda r:(r["priority"],r["original_task_id"],r["plan"]["task_id"])):
         p = candidate["plan"]
@@ -131,13 +140,18 @@ def report(root=ROOT, limit=6, coast_path=COAST):
         seen.add(k)
         if len(selected)<limit:
             selected.append({**candidate,"query_key":k,"executed":False})
+        else:
+            budget_deferred.append({"regional_task_id":p["task_id"],"query_key":k})
     return {"version":"h3-growth-cycle-v1","catalog_fingerprint":index["catalog_fingerprint"],
             "registry_fingerprint":index["registry_fingerprint"],"history":ledger,
             "history_fingerprint":digest(ledger),"unique_research_runs":len({r["run_id"] for r in ledger}),
             "regional_original_tasks_addressed":len(addressed),
             "original_gaps":gaps,"geographic_lookup_queries":geo["queries"],
             "coastal_observation":c,"selected":selected,"suppressed":suppressed,
-            "candidate_count":len(candidates),"limit":limit,
+            "candidate_count":len(candidates),"limit":limit,"budget_deferred":budget_deferred,
+            "unaddressed_original_task_ids":sorted(set(originals)-addressed),
+            "recorded_distinct_query_texts":len({normalized(q) for r in ledger for q in r["queries"]}),
+            "recorded_scoped_query_links":sum(len(r["query_keys"]) for r in ledger),
             "priority_policy":"unaddressed_regional_then_followup_then_new_directory_hint",
             "local_tasks_completed":0,"new_searches_executed_by_planner":0,
             "canonical_writes":0,"publication_decision":None}
