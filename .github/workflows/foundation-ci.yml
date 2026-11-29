@@ -19,6 +19,8 @@ jobs:
         with:
           python-version: '3.13.5'
       - run: python -m unittest discover -s tests -v
+      - name: Audit article catalog and bibliography structure
+        run: python -m pipelines.audit_article_catalog
   database:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
