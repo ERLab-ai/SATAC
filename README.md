@@ -27,3 +27,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Inception v1.2, 2026-11-29 (exact owner-provided reference)](docs/inception/SATAC_Inception_Strategy_Architecture_Roadmap_v1.2_2026-11-29_AR.md) and [spatial foundation inventory and contract reconciliation](docs/inception/spatial-knowledge-foundation-ar.md). Run `python -m pipelines.audit_spatial_foundation` for the offline candidate inventory; add `--include-cells --output /tmp/satac-grid.json` for per-cell derived geometry. Existing owner-directed publication/correction policy remains operational pending explicit reconciliation of conflicting wording; no publication or migration in this slice.
 
 [Knowledge definition registry and spatial reference index — XXXI-C/D](docs/inception/knowledge-definitions-v1-ar.md). Run `python -m pipelines.spatial_knowledge_index` for the offline report; no publication or actual discovery runs.
+
+[Cell-directed discovery pilot — XXXI-E/F](docs/inception/discovery-pilot-v1-ar.md). Replay the recorded external search candidates and local index lookup with `python -m pipelines.discovery_pilot`; no network or publication side effects.

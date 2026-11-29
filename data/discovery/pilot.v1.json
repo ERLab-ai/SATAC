@@ -1,0 +1,242 @@
+{
+  "version": "discovery-pilot-v1",
+  "baseline": "b94d9419f9d56a000f78da9adab98f38b9cdf97e",
+  "selection_note": "خلايا فعلية بحسب معالم مقالات قائمة؛ أوصاف البيئات سياق موضوعي لا إثبات تغطية الخلية. لم تُختر خلية ذات مركز بحري لعدم وجودها. تُستخرج عينة منخفضة التغطية آليًا من الفهرس للاختبار المحلي.",
+  "runs": [
+    {
+      "run_id": "pilot-20261129-01",
+      "anchor_article_id": "riyadh",
+      "cell_id": "583,145",
+      "environment": "حضرية — الرياض ووادي حنيفة",
+      "definition_id": "groundwater",
+      "definition_version": 1,
+      "registry_version": "kdb-v1",
+      "grid_version": "cells-v0.13",
+      "spatial_scope": "regional",
+      "temporal_scope": "historical",
+      "scale": "legacy_hex_reference",
+      "place_terms": [
+        "الرياض",
+        "وادي حنيفة"
+      ],
+      "horizontal_definition_id": "watercourses",
+      "query": "Riyadh historical water supply wells Wadi Hanifah archaeology historical urban development Riyadh study",
+      "source_scope": "public web search",
+      "language": "en",
+      "executed_date": "2026-11-29",
+      "tool_version": "web search/open; build version unavailable",
+      "cost": null,
+      "outcome": "source_candidates",
+      "sources": [
+        {
+          "title": "Water resources of Wadi Hanifah, Saudi Arabia: a case study",
+          "url": "https://etheses.durham.ac.uk/id/eprint/10170/",
+          "publication_year": "1976",
+          "access": "repository_abstract",
+          "locator": "Abstract, paragraphs 3–5",
+          "summary": "تذكر رسالة عام 1976 أن المياه كانت تستخرج من شقوق الحجر الجيري الجبيلي ورواسب الوادي، وأن توسع الرياض زاد الطلب على المياه.",
+          "limit": "نطاق وادي حنيفة والرياض؛ وصف تاريخي وليس حالة الموارد الراهنة.",
+          "proposed_role": "regional_context",
+          "novelty": "not_assessed",
+          "disposition": "candidate_only"
+        }
+      ]
+    },
+    {
+      "run_id": "pilot-20261129-02",
+      "anchor_article_id": "alula_old_town",
+      "cell_id": "560,141",
+      "environment": "جبلية وتراثية — العلا",
+      "definition_id": "rock_units",
+      "definition_version": 1,
+      "registry_version": "kdb-v1",
+      "grid_version": "cells-v0.13",
+      "spatial_scope": "regional",
+      "temporal_scope": "all",
+      "scale": "legacy_hex_reference",
+      "place_terms": [
+        "العلا",
+        "دادان"
+      ],
+      "horizontal_definition_id": "architecture",
+      "query": "Al Ula Saudi Arabia geological mapping sandstone Dadan oasis archaeological study irrigation",
+      "source_scope": "public web search",
+      "language": "en",
+      "executed_date": "2026-11-29",
+      "tool_version": "web search/open; build version unavailable",
+      "cost": null,
+      "outcome": "source_candidates",
+      "sources": [
+        {
+          "title": "Rock Slope Instabilities Affecting the AlUla Archaeological Sites (KSA)",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-031-44296-4_24",
+          "publication_year": "2024",
+          "access": "readable_section",
+          "locator": "§3 Geological Setting; §4 Dadan, geological insights",
+          "summary": "تفرق الدراسة بين انكشاف حجر السيق الرملي في العلا ودادان وغلبة حجر القويرة الرملي في الحِجر، وتربط خصائص الصخر بالنحت والمحاجر القديمة.",
+          "limit": "المشهد الإقليمي للعلا؛ لا تعميم على كل الخلية أو تحديد موقع أثري جديد.",
+          "proposed_role": "regional_context",
+          "novelty": "not_assessed",
+          "disposition": "candidate_only"
+        }
+      ]
+    },
+    {
+      "run_id": "pilot-20261129-03",
+      "anchor_article_id": "jeddah",
+      "cell_id": "564,153",
+      "environment": "ساحلية — جدة",
+      "definition_id": "coasts",
+      "definition_version": 1,
+      "registry_version": "kdb-v1",
+      "grid_version": "cells-v0.13",
+      "spatial_scope": "regional",
+      "temporal_scope": "all",
+      "scale": "legacy_hex_reference",
+      "place_terms": [
+        "جدة",
+        "الكورنيش الجنوبي"
+      ],
+      "horizontal_definition_id": "watercourses",
+      "query": "Jeddah Red Sea coastal geomorphology coral limestone sediment study Saudi Arabia",
+      "source_scope": "public web search",
+      "language": "en",
+      "executed_date": "2026-11-29",
+      "tool_version": "web search/open; build version unavailable",
+      "cost": null,
+      "outcome": "source_candidates",
+      "sources": [
+        {
+          "title": "Composition And Characteristic Of The Surficial Sediments In The Southern Corniche Of Jeddah, Red Sea Coast",
+          "url": "https://journal.uir.ac.id/index.php/JGEET/article/view/19",
+          "publication_year": "2017",
+          "access": "publisher_abstract",
+          "locator": "Abstract; DOI 10.24273/jgeet.2017.2.1.19",
+          "summary": "حللت الدراسة 26 عينة رواسب سطحية، ووصفت تباين الحبيبات بين البيئات المحمية خلف الشعاب ومقدمتها، مع احتمال إسهام الرياح والأودية في توريد الفتات القاري.",
+          "limit": "الكورنيش الجنوبي؛ لا تنسب العينات إلى خلية جدة التاريخية، ولا إلى سائر الساحل.",
+          "proposed_role": "regional_context",
+          "novelty": "not_assessed",
+          "disposition": "candidate_only"
+        }
+      ]
+    },
+    {
+      "run_id": "pilot-20261129-04",
+      "anchor_article_id": "jubbah_lake_cycles",
+      "cell_id": "568,136",
+      "environment": "صحراوية — سياق حوض جبة",
+      "definition_id": "palaeolandscape",
+      "definition_version": 1,
+      "registry_version": "kdb-v1",
+      "grid_version": "cells-v0.13",
+      "spatial_scope": "regional",
+      "temporal_scope": "deep",
+      "scale": "legacy_hex_reference",
+      "place_terms": [
+        "جبة",
+        "النفود"
+      ],
+      "horizontal_definition_id": "settlement",
+      "query": "Jubbah Saudi Arabia palaeolake sediment lake archaeological research Jubbah basin palaeoenvironment",
+      "source_scope": "public web search",
+      "language": "en",
+      "executed_date": "2026-11-29",
+      "tool_version": "web search/open; build version unavailable",
+      "cost": null,
+      "outcome": "source_candidates",
+      "sources": [
+        {
+          "title": "Hominin Dispersal into the Nefud Desert and Middle Palaeolithic Settlement along the Jubbah Palaeolake, Northern Arabia",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049840",
+          "publication_year": "2012",
+          "access": "readable_section",
+          "locator": "Abstract and Discussion; DOI 10.1371/journal.pone.0049840",
+          "summary": "تصف الدراسة ثلاث مجموعات أثرية طبقية مرتبطة ببحيرة جبة القديمة، وتربط وجودها بفترات رطبة؛ لا تجزم بالنوع البشري الذي أنتج الأدوات.",
+          "limit": "حوض جبة؛ المعلم الموروث إقليمي ولا يحدد مواضع الحفريات.",
+          "proposed_role": "regional_context",
+          "novelty": "not_assessed",
+          "disposition": "candidate_only"
+        }
+      ]
+    },
+    {
+      "run_id": "pilot-20261129-05",
+      "anchor_article_id": "ahsa",
+      "cell_id": "590,144",
+      "environment": "زراعية — الأحساء",
+      "definition_id": "water_management",
+      "definition_version": 1,
+      "registry_version": "kdb-v1",
+      "grid_version": "cells-v0.13",
+      "spatial_scope": "regional",
+      "temporal_scope": "all",
+      "scale": "legacy_hex_reference",
+      "place_terms": [
+        "الأحساء",
+        "الري"
+      ],
+      "horizontal_definition_id": "agriculture",
+      "query": "Al Ahsa oasis irrigation springs groundwater water management study Al Hasa Saudi Arabia",
+      "source_scope": "public web search",
+      "language": "en",
+      "executed_date": "2026-11-29",
+      "tool_version": "web search/open; build version unavailable",
+      "cost": null,
+      "outcome": "source_candidates",
+      "sources": [
+        {
+          "title": "An Assessment of Irrigation Water Quality with Respect to the Reuse of Treated Wastewater in Al-Ahsa Oasis, Saudi Arabia",
+          "url": "https://www.mdpi.com/2073-4441/15/13/2488",
+          "publication_year": "2023",
+          "access": "search_snippet_only",
+          "locator": "Search result abstract excerpt; publisher HTTP 429",
+          "summary": "تتناول الدراسة تقييم نوعية مصادر مياه الري في الأحساء ومقارنتها بمعايير الري، ومنها المياه المعالجة.",
+          "limit": "مصدر موجود فعلًا في الموسوعة؛ لم يفتح الناشر، لا إضافة واقعة جديدة.",
+          "proposed_role": "regional_context",
+          "novelty": "not_assessed",
+          "disposition": "candidate_only"
+        }
+      ]
+    },
+    {
+      "run_id": "pilot-20261129-06",
+      "anchor_article_id": "region_aseer",
+      "cell_id": "572,160",
+      "environment": "جبلية — عسير",
+      "definition_id": "water_management",
+      "definition_version": 1,
+      "registry_version": "kdb-v1",
+      "grid_version": "cells-v0.13",
+      "spatial_scope": "regional",
+      "temporal_scope": "all",
+      "scale": "legacy_hex_reference",
+      "place_terms": [
+        "عسير",
+        "أبها",
+        "النماص"
+      ],
+      "horizontal_definition_id": "flora",
+      "query": "Asir Saudi Arabia mountain terraces soil water conservation study Abha",
+      "source_scope": "public web search",
+      "language": "en",
+      "executed_date": "2026-11-29",
+      "tool_version": "web search/open; build version unavailable",
+      "cost": null,
+      "outcome": "source_candidates",
+      "sources": [
+        {
+          "title": "The effect of terracing on rainwater harvesting, regeneration and growth of Juniperusus procera Hochst. ex Endlicher on the Sarawat mountains in south western Saudi Arabia",
+          "url": "https://academicjournals.org/articles/3088",
+          "publication_year": "2009",
+          "access": "search_snippet_only",
+          "locator": "Search result excerpt; publisher cache miss; DOI 10.5897/IJBC.9000134",
+          "summary": "يصف الملخص دراسة مقارنة لمدرجات غابات أبها والنماص وعلاقتها بحصاد المطر ونمو العرعر.",
+          "limit": "موضوع ممثل سابقًا في مقال مدرجات السروات؛ تعذر فتح المصدر، لا نتيجة إضافية مؤكدة.",
+          "proposed_role": "regional_context",
+          "novelty": "not_assessed",
+          "disposition": "candidate_only"
+        }
+      ]
+    }
+  ]
+}
