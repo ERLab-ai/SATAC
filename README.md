@@ -51,3 +51,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [H3 sparse knowledge growth planning — XXXII-E1](docs/inception/h3-growth-planning-ar.md). Offline task generation, no search execution or publication. Explicit Docker context repair.
 
 [Recorded H3 discovery and article enrichment preview — XXXII-E2](docs/inception/h3-discovery-bukhara-ar.md). `python -m pipelines.h3_discovery_replay` previews two sourced sections for Bukhara without canonical writes.
+
+[Editorial successor staging and directory-grounded discovery — XXXII-E3](docs/inception/h3-editorial-growth-ar.md). Stage-only enrichment and scoped place-name hints; no production publication.
