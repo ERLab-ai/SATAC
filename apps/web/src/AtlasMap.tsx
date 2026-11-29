@@ -12,9 +12,9 @@ import {symbols} from './Encyclopedia';
 import {categoryIcon,gazetteerIcon} from './legacyVisuals';
 import type {ReferenceSettings} from './LayerPanel';
 import MiniMap,{type Extent} from './MiniMap';
-import {loadH3Viewport,type H3Display} from './H3Display';
+import {loadH3Viewport,locateH3Point,type H3Display} from './H3Display';
 type GeoLabel=[string,number,number,'water'|'land'|'city',number];
-export default function AtlasMap({data,selected,onSelect,physical,geoLabels,dated,modernReference,reference,onReference,articles,selectedArticle,onArticleSelect,network,showLinks,journey,focus,directory,directorySelected,onDirectorySelect,routes,routePath,snapshots,comparison,territorySelected,onTerritorySelect,geology,geoLabelsEnabled,geoSelected,onGeoSelect,cells,cellLens,cellStats,cellSelected,onCellSelect,topics,topicSelected,onTopicSelect}:{data:Features;selected:string|null;onSelect:(id:string)=>void;physical:'relief'|'etopo'|'flat'|'hex';geoLabels:boolean;dated:boolean;modernReference:boolean;reference:ReferenceSettings;onReference:(v:ReferenceSettings|((r:ReferenceSettings)=>ReferenceSettings))=>void;articles:ArticleSummary[];selectedArticle:string|null;onArticleSelect:(id:string)=>void;network:EditorialNetwork|null;showLinks:boolean;journey:number|null;focus:[number,number]|undefined;directory:DirectoryEntry[];directorySelected:string|null;onDirectorySelect:(id:string)=>void;routes:RouteNetwork|null;routePath:RoutePath|null;snapshots:Snapshot[];comparison:Snapshot[];territorySelected:string|null;onTerritorySelect:(id:string)=>void;geology:GeologyRecord[];geoLabelsEnabled:boolean;geoSelected:string|null;onGeoSelect:(id:string)=>void;cells:CellData|null;cellLens:Lens;cellStats:CellStats;cellSelected:string|null;onCellSelect:(id:string)=>void;topics:ExtendedTopic[];topicSelected:string|null;onTopicSelect:(id:string)=>void}){
+export default function AtlasMap({data,selected,onSelect,physical,geoLabels,dated,modernReference,reference,onReference,articles,selectedArticle,onArticleSelect,network,showLinks,journey,focus,directory,directorySelected,onDirectorySelect,routes,routePath,snapshots,comparison,territorySelected,onTerritorySelect,geology,geoLabelsEnabled,geoSelected,onGeoSelect,cells,cellLens,cellStats,cellSelected,onCellSelect,topics,topicSelected,onTopicSelect,h3Enabled,onH3Select}:{data:Features;selected:string|null;onSelect:(id:string)=>void;physical:'relief'|'etopo'|'flat'|'hex';geoLabels:boolean;dated:boolean;modernReference:boolean;reference:ReferenceSettings;onReference:(v:ReferenceSettings|((r:ReferenceSettings)=>ReferenceSettings))=>void;articles:ArticleSummary[];selectedArticle:string|null;onArticleSelect:(id:string)=>void;network:EditorialNetwork|null;showLinks:boolean;journey:number|null;focus:[number,number]|undefined;directory:DirectoryEntry[];directorySelected:string|null;onDirectorySelect:(id:string)=>void;routes:RouteNetwork|null;routePath:RoutePath|null;snapshots:Snapshot[];comparison:Snapshot[];territorySelected:string|null;onTerritorySelect:(id:string)=>void;geology:GeologyRecord[];geoLabelsEnabled:boolean;geoSelected:string|null;onGeoSelect:(id:string)=>void;cells:CellData|null;cellLens:Lens;cellStats:CellStats;cellSelected:string|null;onCellSelect:(id:string)=>void;topics:ExtendedTopic[];topicSelected:string|null;onTopicSelect:(id:string)=>void;h3Enabled:boolean;onH3Select:(id:string)=>void}){
  const node=useRef<HTMLDivElement>(null),map=useRef<maplibregl.Map|null>(null),select=useRef(onSelect);
  select.current=onSelect;
  const topicSelect=useRef(onTopicSelect);topicSelect.current=onTopicSelect;
@@ -28,10 +28,13 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  const {borders,grid,texture,rivers,mini}=reference;
  const [glyphsReady,setGlyphsReady]=useState(false),[referenceError,setReferenceError]=useState('');
  const [extent,setExtent]=useState<Extent>({west:30,east:55,south:10,north:40});
- const [h3Enabled,setH3Enabled]=useState(false),[h3Result,setH3Result]=useState<H3Display|null>(null),[h3Error,setH3Error]=useState('');
+ const [h3Result,setH3Result]=useState<H3Display|null>(null),[h3Error,setH3Error]=useState('');
+ const [h3Choice,setH3Choice]=useState(''),[h3PointError,setH3PointError]=useState('');
+ const h3PointRequest=useRef<AbortController|null>(null);
+ const h3Select=useRef(onH3Select);h3Select.current=onH3Select;
  const h3Allowed=physical!=='hex'&&!cells;
  const h3Active=h3Enabled&&h3Allowed;
- useEffect(()=>{if(!h3Allowed)setH3Enabled(false);},[h3Allowed]);
+ useEffect(()=>{setH3Choice('');setH3PointError('');h3PointRequest.current?.abort();return ()=>h3PointRequest.current?.abort();},[h3Active,h3Result]);
  const [toolsOpen,setToolsOpen]=useState(()=>!window.matchMedia('(max-width:760px)').matches);
  const [ready,setReady]=useState(false),[failed,setFailed]=useState(false),[labels,setLabels]=useState<GeoLabel[]>([]);
  useEffect(()=>{const c=new AbortController();fetch('/physical/labels.json',{signal:c.signal}).then(r=>{if(!r.ok)throw Error('labels');return r.json();}).then(setLabels).catch(()=>{if(!c.signal.aborted)setFailed(true);});return ()=>c.abort();},[]);
@@ -92,6 +95,7 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  m.on('mouseenter','directory-points',()=>{m.getCanvas().style.cursor='pointer';});m.on('mouseleave','directory-points',()=>{m.getCanvas().style.cursor='';});
  m.on('click','territory-fill',e=>{const id=e.features?.[0]?.properties?.id;if(typeof id==='string')territorySelect.current(id);});
  m.on('click','geology-fill',e=>{const id=e.features?.[0]?.properties?.id;if(typeof id==='string')geoSelect.current(id);});
+ m.on('click','h3-reference-lines',e=>{const id=e.features?.[0]?.properties?.id;if(typeof id==='string')h3Select.current(id);});
  m.on('click','cell-fill',e=>{const id=e.features?.[0]?.properties?.id;if(typeof id==='string')cellSelect.current(id);});
  return ()=>{observer.disconnect();m.remove();map.current=null;};
  },[]);
@@ -279,12 +283,17 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  return <section className="map-shell" aria-label="الخريطة الجغرافية" aria-describedby="map-keyboard-help"><p id="map-keyboard-help" className="sr-only">يمكن التنقل في الخريطة بمفاتيح الأسهم عند التركيز عليها. استخدم البحث والمعجم واللوحات للوصول إلى السجلات دون الاعتماد على العلامات المرئية.</p><div ref={node} className="map" data-testid="map" data-ready={ready?'true':'false'} data-gazetteer-glyphs={glyphsReady?'ready':'fallback'} dir="ltr"/>
  {failed&&<p className="map-message" role="alert">تعذر عرض جزء من الخريطة. يمكنك استخدام قائمة المواضع.</p>}
  <div className="map-tools-stack"><div className="map-views"><button onClick={()=>map.current?.jumpTo({center:[42,24],zoom:4})}>الجزيرة</button><button onClick={()=>map.current?.jumpTo({center:[0,20],zoom:1})}>العالم</button></div>
- <button className="map-tools-toggle" aria-expanded={toolsOpen} onClick={()=>setToolsOpen(v=>!v)}>أدوات الخريطة</button><div className="reference-controls" hidden={!toolsOpen}><button aria-pressed={borders&&modernReference} disabled={!modernReference} onClick={()=>onReference(r=>({...r,borders:!r.borders}))}>الحدود المعاصرة</button><button aria-pressed={grid} onClick={()=>onReference(r=>({...r,grid:!r.grid}))}>شبكة الإحداثيات</button><button aria-pressed={h3Active} disabled={!h3Allowed} onClick={()=>setH3Enabled(v=>!v)}>الشبكة متعددة المقاييس (تجريبية)</button>{physical==='hex'&&<button aria-pressed={texture} onClick={()=>onReference(r=>({...r,texture:!r.texture}))}>تظليل الشبكة</button>}<button aria-pressed={rivers} onClick={()=>onReference(r=>({...r,rivers:!r.rivers}))}>المجاري المائية</button><button aria-pressed={mini} onClick={()=>onReference(r=>({...r,mini:!r.mini}))}>الخريطة المصغرة</button></div>
+ <button className="map-tools-toggle" aria-expanded={toolsOpen} onClick={()=>setToolsOpen(v=>!v)}>أدوات الخريطة</button><div className="reference-controls" hidden={!toolsOpen}><button aria-pressed={borders&&modernReference} disabled={!modernReference} onClick={()=>onReference(r=>({...r,borders:!r.borders}))}>الحدود المعاصرة</button><button aria-pressed={grid} onClick={()=>onReference(r=>({...r,grid:!r.grid}))}>شبكة الإحداثيات</button>{physical==='hex'&&<button aria-pressed={texture} onClick={()=>onReference(r=>({...r,texture:!r.texture}))}>تظليل الشبكة</button>}<button aria-pressed={rivers} onClick={()=>onReference(r=>({...r,rivers:!r.rivers}))}>المجاري المائية</button><button aria-pressed={mini} onClick={()=>onReference(r=>({...r,mini:!r.mini}))}>الخريطة المصغرة</button></div>
  {referenceError&&<p className="reference-warning" role="status">{referenceError}</p>}</div>
  <div className="map-legend-stack" aria-label="مفاتيح الخريطة">
  {borders&&modernReference&&<div className="border-legend" data-testid="modern-border-legend">حدود دول مرجعية معاصرة · GSHHG / Basemap</div>}
  {grid&&<div className="grid-legend" data-testid="graticule-legend">شبكة إحداثيات 15°</div>}
  {h3Active&&<div className="grid-legend" data-testid="h3-legend" role="status">{h3Error||(h3Result?('H3 · المستوى '+h3Result.resolution+' · '+h3Result.drawn_count+' خلية مرجعية · تغطية تجريبية غير مكتملة'):'جارٍ تحميل الشبكة متعددة المقاييس…')}</div>}
+ {h3Active&&h3Result&&<div className="grid-legend" aria-label="اختيار خلية H3">
+ <label>خلية مرجعية<select aria-label="اختيار خلية H3" value={h3Choice} onChange={e=>setH3Choice(e.target.value)}><option value="">اختر خلية</option>{h3Result.data.features.map(f=><option key={f.properties.id} value={f.properties.id}>{f.properties.id}</option>)}</select></label>
+ <button disabled={!h3Choice} onClick={()=>onH3Select(h3Choice)}>استكشف خلية H3</button>
+ <button onClick={()=>{if(!map.current)return;const pos=map.current.getCenter();h3PointRequest.current?.abort();const c=new AbortController();h3PointRequest.current=c;setH3PointError('');locateH3Point(pos.lng,pos.lat,h3Result.resolution,c.signal).then(r=>{if(!c.signal.aborted)onH3Select(r.cell_id);}).catch(()=>{if(!c.signal.aborted)setH3PointError('تعذر تحديد الخلية.');});}}>خلية مركز الخريطة H3</button>
+ {h3PointError&&<p role="alert">{h3PointError}</p>}</div>}
 
  {network&&(showLinks||journey!==null)&&<div className="editorial-legend" data-testid="editorial-legend">خطوط موضوعية · ليست مسارات تاريخية</div>}
  {directory.length>0&&<div className="directory-legend" data-testid="directory-map-count">{directory.length} مواضع مرجعية · {directory[0].collection==='historical'?'المعجم التاريخي':'العينة المعاصرة'}</div>}

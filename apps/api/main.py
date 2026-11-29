@@ -438,6 +438,56 @@ def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
     return result
 
 
+@app.get("/api/v1/h3/point")
+def h3_point(lon: float=Query(...,ge=-180,le=180),lat: float=Query(...,ge=-90,le=90),
+             resolution: int=Query(...,ge=0,le=15)):
+    try:
+        from pipelines.h3_foundation import point_cell, load_spec
+        load_spec()
+        return {"grid_version":"satac-h3-v1","cell_id":point_cell([lon,lat],resolution),
+                "resolution":resolution}
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_point") from None
+
+
+@app.get("/api/v1/h3/cells/{cell}/articles")
+def h3_cell_articles(cell: str,release: UUID=Query(...),
+                     era: Literal["all","deep","ancient","islamic","states","modern"]="all"):
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,point_cell,load_spec
+        load_spec()
+        info=cell_info(valid_cell(cell),0)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    with reader() as conn:
+        rid=resolve_release(conn,release)
+        filters=["release_id=%s"];args=[rid]
+        if era!="all":
+            filters.append("article->'eras' ? %s");args.append(era)
+        rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(filters)
+                          +" ORDER BY article->>'id' LIMIT 501",args).fetchall()
+    keys=("id","title","subtitle","category","art","eras","location","summary","short_name","heritage_status")
+    articles=[]
+    for r in rows[:500]:
+        a=r["article"]
+        try:
+            match=point_cell(a.get("location"),info["resolution"])==cell
+        except ValueError:
+            match=False
+        if match:
+            articles.append({k:a[k] for k in keys if k in a})
+    return {"release_id":str(rid),"grid_version":"satac-h3-v1","cell_id":cell,
+            "resolution":info["resolution"],"area_km2":info["area_km2"],
+            "area_model":info["area_model"],"center_lonlat":info["center_lonlat"],
+            "articles":articles,"article_role":"reference_anchor_only",
+            "truncated":len(rows)>500,"local_presence_asserted":False,
+            "temporal_extent_asserted":False,"spatial_domain":"unclassified"}
+
+
 @app.get("/api/v1/articles/{slug}")
 def article(slug: str,release: UUID | None=None,include_inbound: bool=False,include_related_anchors: bool=False):
     if not re.fullmatch(r"[a-z0-9_]{1,80}",slug): raise HTTPException(404,"article_not_found")

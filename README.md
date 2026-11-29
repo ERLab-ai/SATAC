@@ -45,3 +45,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [H3 CI recovery — XXXII-C2c](docs/inception/h3-ci-recovery-ar.md): corrected invalid YAML plain scalar; verify all push-triggered foundation jobs before atlas integration.
 
 [Optional H3 atlas reference outlines — XXXII-D1](docs/inception/h3-atlas-overlay-ar.md). Off by default, candidate outlines only, no knowledge transfer or replacement of legacy atlas.
+
+[H3 place exploration — XXXII-D2](docs/inception/h3-place-card-ar.md). Release-specific reference anchors and layer-panel control; no local factual attribution.
