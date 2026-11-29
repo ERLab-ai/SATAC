@@ -40,6 +40,40 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                     self.assertTrue(row["article"]["bibliography"])
                 self.assertIn("jazan_salt_diapir",[x["id"] for x in get("/api/v1/articles",q="قبة الملح",era="modern")["articles"]])
                 self.assertNotIn("jazan_salt_diapir",{x["id"] for x in get("/api/v1/articles",FIRST)["articles"]})
+                # XXXII-E3: stage an editorial successor on the same claim, without
+                # changing either the current release or the original article.
+                from pipelines.stage_h3_bukhara_enrichment import stage as stage_enrichment
+                from pipelines.import_genesis_places import uid
+                old = conn.execute("""SELECT m.version_id FROM knowledge.release_member m
+                    JOIN knowledge.claim_version v ON v.id=m.version_id
+                    WHERE m.release_id=%s AND v.claim_id=%s""",
+                    (R,uid("article-claim:bukhara_city"))).fetchone()[0]
+                before = get("/api/v1/articles/bukhara_city")["article"]
+                self.assertEqual(len(before["sections"]),3)
+                with self.assertRaises(ValueError):
+                    stage_enrichment(conn,UUID("00000000-0000-4000-8000-000000000001"))
+                successor = stage_enrichment(conn,old)
+                self.assertEqual(successor,stage_enrichment(conn,old))
+                self.assertNotEqual(successor,old)
+                self.assertEqual(conn.execute("SELECT supersedes_id FROM knowledge.claim_version WHERE id=%s",(successor,)).fetchone()[0],old)
+                self.assertGreaterEqual(conn.execute("SELECT count(*) FROM knowledge.evidence WHERE version_id=%s",(successor,)).fetchone()[0],3)
+                conn.commit()
+                self.assertEqual(get("/api/v1/articles/bukhara_city")["article"],before)
+                self.assertIsNone(conn.execute("SELECT 1 FROM knowledge.release_member WHERE version_id=%s",(successor,)).fetchone())
+                # Publication exclusively in disposable CI, through existing release service.
+                revision = UUID("a3700000-0000-4000-8000-000000000002")
+                old_members = [r[0] for r in conn.execute("SELECT version_id FROM knowledge.release_member WHERE release_id=%s",(R,))]
+                self.assertIn(old,old_members)
+                conn.execute("SELECT knowledge.publish(%s,%s)",(revision,[successor if v==old else v for v in old_members]))
+                conn.commit()
+                enriched = get("/api/v1/articles/bukhara_city",revision)["article"]
+                self.assertEqual(len(enriched["sections"]),5)
+                self.assertEqual(enriched["sections"][:3],before["sections"])
+                self.assertEqual(len(enriched["bibliography"]),len(before["bibliography"])+2)
+                self.assertEqual(enriched["id"],before["id"])
+                self.assertEqual(enriched["location"],before["location"])
+                self.assertEqual(len(get("/api/v1/articles",revision)["articles"]),500)
+                self.assertEqual(get("/api/v1/articles/bukhara_city",R)["article"],before)
             finally:
                 conn.rollback()
                 conn.execute("UPDATE knowledge.current_release SET release_id=%s",(prior,))
