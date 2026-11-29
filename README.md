@@ -37,3 +37,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Owner-approved hierarchical H3 direction — XXXII-B](docs/inception/h3-spatial-foundation-ar.md). Install `pipelines/requirements-h3.txt`, then run `python -m pipelines.h3_foundation --resolution 4`. Angular grid is comparison-only; legacy map unchanged.
 
 [Inherited coastal center-mask audit — XXXII-C1](docs/inception/coastal-reference-audit-ar.md). Owner archive required for reproduction; optional H3 grouping is sample-only, not land/sea polygon classification. H3 runtime and viewport integration remain pending verification.
+
+[Bounded H3 viewport planning — XXXII-C2a](docs/inception/h3-viewport-planning-ar.md). Run `python -m pipelines.h3_viewport --bounds 38 20 40 22 --zoom 4 --plan-only` without H3. Sample preview only; no map integration or exhaustive coverage.
