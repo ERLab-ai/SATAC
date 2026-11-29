@@ -12,3 +12,6 @@ Scope: entire repository. Apply the owner's v1.2 knowledge publication policy; o
 - Preserve v0.13 behavior as a reference, but do not label legacy content verified without verification.
 - Submit changes on branches with focused commits and reviewable PRs. Report actual test commands/results and blockers. Do not claim unrun tests passed.
 - Keep design deviations explicit and record accepted decisions as ADRs. Do not advance phases without owner review and objective evidence.
+
+## SATAC II — XXXI
+Read the [29 November inception reference](docs/inception/SATAC_Inception_Strategy_Architecture_Roadmap_v1.2_2026-11-29_AR.md) and [reconciliation and inventory](docs/inception/spatial-knowledge-foundation-ar.md). Cultural media first; cells are spatial indices, not articles or entities. Grow by reusable definitions and scoped discovery; no fabricated local presence or completion. Preserve existing publication/correction policy and authorized release controls: do not add a source/review completeness gate or a sensitivity-based hold; no external veto. The newer document contains conflicting source/review wording; record it for owner resolution rather than silently replacing executable policy. No production release in this slice.

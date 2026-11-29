@@ -21,6 +21,8 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Audit article catalog and bibliography structure
         run: python -m pipelines.audit_article_catalog
+      - name: Spatial foundation candidate inventory
+        run: python -m pipelines.audit_spatial_foundation
   database:
     runs-on: ubuntu-24.04
     timeout-minutes: 20

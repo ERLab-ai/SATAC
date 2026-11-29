@@ -21,3 +21,7 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Geology candidate](docs/inception/geology-candidate.md): original 44 geological provinces and 12 volcano reference records, release-scoped spatial associations.
 
 [Operational readiness candidate](docs/inception/operational-readiness-candidate.md): localhost Compose runtime, atomic migration ledger, explicit initial release proposal, isolated backup/restore drill. No public deployment.
+
+## SATAC II — XXXI-A/B
+
+[Inception v1.2, 2026-11-29 (exact owner-provided reference)](docs/inception/SATAC_Inception_Strategy_Architecture_Roadmap_v1.2_2026-11-29_AR.md) and [spatial foundation inventory and contract reconciliation](docs/inception/spatial-knowledge-foundation-ar.md). Run `python -m pipelines.audit_spatial_foundation` for the offline candidate inventory; add `--include-cells --output /tmp/satac-grid.json` for per-cell derived geometry. Existing owner-directed publication/correction policy remains operational pending explicit reconciliation of conflicting wording; no publication or migration in this slice.
