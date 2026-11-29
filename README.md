@@ -57,3 +57,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Recorded regional discovery — Wasit and Hatra (XXXII-E4)](docs/inception/h3-regional-discovery-ar.md). Replay scoped discoveries and stage the Hatra editorial successor without production publication.
 
 [External geographic discovery — XXXII-E5](docs/inception/h3-external-geographic-discovery-ar.md). Attributed reference-point sample, deferred-task planning and geographic scope validation.
+
+[Cumulative H3 growth cycle — XXXII-E6](docs/inception/h3-growth-cycle-ar.md). Scoped research history, bounded next-cycle priorities and coastal observation replay.

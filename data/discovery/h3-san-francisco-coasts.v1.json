@@ -1,0 +1,39 @@
+{
+  "version": "h3-growth-record-v1",
+  "run_id": "h3-20261129-san-francisco-coasts-01",
+  "date": "2026-11-29",
+  "original_task_id": "e47c480d38b7ec2013fa2d17d6547cabeaea968ec9d2775fde7068efa825183e",
+  "external_reference_key": "us-ca-golden-gate",
+  "scope": "regional",
+  "queries": [
+    "USGS San Francisco Bay environmental setting Golden Gate estuary circulation north south 1985"
+  ],
+  "query_note": "One actual search returned the two additional studies; opened institutional abstract pages. Revisited E5 contextual topic, not a claim of semantic novelty.",
+  "sources": [
+    {
+      "title": "Time scales of circulation and mixing processes of San Francisco Bay waters",
+      "url": "https://www.usgs.gov/publications/time-scales-circulation-and-mixing-processes-san-francisco-bay-waters",
+      "published": "1985",
+      "locator": "Abstract: contrasting reaches, spring/neap tides, residence times",
+      "access": "readable_abstract"
+    },
+    {
+      "title": "A review of circulation and mixing studies of San Francisco Bay, California",
+      "url": "https://www.usgs.gov/publications/a-review-circulation-and-mixing-studies-san-francisco-bay-california",
+      "published": "1987",
+      "locator": "Abstract: paragraphs on delta discharge and net circulation",
+      "access": "readable_abstract"
+    }
+  ],
+  "observation": "توضح دراسات منشورة في 1985 و1987 اختلاف دوران المياه بين شمال خليج سان فرانسيسكو وجنوبه؛ يتأثر الشمال بتدفق المياه العذبة من الدلتا، ويغلب أثر المد والرياح في الجنوب خلال انخفاض التدفق. وتتغير أزمنة مكوث المياه بحسب الموسم والجزء المدروس، وتؤثر دورة المد الربيعي والمحاقي في الخلط. هذه أوصاف للدراسات التاريخية وليست قياسات حالية أو وصفًا لشاطئ بعينه.",
+  "disposition": "regional_observation_candidate",
+  "coverage": "partial",
+  "scope_note": "بحث في الخليج وممره المحيطي؛ لا إثبات لامتداد ساحلي داخل الخلية ولا حالة مائية لعام 1945. لا إضافة لمقال الأمم المتحدة لأن الموضوع مستقل.",
+  "access_limits": [
+    "Publisher warehouse alternate links for the two papers returned HTTP 403; USGS public abstract pages were readable. Full texts not inspected."
+  ],
+  "local_presence_asserted": false,
+  "temporal_extent_asserted": false,
+  "publication_decision": null,
+  "cost": null
+}
