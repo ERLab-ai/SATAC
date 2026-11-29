@@ -15,7 +15,9 @@
     "site:geonames.org East River New York coordinates",
     "site:geonames.org East River 40.7870456 5116040",
     "site:geonames.org/search.html Al-Kut 45.818 Iraq Wasit",
-    "GeoNames data license CC BY 4.0 geographic database attribution"
+    "GeoNames data license CC BY 4.0 geographic database attribution",
+    "site:geonames.org Golden Gate California strait coordinates San Francisco",
+    "site:geonames.org San Francisco Bay coordinates latitude longitude California"
   ],
   "records": [
     {
@@ -77,11 +79,42 @@
       ],
       "source_url": "https://www.geonames.org/advanced-search.html?country=US&q=New+York&startRow=2450",
       "locator": "Result East River (2456), New York, coordinates 40.7870456 -73.917637"
+    },
+    {
+      "key": "us-ca-golden-gate",
+      "provider_id": null,
+      "name": "Golden Gate",
+      "label_ar": "البوابة الذهبية",
+      "feature_kind": "waterway",
+      "country": "US",
+      "region": "California",
+      "point": [
+        -122.48503,
+        37.81779
+      ],
+      "source_url": "https://www.geonames.org/advanced-search.html?country=US&q=San+Francisco&startRow=300",
+      "locator": "Golden Gate / Chrysopylae, California, coordinates 37.81779 -122.48503"
+    },
+    {
+      "key": "us-ca-san-francisco-bay",
+      "provider_id": null,
+      "name": "San Francisco Bay",
+      "label_ar": "خليج سان فرانسيسكو",
+      "feature_kind": "waterway",
+      "country": "US",
+      "region": "California",
+      "point": [
+        -122.280247,
+        37.708264
+      ],
+      "source_url": "https://www.geonames.org/search.html?q=Bucht&startRow=100",
+      "locator": "San Francisco Bay aliases, California, coordinates 37.708264 -122.280247"
     }
   ],
   "limitations": [
     "Search result snippets and search tables supplied coordinates; interactive GeoNames record views did not reliably return coordinates in the text reader.",
     "Provider IDs omitted where not independently confirmed; SATAC keys identify this snapshot only.",
-    "No external historical presence, coverage, coastal extent, or article relationship is asserted."
+    "No external historical presence, coverage, coastal extent, or article relationship is asserted.",
+    "East River is a negative control: article un is anchored in San Francisco, not New York. Do not assign it by organization-name similarity."
   ]
 }
