@@ -21,6 +21,7 @@ def replay(root=ROOT, path=MANIFEST):
     hints = directory_report(m["resolution"], m["limit"], root)
     tasks = {t["task_id"]:t for t in hints["tasks"]}
     index = build(root)
+    definitions = {d['id']: d for d in index['registry']['definitions']}
     seen = set()
     candidates = []
     articles = {}
@@ -49,7 +50,10 @@ def replay(root=ROOT, path=MANIFEST):
                     or any(x["article_id"] == t["hint"] for x in h["article_anchor_hints"])):
                 raise ValueError("unmatched name hint")
             seen.add(ident)
-            original = task(index,t["cell_id"],t["definition_id"],"cell")
+            original = task(index,t["cell_id"],t["definition_id"],"cell",
+                            definitions[t["definition_id"]]["temporal_scope"])
+            if original["task_id"] != ident:
+                raise ValueError("original task identity mismatch")
             regional = task(index,t["cell_id"],t["definition_id"],"regional",
                             original["temporal_scope"],run["place_terms"])
             derived.append({"original_task_id":ident,"regional_task":regional,
