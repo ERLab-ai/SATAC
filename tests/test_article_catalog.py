@@ -56,3 +56,30 @@ class ArticleCatalogTest(unittest.TestCase):
         tree = ast.parse(path.read_text(encoding="utf-8"))
         names = {node.name for node in tree.body if isinstance(node, ast.FunctionDef)}
         self.assertTrue({"load", "load_collection", "stage_collection", "stage"} <= names)
+
+    def test_all_importers_bind_shared_stage_helper(self):
+        # Run in the dependency-free reference job, before PostGIS setup.
+        import ast
+        root = catalog.ROOT.parents[1] / "pipelines"
+        for filename, _ in catalog.COLLECTIONS:
+            slug = filename.removesuffix(".v1.json")
+            with self.subTest(collection=slug):
+                tree = ast.parse((root / ("import_" + slug + ".py")).read_text(encoding="utf-8"))
+                funcs = {node.name: node for node in tree.body if isinstance(node, ast.FunctionDef)}
+                self.assertTrue({"load", "stage"} <= funcs.keys())
+                calls = [node for node in ast.walk(funcs["stage"])
+                         if isinstance(node, ast.Call) and isinstance(node.func, ast.Name)]
+                self.assertIn("stage_collection", {node.func.id for node in calls})
+                if slug == "natural_history":
+                    self.assertIn("stage_collection", funcs)
+                else:
+                    imports = [alias for node in tree.body
+                               if isinstance(node, ast.ImportFrom)
+                               and node.module == "pipelines.import_natural_history"
+                               for alias in node.names]
+                    self.assertTrue(any(alias.name == "stage_collection"
+                                        and alias.asname in (None, "stage_collection")
+                                        for alias in imports))
+                loader_calls = [node.func.id for node in ast.walk(funcs["load"])
+                                if isinstance(node, ast.Call) and isinstance(node.func, ast.Name)]
+                self.assertEqual(loader_calls, ["load_registered"])
