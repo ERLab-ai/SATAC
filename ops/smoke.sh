@@ -52,6 +52,7 @@ curl -fsS http://127.0.0.1:18080/api/v1/articles/dadan_kingdom | python -c 'impo
 curl -fsS http://127.0.0.1:18080/api/v1/articles/khaybar_natah | python -c 'import sys,json;d=json.load(sys.stdin);assert len(d["article"]["sections"])==3 and len(d["related_topics"])==5'
 curl -fsS http://127.0.0.1:18080/api/v1/articles/green_arabia | python -c 'import sys,json;d=json.load(sys.stdin);assert len(d["article"]["sections"])==3 and len(d["article"]["bibliography"])==2 and len(d["related_topics"])==4'
 curl -fsS http://127.0.0.1:18080/api/v1/cells | python -c 'import sys,json;assert len(json.load(sys.stdin)["cells"])==2480'
+curl -fsS 'http://127.0.0.1:18080/api/v1/h3/viewport?bbox=38,20,40,22&zoom=4' | python -c 'import sys,json;d=json.load(sys.stdin);assert d["drawn_count"]>0 and not d["complete_viewport_coverage"]'
 curl -fsS 'http://127.0.0.1:18080/api/v1/routes/path?start=MAKKA_398E213N_S_JAZI&end=MADINA_396E244N_S_JAZI' | python -c 'import sys,json;assert json.load(sys.stdin)["meters"]==392496'
 curl -fsS http://127.0.0.1:18080/physical/manifest.json | python -c 'import sys,json;assert len(json.load(sys.stdin)["files"])==52'
 curl -fsSI http://127.0.0.1:18080/ | grep -qi 'content-security-policy:'

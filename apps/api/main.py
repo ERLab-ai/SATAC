@@ -6,6 +6,7 @@ from pathlib import Path
 from contextlib import contextmanager
 from decimal import Decimal
 from typing import Literal
+from threading import BoundedSemaphore
 from uuid import UUID
 
 import psycopg
@@ -15,6 +16,33 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse, Response
 
 app = FastAPI(title="SATAC Public API", version="0.14.0-dev", description="Release-scoped public knowledge; astronomical years are decimal strings.")
+# Separate small concurrency budget for optional computational geometry.
+H3_SLOTS = BoundedSemaphore(2)
+
+
+@app.get("/api/v1/h3/viewport")
+def h3_viewport(bbox: str=Query(...,max_length=128), zoom: float=Query(...,ge=0,le=24)):
+    # Pure reference geometry, independent of releases; no private or public claims.
+    from pipelines.h3_viewport import plan_viewport
+    try:
+        bounds=[float(x) for x in bbox.split(",")]
+        plan_viewport(bounds,zoom)
+    except (ValueError,TypeError,OverflowError):
+        raise HTTPException(422,"invalid_viewport") from None
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        from pipelines.h3_display import display_candidates
+        result=display_candidates(bounds,zoom)
+        if result is None:
+            raise HTTPException(503,"grid_unavailable")
+        return result
+    except (ImportError,OSError,ValueError):
+        raise HTTPException(503,"grid_unavailable") from None
+    finally:
+        H3_SLOTS.release()
+
+
 YEAR = re.compile(r"^-?[0-9]{1,31}$")
 MAX_YEAR = 10**30
 

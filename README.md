@@ -43,3 +43,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Resource-isolated H3 overlap candidates — XXXII-C2b](docs/inception/h3-coverage-candidate-ar.md). Pinned CI wheel hash and bounded worker; actual H3 runtime verification and map integration still required.
 
 [H3 CI recovery — XXXII-C2c](docs/inception/h3-ci-recovery-ar.md): corrected invalid YAML plain scalar; verify all push-triggered foundation jobs before atlas integration.
+
+[Optional H3 atlas reference outlines — XXXII-D1](docs/inception/h3-atlas-overlay-ar.md). Off by default, candidate outlines only, no knowledge transfer or replacement of legacy atlas.

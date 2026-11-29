@@ -5,6 +5,10 @@ COPY apps/api/requirements.lock.txt /tmp/requirements.lock.txt
 RUN python -m pip install --no-cache-dir pip==26.3 && python -m pip install --no-cache-dir --no-deps --only-binary=:all: -r /tmp/requirements.lock.txt && python -m pip check
 RUN groupadd -g 10001 satac && useradd -u 10001 -g 10001 -M -s /usr/sbin/nologin satac
 FROM base AS runtime
+COPY pipelines/requirements-h3-ci.lock.txt /tmp/requirements-h3-ci.lock.txt
+RUN python -m pip install --no-cache-dir --require-hashes --no-deps --only-binary=:all: -r /tmp/requirements-h3-ci.lock.txt
+COPY pipelines/h3_display.py pipelines/h3_coverage.py pipelines/h3_viewport.py pipelines/h3_foundation.py pipelines/audit_spatial_foundation.py pipelines/audit_article_catalog.py pipelines/article_catalog.py pipelines/
+COPY ontology/h3_grid.v1.json ontology/h3_grid.v1.json
 COPY apps/api/main.py apps/api/main.py
 COPY contracts/route_graph.py contracts/route_graph.py
 USER 10001:10001
