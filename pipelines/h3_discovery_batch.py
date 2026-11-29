@@ -152,12 +152,15 @@ def replay(root=ROOT, path=MANIFEST):
     completed = {r["original_task_id"] for r in history}
     used_plans = {r["regional_task_id"] for r in history}
     remaining = [p for p in cycle["selected"] if p["plan"]["task_id"] not in used_plans]
+    gaps = [{**g,"regional_runs":sorted({r["run_id"] for r in history
+                                         if r["original_task_id"]==g["original_task_id"]})}
+            for g in cycle["original_gaps"]]
     return {"batch_id":batch["batch_id"],"baseline_history_fingerprint":cycle["history_fingerprint"],
             "history":history,"history_fingerprint":digest(history),"results":results,
             "batch_research_runs":len(results),"unique_linked_research_runs":len({r["run_id"] for r in history}),
             "regional_original_tasks_addressed":len(completed),
             "unaddressed_original_task_ids":sorted(set(original_gaps)-completed),
-            "remaining_selected_plans":remaining,"original_gaps":cycle["original_gaps"],
+            "remaining_selected_plans":remaining,"original_gaps":gaps,
             "local_tasks_completed":0,"canonical_writes":0,"publication_decision":None}
 
 
