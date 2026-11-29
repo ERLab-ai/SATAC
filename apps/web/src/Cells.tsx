@@ -1,5 +1,6 @@
 import type {CellData,CellMetric,ArticleSummary,DirectoryEntry,ExtendedTopic} from './api';
 import {topicKey,topicTitle} from './ExtendedTopics';
+import PlaceCard from './PlaceCard';
 export type Lens='water'|'articles'|'historical'|'modern';
 export const lensNames:Record<Lens,string>={water:'أطوال المجاري المائية',articles:'الموضوعات الموسوعية',historical:'المواضع التاريخية',modern:'المواضع المعاصرة'};
 export type CellStats=Map<string,{articles:ArticleSummary[];historical:DirectoryEntry[];modern:DirectoryEntry[];extended:ExtendedTopic[]}>;
@@ -19,7 +20,7 @@ export function stats(rows:CellMetric[],articles:ArticleSummary[],directory:Dire
 }
 export function cellBin(c:CellMetric,lens:Lens,s:CellStats){const n=lens==='water'?c.water_km:s.get(c.id)?.[lens].length??0;return lens==='water'?(n===0?0:n<25?1:n<75?2:3):(n===0?0:n===1?1:n<4?2:3);}
 export const colors=(lens:Lens)=>lens==='water'?['#657466','#507e91','#3c9aaf','#8dd6d8']:['#657466','#9c8654','#d7a657','#ffe09a'];
-export default function Cells({data,lens,onLens,selected,onSelect,stats:counts,dated,onClose,error,onArticle,onDirectory,onProvince,onTopic}:{data:CellData|null;lens:Lens;onLens:(v:Lens)=>void;selected:string|null;onSelect:(v:string|null)=>void;stats:CellStats;dated:boolean;onClose:()=>void;error:string;onArticle:(id:string)=>void;onDirectory:(id:string)=>void;onProvince:(id:number)=>void;onTopic:(id:string)=>void}){
+export default function Cells({data,lens,onLens,selected,onSelect,stats:counts,dated,onClose,error,onArticle,onDirectory,onProvince,onTopic,release,theme,active,knowledgeLens,onKnowledgeLens}:{data:CellData|null;lens:Lens;onLens:(v:Lens)=>void;selected:string|null;onSelect:(v:string|null)=>void;stats:CellStats;dated:boolean;onClose:()=>void;error:string;onArticle:(id:string)=>void;onDirectory:(id:string)=>void;onProvince:(id:number)=>void;onTopic:(id:string)=>void;release:string;theme:string;active:boolean;knowledgeLens:string;onKnowledgeLens:(v:string)=>void}){
  const row=data?.cells.find(x=>x.id===selected),s=row?counts.get(row.id):undefined;
  return <aside className="encyclopedia floating-panel" aria-label="التحليل المكاني"><button className="panel-close" aria-label="إغلاق التحليل" onClick={onClose}>×</button><h2>الأرض والماء والعمران</h2>
  <p className="muted">خلايا إقليمية غير متساوية المساحة؛ جغرافيا مرجعية معاصرة. لا تقيس توفر الماء أو السكان أو الاحتياطيات.</p>{error&&<p role="alert">{error}</p>}
@@ -29,7 +30,8 @@ export default function Cells({data,lens,onLens,selected,onSelect,stats:counts,d
  <label>اختيار خلية<select aria-label="معرف الخلية" value={selected??''} onChange={e=>onSelect(e.target.value||null)}><option value="">اختر خلية أو انقر الخريطة</option>{data?.cells.map(c=><option key={c.id}>{c.id}</option>)}</select></label>
  {row&&<article><h3>الخلية {row.id}</h3><p dir="ltr">{center(row).map(x=>x.toFixed(2)).join(', ')}</p><p data-testid="cell-area">{row.area_km2} كم² · مساحة الخلية الكاملة</p><p data-testid="cell-water">{row.water_km} كم · مجارٍ مرسومة</p>
  <p className="muted">قياسات WGS84 الموروثة؛ لا تعني جريان الماء أو توفره. قد تشمل الخلية جزءًا من البحر.</p>
- <h3>السجلات المعروضة داخل الخلية</h3><p>{s?.articles.length??0} موضوعات · {s?.historical.length??0} مواضع تاريخية · {s?.modern.length??0} مواضع معاصرة</p>
+ <PlaceCard row={row} release={release} theme={theme} dated={dated} active={active} lens={knowledgeLens} onLens={onKnowledgeLens} onArticle={onArticle}/>
+ <h3>معالم الطبقات المعروضة داخل الخلية</h3><p>{s?.articles.length??0} موضوعات · {s?.historical.length??0} مواضع تاريخية · {s?.modern.length??0} مواضع معاصرة</p>
  {s?.articles.map(a=><button key={a.id} onClick={()=>onArticle(a.id)}>{a.title}</button>)}
  {[...(s?.historical??[]),...(s?.modern??[])].map(a=><button key={a.entity_id} onClick={()=>onDirectory(a.entity_id)}>{a.record.name}</button>)}
  {!!s?.extended.length&&<section><h3>موضوعات إضافية في الخلية</h3>{s.extended.map(t=><button key={topicKey(t)} onClick={()=>onTopic(topicKey(t))}>{topicTitle(t)}</button>)}</section>}
