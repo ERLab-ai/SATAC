@@ -62,7 +62,7 @@ class ArticleStagingContractTest(unittest.TestCase):
                         for s in originals[key]["sources"]])
                     namespace = "bronze-iron-age-v2" if key == "umm_an_nar_culture" and slug == "bronze_iron_age" else slug.replace("_","-") + "-v1"
                     self.assertEqual(vid, uid(namespace + ":" + key))
-        self.assertEqual(len(seen), 425)
-        self.assertEqual(len(conn.versions), 425)
-        self.assertEqual(len(conn.evidence), 425)
-        self.assertEqual(len(conn.source_hashes), 425)
+        self.assertEqual(len(seen), 450)
+        self.assertEqual(len(conn.versions), 450)
+        self.assertEqual(len(conn.evidence), 450)
+        self.assertEqual(len(conn.source_hashes), 450)
