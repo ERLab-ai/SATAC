@@ -1,0 +1,1189 @@
+{
+  "collection": "satac-civilizational-institutions-v1",
+  "anchor_note": "المعالم موروثة من مقالات سابقة، مرجع حضري أو إقليمي؛ لا تحدد مواقع القطع أو منشآت بعينها. مسودات تحريرية تستند إلى الملخصات وصفحات المؤسسات المتاحة، لا تحقق ذريًا أو اعتمادًا بشريًا.",
+  "sources": {
+    "coins": [
+      "Coinage of the pre-Islamic Arabian kingdoms — Islam Museum",
+      "https://www.islam.museum/en/concept/pre-islamic-arabian-coinage/"
+    ],
+    "coinpaper": [
+      "Coins of Arab Kingdoms before Islam — Abgadiyat",
+      "https://www.bibalex.org/writingandscriptscenter/abgadiyat/Attachments/Issues/Articles/Coins_of_Arab_Kingdoms_before_Islam.pdf"
+    ],
+    "darb": [
+      "The Darb al-Bakrah: Catalogue of the Inscriptions (2018)",
+      "https://www.academia.edu/172168564/The_Darb_al_Bakrah_A_Caravan_Route_in_North_West_Arabia_Discovered_by_Ali_I_al_Ghabban_Catalogue_of_the_Inscriptions"
+    ],
+    "hegra": [
+      "Hegra Archaeological Site — UNESCO",
+      "https://whc.unesco.org/en/list/1293/"
+    ],
+    "name": [
+      "Tombs of Hegra — Google Arts & Culture",
+      "https://artsandculture.google.com/asset/tombs-of-hegra/OAHFRhJcoFjElg"
+    ],
+    "ociana": [
+      "Online Corpus of the Inscriptions of Ancient North Arabia — University of Oxford",
+      "https://www.ames.ox.ac.uk/online-corpus-inscriptions-ancient-north-arabia-ociana"
+    ],
+    "ociana_data": [
+      "OCIANA dataset — Oxford University Research Archive",
+      "https://ora.ox.ac.uk/objects/uuid%3A08a60ae8-e61d-486e-9ef1-836ca71d904c"
+    ],
+    "jeddah": [
+      "Historic Jeddah, the Gate to Makkah — UNESCO",
+      "https://whc.unesco.org/en/list/1361/"
+    ],
+    "jeddah_decision": [
+      "World Heritage Committee decision on Historic Jeddah — UNESCO",
+      "https://whc.unesco.org/en/decisions/6107/"
+    ],
+    "jeddah_arch": [
+      "Explore Historic Jeddah: Architecture — Google Arts & Culture",
+      "https://artsandculture.google.com/project/jeddah-historic-district/architecture"
+    ],
+    "steam": [
+      "Empire and the Hajj: Pilgrims, Plagues, and Pan-Islam under British Surveillance, 1865–1908",
+      "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/empire-and-the-hajj-pilgrims-plagues-and-panislam-under-british-surveillance-18651908/AF8E70EB73A60C5D6D358C67CF16396A"
+    ],
+    "kamaran": [
+      "Cholera, Pilgrimage, and International Politics of Sanitation: The Quarantine Station on the Island of Kamaran",
+      "https://www.cambridge.org/core/books/abs/plague-and-contagion-in-the-islamic-mediterranean/cholera-pilgrimage-and-international-politics-of-sanitation-the-quarantine-station-on-the-island-of-kamaran/DB2D48013891EEDB9B5F422141841540"
+    ],
+    "heritage": [
+      "The History of the Hajj as Heritage — ZMO",
+      "https://www.zmo.de/en/publications/publication-search/the-history-of-the-hajj-as-heritage"
+    ],
+    "libraries": [
+      "History of Libraries in Hejaz — Saudipedia",
+      "https://saudipedia.com/en/history-of-libraries-in-hejaz"
+    ],
+    "fal": [
+      "Al-Falah Private Schools — Saudipedia",
+      "https://saudipedia.com/en/al-falah-private-schools"
+    ],
+    "school": [
+      "Dar al-Tawheed School — Saudipedia",
+      "https://saudipedia.com/en/dar-al-tawheed-school"
+    ],
+    "education": [
+      "Education in Saudi Arabia — Saudipedia",
+      "https://saudipedia.com/en/education-in-saudi-arabia"
+    ],
+    "college": [
+      "When Did University Education Begin in Saudi Arabia? — Saudipedia",
+      "https://saudipedia.com/en/when-did-university-education-begin-in-saudi-arabia"
+    ],
+    "uqu": [
+      "Umm al-Qura University — Saudipedia",
+      "https://saudipedia.com/en/umm-al-qura-university"
+    ],
+    "printing": [
+      "Printing and Publishing During the Reign of King Abdulaziz — Saudipedia",
+      "https://saudipedia.com/en/printing-and-publishing-during-the-reign-of-king-abdulaziz"
+    ],
+    "press": [
+      "Journalism During the Reign of King Abdulaziz — Saudipedia",
+      "https://saudipedia.com/en/journalism-during-the-reign-of-king-abdulaziz"
+    ],
+    "gazette": [
+      "Umm al-Qura Newspaper — Saudipedia",
+      "https://saudipedia.com/en/umm-al-qura-newspaper"
+    ],
+    "radio": [
+      "Saudi Radio — Saudipedia",
+      "https://saudipedia.com/en/saudi-radio"
+    ],
+    "tv": [
+      "When Did Saudi TV Broadcasting Start? — Saudipedia",
+      "https://saudipedia.com/en/when-did-saudi-tv-broadcasting-start"
+    ],
+    "comm": [
+      "Communications and Information Technology Sector in Saudi Arabia — Saudipedia",
+      "https://saudipedia.com/en/communications-and-information-technology-sector-in-saudi-arabia"
+    ],
+    "chamber": [
+      "Jeddah Chamber — Saudipedia",
+      "https://saudipedia.com/en/jeddah-chamber"
+    ],
+    "trade": [
+      "Trade in Saudi Arabia — Saudipedia",
+      "https://saudipedia.com/en/trade-in-saudi-arabia"
+    ],
+    "stamps": [
+      "Saudi Stamps — Saudipedia",
+      "https://saudipedia.com/en/saudi-stamps"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "nabataean_coinage",
+        "title": "النقود النبطية: رموز السلطة والتبادل",
+        "subtitle": "المسكوكات وتطور المملكة",
+        "category": "الاقتصاد والكتابات القديمة",
+        "art": "industry",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "تقدم مسكوكات الملوك الأنباط مصدرًا ماديًا لدراسة السلطة والتبادل في المملكة.",
+        "sections": [
+          {
+            "title": "الرموز",
+            "text": "تظهر بعض الإصدارات أثرًا هلنستيًا وتختلف صورها وكتاباتها بين العهود."
+          },
+          {
+            "title": "التسلسل",
+            "text": "تتيح إصدارات عهد الحارث الرابع دراسة تغير الأنماط في مرحلة ازدهار المملكة."
+          },
+          {
+            "title": "حدود الاستدلال",
+            "text": "لا يثبت العثور على قطعة نقدية حدود السيطرة السياسية، ولا يمثل معلم الحجر موضع سكها."
+          }
+        ],
+        "sources": [
+          "coins",
+          "coinpaper"
+        ],
+        "related": [
+          "nabataean_kingdom",
+          "hegra",
+          "petra",
+          "east_arabian_coinage"
+        ],
+        "keywords": "النقود النبطية: رموز السلطة والتبادل المسكوكات وتطور المملكة"
+      },
+      "anchor": "article:hegra"
+    },
+    {
+      "article": {
+        "id": "east_arabian_coinage",
+        "title": "مسكوكات شرق الجزيرة العربية القديمة",
+        "subtitle": "ثاج ومراكز التبادل في الخليج",
+        "category": "الاقتصاد والكتابات القديمة",
+        "art": "industry",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          48.75,
+          26.83
+        ],
+        "summary": "تشير دراسات المسكوكات إلى تعدد المراكز النقدية القديمة في شرق الجزيرة، ومنها ثاج.",
+        "sections": [
+          {
+            "title": "التعدد",
+            "text": "لا تفترض الدراسة وجود سلطة نقدية واحدة لجميع المدن الشرقية."
+          },
+          {
+            "title": "قراءة القطعة",
+            "text": "تساعد الكتابة والصورة والوزن وسياق العثور في مقارنة الإصدارات."
+          },
+          {
+            "title": "الجغرافيا",
+            "text": "معلم ثاج مرجعي؛ لا يرسم نطاق تداول أو سلطة إصدار."
+          }
+        ],
+        "sources": [
+          "coinpaper"
+        ],
+        "related": [
+          "thaj_city",
+          "dilmun_civilization",
+          "qatif_tarout",
+          "nabataean_coinage"
+        ],
+        "keywords": "مسكوكات شرق الجزيرة العربية القديمة ثاج ومراكز التبادل في الخليج"
+      },
+      "anchor": "article:thaj_city"
+    },
+    {
+      "article": {
+        "id": "south_arabian_coinage",
+        "title": "مسكوكات جنوب الجزيرة العربية",
+        "subtitle": "الممالك القديمة وتقاليد السك",
+        "category": "الاقتصاد والكتابات القديمة",
+        "art": "industry",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          45.80445833333333,
+          15.019686111111112
+        ],
+        "summary": "عرفت ممالك جنوب الجزيرة إصدار النقود قبل الإسلام، وتدرس المسكوكات ضمن تاريخ مؤسساتها الاقتصادية.",
+        "sections": [
+          {
+            "title": "المراكز",
+            "text": "تتناول دراسة منشورة نقود قتبان وغيرها من الممالك الجنوبية."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تساعد المقارنة بين الصور والكتابات والمعايير الوزنية على دراسة انتقال القوالب النقدية."
+          },
+          {
+            "title": "حدود الدليل",
+            "text": "تختلف تأريخات البدايات بحسب القطع والتصنيفات؛ معلم قتبان ليس تحديدًا لدار سك."
+          }
+        ],
+        "sources": [
+          "coinpaper",
+          "coins"
+        ],
+        "related": [
+          "qataban_kingdom",
+          "saba_kingdom",
+          "timna_market",
+          "east_arabian_coinage"
+        ],
+        "keywords": "مسكوكات جنوب الجزيرة العربية الممالك القديمة وتقاليد السك"
+      },
+      "anchor": "article:qataban_kingdom"
+    },
+    {
+      "article": {
+        "id": "darb_al_bakrah_inscriptions",
+        "title": "درب البكرة: نقوش على طريق الحجر والبتراء",
+        "subtitle": "الكتابات وشبكات التنقل",
+        "category": "الاقتصاد والكتابات القديمة",
+        "art": "route",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "يضم فهرس نشر سنة 2018 نقوشًا رُصدت على المسلك القافلي المعروف بدرب البكرة.",
+        "sections": [
+          {
+            "title": "المسلك",
+            "text": "يربط وصف المسار بين المجالين النبطيين في الحجر والبتراء."
+          },
+          {
+            "title": "اللغات",
+            "text": "يشمل الفهرس كتابات آرامية ونبطية وشمالية وجنوبية عربية ويونانية، وغيرها."
+          },
+          {
+            "title": "حدود الأطلس",
+            "text": "لا يعني تنوع النقوش أن جميع مستخدمي الطريق عاشوا في زمن واحد. معلم الحجر مرجعي."
+          }
+        ],
+        "sources": [
+          "darb",
+          "hegra"
+        ],
+        "related": [
+          "hegra",
+          "petra",
+          "north_arabian_scripts",
+          "hegra_toponymy"
+        ],
+        "keywords": "درب البكرة: نقوش على طريق الحجر والبتراء الكتابات وشبكات التنقل"
+      },
+      "anchor": "article:hegra"
+    },
+    {
+      "article": {
+        "id": "hegra_toponymy",
+        "title": "أسماء الحجر في النقوش القديمة",
+        "subtitle": "أسماء المواضع وتغير الكتابة",
+        "category": "الاقتصاد والكتابات القديمة",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "تستعين دراسة أسماء الحجر بالنقوش التي تذكر الموضع على طريق البكرة وفي محيطه.",
+        "sections": [
+          {
+            "title": "الأشكال",
+            "text": "تظهر صيغ كتابية مختلفة للاسم في مدونة النقوش المنشورة."
+          },
+          {
+            "title": "التحول",
+            "text": "تفيد مقارنة الكتابة النبطية الآرامية والنصوص العربية المكتوبة بحروف نبطية عربية في دراسة التحول اللغوي."
+          },
+          {
+            "title": "الحدود",
+            "text": "ينبغي تمييز قراءة الاسم من تحديد حدود المدينة؛ لا يُفترض تطابق كل تسمية تاريخية مع نطاق إداري حديث."
+          }
+        ],
+        "sources": [
+          "name",
+          "darb"
+        ],
+        "related": [
+          "hegra",
+          "darb_al_bakrah_inscriptions",
+          "early_arabic_writing",
+          "nabataean_kingdom"
+        ],
+        "keywords": "أسماء الحجر في النقوش القديمة أسماء المواضع وتغير الكتابة"
+      },
+      "anchor": "article:hegra"
+    },
+    {
+      "article": {
+        "id": "ociana_corpus",
+        "title": "مدونة نقوش شمال الجزيرة العربية القديمة",
+        "subtitle": "من التوثيق الميداني إلى قاعدة البيانات",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "مشروع OCIANA بجامعة أكسفورد يجمع نصوصًا من نقوش شمال ووسط الجزيرة السابقة للإسلام في مدونة رقمية.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يضم المشروع نصوصًا بلهجات وخطوط شمالية عربية إلى جانب العربية القديمة."
+          },
+          {
+            "title": "البحث",
+            "text": "تتيح السجلات دراسة النصوص ومقارنتها؛ وتوجد نسخة بيانات مؤرشفة مستقلة عن واجهة البحث."
+          },
+          {
+            "title": "الحدود",
+            "text": "المدونة تتغير مع النشر والمراجعة، ولا يُعد غياب نص منها دليلًا على عدم وجوده. معلم الحجر إقليمي."
+          }
+        ],
+        "sources": [
+          "ociana",
+          "ociana_data"
+        ],
+        "related": [
+          "north_arabian_scripts",
+          "early_arabic_writing",
+          "darb_al_bakrah_inscriptions",
+          "hegra_toponymy"
+        ],
+        "keywords": "مدونة نقوش شمال الجزيرة العربية القديمة من التوثيق الميداني إلى قاعدة البيانات"
+      },
+      "anchor": "article:hegra"
+    },
+    {
+      "article": {
+        "id": "hegra_wells",
+        "title": "آبار الحجر: هندسة الماء في المدينة النبطية",
+        "subtitle": "الماء والاستيطان في البيئة الجافة",
+        "category": "الاقتصاد والكتابات القديمة",
+        "art": "dam",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "تعد اليونسكو الآبار في الحجر من شواهد الخبرة المائية النبطية.",
+        "sections": [
+          {
+            "title": "المشهد",
+            "text": "تُقرأ الآبار مع آثار الاستيطان والعمارة الجنائزية لفهم وظائف المدينة."
+          },
+          {
+            "title": "الاستعمال",
+            "text": "يحتاج تقييم سعة المياه وتوزيع الاستعمال إلى قياسات مستقلة، وليس مجرد عد الآبار."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم الحجر لا يحدد مواضع الآبار أو شبكاتها."
+          }
+        ],
+        "sources": [
+          "hegra"
+        ],
+        "related": [
+          "hegra",
+          "nabataean_kingdom",
+          "qurayyah_water_system",
+          "groundwater_resources"
+        ],
+        "keywords": "آبار الحجر: هندسة الماء في المدينة النبطية الماء والاستيطان في البيئة الجافة"
+      },
+      "anchor": "article:hegra"
+    },
+    {
+      "article": {
+        "id": "jeddah_ribat_lodging",
+        "title": "أربطة جدة التاريخية: الإيواء والوقف",
+        "subtitle": "مؤسسات الضيافة على طريق الحج",
+        "category": "المؤسسات العلمية والاجتماعية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "تعد الأربطة جزءًا من النسيج العمراني التاريخي لجدة المتصل بإقامة الحجاج.",
+        "sections": [
+          {
+            "title": "الوظيفة",
+            "text": "ارتبطت منشآت الإيواء بخدمات المسافرين، وتختلف وظائفها وإدارتها بحسب الوثائق."
+          },
+          {
+            "title": "المشهد",
+            "text": "تجاورت الأربطة مع الأسواق والمساجد والمساكن في مدينة الميناء."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يحدد المقال عدد الأربطة أو تاريخ تأسيس كل رباط؛ المعلم للمدينة."
+          }
+        ],
+        "sources": [
+          "jeddah",
+          "heritage"
+        ],
+        "related": [
+          "jeddah",
+          "makkah",
+          "hajj_resident_networks",
+          "hejaz_waqf_libraries"
+        ],
+        "keywords": "أربطة جدة التاريخية: الإيواء والوقف مؤسسات الضيافة على طريق الحج"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "jeddah_market_streets",
+        "title": "أسواق جدة: محور البحر وباب مكة",
+        "subtitle": "الجغرافيا التجارية داخل المدينة القديمة",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "port",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "يربط وصف التراث العالمي بين اتجاه الأسواق التاريخية في جدة من جهة البحر نحو باب مكة ووظيفتي التجارة والحج.",
+        "sections": [
+          {
+            "title": "النسيج",
+            "text": "يُقرأ السوق ضمن شبكة من المساكن والساحات وأماكن الإيواء."
+          },
+          {
+            "title": "الوظيفة",
+            "text": "تتصل حركة البضائع والمسافرين بالمسالك البرية والبحرية."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم لا يرسم حدود الأسواق أو مراحل توسعها؛ يلزم الرجوع إلى الخرائط التاريخية."
+          }
+        ],
+        "sources": [
+          "jeddah",
+          "jeddah_decision"
+        ],
+        "related": [
+          "jeddah",
+          "jeddah_ribat_lodging",
+          "hijazi_rawashin",
+          "jeddah_chamber_history"
+        ],
+        "keywords": "أسواق جدة: محور البحر وباب مكة الجغرافيا التجارية داخل المدينة القديمة"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "jeddah_coral_masonry",
+        "title": "البناء بالحجر المرجاني في جدة",
+        "subtitle": "تقنيات البناء في مدن البحر الأحمر",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "يمثل البناء الحجري المرجاني أحد عناصر التقليد المعماري المشترك في مدن البحر الأحمر، كما يظهر في جدة التاريخية.",
+        "sections": [
+          {
+            "title": "المادة",
+            "text": "تختلف أعمال البناء بحسب الحجر والمونة وطريقة تشييد الجدران."
+          },
+          {
+            "title": "التكامل",
+            "text": "تعمل العناصر الخشبية والتهوية ضمن منظومة معمارية لا تقتصر على مادة الجدار."
+          },
+          {
+            "title": "الصون",
+            "text": "الحفاظ على المباني التاريخية يختلف عن استخراج مرجان جديد؛ المعلم للمدينة وليس موقع مادة بناء."
+          }
+        ],
+        "sources": [
+          "jeddah_decision",
+          "jeddah_arch"
+        ],
+        "related": [
+          "jeddah",
+          "hijazi_rawashin",
+          "red_sea_coral",
+          "jeddah_market_streets"
+        ],
+        "keywords": "البناء بالحجر المرجاني في جدة تقنيات البناء في مدن البحر الأحمر"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "hajj_steamship_era",
+        "title": "الحج في عصر السفن البخارية",
+        "subtitle": "النقل البحري وتغير شبكات الرحلة",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "port",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "بحثت دراسة تاريخية الحج في النصف الثاني من القرن التاسع عشر وبدايات القرن العشرين في سياق الملاحة البخارية والرقابة الاستعمارية.",
+        "sections": [
+          {
+            "title": "المواصلات",
+            "text": "وسعت الملاحة المنتظمة إمكان الاتصال بين الموانئ، مع بقاء شروط الرحلة متباينة."
+          },
+          {
+            "title": "السياسة والصحة",
+            "text": "ربطت السلطات الاستعمارية تنظيم سفر الحجاج بمخاوف العدوى وبمتابعة الشبكات السياسية."
+          },
+          {
+            "title": "الحدود",
+            "text": "تعكس الوثائق الاستعمارية منظور مؤسساتها؛ يلزم موازنتها بمصادر الحجاج والمجتمعات المحلية."
+          }
+        ],
+        "sources": [
+          "steam",
+          "heritage"
+        ],
+        "related": [
+          "jeddah",
+          "ocean",
+          "hajj_maritime_quarantine",
+          "hajj_resident_networks"
+        ],
+        "keywords": "الحج في عصر السفن البخارية النقل البحري وتغير شبكات الرحلة"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "hajj_maritime_quarantine",
+        "title": "الحجر الصحي البحري على طرق الحج",
+        "subtitle": "مؤتمر 1866 ومحطة كمران",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "port",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          45.03942,
+          12.79365
+        ],
+        "summary": "تناولت دراسة قرار إقامة محطة للحجر الصحي عند مدخل البحر الأحمر في سياق الاستجابة لوباء الكوليرا في القرن التاسع عشر.",
+        "sections": [
+          {
+            "title": "المؤتمر",
+            "text": "ناقشت اجتماعات إسطنبول سنة 1866 رقابة الصحة على رحلات الحجاج القادمين من المحيط الهندي."
+          },
+          {
+            "title": "المحطة",
+            "text": "بحثت الإدارة العثمانية موقعًا مناسبًا، وترتبط دراسة الحالة بجزيرة كمران."
+          },
+          {
+            "title": "الجغرافيا",
+            "text": "معلم عدن مرجع للمجال البحري الجنوبي فقط، وليس موضع محطة كمران أو مسار الرحلة."
+          }
+        ],
+        "sources": [
+          "kamaran",
+          "steam"
+        ],
+        "related": [
+          "aden_port",
+          "hajj_steamship_era",
+          "jeddah",
+          "saudi_health"
+        ],
+        "keywords": "الحجر الصحي البحري على طرق الحج مؤتمر 1866 ومحطة كمران"
+      },
+      "anchor": "article:aden_port"
+    },
+    {
+      "article": {
+        "id": "hajj_resident_networks",
+        "title": "الإقامة الطويلة للحجاج في مدن الحجاز",
+        "subtitle": "الحج والتشكل الاجتماعي",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "oasis",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "تبحث دراسة عن تراث الحج في كيفية اندماج بعض الحجاج الذين امتدت إقامتهم في المجتمعات المحلية.",
+        "sections": [
+          {
+            "title": "المعيشة",
+            "text": "تختلف تجربة الإقامة بحسب الموارد وفرص العمل وعلاقات الضيافة."
+          },
+          {
+            "title": "المصادر",
+            "text": "يُدرس الموضوع من الأرشيفات والمذكرات والرحلات والصور والتاريخ الشفهي."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تكفي هذه الشواهد لتقدير أعداد المقيمين أو توزيع أصولهم دون إحصاءات مستقلة."
+          }
+        ],
+        "sources": [
+          "heritage",
+          "jeddah"
+        ],
+        "related": [
+          "makkah",
+          "jeddah",
+          "jeddah_ribat_lodging",
+          "hajj_steamship_era"
+        ],
+        "keywords": "الإقامة الطويلة للحجاج في مدن الحجاز الحج والتشكل الاجتماعي"
+      },
+      "anchor": "article:makkah"
+    },
+    {
+      "article": {
+        "id": "hejaz_waqf_libraries",
+        "title": "المكتبات الوقفية في الحجاز",
+        "subtitle": "وقف الكتب وإتاحة المعرفة",
+        "category": "المؤسسات العلمية والاجتماعية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "تذكر مصادر تاريخ المكتبات في الحجاز خزائن كتب أُنشئت بالأوقاف، ومنها مكتبة ارتبطت بالسلطان قايتباي في مكة.",
+        "sections": [
+          {
+            "title": "المؤسسة",
+            "text": "قد يحدد الوقف طريقة الانتفاع بالكتب وصيانتها وإدارتها."
+          },
+          {
+            "title": "الانتقال",
+            "text": "تغيرت أماكن بعض الخزائن ومجموعاتها عبر الزمن، فلا تُفترض استمرارية كل مجموعة."
+          },
+          {
+            "title": "الحدود",
+            "text": "الوصف المؤسسي لا يغني عن وثائق الأوقاف وفهارس المخطوطات الأصلية."
+          }
+        ],
+        "sources": [
+          "libraries"
+        ],
+        "related": [
+          "makkah",
+          "mamluk_hejaz",
+          "malik_muwatta",
+          "hejaz_manuscript_lending"
+        ],
+        "keywords": "المكتبات الوقفية في الحجاز وقف الكتب وإتاحة المعرفة"
+      },
+      "anchor": "article:makkah"
+    },
+    {
+      "article": {
+        "id": "hejaz_manuscript_lending",
+        "title": "إعارة المخطوطات في مكتبات الحجاز",
+        "subtitle": "قواعد الانتفاع وحفظ الكتب",
+        "category": "المؤسسات العلمية والاجتماعية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "يشير تاريخ المكتبات في الحجاز إلى حالات لإعارة الكتب خارج المكتبة وفق ضمانات للرد.",
+        "sections": [
+          {
+            "title": "حالة موثقة",
+            "text": "يورد المصدر تجربة مكتبة رباط عثمان بن عفان ومجموعتها من كتب الفقه المالكي."
+          },
+          {
+            "title": "الإدارة",
+            "text": "تُظهر إجراءات الإعارة الحاجة إلى التوفيق بين وصول القراء وصيانة المقتنيات."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يُعمم إجراء مكتبة بعينها على جميع المكتبات الوقفية، ولا يُنسب له انتشار غير موثق."
+          }
+        ],
+        "sources": [
+          "libraries"
+        ],
+        "related": [
+          "hejaz_waqf_libraries",
+          "malik_muwatta",
+          "makkah",
+          "jeddah_ribat_lodging"
+        ],
+        "keywords": "إعارة المخطوطات في مكتبات الحجاز قواعد الانتفاع وحفظ الكتب"
+      },
+      "anchor": "article:makkah"
+    },
+    {
+      "article": {
+        "id": "al_falah_schools",
+        "title": "مدارس الفلاح: التعليم الأهلي في جدة ومكة",
+        "subtitle": "الوقف وتطور المؤسسات التعليمية",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "أسس محمد علي زينل مدارس الفلاح الأهلية الوقفية في جدة ومكة، ضمن تاريخ التعليم المنظم في الحجاز.",
+        "sections": [
+          {
+            "title": "المؤسسة",
+            "text": "تمثل المدارس نموذجًا لعلاقة المبادرة الأهلية والوقف بالتعليم."
+          },
+          {
+            "title": "المقارنة",
+            "text": "يفيد درسها بجانب التعليم الحكومي في فهم تعدد المسارات المؤسسية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يستنتج المقال عدد الطلاب في مراحلها التاريخية من اللوائح المعاصرة."
+          }
+        ],
+        "sources": [
+          "fal",
+          "education"
+        ],
+        "related": [
+          "jeddah",
+          "makkah",
+          "saudi_education",
+          "dar_al_tawhid_school"
+        ],
+        "keywords": "مدارس الفلاح: التعليم الأهلي في جدة ومكة الوقف وتطور المؤسسات التعليمية"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "dar_al_tawhid_school",
+        "title": "دار التوحيد بالطائف: التعليم النظامي",
+        "subtitle": "العلوم العربية والشرعية",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.40566,
+          21.21629
+        ],
+        "summary": "أنشئت مدرسة دار التوحيد بالطائف سنة 1945 لتعليم العلوم العربية والشرعية.",
+        "sections": [
+          {
+            "title": "المرحلة",
+            "text": "تضعها المصادر ضمن البدايات النظامية للتعليم المتوسط والثانوي في المملكة."
+          },
+          {
+            "title": "الأرشيف",
+            "text": "تتضمن المواد المحفوظة وثائق دراسية وسجلات وصورًا تعين على دراسة المؤسسة."
+          },
+          {
+            "title": "الحدود",
+            "text": "تظل تفاصيل المناهج وتغيرها بحاجة إلى فحص الوثائق؛ المعلم للمدينة."
+          }
+        ],
+        "sources": [
+          "school",
+          "education"
+        ],
+        "related": [
+          "taif_society",
+          "saudi_education",
+          "al_falah_schools",
+          "makkah_sharia_college"
+        ],
+        "keywords": "دار التوحيد بالطائف: التعليم النظامي العلوم العربية والشرعية"
+      },
+      "anchor": "article:taif_society"
+    },
+    {
+      "article": {
+        "id": "makkah_sharia_college",
+        "title": "كلية الشريعة بمكة: بدايات التعليم العالي",
+        "subtitle": "من الدروس إلى المؤسسة الجامعية",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "تضع مصادر تاريخ التعليم إنشاء كلية الشريعة في مكة عام 1949 ضمن نشأة التعليم الجامعي في المملكة.",
+        "sections": [
+          {
+            "title": "المؤسسة",
+            "text": "وفرت الكلية مسارًا منظمًا للدراسات الشرعية إلى جانب التعليم التقليدي."
+          },
+          {
+            "title": "التطور",
+            "text": "أصبحت لاحقًا ضمن جامعة أم القرى، وينبغي تمييز تاريخ الكلية عن تاريخ الجامعة."
+          },
+          {
+            "title": "الحدود",
+            "text": "قد تختلف سنة القرار عن سنة الافتتاح الدراسي؛ لا يحدد المعلم مبنى الكلية."
+          }
+        ],
+        "sources": [
+          "college",
+          "uqu"
+        ],
+        "related": [
+          "saudi_education",
+          "makkah",
+          "dar_al_tawhid_school",
+          "king_saud_university"
+        ],
+        "keywords": "كلية الشريعة بمكة: بدايات التعليم العالي من الدروس إلى المؤسسة الجامعية"
+      },
+      "anchor": "article:makkah"
+    },
+    {
+      "article": {
+        "id": "hejaz_printing_press",
+        "title": "المطابع في الحجاز: من الكتاب إلى النشر الرسمي",
+        "subtitle": "نشأة البنية الطباعية",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "industry",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "تشير المصادر إلى تأسيس مطبعة رسمية بمكة سنة 1883، طبعت مواد إدارية وثقافية.",
+        "sections": [
+          {
+            "title": "المطبوعات",
+            "text": "شملت أعمال الطباعة نصوصًا ومواد تعليمية ودوريات، وفق مراحل المؤسسة."
+          },
+          {
+            "title": "التغير",
+            "text": "تذكر المصادر دمج مطابع صغيرة وتطوير المطبعة الحكومية في العهد السعودي."
+          },
+          {
+            "title": "الحدود",
+            "text": "يحتاج تعيين أقدم طبعة لكل كتاب إلى فحص النسخة نفسها وفهرسها."
+          }
+        ],
+        "sources": [
+          "printing",
+          "press"
+        ],
+        "related": [
+          "makkah",
+          "umm_al_qura_gazette",
+          "hejaz_waqf_libraries",
+          "saudi_education"
+        ],
+        "keywords": "المطابع في الحجاز: من الكتاب إلى النشر الرسمي نشأة البنية الطباعية"
+      },
+      "anchor": "article:makkah"
+    },
+    {
+      "article": {
+        "id": "umm_al_qura_gazette",
+        "title": "جريدة أم القرى: سجل الوثائق الرسمية",
+        "subtitle": "الصحافة وتاريخ الإدارة",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "industry",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "تأسست جريدة أم القرى سنة 1924، وأصبحت الجريدة الرسمية للمملكة.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يتيح أرشيف الأعداد تتبع نصوص القرارات والإعلانات والأحداث."
+          },
+          {
+            "title": "المنهج",
+            "text": "ينبغي تمييز تاريخ صدور النص من تاريخ نفاذه عند الاستشهاد بالوثائق."
+          },
+          {
+            "title": "الحدود",
+            "text": "وجود مادة صحفية في الأرشيف لا يعني تحقق كل تفاصيلها بصورة مستقلة."
+          }
+        ],
+        "sources": [
+          "gazette",
+          "press",
+          "printing"
+        ],
+        "related": [
+          "hejaz_printing_press",
+          "saudi_councils",
+          "saudi_diplomacy",
+          "makkah"
+        ],
+        "keywords": "جريدة أم القرى: سجل الوثائق الرسمية الصحافة وتاريخ الإدارة"
+      },
+      "anchor": "article:makkah"
+    },
+    {
+      "article": {
+        "id": "saudi_radio_history",
+        "title": "الإذاعة السعودية: البدايات من جدة",
+        "subtitle": "الاتصال الصوتي والحج",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "industry",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "بدأ إرسال إذاعة جدة سنة 1949 خلال موسم الحج، وفق المصادر المؤسسية.",
+        "sections": [
+          {
+            "title": "التأسيس",
+            "text": "شكل البث الإذاعي وسيطًا جديدًا للاتصال العام ونقل الأخبار والبرامج."
+          },
+          {
+            "title": "المكان",
+            "text": "ترتبط البداية بمدينة جدة، مع تغير شبكة المحطات لاحقًا."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يحدد المقال نطاق التغطية التقنية أو عدد المستمعين في يوم البث الأول."
+          }
+        ],
+        "sources": [
+          "radio"
+        ],
+        "related": [
+          "jeddah",
+          "umm_al_qura_gazette",
+          "saudi_television_history",
+          "saudi_telegraph_network"
+        ],
+        "keywords": "الإذاعة السعودية: البدايات من جدة الاتصال الصوتي والحج"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "saudi_television_history",
+        "title": "التلفزيون السعودي: بدايات البث والشبكة",
+        "subtitle": "من المحطات المحلية إلى الاتصال المرئي",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "industry",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.72,
+          24.64
+        ],
+        "summary": "بدأ البث التلفزيوني الرسمي بالأبيض والأسود سنة 1965 من محطتي الرياض وجدة.",
+        "sections": [
+          {
+            "title": "التوسع",
+            "text": "امتد الإرسال في مراحل لاحقة إلى مدن أخرى."
+          },
+          {
+            "title": "التقنية",
+            "text": "يمثل الانتقال إلى البث الملون مرحلة متميزة عن إنشاء الخدمة الأصلية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يحدد معلم الرياض موقع المحطة أو نطاق تغطية الإشارة في كل سنة."
+          }
+        ],
+        "sources": [
+          "tv"
+        ],
+        "related": [
+          "riyadh",
+          "saudi_radio_history",
+          "jeddah",
+          "saudi_telegraph_network"
+        ],
+        "keywords": "التلفزيون السعودي: بدايات البث والشبكة من المحطات المحلية إلى الاتصال المرئي"
+      },
+      "anchor": "article:riyadh"
+    },
+    {
+      "article": {
+        "id": "saudi_telegraph_network",
+        "title": "البريد والبرق والهاتف: نشأة الاتصال المؤسسي",
+        "subtitle": "ربط المدن والإدارة في المملكة",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "industry",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "تشير مصادر قطاع الاتصالات إلى تأسيس إدارة البريد والهاتف والبرق سنة 1926 لربط مناطق البلاد.",
+        "sections": [
+          {
+            "title": "الهاتف",
+            "text": "تصف المصادر إدخال خدمة الهاتف سنة 1934 في شبكة محدودة من المدن."
+          },
+          {
+            "title": "التنظيم",
+            "text": "تغيرت البنية الإدارية والتقنية للاتصال مع توسع الخدمات."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم مكة مرجع حضري؛ لا يمثل خريطة خطوط التلغراف أو مقاسم الهاتف."
+          }
+        ],
+        "sources": [
+          "comm"
+        ],
+        "related": [
+          "makkah",
+          "saudi_radio_history",
+          "saudi_postage_stamps",
+          "saudi_diplomacy"
+        ],
+        "keywords": "البريد والبرق والهاتف: نشأة الاتصال المؤسسي ربط المدن والإدارة في المملكة"
+      },
+      "anchor": "article:makkah"
+    },
+    {
+      "article": {
+        "id": "jeddah_chamber_history",
+        "title": "غرفة جدة: تنظيم التجارة الحديثة",
+        "subtitle": "المؤسسات التجارية وتطور الأسواق",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "port",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "تأسست غرفة جدة التجارية سنة 1946 بمرسوم ملكي، وتصفها المصادر بأول غرفة تجارية في المملكة.",
+        "sections": [
+          {
+            "title": "الوظيفة",
+            "text": "تمثل الغرفة إطارًا مؤسسيًا لخدمة النشاط التجاري، لا بديلًا عن كل أشكال السوق السابقة."
+          },
+          {
+            "title": "السياق",
+            "text": "تلاها تطور غرف تجارية أخرى ضمن تنظيم التجارة في البلاد."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يستنتج تاريخ التأسيس حجم التجارة أو عدد التجار آنذاك."
+          }
+        ],
+        "sources": [
+          "chamber",
+          "trade"
+        ],
+        "related": [
+          "jeddah",
+          "jeddah_market_streets",
+          "saudi_currency",
+          "oil_economy"
+        ],
+        "keywords": "غرفة جدة: تنظيم التجارة الحديثة المؤسسات التجارية وتطور الأسواق"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "saudi_postage_stamps",
+        "title": "الطوابع السعودية: وثائق بصرية للتاريخ",
+        "subtitle": "البريد والذاكرة العامة",
+        "category": "التاريخ الاجتماعي والمؤسسي",
+        "art": "industry",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "تتضمن الإصدارات البريدية السعودية طوابع اعتيادية وتذكارية تحمل موضوعات تاريخية وثقافية.",
+        "sections": [
+          {
+            "title": "القراءة",
+            "text": "يُدرس الطابع من خلال تاريخ الإصدار والنقوش والفئة والصورة."
+          },
+          {
+            "title": "الأرشيف",
+            "text": "تساعد فهارس الإصدارات على ربط الموضوعات بالمناسبات، مع التمييز بين الحدث وتاريخ التذكار."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يحدد معلم مكة موضع طباعة الطوابع أو مكاتب توزيعها."
+          }
+        ],
+        "sources": [
+          "stamps",
+          "comm"
+        ],
+        "related": [
+          "saudi_telegraph_network",
+          "umm_al_qura_gazette",
+          "saudi_currency",
+          "makkah"
+        ],
+        "keywords": "الطوابع السعودية: وثائق بصرية للتاريخ البريد والذاكرة العامة"
+      },
+      "anchor": "article:makkah"
+    }
+  ]
+}
