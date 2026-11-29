@@ -74,6 +74,31 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                 self.assertEqual(enriched["location"],before["location"])
                 self.assertEqual(len(get("/api/v1/articles",revision)["articles"]),500)
                 self.assertEqual(get("/api/v1/articles/bukhara_city",R)["article"],before)
+                # XXXII-E4: preserve the original Hatra version and reuse its UNESCO bibliography.
+                from pipelines.stage_h3_hatra_enrichment import stage as stage_hatra
+                hatra_old = conn.execute("""SELECT m.version_id FROM knowledge.release_member m
+                    JOIN knowledge.claim_version v ON v.id=m.version_id
+                    WHERE m.release_id=%s AND v.claim_id=%s""",
+                    (revision,uid("article-claim:hatra_kingdom"))).fetchone()[0]
+                hatra_before = get("/api/v1/articles/hatra_kingdom",revision)["article"]
+                hatra_new = stage_hatra(conn,hatra_old)
+                self.assertEqual(hatra_new,stage_hatra(conn,hatra_old))
+                conn.commit()
+                self.assertEqual(get("/api/v1/articles/hatra_kingdom",revision)["article"],hatra_before)
+                self.assertIsNone(conn.execute("SELECT 1 FROM knowledge.release_member WHERE version_id=%s",(hatra_new,)).fetchone())
+                next_release = UUID("a3700000-0000-4000-8000-000000000003")
+                members = [r[0] for r in conn.execute("SELECT version_id FROM knowledge.release_member WHERE release_id=%s",(revision,))]
+                self.assertIn(hatra_old,members)
+                conn.execute("SELECT knowledge.publish(%s,%s)",(next_release,[hatra_new if v==hatra_old else v for v in members]))
+                conn.commit()
+                hatra = get("/api/v1/articles/hatra_kingdom",next_release)["article"]
+                self.assertEqual(hatra["sections"][:3],hatra_before["sections"])
+                self.assertEqual(len(hatra["sections"]),4)
+                self.assertEqual(len(hatra["bibliography"]),len(hatra_before["bibliography"])+1)
+                self.assertEqual(hatra["location"],hatra_before["location"])
+                self.assertEqual(get("/api/v1/articles/hatra_kingdom",revision)["article"],hatra_before)
+                self.assertEqual(get("/api/v1/articles/bukhara_city",next_release)["article"],enriched)
+                self.assertEqual(len(get("/api/v1/articles",next_release)["articles"]),500)
             finally:
                 conn.rollback()
                 conn.execute("UPDATE knowledge.current_release SET release_id=%s",(prior,))
