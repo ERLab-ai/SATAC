@@ -17,7 +17,8 @@ from pipelines.spatial_knowledge_index import review_state
 MANIFEST = Path(__file__).resolve().parents[1] / "data/discovery/h3-domestic-rabigh-tayma.v1.json"
 
 
-MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.json"))
+MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.json"),
+             MANIFEST.with_name("h3-domestic-lunayyir-tuwaiq-farasan.v1.json"))
 
 
 def source_identities(source):

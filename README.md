@@ -69,3 +69,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Domestic knowledge integration — XXXII-E10](docs/inception/h3-domestic-integration-ar.md). Five reviewed domestic topics across two immutable batches; cumulative replay and stage-only editorial successors.
 
 [Versioned Saudi discovery scope — XXXII-E11](docs/inception/h3-scope-versions-ar.md). Immutable scope revisions, 16 additional domestic research topics and historical batch compatibility.
+
+[Saudi natural-history discovery — XXXII-E12](docs/inception/h3-natural-history-discovery-ar.md). First recorded scope-v2 research batch: Lunayyir, Tuwaiq and Farasan; mixed-revision replay and stage-only successors.
