@@ -81,3 +81,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi discovery sample completion — XXXII-E16](docs/inception/h3-domestic-sample-completion-ar.md). Seventh domestic research batch: Arar, Rijal Almaa, Al-Kharj and Thaj; cumulative coverage of the reviewed domestic scope-v2 seed sample.
 
 [Saudi catalog-gap audit and scope v3 — XXXII-E17](docs/inception/h3-domestic-gap-audit-ar.md). Reproducible inventory of 500 articles, 52 definitions, five thematic eras and 13 editorial region entries; eighteen ranked domestic research candidates, not executed searches.
+
+[Saudi climate and earth history — XXXII-E18](docs/inception/h3-climate-earth-history-discovery-ar.md). First scope-v3 research batch: Sarawat juniper dieback, Shamal winds and Arabian Shield isotopic history; three registered research scopes preserved.
