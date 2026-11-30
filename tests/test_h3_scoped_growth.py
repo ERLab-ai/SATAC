@@ -5,13 +5,11 @@ import unittest
 from pathlib import Path
 
 from pipelines.h3_scoped_growth import POLICY, authorize, report, historical_run_ids
-from pipelines.h3_growth_cycle import report as active_report
 
 
 class ScopedGrowthTests(unittest.TestCase):
-    def test_default_entrypoint_domestic_first_and_bounded(self):
+    def test_reviewed_scope_registry_domestic_first_and_bounded(self):
         r=report()
-        self.assertEqual(r,active_report())
         self.assertEqual(len(r["selected"]),6)
         self.assertEqual([p["scope"] for p in r["selected"]],["domestic"]*5+["regional"])
         self.assertEqual(len(r["budget_deferred"]),1)

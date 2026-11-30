@@ -158,9 +158,9 @@ def historical_report(root=ROOT, limit=6, coast_path=COAST):
 
 
 def report(root=ROOT, limit=6, resolution=4):
-    """Active discovery entry point: topic-bound scope policy (E8)."""
-    from pipelines.h3_scoped_growth import report as scoped_report
-    return scoped_report(root=root, limit=limit, resolution=resolution)
+    """Active discovery: topic-bound scope and recorded domestic research (E9)."""
+    from pipelines.h3_domestic_discovery import next_cycle
+    return next_cycle(root=root, limit=limit, resolution=resolution)
 
 
 if __name__ == "__main__":
