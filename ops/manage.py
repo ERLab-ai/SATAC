@@ -125,6 +125,12 @@ def main():
     sub.add_parser("stage")
     enrich=sub.add_parser("enrich", help="Preview or stage recorded article enrichment; never publishes")
     enrich.add_argument("--release",type=UUID,help="Explicit active release for staging; omit for offline preview")
+    enrich_plan=sub.add_parser("propose-enrichment-release")
+    enrich_plan.add_argument("--expected-current",required=True,type=UUID)
+    enrich_pub=sub.add_parser("publish-enrichment-release")
+    enrich_pub.add_argument("--expected-current",required=True,type=UUID)
+    enrich_pub.add_argument("--release",required=True,type=UUID)
+    enrich_pub.add_argument("--manifest-sha256",required=True)
     pub=sub.add_parser("publish-initial")
     pub.add_argument("--manifest-sha256",required=True)
     pub.add_argument("--release",required=True,type=UUID)
@@ -197,6 +203,12 @@ def main():
         elif a.command=="migrate":result=migrate(conn)
         elif a.command=="stage":result=stage(conn)
         elif a.command=="publish-initial":result=publish_initial(conn,a)
+        elif a.command=="propose-enrichment-release":
+            from ops.enrichment_release import prepare
+            result=prepare(conn,a.expected_current)
+        elif a.command=="publish-enrichment-release":
+            from ops.enrichment_release import publish
+            result=publish(conn,a)
         elif a.command=="stage-identity-link":
             with conn.transaction():
                 conn.execute("SET LOCAL ROLE satac_curator")
