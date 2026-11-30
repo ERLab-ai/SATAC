@@ -99,7 +99,7 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                 self.assertEqual(get("/api/v1/articles/hatra_kingdom",revision)["article"],hatra_before)
                 self.assertEqual(get("/api/v1/articles/bukhara_city",next_release)["article"],enriched)
                 self.assertEqual(len(get("/api/v1/articles",next_release)["articles"]),500)
-                # XXXII-E9/E10/E12/E13: exercise all domestic successors only in disposable CI.
+                # XXXII-E9/E10/E12/E13/E14: exercise all domestic successors only in disposable CI.
                 from pipelines.stage_h3_domestic_enrichment import stage as stage_domestic
                 replacements = {}
                 originals = {}
@@ -113,7 +113,10 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                                   ("farasan-habitats","farasan_biosphere"),
                                   ("saffaqah-archaeology","saffaqah_acheulean"),
                                   ("dadan-scripts","dadanitic_writing"),
-                                  ("najran-archaeology","najran_ukhdud")):
+                                  ("najran-archaeology","najran_ukhdud"),
+                                  ("raydah-flora","raydah_reserve"),
+                                  ("saq-groundwater","saq_aquifer"),
+                                  ("mahd-minerals","mahd_gold_geology")):
                     old_id = conn.execute("""SELECT m.version_id FROM knowledge.release_member m
                         JOIN knowledge.claim_version v ON v.id=m.version_id
                         WHERE m.release_id=%s AND v.claim_id=%s""",
@@ -137,7 +140,8 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                 for key, expected_sections, added_bib in (("rabigh_local",5,2),("tayma_holocene_lake",4,0),
                     ("ahsa_reused_irrigation",5,2),("jeddah_coral_masonry",4,1),("rabadhah_station",4,1),
                     ("harrat_lunayyir_2009",4,1),("jurassic_tuwaiq_fossils",4,1),("farasan_biosphere",5,1),
-                    ("saffaqah_acheulean",4,1),("dadanitic_writing",5,2),("najran_ukhdud",5,1)):
+                    ("saffaqah_acheulean",4,1),("dadanitic_writing",5,2),("najran_ukhdud",5,1),
+                    ("raydah_reserve",5,1),("saq_aquifer",4,1),("mahd_gold_geology",5,1)):
                     original = originals[key]
                     updated = get("/api/v1/articles/"+key,domestic_release)["article"]
                     self.assertEqual(updated["id"],original["id"])
