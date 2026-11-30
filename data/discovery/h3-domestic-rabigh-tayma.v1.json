@@ -65,7 +65,9 @@
       "coverage": "partial",
       "local_presence_asserted": false,
       "temporal_extent_asserted": false,
-      "publication_decision": null
+      "publication_decision": null,
+      "collection": "heritage_connections.v1.json",
+      "collection_blob": "4f77a3a2996533d859aba4bd8ca59f8a881e7616"
     },
     {
       "run_id": "h3-20261130-tayma-palaeoclimate-01",
@@ -109,7 +111,10 @@
       "coverage": "partial",
       "local_presence_asserted": false,
       "temporal_extent_asserted": false,
-      "publication_decision": null
+      "publication_decision": null,
+      "collection": "agriculture_environmental_history.v1.json",
+      "collection_blob": "11fafce3c963221c025fc2f1a2b793650f3f2aa6"
     }
-  ]
+  ],
+  "policy_blob": "421066c64fe71c9ce9166d8ca0c00aeb4e2aae6e"
 }
