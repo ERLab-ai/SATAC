@@ -1,9 +1,9 @@
 name: Foundation reference checks
 on:
   push:
-    branches: ['foundation/**']
+    branches: ['main', 'foundation/**']
   pull_request:
-    branches: ['foundation/**']
+    branches: ['main', 'foundation/**']
   workflow_dispatch:
 permissions:
   contents: read
