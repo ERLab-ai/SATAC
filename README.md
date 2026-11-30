@@ -87,3 +87,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi earth and water history — XXXII-E19](docs/inception/h3-earth-water-discovery-ar.md). Ninth domestic research batch: Wajid glacial landscapes, Habawnah hydrology and Jazan salt diapir; historical measurements and scope-v3 provenance.
 
 [Saudi geology, education and manuscripts — XXXII-E20](docs/inception/h3-geology-education-manuscripts-discovery-ar.md). Tenth domestic research batch: Qasim Formation, Al-Falah schools and Hejaz manuscript lending; source limitations and historical institutional evidence.
+
+[Saudi fauna and living heritage — XXXII-E21](docs/inception/h3-fauna-living-heritage-discovery-ar.md). Eleventh domestic research batch: Arabian wolf, falconry and Al Sadu; database integration test extension remains incomplete.
