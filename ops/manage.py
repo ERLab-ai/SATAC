@@ -123,6 +123,8 @@ def main():
     sub=p.add_subparsers(dest="command",required=True)
     sub.add_parser("migrate")
     sub.add_parser("stage")
+    enrich=sub.add_parser("enrich", help="Preview or stage recorded article enrichment; never publishes")
+    enrich.add_argument("--release",type=UUID,help="Explicit active release for staging; omit for offline preview")
     pub=sub.add_parser("publish-initial")
     pub.add_argument("--manifest-sha256",required=True)
     pub.add_argument("--release",required=True,type=UUID)
@@ -175,8 +177,24 @@ def main():
     link.add_argument("--alias",required=True,type=UUID)
     link.add_argument("--canonical",required=True,type=UUID)
     a=p.parse_args()
+    if a.command=="enrich" and a.release is None:
+        from pipelines.stage_h3_domestic_enrichment import batch_candidates
+        rows=[{"seed_id":row["seed_id"],"article_id":row["target_article"],
+               "scope":scope,"added_sections":row["sections_after"]-row["sections_before"],
+               "added_bibliography":row["new_source_count"]}
+              for scope,external in (("domestic",False),("external",True))
+              for row,_ in batch_candidates(external)]
+        print(json.dumps({"count":len(rows),"candidates":rows,"publication_decision":None},ensure_ascii=False))
+        return
     with connection() as conn:
-        if a.command=="migrate":result=migrate(conn)
+        if a.command=="enrich":
+            from pipelines.stage_h3_domestic_enrichment import stage_batch
+            with conn.transaction():
+                domestic=stage_batch(conn,a.release)
+                external=stage_batch(conn,a.release,external=True)
+                result={"expected_release":str(a.release),"count":domestic["count"]+external["count"],
+                        "staged":domestic["staged"]+external["staged"],"publication_decision":None}
+        elif a.command=="migrate":result=migrate(conn)
         elif a.command=="stage":result=stage(conn)
         elif a.command=="publish-initial":result=publish_initial(conn,a)
         elif a.command=="stage-identity-link":
