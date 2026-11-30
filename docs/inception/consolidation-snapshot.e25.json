@@ -1,0 +1,375 @@
+{
+  "version": "satac-consolidation-snapshot-v1",
+  "observed_date": "2026-11-30",
+  "repository": "ERLab-ai/SATAC",
+  "default_branch": "main",
+  "default_commit": "d2f0e459012f603007c865c494f27d990d48cf74",
+  "foundation_head": "e21c10ef1befde18018cd03b5fe67ca73c2d1db2",
+  "comparison": {
+    "status": "ahead",
+    "ahead_by": 285,
+    "behind_by": 0,
+    "total_commits": 285,
+    "merge_base": "d2f0e459012f603007c865c494f27d990d48cf74",
+    "returned_file_rows": 300,
+    "file_inventory_complete": false
+  },
+  "foundation_prs": [
+    {
+      "number": 1,
+      "base": "main",
+      "base_sha": "d2f0e459012f603007c865c494f27d990d48cf74",
+      "head": "foundation/p0-p1-bootstrap",
+      "head_sha": "22791eb0e6b978b3d6d4cdd78be19dd1fe84d5d0",
+      "commits": 3,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 3,
+      "base": "foundation/p0-p1-bootstrap",
+      "base_sha": "22791eb0e6b978b3d6d4cdd78be19dd1fe84d5d0",
+      "head": "foundation/p0-domain-contracts",
+      "head_sha": "bb556099042887b26da99bb79b3f722459eb5109",
+      "commits": 118,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 4,
+      "base": "foundation/p0-domain-contracts",
+      "base_sha": "bb556099042887b26da99bb79b3f722459eb5109",
+      "head": "foundation/xxxii-e3-editorial-growth",
+      "head_sha": "8186718292afe7e8c95502b36d76445d59d3a827",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 5,
+      "base": "foundation/xxxii-e3-editorial-growth",
+      "base_sha": "8186718292afe7e8c95502b36d76445d59d3a827",
+      "head": "foundation/xxxii-e4-regional-discovery",
+      "head_sha": "8f7a21a4d15fb8da56894419b05b4fcb07b9fb22",
+      "commits": 9,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 6,
+      "base": "foundation/xxxii-e4-regional-discovery",
+      "base_sha": "8f7a21a4d15fb8da56894419b05b4fcb07b9fb22",
+      "head": "foundation/xxxii-e5-geographic-discovery",
+      "head_sha": "94c1879745b565a7c9f7e4f4a7b305e868a5e1c7",
+      "commits": 6,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 7,
+      "base": "foundation/xxxii-e5-geographic-discovery",
+      "base_sha": "94c1879745b565a7c9f7e4f4a7b305e868a5e1c7",
+      "head": "foundation/xxxii-e6-growth-cycle",
+      "head_sha": "3685a4e87d3df48ef5ba8de750740b288aef0bd2",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 8,
+      "base": "foundation/xxxii-e6-growth-cycle",
+      "base_sha": "3685a4e87d3df48ef5ba8de750740b288aef0bd2",
+      "head": "foundation/xxxii-e7-discovery-batch",
+      "head_sha": "2b250f7c9d91ad0c1ebd1c5ef18b4b5da2033be0",
+      "commits": 6,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 9,
+      "base": "foundation/xxxii-e7-discovery-batch",
+      "base_sha": "2b250f7c9d91ad0c1ebd1c5ef18b4b5da2033be0",
+      "head": "foundation/xxxii-e8-scope-correction",
+      "head_sha": "59774531f367d3202a8ed8d488d760fc6271e4da",
+      "commits": 11,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 10,
+      "base": "foundation/xxxii-e8-scope-correction",
+      "base_sha": "59774531f367d3202a8ed8d488d760fc6271e4da",
+      "head": "foundation/xxxii-e9-domestic-discovery",
+      "head_sha": "9b2eb123dae316816f8ec35fd1f129b504e2ba4c",
+      "commits": 10,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 11,
+      "base": "foundation/xxxii-e9-domestic-discovery",
+      "base_sha": "9b2eb123dae316816f8ec35fd1f129b504e2ba4c",
+      "head": "foundation/xxxii-e10-domestic-integration",
+      "head_sha": "3d5a3c10ef9dcf48d01900ecc1518562ed048c4a",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 12,
+      "base": "foundation/xxxii-e10-domestic-integration",
+      "base_sha": "3d5a3c10ef9dcf48d01900ecc1518562ed048c4a",
+      "head": "foundation/xxxii-e11-scope-versions",
+      "head_sha": "39e8e85acbe69eeb38f49f3f89a6daf7077d7749",
+      "commits": 13,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 13,
+      "base": "foundation/xxxii-e11-scope-versions",
+      "base_sha": "39e8e85acbe69eeb38f49f3f89a6daf7077d7749",
+      "head": "foundation/xxxii-e12-natural-history",
+      "head_sha": "130f14141e9b092831d368bca5f05c2bea014275",
+      "commits": 8,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 14,
+      "base": "foundation/xxxii-e12-natural-history",
+      "base_sha": "130f14141e9b092831d368bca5f05c2bea014275",
+      "head": "foundation/xxxii-e13-archaeology",
+      "head_sha": "ef5b5b4a9df340b966efb4db97ac48b80c493b2b",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 15,
+      "base": "foundation/xxxii-e13-archaeology",
+      "base_sha": "ef5b5b4a9df340b966efb4db97ac48b80c493b2b",
+      "head": "foundation/xxxii-e14-natural-resources",
+      "head_sha": "1dc3b1518018e069f831f00f135975550983d07b",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 16,
+      "base": "foundation/xxxii-e14-natural-resources",
+      "base_sha": "1dc3b1518018e069f831f00f135975550983d07b",
+      "head": "foundation/xxxii-e15-settlement-state-infrastructure",
+      "head_sha": "7b79cc69a5654ab435f101e29684d4746da669e7",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 17,
+      "base": "foundation/xxxii-e15-settlement-state-infrastructure",
+      "base_sha": "7b79cc69a5654ab435f101e29684d4746da669e7",
+      "head": "foundation/xxxii-e16-domestic-completion",
+      "head_sha": "4ba1dc3425019c3cce19d9c6e2ceabf7fddad65a",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 18,
+      "base": "foundation/xxxii-e16-domestic-completion",
+      "base_sha": "4ba1dc3425019c3cce19d9c6e2ceabf7fddad65a",
+      "head": "foundation/xxxii-e17-gap-audit",
+      "head_sha": "daeef6c0d9fe37e70604489bf6cf46e09b821556",
+      "commits": 9,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 19,
+      "base": "foundation/xxxii-e17-gap-audit",
+      "base_sha": "daeef6c0d9fe37e70604489bf6cf46e09b821556",
+      "head": "foundation/xxxii-e18-climate-earth-history",
+      "head_sha": "9ad2dd34dff427ecd3bcfc0d1f200200443ae6cc",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 20,
+      "base": "foundation/xxxii-e18-climate-earth-history",
+      "base_sha": "9ad2dd34dff427ecd3bcfc0d1f200200443ae6cc",
+      "head": "foundation/xxxii-e19-earth-water",
+      "head_sha": "d6338fb2a538d3d814fd12c9de4feed0eb514b8a",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 21,
+      "base": "foundation/xxxii-e19-earth-water",
+      "base_sha": "d6338fb2a538d3d814fd12c9de4feed0eb514b8a",
+      "head": "foundation/xxxii-e20-geology-education-manuscripts",
+      "head_sha": "c84a0aaf443c25de8156d4c76f6fb8f792980b1a",
+      "commits": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 22,
+      "base": "foundation/xxxii-e20-geology-education-manuscripts",
+      "base_sha": "c84a0aaf443c25de8156d4c76f6fb8f792980b1a",
+      "head": "foundation/xxxii-e21-fauna-living-heritage",
+      "head_sha": "eda205f91e37a2df1ac47c95d09b7f58c7b5903b",
+      "commits": 6,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 23,
+      "base": "foundation/xxxii-e21-fauna-living-heritage",
+      "base_sha": "eda205f91e37a2df1ac47c95d09b7f58c7b5903b",
+      "head": "foundation/xxxii-e22-settlement-population",
+      "head_sha": "77ca89be7940cb0900c16e18c78540c2942b7a70",
+      "commits": 6,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 24,
+      "base": "foundation/xxxii-e22-settlement-population",
+      "base_sha": "77ca89be7940cb0900c16e18c78540c2942b7a70",
+      "head": "foundation/xxxii-e23-domestic-v3-completion",
+      "head_sha": "bb57aae61ce8a5ae874509aa2a6c857d7da4cbec",
+      "commits": 6,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    {
+      "number": 25,
+      "base": "foundation/xxxii-e23-domestic-v3-completion",
+      "base_sha": "bb57aae61ce8a5ae874509aa2a6c857d7da4cbec",
+      "head": "foundation/xxxii-e24-completion-review",
+      "head_sha": "e21c10ef1befde18018cd03b5fe67ca73c2d1db2",
+      "commits": 4,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    }
+  ],
+  "legacy_pr": {
+    "number": 2,
+    "base": "baseline/v0.13",
+    "base_sha": "46a48ec5bd3656b2c514458d1637358a28664088",
+    "head": "fix/v0.13.1-stabilization",
+    "head_sha": "a1dddbbf5b9a439cb926fc0e4ea8dfb5264a90f3",
+    "commits": 2,
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "mergeable": true,
+    "comparison_with_main": {
+      "ahead_by": 10,
+      "behind_by": 0
+    },
+    "foundation_vs_legacy": {
+      "status": "diverged",
+      "ahead_by": 285,
+      "behind_by": 10,
+      "merge_base": "d2f0e459012f603007c865c494f27d990d48cf74"
+    }
+  },
+  "latest_verified_ci": {
+    "head": "e21c10ef1befde18018cd03b5fe67ca73c2d1db2",
+    "run_id": 46436080603,
+    "run_number": 436,
+    "conclusion": "success",
+    "reference": {
+      "job_id": 141908305371,
+      "conclusion": "success",
+      "tests": 126,
+      "passed": 125,
+      "skipped": 1
+    },
+    "database": {
+      "job_id": 141908305195,
+      "conclusion": "success"
+    },
+    "operational": {
+      "job_id": 141917888673,
+      "conclusion": "success"
+    }
+  },
+  "research": {
+    "scope": "v3",
+    "scope_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
+    "domestic_topics": 39,
+    "batches": 13,
+    "query_texts": 62,
+    "added_sections": 61,
+    "bibliography_additions": 42,
+    "catalog_articles": 500,
+    "explicit_integration_cases": 30,
+    "missing_cases": 9,
+    "pending_external": [
+      "kufa-pilgrimage",
+      "san-francisco-diplomacy"
+    ]
+  },
+  "decision": {
+    "mode": "review_only",
+    "scope_changed": false,
+    "phase_closed": false,
+    "merge_authorized": false,
+    "publication_authorized": false,
+    "production_ready": false,
+    "blocked_test_write_retried": false
+  }
+}
