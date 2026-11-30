@@ -38,6 +38,18 @@ if docker compose run --rm -T --no-deps ops publish-initial --manifest-sha256 in
 docker compose run --rm -T --no-deps ops publish-initial --manifest-sha256 "$hash" --release "$release" < "$work/proposal.json"
 curl -fsS http://127.0.0.1:18080/ready
 curl -fsS http://127.0.0.1:18080/api/v1/articles | python -c 'import sys,json;assert len(json.load(sys.stdin)["articles"])==500'
+
+# Exercise the real administration command, without publishing any successor.
+docker compose run --rm -T --no-deps ops enrich > "$work/enrichment-preview.json"
+python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert d["count"]==41 and len({r["article_id"] for r in d["candidates"]})==41 and sum(r["added_sections"] for r in d["candidates"])==63 and sum(r["added_bibliography"] for r in d["candidates"])==45 and d["publication_decision"] is None' "$work/enrichment-preview.json"
+docker compose run --rm -T --no-deps ops enrich --release "$release" > "$work/enrichment-staged.json"
+docker compose run --rm -T --no-deps ops enrich --release "$release" > "$work/enrichment-again.json"
+cmp "$work/enrichment-staged.json" "$work/enrichment-again.json"
+python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert d["count"]==41 and len({r["staged_version"] for r in d["staged"]})==41 and d["publication_decision"] is None' "$work/enrichment-staged.json"
+test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT count(*) FROM knowledge.claim_version v WHERE v.predicate='ARTICLE' AND v.supersedes_id IS NOT NULL AND NOT EXISTS(SELECT 1 FROM knowledge.release_member m WHERE m.version_id=v.id);")" = 41
+test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT release_id FROM knowledge.current_release;")" = "$release"
+echo 'PASS: administration enrichment preview, atomic staging, repeated execution and unpublished isolation'
+
 curl -fsS http://127.0.0.1:18080/api/v1/articles/darin_port | python -c 'import sys,json;d=json.load(sys.stdin);assert len(d["article"]["sections"])==3 and len(d["related_topics"])==5'
 curl -fsS http://127.0.0.1:18080/api/v1/articles/sirhan_basin | python -c 'import sys,json;d=json.load(sys.stdin);assert len(d["article"]["sections"])==3 and len(d["related_topics"])==5'
 curl -fsS http://127.0.0.1:18080/api/v1/articles/asiri_qatt | python -c 'import sys,json;d=json.load(sys.stdin);assert len(d["article"]["sections"])==3 and len(d["related_topics"])==5'

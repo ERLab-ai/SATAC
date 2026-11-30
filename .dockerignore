@@ -32,3 +32,21 @@
 !pipelines/article_catalog.py
 !ontology/
 !ontology/h3_grid.v1.json
+
+# Recorded discovery inputs for the privileged administration image only.
+!pipelines/discovery_pilot.py
+!pipelines/h3_growth.py
+!pipelines/h3_growth_cycle.py
+!pipelines/h3_discovery_replay.py
+!pipelines/h3_regional_discovery.py
+!pipelines/h3_external_discovery.py
+!pipelines/h3_directory_hints.py
+!pipelines/h3_scoped_growth.py
+!pipelines/h3_domestic_discovery.py
+!pipelines/spatial_knowledge_index.py
+!pipelines/scope_revisions.py
+!pipelines/stage_h3_domestic_enrichment.py
+!pipelines/stage_h3_bukhara_enrichment.py
+!ontology/knowledge_definitions.v1.json
+!data/discovery/
+!data/discovery/*.json

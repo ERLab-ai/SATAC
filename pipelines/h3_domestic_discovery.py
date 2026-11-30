@@ -41,13 +41,15 @@ def source_identities(source):
     return identities
 
 
-def replay(root=ROOT, path=MANIFEST, policy_path=None):
+def replay(root=ROOT, path=MANIFEST, policy_path=None, *, expected_scope="domestic"):
+    if expected_scope not in ("domestic", "external"):
+        raise ValueError("invalid requested scope")
     m = json.loads(Path(path).read_bytes())
     registered = policy_for_blob(m['policy_blob'])
     policy_path = registered if policy_path is None else Path(policy_path)
     if git_blob(policy_path) != git_blob(registered):
         raise ValueError('explicit policy differs from registered research snapshot')
-    if (m["version"] != "satac-domestic-discovery-v1" or m["scope"] != "domestic"
+    if (m["version"] != "satac-"+expected_scope+"-discovery-v1" or m["scope"] != expected_scope
         or m["resolution"] != 4 or not m["runs"] or not m["batch_id"].strip()
         or not m["date"].strip() or git_blob(policy_path) != m["policy_blob"]):
         raise ValueError("invalid or changed reviewed batch basis")
@@ -62,7 +64,7 @@ def replay(root=ROOT, path=MANIFEST, policy_path=None):
     results, seen_runs, seen_seeds, queries = [], set(), set(), set()
     for run in m["runs"]:
         seed = seeds[run["seed_id"]]
-        if (seed["scope"] != "domestic" or seed["anchor_article_id"] != run["article_id"]
+        if (seed["scope"] not in (("domestic",) if expected_scope=="domestic" else ("regional","global")) or seed["anchor_article_id"] != run["article_id"]
             or seed["plan"]["definition_id"] != run["definition_id"]
             or seed["query"] != run["query"] or run["run_id"] in seen_runs
             or run["seed_id"] in seen_seeds or run["coverage"] != "partial"
@@ -70,7 +72,7 @@ def replay(root=ROOT, path=MANIFEST, policy_path=None):
             or run["temporal_extent_asserted"] is not False
             or run["publication_decision"] is not None or not run["scope_note"].strip()
             or not run["sources"] or not run["sections"]):
-            raise ValueError("research does not match reviewed domestic scope")
+            raise ValueError("research does not match reviewed requested scope")
         authorization_id = authorize(seed, root=root, policy_path=policy_path)
         seen_runs.add(run["run_id"])
         seen_seeds.add(run["seed_id"])

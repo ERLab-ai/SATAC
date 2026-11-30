@@ -6,7 +6,6 @@ import os
 from pipelines.article_catalog import iter_catalog
 from pipelines.h3_discovery_replay import MANIFEST, replay
 from pipelines.h3_growth import digest
-from pipelines.import_genesis_places import uid
 
 
 def payload(article, sources):
@@ -22,6 +21,8 @@ def stage(conn, expected_version):
 
 def _stage_preview(conn, expected_version, preview, manifest):
     """Internal shared staging primitive; callers must validate recorded previews."""
+    from pipelines.import_genesis_places import uid
+
     key = preview["target_article"]
     original, bibliography = next((a, d["sources"]) for _, d, rows in iter_catalog()
                                   for a in rows if a["id"] == key)

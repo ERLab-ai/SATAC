@@ -99,3 +99,15 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Foundation consolidation review — XXXII-E25](docs/inception/h3-consolidation-review-ar.md). Read-only consolidation snapshot, review route to main, independent legacy branch, unresolved nine integration cases and owner decision requirements. No merge or publication authorized.
 
 [Architecture and acceptance review — XXXII-E26](docs/inception/architecture-acceptance-review-e26-ar.md). Traceability against inception v1.2, A01–A22 evidence and limitations, measured isolated A13 benchmark, publication-policy reconciliation and consolidation CI trigger gap. Review-only; no phase closure.
+
+### تحديث الموسوعة — recorded enrichment
+
+بعد بناء صورة الإدارة وبدء قاعدة البيانات وإصدارها الأول، يمكن معاينة الإثراءات المسجلة دون اتصال بقاعدة البيانات:
+
+```sh
+docker compose run --rm -T --no-deps ops enrich
+# Stage against the actual active release UUID (not a publication):
+docker compose run --rm -T --no-deps ops enrich --release ACTIVE_RELEASE_UUID
+```
+
+الأمر الثاني يجهز المقالات الـ39 السعودية والمقالين المرتبطين خارج المملكة في معاملة واحدة. يحافظ على الأصل والإصدار العام ويرفض التعارض مع نسخة قائمة أو تغير الأصل؛ لا ينشر تلقائيًا. لا يلزم تكرار أمر منفصل لكل مقال. هذه آلية تشغيل للإثراءات المسجلة، وليست خدمة بحث شبكي ذاتية مستمرة. اختبار التشغيل في CI يستخدم قاعدة مؤقتة معزولة فقط.
