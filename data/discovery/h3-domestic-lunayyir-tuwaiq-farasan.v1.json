@@ -1,0 +1,160 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e12-01",
+  "baseline_commit": "39e8e85acbe69eeb38f49f3f89a6daf7077d7749",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "5b28dedaa8d6636fb75fe839556f92bb599e3a00",
+  "runs": [
+    {
+      "run_id": "h3-20261130-lunayyir-volcanism-01",
+      "seed_id": "lunayyir-volcanism",
+      "article_id": "harrat_lunayyir_2009",
+      "definition_id": "volcanism",
+      "query": "Harrat Lunayyir Saudi Arabia 2009 dyke intrusion seismic geodetic evidence",
+      "additional_queries": [],
+      "collection": "geology_resources.v1.json",
+      "collection_blob": "c897ce3abb8990a3eea211d2e8b37b6e22bc0ea6",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "gvp231040",
+          "volc",
+          "dyke",
+          "report"
+        ]
+      },
+      "sources": {
+        "seismic2025": {
+          "title": "Migration of seismicity from the mantle to the upper crust beneath Harrat Lunayyir volcanic field, Saudi Arabia",
+          "url": "https://www.usgs.gov/publications/migration-seismicity-mantle-upper-crust-beneath-harrat-lunayyir-volcanic-field-saudi",
+          "doi": "10.26443/seismica.v4i1.1148",
+          "published": "2025-02-27",
+          "locator": "USGS publication abstract, 1998–2022 seismic catalogue and inferred fluid mechanism",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "السجل الزلزالي طويل الأمد",
+          "text": "حللت دراسة منشورة عام 2025 سجل الزلازل في حرة لونيّر بين 1998 و2022، ووجدت نشاطًا سبق حدث 2009 بثماني سنوات على الأقل. وسجلت إحدى السلاسل الزلزالية انتقالًا صاعدًا من الوشاح الصخري إلى القشرة العليا. ورجح الباحثون ارتباط النشاط بموائع أو مكونات متطايرة صهارية، وأوصوا باستمرار الرصد. لا تمثل هذه النتائج تنبؤًا بثوران أو تقييمًا لحالة الحقل الراهنة.",
+          "source_ids": [
+            "seismic2025"
+          ]
+        }
+      ],
+      "scope_note": "السجل الزلزالي للحقل المدروس، لا إسناد إلى كل خلية ولا استنتاج خطر آني.",
+      "access_limits": [
+        "تعذر فتح صفحة USGS Publications Warehouse (403)؛ قرئ ملخص USGS البديل، لا النص الكامل."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-tuwaiq-fossils-01",
+      "seed_id": "tuwaiq-fossils",
+      "article_id": "jurassic_tuwaiq_fossils",
+      "definition_id": "fossil_record",
+      "query": "Tuwaiq Mountain central Saudi Arabia Jurassic fossils stratigraphy palaeoecology",
+      "additional_queries": [],
+      "collection": "deep_history.v1.json",
+      "collection_blob": "472c8d60e87f542d125ac61db1b1b7e23da51f27",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "tuwaiq",
+          "gastropods"
+        ]
+      },
+      "sources": {
+        "stratigraphy": {
+          "title": "Sequence stratigraphy of the late middle Jurassic open shelf platform of the Tuwaiq Mountain Limestone Formation, central Saudi Arabia",
+          "url": "https://faculty.ksu.edu.sa/en/maldabbagh/publication/308109",
+          "doi": null,
+          "published": "2016",
+          "locator": "King Saud University publication record, abstract; Proceedings of the Geologists' Association 127, 395–412",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "تعاقب البيئات البحرية في الصخور",
+          "text": "ميزت دراسة منشورة عام 2016 في مقطع من تكوين حجر طويق الجيري الكالوفي بيئات البحيرات الساحلية والشعاب وما أمامها وأحواض الرف البحري. وأظهرت ترتيبًا طبقيًا يعكس تعمق المياه في بعض التتابعات ثم عودتها إلى ظروف أقل عمقًا. ورجحت الدراسة غلبة الظروف البحرية الضحلة في المقطع المدروس. وتساعد الأحافير وخصائص الصخور معًا على تفسير تغير البيئة، لا تحديد عمق البحر في كل أجزاء طويق.",
+          "source_ids": [
+            "stratigraphy"
+          ]
+        }
+      ],
+      "scope_note": "مقطع طبقي في وسط المملكة؛ لا تعميم هندسي أو زمني على كامل الجبل.",
+      "access_limits": [
+        "تعذر فتح صفحة الناشر ScienceDirect (403)؛ اعتمد ملخص سجل جامعة الملك سعود. DOI غير مثبت في الصفحة المقروءة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-farasan-habitats-01",
+      "seed_id": "farasan-habitats",
+      "article_id": "farasan_biosphere",
+      "definition_id": "habitats",
+      "query": "Farasan Islands Saudi Arabia marine terrestrial habitats biodiversity conservation research",
+      "additional_queries": [],
+      "collection": "biodiversity_living_atlas.v1.json",
+      "collection_blob": "94f4d95809f3b2aee31802930f7d8b99411b1b80",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "farasan",
+          "ncw",
+          "green"
+        ]
+      },
+      "sources": {
+        "farasan": {
+          "title": "Juzur Farasan — Man and the Biosphere Programme",
+          "url": "https://www.unesco.org/en/mab/juzur-farasan",
+          "doi": null,
+          "published": "2021 (year of nomination; page undated)",
+          "locator": "Ecological Characteristics; Socio-Economics Characteristics",
+          "access": "readable_institutional_report"
+        },
+        "ramsar": {
+          "title": "Saudi Arabia presents the Farasan Islands Biosphere Reserve as its first Wetland of International Importance",
+          "url": "https://www.ramsar.org/news/saudi-arabia-presents-farasan-islands-biosphere-reserve-its-first-wetland-international",
+          "doi": null,
+          "published": "2025-12-01",
+          "locator": "Designation, description of habitat mosaic; Ramsar Site no. 2582",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "تكامل الموائل الساحلية والبرية",
+          "text": "توضح صفحة اليونسكو عن فرسان أن مروج الأعشاب البحرية وأشجار القرم تسهم في تثبيت السواحل وحجز الرواسب وتوفير موائل لنمو صغار الأسماك والقشريات. وتتجاور هذه البيئات مع الشعاب المرجانية والغطاء النباتي في اليابسة، ضمن نظام يرتبط أيضًا بسبل عيش السكان والصيد.",
+          "source_ids": [
+            "farasan"
+          ]
+        },
+        {
+          "title": "فرسان واتفاقية الأراضي الرطبة",
+          "text": "أعلنت أمانة اتفاقية الأراضي الرطبة في 1 ديسمبر 2025 أن فرسان أصبحت أول موقع رامسار للمملكة، ويحمل الموقع الرقم 2582. ويضم وصف الموقع مجموعة من الموائل البحرية والساحلية والبرية. ويختلف هذا التصنيف عن إدراج محمية المحيط الحيوي في شبكة اليونسكو عام 2021؛ ولا تُساوى حدود التصنيفين أو مساحاتهما دون فحص هندساتهما.",
+          "source_ids": [
+            "ramsar",
+            "farasan"
+          ]
+        }
+      ],
+      "scope_note": "وصف مؤسسي للأرخبيل وموقع رامسار، دون مواقع الأنواع الحساسة أو حدود جغرافية مستنتجة.",
+      "access_limits": [],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}
