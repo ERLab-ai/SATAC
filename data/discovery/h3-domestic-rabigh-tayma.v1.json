@@ -1,0 +1,115 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e9-01",
+  "baseline_commit": "59774531f367d3202a8ed8d488d760fc6271e4da",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "runs": [
+    {
+      "run_id": "h3-20261130-rabigh-coasts-01",
+      "seed_id": "rabigh-coasts",
+      "article_id": "rabigh_local",
+      "definition_id": "coasts",
+      "query": "Rabigh Saudi Red Sea coastal sediment transport shoreline geomorphology",
+      "additional_queries": [
+        "Rabigh Saudi Arabia Red Sea coastal lagoon sediment grain size geomorphology Rabigh lagoon study",
+        "Rabigh Saudi Red Sea coastal sediment transport shoreline geomorphology Rabigh lagoon sediment research",
+        "Rabigh lagoon Saudi Arabia sediment geochemistry coastal lagoon mangrove sediment study"
+      ],
+      "sources": {
+        "sediments": {
+          "title": "Geochemistry and mineralogy of the shallow subsurface Red Sea coastal sediments, Rabigh, Saudi Arabia: provenance and paleoenvironmental implications",
+          "url": "https://journals.tubitak.gov.tr/earth/vol29/iss2/3/",
+          "doi": "10.3906/yer-1904-25",
+          "published": "2020",
+          "locator": "Abstract, sedimentary facies and mineralogical composition",
+          "access": "readable_abstract"
+        },
+        "mangroves": {
+          "title": "Environmental Factors Causing Stress in Avicennia marina Mangrove in Rabigh Lagoon Along the Red Sea: Based on a Multi-Approach Study",
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.646993/full",
+          "doi": "10.3389/fmars.2021.646993",
+          "published": "2021-05-24",
+          "locator": "Introduction; Materials and Methods, Study Area; Table 1; Sample Collection",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "شرم الخرار وتاريخ الترسيب",
+          "text": "حللت دراسة منشورة عام 2020 لبًا رسوبيًا بطول 2.05 متر من المسطح المدّي جنوب شرم الخرار. وميزت رواسب قاعية من بيئة البحيرة الساحلية تعلوها رواسب من بيئة المسطح المدّي، يغلب على مكوناتها الفتات الصخري. يشير تعاقب الطبقات إلى تغير ظروف الترسيب في الموضع المدروس، دون تحديد عمر مطلق لكل طبقة من هذه النتائج وحدها.",
+          "source_ids": [
+            "sediments"
+          ]
+        },
+        {
+          "title": "تدرج البيئة الساحلية وأشجار القرم",
+          "text": "قارنت دراسة منشورة في 2021 ثمانية مواقع من مدخل شرم رابغ إلى طرفه الداخلي. اتجهت الرواسب من غلبة الرمل عند المدخل إلى ارتفاع نسبة الحبيبات الدقيقة في الطرف الداخلي، وازدادت الملوحة في هذا الاتجاه. وتساعد هذه الفروق على فهم اختلاف ظروف نمو القرم، مع ارتباطها بمواضع القياس وزمن الدراسة لا بجميع السواحل السعودية.",
+          "source_ids": [
+            "mangroves"
+          ]
+        }
+      ],
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "rabigh",
+          "makkah"
+        ]
+      },
+      "scope_note": "شرم الخرار/رابغ، نطاق الدراسة في الساحل السعودي؛ نقطة المقال للمدينة وليست موقع اللب أو حدود الشرم. لا إسناد لخلية كاملة.",
+      "access_limits": [
+        "صفحة دراسة KAU لعام 2026 تعذر فتحها (cache miss) ولم تستخدم. النص الكامل لدراسة 2020 لم يقرأ."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-tayma-palaeoclimate-01",
+      "seed_id": "tayma-palaeoclimate",
+      "article_id": "tayma_holocene_lake",
+      "definition_id": "palaeoclimate",
+      "query": "Tayma Saudi Arabia Holocene palaeoclimate lake sediment chronology",
+      "additional_queries": [
+        "Tayma Saudi Arabia Holocene palaeoclimate lake sediment chronology 2024 2025 study Tayma lake"
+      ],
+      "sources": {
+        "short": {
+          "title": "The unexpectedly short Holocene Humid Period in Northern Arabia",
+          "url": "https://www.nature.com/articles/s43247-022-00368-y",
+          "doi": "10.1038/s43247-022-00368-y",
+          "published": "2022",
+          "locator": "Abstract; Results, Chronology of the Tayma palaeolake record",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "دقة التأريخ وفترة الرطوبة",
+          "text": "دمجت دراسة عام 2022 عدّ الطبقات السنوية الدقيقة مع التأريخ بالكربون المشع ومؤشر زمني من الرماد البركاني في نموذج لعمر الرواسب. وقدرت الفترة الرطبة في شمال الجزيرة من سجل تيماء بنحو 8800 إلى 7900 سنة قبل الحاضر. وهي فترة أقصر من التقدير الإقليمي الواسع للرطوبة في الهولوسين، ولا تعني أن التحولات المناخية حدثت بالتزامن في جميع أجزاء الجزيرة. يميز البحث بين الفترة الرطبة ومرحلة ترسيب الطبقات السنوية نفسها.",
+          "source_ids": [
+            "short"
+          ]
+        }
+      ],
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "tayma",
+          "short"
+        ]
+      },
+      "scope_note": "سجل بحيرة تيماء وتفسيره المناخي الإقليمي؛ لا تعميم لكل الخلايا ولا تحويل وحدة BP إلى سنة ميلادية.",
+      "access_limits": [
+        "تعذر فتح مرآة مجموعة البيانات B2FIND؛ لم تحلل البيانات الخام. إعادة قراءة المرجع الموجود وليست دراسة جديدة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}
