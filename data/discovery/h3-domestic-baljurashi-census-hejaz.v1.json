@@ -1,0 +1,190 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e22-01",
+  "baseline_commit": "eda205f91e37a2df1ac47c95d09b7f58c7b5903b",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
+  "runs": [
+    {
+      "run_id": "h3-20261130-baljurashi-settlement-01",
+      "seed_id": "baljurashi-settlement",
+      "article_id": "baljurashi_local",
+      "definition_id": "settlement",
+      "query": "Baljurashi Al Baha Saudi Arabia historical settlements mountain markets heritage research",
+      "additional_queries": [],
+      "collection": "regional_atlas.v1.json",
+      "collection_blob": "4ca445d8196f3b2bb08c492ffdfab0f7b6290bde",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "baljurashi",
+          "market",
+          "bahaarch"
+        ]
+      },
+      "sources": {
+        "baljurashi": {
+          "title": "Baljurashi Governorate — Saudipedia",
+          "url": "https://saudipedia.com/en/baljurashi-governorate",
+          "doi": null,
+          "published": "09/02/2021 (displayed)",
+          "locator": "History of Baljurashi Governorate; Monuments and landmarks",
+          "access": "readable_institutional_report"
+        },
+        "market": {
+          "title": "Where is the Saturday Historical Market Located? — Saudipedia",
+          "url": "https://saudipedia.com/en/where-is-the-saturday-historical-market-located",
+          "doi": null,
+          "published": "01/02/2023 (displayed)",
+          "locator": "Article body; periodic market and goods",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "العمران والدور الإداري",
+          "text": "تذكر سعوديبيديا أن بلجرشي احتضنت مقار الدوائر الحكومية في منطقة الباحة بين عام 1951 ونهاية عام 1963. وتصف قرية العبادل في مركز بني كبير بما فيها من أفنية داخلية وممرات مسقوفة ومدرجات زراعية قرب التكوينات الصخرية. وتساعد هذه الشواهد على قراءة العلاقة بين وظائف المركز الإداري والعمران الريفي وتكيفه مع التضاريس، دون تأريخ إنشاء القرية أو مساكنها من وصفها المعماري وحده.",
+          "source_ids": [
+            "baljurashi"
+          ]
+        },
+        {
+          "title": "السوق الأسبوعية وشبكات التبادل المحلية",
+          "text": "تصف مقالة سعوديبيديا المنشورة عام 2023 سوق السبت بوصفها سوقًا دورية تستقبل الباعة من المحافظة وخارجها، وتجمع المنتجات الزراعية والعسل والسمن والمنسوجات والأعمال الحرفية. وتشير إلى وجود أكشاك تبيع فيها النساء بعض المنتجات المنسوجة. يوضح هذا الوصف تنوع وظائف السوق في ربط القرى والمنتجين بالمركز التجاري، لكنه لا يقدم إحصاءً تاريخيًا للباعة أو يحدد سنة نشأة السوق.",
+          "source_ids": [
+            "market"
+          ]
+        }
+      ],
+      "scope_note": "بلجرشي ومركز بني كبير في الباحة؛ لا استنتاج للحدود العمرانية أو تاريخ استيطان متصل.",
+      "access_limits": [
+        "قرئت مقالتا سعوديبيديا، ولم تُقرأ وثائق إنشاء الدوائر أو سجلات السوق الأصلية. لم يُعتمد عمر دقيق للسوق أو أعداد السكان الواردة في وصف المحافظة. ظهر بحث الثراء التاريخي والتراثي للباحة في نتائج البحث وقُرئ ملخصه العام؛ لم تستخدم تفاصيل من نصه الكامل."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-census-population-01",
+      "seed_id": "census-population",
+      "article_id": "saudi_census_1974",
+      "definition_id": "population",
+      "query": "Saudi Arabia 1974 1992 population census historical methodology archival statistics",
+      "additional_queries": [],
+      "collection": "foundation_knowledge.v1.json",
+      "collection_blob": "47585ed331182a4368818eacc96c673ac4adaea8",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "census"
+        ]
+      },
+      "sources": {
+        "ilo": {
+          "title": "Saudi Arabia — Sources and Methods, Volume 5: Population Censuses — ILO",
+          "url": "https://webapps.ilo.org/ilostat-files/SSM/SSM5/E/SA.html",
+          "doi": null,
+          "published": "undated page; description of 1992 census",
+          "locator": "Sections 2–3, 5–7, 9; census coverage, topics, employment classifications and publication",
+          "access": "readable_institutional_report"
+        },
+        "glmm": {
+          "title": "Population by nationality (Saudi / non-Saudi) and sex (1974; 1992; 2004; 2010) — Gulf Labour Markets, Migration and Population",
+          "url": "https://gulfmigration.grc.net/population-by-citizenship-saudi-non-saudi-and-sex-1974-1992-2004-2010/",
+          "doi": null,
+          "published": "2013 (data availability note dated 31 May 2013)",
+          "locator": "Table; Annexed Note, Technical Notes and Definitions",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "موضوعات تعداد 1992 وتصنيفها",
+          "text": "يصف سجل منظمة العمل الدولية تعداد 1992 بأنه شامل لجميع أنحاء المملكة والفئات العمرية. وتضمن بيانات العمر والجنس والتعليم والنشاط الاقتصادي والمهنة والحالة في العمل، مع استخدام التصنيف الصناعي الدولي الموحد ISIC Rev.3 في ترميز النشاط الاقتصادي. وتوضح هذه المعلومات طبيعة البيانات المتاحة للبحث في التحولات السكانية والمهنية، ولا تثبت تطابق تعريفات التعداد مع كل دورة لاحقة.",
+          "source_ids": [
+            "ilo"
+          ]
+        },
+        {
+          "title": "المقارنة بين دورتي 1974 و1992",
+          "text": "يعرض جدول برنامج أسواق العمل والهجرة والسكان في الخليج، المستند إلى التعدادات الوطنية، إجمالي سكان المملكة بنحو 7.01 ملايين في 1974 و16.95 مليونًا في 1992. وتوضح ملاحظاته الفنية منهج العد بحسب مكان وجود الشخص في الفترة المرجعية (de facto)، مع استثناءات موضحة لبعض السعوديين الموجودين خارج المملكة مؤقتًا. لذلك يجب مراعاة قواعد الإسناد السكاني والفترة المرجعية عند مقارنة التعدادات، ولا يعادل الفرق بين الإجماليين صافي الهجرة أو الزيادة الطبيعية وحدها.",
+          "source_ids": [
+            "glmm"
+          ]
+        }
+      ],
+      "scope_note": "تاريخ التعداد على المستوى الوطني؛ لا استنتاج لتوزيع السكان داخل الخلايا أو حدود المناطق التاريخية.",
+      "access_limits": [
+        "تعذر فتح إعلان الهيئة العامة للإحصاء الموروث (cache miss) وصفحة دراسة SAGE (403). استعمل وصف منظمة العمل الدولية وجدول GLMM الثانوي وملاحظاته؛ لم تُعاين مجلدات التعداد الأصلية. تختلف التواريخ اليومية لتعداد 1992 بين السجلين، لذلك لم يعتمد يوم بعينه. لم تستخدم النتائج الأولية لتعداد 2010 بوصفها نهائية."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-hejaz-migration-01",
+      "seed_id": "hejaz-migration",
+      "article_id": "hajj_resident_networks",
+      "definition_id": "migration",
+      "query": "Hejaz Makkah Jeddah Saudi Arabia historical pilgrim long term residence migration archival studies",
+      "additional_queries": [
+        "historical hajj pilgrims settled in Mecca Jeddah Hijaz resident pilgrims migration pilgrimage history settlement research"
+      ],
+      "collection": "civilizational_institutions.v1.json",
+      "collection_blob": "097e8fa47276179370d8fc1ff4d512e410727f12",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "heritage",
+          "jeddah"
+        ]
+      },
+      "sources": {
+        "jeong": {
+          "title": "Homeland, magnet, and refuge: Mecca in the travels and imaginaries of Chinese Muslims",
+          "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/homeland-magnet-and-refuge-mecca-in-the-travels-and-imaginaries-of-chinese-muslims/21C21EE27978E8200948245072EE7CCF",
+          "doi": "10.1017/S0026749X23000148",
+          "published": "2023-05-25 (online); November 2023 issue",
+          "locator": "Modern Asian Studies 57(6), 1743–1771; abstract and introduction, including historical examples",
+          "access": "readable_publisher_sections"
+        },
+        "jeddah": {
+          "title": "Historic Jeddah, the Gate to Makkah — UNESCO World Heritage Centre",
+          "url": "https://whc.unesco.org/en/list/1361/",
+          "doi": null,
+          "published": "2014 (inscription year; property description undated)",
+          "locator": "Outstanding Universal Value; criteria (iv) and (vi)",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "الإقامة الممتدة وتنوع دوافعها",
+          "text": "تدرس مقالة منشورة عام 2023 في Modern Asian Studies حالات للإقامة والاستقرار في الحجاز عبر الأجيال، بالاستناد إلى وثائق أرشيفية ورحلات ومذكرات ومقابلات. وتوضح أن الحج قد يتقاطع مع دوافع التعلم والعمل واللجوء، وتعرض أمثلة تاريخية من القرن التاسع عشر والقرن العشرين على إسهام المقيمين في مؤسسات الإيواء والتعليم وشبكات المعرفة في مكة. ولا تعني هذه الحالات أن جميع الحجاج استقروا أو أن كل مقيم قدم لأداء الحج، ولا تصلح لتقدير أعداد السكان أو تصنيف هوياتهم القانونية.",
+          "source_ids": [
+            "jeong"
+          ]
+        },
+        {
+          "title": "الإيواء والتشكل العمراني في جدة",
+          "text": "يصف ملف جدة التاريخية في قائمة التراث العالمي اتصال وظيفة الميناء بالحج والتجارة. ويوضح أن بعض البيوت ذات الرواشين تضمنت غرفًا تؤجر للحجاج، وأن الأربطة والوكالات والأسواق كانت من عناصر العمران المرتبطة باستقبالهم، مع توسع مرافق الإيواء في سياق نمو الملاحة البخارية خلال النصف الثاني من القرن التاسع عشر. وتمثل هذه المرافق دليلًا على البنية المادية للضيافة والإقامة المؤقتة، لا دليلًا بمفردها على الاستقرار الدائم أو عدد المقيمين.",
+          "source_ids": [
+            "jeddah"
+          ]
+        }
+      ],
+      "scope_note": "مكة وجدة والحجاز؛ دراسة أثر الإقامة داخل المملكة دون إنشاء علاقات خارجية أو تصنيفات سكانية جديدة.",
+      "access_limits": [
+        "قرئت المقدمة والملخص من مقال Cambridge المفتوح، ووصف UNESCO. صفحة ZMO الموروثة أظهرت سجل العنوان دون نص كافٍ للإثراء. لم تُعاين وثائق الأرشيف أو المقابلات الأصلية، ولم تستخدم خرائط السفر أو تُسند هويات أو أوضاع قانونية لأفراد."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}
