@@ -91,3 +91,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi fauna and living heritage — XXXII-E21](docs/inception/h3-fauna-living-heritage-discovery-ar.md). Eleventh domestic research batch: Arabian wolf, falconry and Al Sadu; database integration test extension remains incomplete.
 
 [Saudi settlement and population — XXXII-E22](docs/inception/h3-settlement-population-discovery-ar.md). Twelfth domestic research batch: Baljurashi, census methodology, and historical Hejaz residence; integration verification remains incomplete.
+
+[Saudi scope-v3 domestic sample completion — XXXII-E23](docs/inception/h3-domestic-v3-completion-ar.md). Thirteenth domestic research batch: Khawlani coffee, raised coral terraces and Al Wajh maritime history; 39 recorded domestic topics pending exact-head CI, with explicit integration gap.
