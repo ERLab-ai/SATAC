@@ -33,11 +33,11 @@ class DomesticDiscoveryTests(unittest.TestCase):
         r=next_cycle()
         self.assertEqual(r,active_report())
         self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals"])
-        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats"})
+            ["raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure"])
+        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
-        self.assertEqual(r["recorded_domestic_runs"],8)
-        self.assertEqual(len(r["budget_deferred"]),9)
+        self.assertEqual(r["recorded_domestic_runs"],11)
+        self.assertEqual(len(r["budget_deferred"]),6)
         self.assertEqual([p["seed_id"] for p in r["budget_deferred"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
         self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),23)
         self.assertEqual(r["new_searches_executed"],0)
@@ -77,7 +77,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
             history(paths=(MANIFESTS[0],MANIFESTS[0]))
 
     def test_third_batch_under_registered_v2(self):
-        r=history()
+        r=history(paths=MANIFESTS[:3])
         self.assertEqual(r["recorded_runs"],8)
         self.assertEqual(r["distinct_query_texts"],12)
         self.assertEqual(len(r["batches"]),3)
@@ -94,4 +94,26 @@ class DomesticDiscoveryTests(unittest.TestCase):
             self.assertEqual(row["local_coverage"]["status"],"not_explored")
             self.assertIsNone(row["publication_decision"])
         self.assertEqual(third["results"][2]["source_bibliography_keys"]["farasan"],"farasan")
+        self.assertEqual(r["canonical_writes"],0)
+
+    def test_fourth_batch_archaeology_and_epigraphy(self):
+        r=history()
+        self.assertEqual(r["recorded_runs"],11)
+        self.assertEqual(r["distinct_query_texts"],18)
+        self.assertEqual(len(r["batches"]),4)
+        self.assertEqual(len(r["policy_blobs"]),2)
+        self.assertEqual(r["results"][:8],history(paths=MANIFESTS[:3])["results"])
+        fourth=replay(path=MANIFESTS[3])
+        self.assertEqual(fourth["results"],r["results"][8:])
+        for row,key,sections,refs in zip(fourth["results"],
+            ("saffaqah_acheulean","dadanitic_writing","najran_ukhdud"),
+            (4,5,5),(1,2,1)):
+            self.assertEqual(row["target_article"],key)
+            self.assertEqual(row["sections_after"],sections)
+            self.assertEqual(row["new_source_count"],refs)
+            self.assertEqual(row["local_coverage"]["status"],"not_explored")
+            self.assertEqual(row["regional_coverage"]["status"],"partial")
+            self.assertIsNone(row["publication_decision"])
+        self.assertEqual(fourth["results"][0]["source_bibliography_keys"]["dawadmi"],"dawadmi")
+        self.assertEqual(fourth["results"][2]["source_bibliography_keys"]["najran"],"najran")
         self.assertEqual(r["canonical_writes"],0)
