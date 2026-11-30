@@ -71,3 +71,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Versioned Saudi discovery scope — XXXII-E11](docs/inception/h3-scope-versions-ar.md). Immutable scope revisions, 16 additional domestic research topics and historical batch compatibility.
 
 [Saudi natural-history discovery — XXXII-E12](docs/inception/h3-natural-history-discovery-ar.md). First recorded scope-v2 research batch: Lunayyir, Tuwaiq and Farasan; mixed-revision replay and stage-only successors.
+
+[Saudi archaeology and epigraphy discovery — XXXII-E13](docs/inception/h3-archaeology-discovery-ar.md). Fourth domestic batch: Saffaqah, Dadan and Najran; source reuse and distinct evidence access classes.
