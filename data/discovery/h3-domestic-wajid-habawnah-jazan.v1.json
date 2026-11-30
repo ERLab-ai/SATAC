@@ -1,0 +1,179 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e19-01",
+  "baseline_commit": "9ad2dd34dff427ecd3bcfc0d1f200200443ae6cc",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
+  "runs": [
+    {
+      "run_id": "h3-20261130-wajid-palaeolandscape-01",
+      "seed_id": "wajid-palaeolandscape",
+      "article_id": "wajid_paleozoic_glaciation",
+      "definition_id": "palaeolandscape",
+      "query": "Saudi Arabia Wajid sandstone Paleozoic glacial deposits palaeolandscape stratigraphy",
+      "additional_queries": [
+        "\"Lithofacies, depositional environments and stratigraphic architecture of the Wajid Group\" repository abstract"
+      ],
+      "collection": "foundation_knowledge.v1.json",
+      "collection_blob": "47585ed331182a4368818eacc96c673ac4adaea8",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "wajid",
+          "wajid_old"
+        ]
+      },
+      "sources": {
+        "wajid": {
+          "title": "Lithofacies, depositional environments and stratigraphic architecture of the Wajid Group outcrops in southern Saudi Arabia",
+          "url": "https://pubs.geoscienceworld.org/gpl/geoarabia/article/20/1/49/566956/Lithofacies-depositional-environments-and",
+          "doi": null,
+          "published": "2015",
+          "locator": "GeoArabia 20(1), 49–94; abstract and Study Area, extracted text of publisher PDF copy",
+          "access": "readable_publisher_sections",
+          "access_url": "https://scispace.com/pdf/lithofacies-depositional-environments-and-stratigraphic-4m2chd25cy.pdf"
+        },
+        "wajid_old": {
+          "title": "Nonglacial origin for conglomerate beds in the Wajid Sandstone of Saudi Arabia",
+          "url": "https://pubs.usgs.gov/publication/ofr7421",
+          "doi": "10.3133/ofr7421",
+          "published": "1974",
+          "locator": "USGS Open-File Report 74-21; abstract",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "مشاهد جليدية من زمنين مختلفين",
+          "text": "ميزت دراسة طبقية منشورة عام 2015 بين تكوين السنامة، الذي فسرته في سياق تجلد أواخر الأردوفيسي (الهيرنانتي)، وتكوين الجويل الذي نسبته إلى البرمي. واستدل الباحثون في السنامة على ثلاث دورات لتقدم الجليد وتراجعه، بينما فسروا رواسب الجويل في سياق جليدي وبحيري يتضمن رواسب خشنة قرب الجليد وأخرى دقيقة في البيئة البحيرية. وتدل هذه القراءة على تعاقب بيئات مختلفة، لا على وجود غطاء جليدي مستمر طوال زمن ترسيب مجموعة الواجد.",
+          "source_ids": [
+            "wajid"
+          ]
+        },
+        {
+          "title": "تمييز الرواسب الجليدية من النهرية",
+          "text": "خلص تقرير هيئة المسح الجيولوجي الأمريكية عام 1974، بشأن طبقات حصوية محددة من الواجد، إلى أنها تتدرج حبيبيًا وتملأ قنوات قطعت الحجر الرملي الكوارتزي، وفسرها بوصفها رواسب نهرية لا جليدية. ويختلف نطاق تلك الملاحظات عن دراسة التتابعات الطبقية اللاحقة؛ لذلك لا يكفي وجود الحصى وحده لإثبات المنشأ الجليدي، ولا يصح تعميم تفسير أي دراسة على كل وحدات المجموعة.",
+          "source_ids": [
+            "wajid_old"
+          ]
+        }
+      ],
+      "scope_note": "جنوب المملكة ونطاق الرواسب المدروسة؛ لا استنتاج لحدود الجليد أو تطابق الطبقات بين الدراستين.",
+      "access_limits": [
+        "أعاد ناشر GeoArabia 403؛ قرئ نص الملخص والمقدمة من نسخة PDF بديلة، وتعذر عرض صورة الصفحة الأولى؛ لم تستخدم الأشكال أو الخرائط. تعذر فتح سجل Mendeley. قرئ ملخص تقرير USGS 1974 فقط. لم يُتحقق من DOI لدراسة 2015."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-habawnah-watercourses-01",
+      "seed_id": "habawnah-watercourses",
+      "article_id": "wadi_habawnah_water",
+      "definition_id": "watercourses",
+      "query": "Wadi Habawnah Najran Saudi Arabia drainage hydrology runoff sediment studies",
+      "additional_queries": [
+        "\"Modeling Aquifer Responses from Flash Flood Events\" Habawnah repository abstract"
+      ],
+      "collection": "watersheds_coasts_biodiversity.v1.json",
+      "collection_blob": "cb4fb3bd7428b207cfa54ec44bdbcdaf224a064a",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "south",
+          "fish"
+        ]
+      },
+      "sources": {
+        "south": {
+          "title": "Water resources of wadi systems of Southern Saudi Arabia",
+          "url": "https://research-repository.st-andrews.ac.uk/handle/10023/15212",
+          "doi": null,
+          "published": "1996",
+          "locator": "University of St Andrews doctoral thesis repository; abstract",
+          "access": "readable_abstract"
+        },
+        "flood": {
+          "title": "Modeling Aquifer Responses from Flash Flood Events through Ephemeral Stream Beds: Case Studies from Saudi Arabia",
+          "url": "https://www.mdpi.com/2073-4441/15/15/2735",
+          "doi": "10.3390/w15152735",
+          "published": "2023-07-28",
+          "locator": "Water 15(15), 2735; abstract and observed runoff/groundwater-level data in experimental reaches; publisher full-text copy",
+          "access": "readable_publisher_sections",
+          "access_url": "https://www.researchgate.net/publication/372736712_Modeling_Aquifer_Responses_from_Flash_Flood_Events_through_Ephemeral_Stream_Beds_Case_Studies_from_Saudi_Arabia"
+        }
+      },
+      "sections": [
+        {
+          "title": "مقارنة التصريف والأمطار",
+          "text": "قدرت أطروحة منشورة عام 1996 مساحة حوض كل من وادي حبونا ووادي بيش بنحو عشرة آلاف كيلومتر مربع، لكنها سجلت اختلافًا في متوسطات الأمطار والتصريف السنوي: نحو 150 ملم وعشرة ملايين متر مكعب في حبونا، مقابل 350 ملم و75 مليون متر مكعب في بيش. ويفيد اختلاف الحوضين رغم تشابه المساحة التقريبية في فهم تفاوت الدورة المائية، وهذه أرقام تاريخية وفق الدراسة وليست قياسات راهنة أو حدودًا رسمية للحوض.",
+          "source_ids": [
+            "south"
+          ]
+        },
+        {
+          "title": "استجابة الخزان الجوفي لأحداث الجريان",
+          "text": "استخدمت دراسة منشورة عام 2023 سجلات تاريخية للجريان ومناسيب المياه الجوفية في مقاطع تجريبية من ثلاثة أودية سعودية، بينها حبونا، لبناء نموذج ميزان مائي يربط فقدان جزء من الجريان على امتداد المجرى بتغذية الخزان. وقارنت المناسيب المحاكاة بالرصد، وأكدت أهمية الخصائص الهيدروليكية المحلية وعدم تعميم نتائج مقطع على حوض مجاور. ولا يدل الفرق بين الجريان الداخل والخارج وحده على كمية مياه متاحة للاستغلال أو معدل تجدد حالي.",
+          "source_ids": [
+            "flood"
+          ]
+        }
+      ],
+      "scope_note": "وادي حبونا في نجران ومقارنة أحواض سعودية؛ لا مواقع آبار أو تقييم مخاطر سيول أو إسقاط زمني.",
+      "access_limits": [
+        "قرئ ملخص الأطروحة 1996 لا نصها الكامل. أعاد ناشر Water وصفحة دراسة Sustainability خطأ 429؛ قرئت أقسام من نسخة الناشر لدراسة Water على ResearchGate. تعذر فتح سجل AGRIS. لم تعتمد القيم الإجمالية لارتفاع المناسيب بوصفها خاصة بحبونا."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-jazan-tectonics-01",
+      "seed_id": "jazan-tectonics",
+      "article_id": "jazan_salt_diapir",
+      "definition_id": "tectonics",
+      "query": "Jazan Saudi Arabia salt diapir deformation geodesy structural geology research",
+      "additional_queries": [],
+      "collection": "foundation_knowledge.v1.json",
+      "collection_blob": "47585ed331182a4368818eacc96c673ac4adaea8",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "salt"
+        ]
+      },
+      "sources": {
+        "salt": {
+          "title": "Use of Geophysical and Radar Interferometric Techniques to Monitor Land Deformation Associated with the Jazan Salt Diapir, Jazan city, Saudi Arabia",
+          "url": "https://doi.org/10.1007/s10712-020-09623-3",
+          "doi": "10.1007/s10712-020-09623-3",
+          "published": "2021-01-06",
+          "locator": "Surveys in Geophysics 42, 177–200; abstract, §§3.2 and 5 Conclusions",
+          "access": "readable_publisher_sections",
+          "access_url": "https://link.springer.com/article/10.1007/s10712-020-09623-3"
+        }
+      },
+      "sections": [
+        {
+          "title": "اختلاف اتجاهات التشوه في الرصد التاريخي",
+          "text": "استندت دراسة عام 2021 إلى بيانات تداخل راداري من Envisat خلال 2003–2009 ومن Sentinel-1 خلال 2014–2018، مع قياسات جاذبية ورصد زلزالي سلبي. وذكرت معدلات رفع وصلت إلى 4.7 ملم سنويًا فوق القبة وفي بعض محيطها، وهبوطًا بلغ 7.5 ملم سنويًا في بعض السبخات شرقها. وساعد اختلاف قياسات الجاذبية والاستجابة الزلزالية على تفسير البنية تحت السطحية. تمثل هذه القيم حدودًا مرصودة في نطاق الدراسة وفتراتها، لا متوسطًا للمدينة أو توقعًا لتشوهها الآن أو تقييمًا لسلامة مبنى.",
+          "source_ids": [
+            "salt"
+          ]
+        }
+      ],
+      "scope_note": "القبة الملحية في جازان والفترات المرصودة في الدراسة؛ لا خرائط مخاطر أو تقدير سلامة عقار.",
+      "access_limits": [
+        "قرئ الملخص والمنهجية والخلاصة من صفحة Springer المفتوحة، دون إعادة تحليل البيانات أو الأشكال. لم يعتمد إسقاط مستقبلي أو نتائج دراسة الأضرار الأخرى."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}
