@@ -35,6 +35,18 @@ export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens
  <p data-testid="h3-topic-count">{rows.length} موضوعًا مرجعيًا</p>
  {!rows.length&&<p>لا توجد نتائج مرجعية ضمن المواد المفحوصة. لا يعني ذلك غياب المعرفة أو الظواهر.</p>}
  <ul className="items">{rows.map(a=><li key={a.id}><button onClick={()=>onArticle(a.id)}>{a.title}<small>{a.category}</small></button></li>)}</ul>
+ <section aria-label="المعالم الجغرافية المرجعية" data-testid="h3-reference-points">
+ <h3>معالم الخريطة الأخرى</h3>
+ <p className="muted">سياق مكاني مستقل عن عدسة المقالات والحقبة؛ لا يثبت وجود المعلم في التاريخ المختار.</p>
+ {row.reference_points_truncated&&<p role="status">نتائج مرجعية جزئية.</p>}
+ {row.reference_points_role==='reference_point_only'&&<>
+ <p>{row.reference_points?.length??0} معلمًا مرجعيًا</p>
+ {Object.entries({modern_directory:'المدن والقرى',historical_directory:'المواضع التاريخية',volcano:'البراكين',geosite:'المعالم الطبيعية والجيولوجية'}).map(([kind,label])=>{
+   const points=(row.reference_points??[]).filter(p=>p.kind===kind);
+   return points.length>0&&<div key={kind}><h4>{label} ({points.length})</h4><ul className="items">{points.map(p=><li key={p.kind+':'+p.id}>{p.name}<small dir="ltr">{p.location.map(n=>n.toFixed(3)).join(', ')}</small></li>)}</ul></div>;
+ })}
+ </>}
+ </section>
  </>}
  </aside>;
 }
