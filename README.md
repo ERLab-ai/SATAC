@@ -75,3 +75,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi archaeology and epigraphy discovery — XXXII-E13](docs/inception/h3-archaeology-discovery-ar.md). Fourth domestic batch: Saffaqah, Dadan and Najran; source reuse and distinct evidence access classes.
 
 [Saudi natural resources and ecology — XXXII-E14](docs/inception/h3-natural-resources-discovery-ar.md). Fifth domestic research batch: Raydah, Saq and Mahd adh Dhahab; historical evidence and stage-only successors.
+
+[Saudi settlement, state and infrastructure — XXXII-E15](docs/inception/h3-settlement-state-infrastructure-discovery-ar.md). Sixth domestic research batch: Dumat al-Jandal, Salwa Palace and the Dammam–Riyadh railway; archaeological, institutional and archival catalogue evidence.
