@@ -99,12 +99,15 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                 self.assertEqual(get("/api/v1/articles/hatra_kingdom",revision)["article"],hatra_before)
                 self.assertEqual(get("/api/v1/articles/bukhara_city",next_release)["article"],enriched)
                 self.assertEqual(len(get("/api/v1/articles",next_release)["articles"]),500)
-                # XXXII-E9: exercise the domestic successors only in the disposable CI database.
+                # XXXII-E9/E10: exercise all domestic successors only in disposable CI.
                 from pipelines.stage_h3_domestic_enrichment import stage as stage_domestic
                 replacements = {}
                 originals = {}
                 for seed, key in (("rabigh-coasts","rabigh_local"),
-                                  ("tayma-palaeoclimate","tayma_holocene_lake")):
+                                  ("tayma-palaeoclimate","tayma_holocene_lake"),
+                                  ("ahsa-water","ahsa_reused_irrigation"),
+                                  ("jeddah-architecture","jeddah_coral_masonry"),
+                                  ("rabadhah-archaeology","rabadhah_station")):
                     old_id = conn.execute("""SELECT m.version_id FROM knowledge.release_member m
                         JOIN knowledge.claim_version v ON v.id=m.version_id
                         WHERE m.release_id=%s AND v.claim_id=%s""",
@@ -125,7 +128,8 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                 self.assertTrue(set(replacements) <= set(members))
                 conn.execute("SELECT knowledge.publish(%s,%s)",(domestic_release,[replacements.get(v,v) for v in members]))
                 conn.commit()
-                for key, expected_sections, added_bib in (("rabigh_local",5,2),("tayma_holocene_lake",4,0)):
+                for key, expected_sections, added_bib in (("rabigh_local",5,2),("tayma_holocene_lake",4,0),
+                    ("ahsa_reused_irrigation",5,2),("jeddah_coral_masonry",4,1),("rabadhah_station",4,1)):
                     original = originals[key]
                     updated = get("/api/v1/articles/"+key,domestic_release)["article"]
                     self.assertEqual(updated["id"],original["id"])
