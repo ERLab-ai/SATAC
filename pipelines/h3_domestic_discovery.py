@@ -3,7 +3,6 @@
 No network calls, publication, automatic novelty verdict or local coverage promotion.
 """
 import argparse
-import hashlib
 import json
 from pathlib import Path
 
@@ -11,18 +10,14 @@ from pipelines.article_catalog import ROOT, iter_catalog
 from pipelines.discovery_pilot import source_key
 from pipelines.h3_growth import digest
 from pipelines.h3_growth_cycle import normalized
-from pipelines.h3_scoped_growth import POLICY, report as scope_report, authorize
+from pipelines.h3_scoped_growth import report as scope_report, authorize
+from pipelines.scope_revisions import git_blob, active_policy_path, policy_for_blob
 from pipelines.spatial_knowledge_index import review_state
 
 MANIFEST = Path(__file__).resolve().parents[1] / "data/discovery/h3-domestic-rabigh-tayma.v1.json"
 
 
 MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.json"))
-
-
-def git_blob(path):
-    raw = Path(path).read_bytes()
-    return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
 
 
 def source_identities(source):
@@ -35,14 +30,18 @@ def source_identities(source):
     return identities
 
 
-def replay(root=ROOT, path=MANIFEST, policy_path=POLICY):
+def replay(root=ROOT, path=MANIFEST, policy_path=None):
     m = json.loads(Path(path).read_bytes())
+    registered = policy_for_blob(m['policy_blob'])
+    policy_path = registered if policy_path is None else Path(policy_path)
+    if git_blob(policy_path) != git_blob(registered):
+        raise ValueError('explicit policy differs from registered research snapshot')
     if (m["version"] != "satac-domestic-discovery-v1" or m["scope"] != "domestic"
         or m["resolution"] != 4 or not m["runs"] or not m["batch_id"].strip()
         or not m["date"].strip() or git_blob(policy_path) != m["policy_blob"]):
         raise ValueError("invalid or changed reviewed batch basis")
     scope = scope_report(root=root, policy_path=policy_path, limit=24, resolution=4)
-    seeds = {p["seed_id"]: p for p in scope["selected"]}
+    seeds = {p["seed_id"]: p for p in [*scope["selected"], *scope["budget_deferred"]]}
     articles, by_url = {}, {}
     for collection, d, rows in iter_catalog(root):
         for a in rows:
@@ -123,7 +122,7 @@ def replay(root=ROOT, path=MANIFEST, policy_path=POLICY):
             "semantic_novelty":"not_assessed","publication_decision":None,
             "candidate_fingerprint":digest({"run":run,"scope_authorization_id":authorization_id})})
     return {"batch_id":m["batch_id"],"date":m["date"],
-        "scope_policy_fingerprint":scope["policy_fingerprint"],
+        "scope_policy_fingerprint":scope["policy_fingerprint"],"policy_blob":m["policy_blob"],
         "catalog_fingerprint":scope["catalog_fingerprint"],
         "registry_fingerprint":scope["registry_fingerprint"],
         "results":results,"recorded_runs":len(results),"distinct_query_texts":len(queries),
@@ -136,7 +135,7 @@ def history(root=ROOT, paths=MANIFESTS):
     batches = [replay(root=root,path=p) for p in paths]
     if not batches:
         raise ValueError("no research batches")
-    basis = ("scope_policy_fingerprint","catalog_fingerprint","registry_fingerprint")
+    basis = ("catalog_fingerprint","registry_fingerprint")
     if any(any(b[k] != batches[0][k] for k in basis) for b in batches):
         raise ValueError("research batch basis mismatch")
     results, runs, seeds, queries, batch_ids = [], set(), set(), set(), set()
@@ -153,6 +152,8 @@ def history(root=ROOT, paths=MANIFESTS):
             queries.update(q)
             results.append(r)
     return {**{k:batches[0][k] for k in basis},
+            "scope_policy_fingerprints":sorted({b["scope_policy_fingerprint"] for b in batches}),
+            "policy_blobs":sorted({b["policy_blob"] for b in batches}),
             "batches":[b["batch_id"] for b in batches],"results":results,
             "recorded_runs":len(results),"distinct_query_texts":len(queries),
             "catalog_articles_compared":batches[0]["catalog_articles_compared"],
@@ -163,14 +164,13 @@ def next_cycle(root=ROOT, limit=6, resolution=4):
     # Plan capacity and authorization are separate from research history.
     if type(limit) is not int or not 1 <= limit <= 24:
         raise ValueError("limit must be 1..24")
-    raw = scope_report(root=root, limit=24, resolution=resolution)
+    raw = scope_report(root=root, policy_path=active_policy_path(), limit=24, resolution=resolution)
     recorded_history = history(root=root)
-    if any(raw[k] != recorded_history[k if k!="policy_fingerprint" else "scope_policy_fingerprint"]
-           for k in ("policy_fingerprint","catalog_fingerprint","registry_fingerprint")):
+    if any(raw[k] != recorded_history[k] for k in ("catalog_fingerprint","registry_fingerprint")):
         raise ValueError("research basis changed; reconcile history")
     used = {(r["seed_id"], normalized(r["recorded_queries"][0])):r for r in recorded_history["results"]}
     available, recorded = [], []
-    for candidate in raw["selected"]:
+    for candidate in [*raw["selected"], *raw["budget_deferred"]]:
         key = (candidate["seed_id"],normalized(candidate["query"]))
         if key in used:
             recorded.append({"seed_id":key[0],"run_id":used[key]["run_id"],
@@ -179,10 +179,12 @@ def next_cycle(root=ROOT, limit=6, resolution=4):
                 "reason":"exact reviewed query already recorded; deliberate followup requires new plan"})
         else:
             available.append(candidate)
-    return {**raw,"version":"satac-scoped-growth-v2",
+    return {**raw,"version":"satac-scoped-growth-v3",
             "selected":available[:limit],"budget_deferred":available[limit:],
             "recorded_topic_queries":recorded,"recorded_domestic_runs":recorded_history["recorded_runs"],
             "recorded_domestic_query_texts":recorded_history["distinct_query_texts"],
+            "historical_policy_blobs":recorded_history["policy_blobs"],
+            "active_policy_blob":git_blob(active_policy_path()),
             "domestic_history_fingerprint":digest(recorded_history),
             "local_tasks_completed":0,"new_searches_executed":0}
 
