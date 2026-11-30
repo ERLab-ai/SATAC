@@ -67,3 +67,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Domestic research and editorial successors — XXXII-E9](docs/inception/h3-domestic-discovery-ar.md). Recorded Rabigh and Tayma research, source reuse, scope-validated staging and next-cycle query history.
 
 [Domestic knowledge integration — XXXII-E10](docs/inception/h3-domestic-integration-ar.md). Five reviewed domestic topics across two immutable batches; cumulative replay and stage-only editorial successors.
+
+[Versioned Saudi discovery scope — XXXII-E11](docs/inception/h3-scope-versions-ar.md). Immutable scope revisions, 16 additional domestic research topics and historical batch compatibility.
