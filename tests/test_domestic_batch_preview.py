@@ -26,3 +26,11 @@ class DomesticBatchPreviewTests(unittest.TestCase):
         self.assertEqual(report["count"],39)
         self.assertIsNone(report["publication_decision"])
         self.assertEqual(len(report["candidates"]),39)
+
+    def test_external_candidates_preserve_scope_and_legacy_anchors(self):
+        rows=batch_candidates(external=True)
+        self.assertEqual([(r["seed_id"],r["target_article"]) for r,_ in rows],
+            [("kufa-pilgrimage","zub"),("san-francisco-diplomacy","un")])
+        self.assertEqual([r["new_source_count"] for r,_ in rows],[2,1])
+        self.assertTrue(all(r["sections_before"]==2 and r["sections_after"]==3
+                            and r["publication_decision"] is None for r,_ in rows))
