@@ -17,13 +17,15 @@ test('bounded editorial paths use only released nodes and preserve source direct
 });
 
 test('released maritime cross references support navigation beyond the Arabian Peninsula',async({page,request})=>{
- const response=await request.get('/api/v1/editorial-network');
+ const release='a3700000-0000-4000-8000-000000000001';
+ const response=await request.get('/api/v1/editorial-network',{params:{release}});
  expect(response.ok()).toBeTruthy();
  const data:EditorialNetwork=await response.json();
  expect(data.articles.find(a=>a.id==='darin_port')?.related).toContain('siraf_port');
  expect(editorialPath(data,'darin_port','quanzhou_port',3)).not.toBeNull();
  await page.goto('/');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ await page.getByLabel('الإصدار المعرفي').selectOption(release);
  await page.getByRole('button',{name:'العلاقات',exact:true}).click();
  const panel=page.getByRole('complementary',{name:'العلاقات والرحلات'});
  await expect(panel.getByLabel('من موضوع').locator('option[value="darin_port"]')).toHaveCount(1);
@@ -32,6 +34,7 @@ test('released maritime cross references support navigation beyond the Arabian P
  await expect(panel.getByTestId('editorial-path-count')).toBeVisible();
  await panel.getByRole('button',{name:'عرض سلسلة الموضوعات على الأطلس'}).click();
  await expect(page.getByTestId('editorial-legend')).toContainText('سلسلة إحالات تحريرية');
+ await panel.getByLabel('إظهار العلاقات').uncheck();
  await panel.getByRole('button',{name:'إخفاء السلسلة'}).click();
  await expect(page.getByTestId('editorial-legend')).toHaveCount(0);
 });
