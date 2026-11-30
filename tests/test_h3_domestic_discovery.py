@@ -33,12 +33,12 @@ class DomesticDiscoveryTests(unittest.TestCase):
         r=next_cycle()
         self.assertEqual(r,active_report())
         self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water"])
-        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals"})
+            ["arar-urban-development","rijal-architecture","kharj-water","thaj-trade","kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
-        self.assertEqual(r["recorded_domestic_runs"],14)
-        self.assertEqual(len(r["budget_deferred"]),3)
-        self.assertEqual([p["seed_id"] for p in r["budget_deferred"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual(r["recorded_domestic_runs"],17)
+        self.assertEqual(len(r["budget_deferred"]),0)
+        self.assertEqual([p["seed_id"] for p in r["selected"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
         self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),23)
         self.assertEqual(r["new_searches_executed"],0)
         self.assertEqual(next_cycle(limit=2)["selected"],r["selected"][:2])
@@ -119,7 +119,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(r["canonical_writes"],0)
 
     def test_fifth_batch_natural_resources(self):
-        r=history()
+        r=history(paths=MANIFESTS[:5])
         self.assertEqual(r["recorded_runs"],14)
         self.assertEqual(r["distinct_query_texts"],26)
         self.assertEqual(len(r["batches"]),5)
@@ -137,4 +137,25 @@ class DomesticDiscoveryTests(unittest.TestCase):
             self.assertIsNone(row["publication_decision"])
         self.assertEqual(fifth["results"][0]["source_bibliography_keys"]["ncw"],"ncw")
         self.assertEqual(fifth["results"][2]["source_bibliography_keys"]["alter"],"alter")
+        self.assertEqual(r["canonical_writes"],0)
+
+    def test_sixth_batch_settlement_state_infrastructure(self):
+        r=history()
+        self.assertEqual(r["recorded_runs"],17)
+        self.assertEqual(r["distinct_query_texts"],29)
+        self.assertEqual(len(r["batches"]),6)
+        self.assertEqual(len(r["policy_blobs"]),2)
+        self.assertEqual(r["results"][:14],history(paths=MANIFESTS[:5])["results"])
+        sixth=replay(path=MANIFESTS[5])
+        self.assertEqual(sixth["results"],r["results"][14:])
+        for row,key,sections in zip(sixth["results"],
+            ("duma_neolithic_platform","salwa_palace","damman_riyadh_rail"),(4,4,5)):
+            self.assertEqual(row["target_article"],key)
+            self.assertEqual(row["sections_after"],sections)
+            self.assertEqual(row["new_source_count"],1)
+            self.assertEqual(row["local_coverage"]["status"],"not_explored")
+            self.assertEqual(row["regional_coverage"]["status"],"partial")
+            self.assertIsNone(row["publication_decision"])
+        for row,source in zip(sixth["results"],("duma","turaif","rail")):
+            self.assertEqual(row["source_bibliography_keys"][source],source)
         self.assertEqual(r["canonical_writes"],0)
