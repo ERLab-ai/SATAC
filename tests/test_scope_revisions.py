@@ -14,10 +14,13 @@ from pipelines.h3_domestic_discovery import MANIFESTS, replay, history, next_cyc
 class ScopeRevisionTests(unittest.TestCase):
     def test_registered_additive_revision_preserves_history(self):
         records=revisions()
-        self.assertEqual(list(records),["satac-discovery-scope-v1","satac-discovery-scope-v2"])
-        old,new=records.values()
+        self.assertEqual(list(records),["satac-discovery-scope-v1","satac-discovery-scope-v2","satac-discovery-scope-v3"])
+        old,new,active=records.values()
         self.assertEqual(policy_for_blob(old["git_blob"]),POLICY)
-        self.assertEqual(active_policy_path(),new["path"])
+        self.assertEqual(active_policy_path(),active["path"])
+        self.assertEqual(active["policy"]["domestic"][:21],new["policy"]["domestic"])
+        self.assertEqual(len(active["policy"]["domestic"]),39)
+        self.assertEqual(active["policy"]["external"],new["policy"]["external"])
         self.assertEqual(new["policy"]["domestic"][:5],old["policy"]["domestic"])
         self.assertEqual(len(new["policy"]["domestic"]),21)
         self.assertEqual(new["policy"]["external"],old["policy"]["external"])
@@ -31,8 +34,9 @@ class ScopeRevisionTests(unittest.TestCase):
     def test_active_authorization_does_not_accept_obsolete_scope(self):
         current=report(limit=24)
         old=report(policy_path=POLICY,limit=24)
-        self.assertEqual(current["policy_version"],"satac-discovery-scope-v2")
-        self.assertEqual(len(current["selected"]),23)
+        self.assertEqual(current["policy_version"],"satac-discovery-scope-v3")
+        self.assertEqual(len(current["selected"]),24)
+        self.assertEqual(len(current["budget_deferred"]),17)
         self.assertEqual(authorize(current["selected"][5]),current["selected"][5]["scope_authorization_id"])
         with self.assertRaises(ValueError):
             authorize(old["selected"][0])
@@ -46,7 +50,7 @@ class ScopeRevisionTests(unittest.TestCase):
                 (root/row["file"]).write_bytes((CATALOG.parent/row["file"]).read_bytes())
             cat=root/CATALOG.name
             cat.write_text(json.dumps(c),encoding="utf-8")
-            self.assertEqual(len(revisions(cat)),2)
+            self.assertEqual(len(revisions(cat)),3)
             last=c["revisions"][-1]
             p=root/last["file"]
             data=json.loads(p.read_bytes())
@@ -72,7 +76,7 @@ class ScopeRevisionTests(unittest.TestCase):
             with patch("pipelines.h3_domestic_discovery.active_policy_path",return_value=p):
                 r=next_cycle(limit=6)
             self.assertEqual(len(r["selected"]),6)
-            self.assertEqual(len(r["budget_deferred"]),1)
+            self.assertEqual(len(r["budget_deferred"]),19)
             self.assertEqual(len(r["recorded_topic_queries"]),21)
             self.assertEqual([p["seed_id"] for p in (r["selected"]+r["budget_deferred"])[-2:]],
                              ["kufa-pilgrimage","san-francisco-diplomacy"])
