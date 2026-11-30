@@ -18,7 +18,8 @@ MANIFEST = Path(__file__).resolve().parents[1] / "data/discovery/h3-domestic-rab
 
 
 MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.json"),
-             MANIFEST.with_name("h3-domestic-lunayyir-tuwaiq-farasan.v1.json"))
+             MANIFEST.with_name("h3-domestic-lunayyir-tuwaiq-farasan.v1.json"),
+             MANIFEST.with_name("h3-domestic-saffaqah-dadan-najran.v1.json"))
 
 
 def source_identities(source):
@@ -79,7 +80,7 @@ def replay(root=ROOT, path=MANIFEST, policy_path=None):
         mappings, source_matches, source_keys = {}, {}, set()
         for name, s in run["sources"].items():
             if (not name.strip() or not all(s[k].strip() for k in ("title","locator","published"))
-                or s["access"] not in {"readable_abstract","readable_publisher_sections","readable_institutional_report"}):
+                or s["access"] not in {"readable_abstract","readable_publisher_sections","readable_institutional_report","readable_news_report"}):
                 raise ValueError("missing source metadata")
             identities = source_identities(s)
             if identities & source_keys:
