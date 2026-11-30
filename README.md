@@ -73,3 +73,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi natural-history discovery — XXXII-E12](docs/inception/h3-natural-history-discovery-ar.md). First recorded scope-v2 research batch: Lunayyir, Tuwaiq and Farasan; mixed-revision replay and stage-only successors.
 
 [Saudi archaeology and epigraphy discovery — XXXII-E13](docs/inception/h3-archaeology-discovery-ar.md). Fourth domestic batch: Saffaqah, Dadan and Najran; source reuse and distinct evidence access classes.
+
+[Saudi natural resources and ecology — XXXII-E14](docs/inception/h3-natural-resources-discovery-ar.md). Fifth domestic research batch: Raydah, Saq and Mahd adh Dhahab; historical evidence and stage-only successors.
