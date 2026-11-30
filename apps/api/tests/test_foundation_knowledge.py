@@ -99,6 +99,42 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                 self.assertEqual(get("/api/v1/articles/hatra_kingdom",revision)["article"],hatra_before)
                 self.assertEqual(get("/api/v1/articles/bukhara_city",next_release)["article"],enriched)
                 self.assertEqual(len(get("/api/v1/articles",next_release)["articles"]),500)
+                # XXXII-E9: exercise the domestic successors only in the disposable CI database.
+                from pipelines.stage_h3_domestic_enrichment import stage as stage_domestic
+                replacements = {}
+                originals = {}
+                for seed, key in (("rabigh-coasts","rabigh_local"),
+                                  ("tayma-palaeoclimate","tayma_holocene_lake")):
+                    old_id = conn.execute("""SELECT m.version_id FROM knowledge.release_member m
+                        JOIN knowledge.claim_version v ON v.id=m.version_id
+                        WHERE m.release_id=%s AND v.claim_id=%s""",
+                        (next_release,uid("article-claim:"+key))).fetchone()[0]
+                    originals[key] = get("/api/v1/articles/"+key,next_release)["article"]
+                    new_id = stage_domestic(conn,seed,old_id)
+                    self.assertEqual(new_id,stage_domestic(conn,seed,old_id))
+                    self.assertEqual(conn.execute("SELECT supersedes_id FROM knowledge.claim_version WHERE id=%s",(new_id,)).fetchone()[0],old_id)
+                    self.assertIsNone(conn.execute("SELECT 1 FROM knowledge.release_member WHERE version_id=%s",(new_id,)).fetchone())
+                    replacements[old_id] = new_id
+                conn.commit()
+                self.assertEqual(conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0],next_release)
+                for key, original in originals.items():
+                    self.assertEqual(get("/api/v1/articles/"+key,next_release)["article"],original)
+                # Test release only; historical fixtures remain disposable, not dispatchable.
+                domestic_release = UUID("a3700000-0000-4000-8000-000000000004")
+                members = [r[0] for r in conn.execute("SELECT version_id FROM knowledge.release_member WHERE release_id=%s",(next_release,))]
+                self.assertTrue(set(replacements) <= set(members))
+                conn.execute("SELECT knowledge.publish(%s,%s)",(domestic_release,[replacements.get(v,v) for v in members]))
+                conn.commit()
+                for key, expected_sections, added_bib in (("rabigh_local",5,2),("tayma_holocene_lake",4,0)):
+                    original = originals[key]
+                    updated = get("/api/v1/articles/"+key,domestic_release)["article"]
+                    self.assertEqual(updated["id"],original["id"])
+                    self.assertEqual(updated["location"],original["location"])
+                    self.assertEqual(updated["sections"][:3],original["sections"])
+                    self.assertEqual(len(updated["sections"]),expected_sections)
+                    self.assertEqual(len(updated["bibliography"]),len(original["bibliography"])+added_bib)
+                    self.assertEqual(get("/api/v1/articles/"+key,next_release)["article"],original)
+                self.assertEqual(len(get("/api/v1/articles",domestic_release)["articles"]),500)
             finally:
                 conn.rollback()
                 conn.execute("UPDATE knowledge.current_release SET release_id=%s",(prior,))
