@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 from pipelines.scope_revisions import CATALOG, revisions, active_policy_path, policy_for_blob, git_blob
 from pipelines.h3_scoped_growth import POLICY, report, authorize
-from pipelines.h3_domestic_discovery import MANIFEST, replay, history, next_cycle
+from pipelines.h3_domestic_discovery import MANIFESTS, replay, history, next_cycle
 
 
 class ScopeRevisionTests(unittest.TestCase):
@@ -76,3 +76,18 @@ class ScopeRevisionTests(unittest.TestCase):
             self.assertEqual(len(r["recorded_topic_queries"]),5)
             self.assertEqual([p["seed_id"] for p in r["budget_deferred"][-2:]],
                              ["kufa-pilgrimage","san-francisco-diplomacy"])
+
+    def test_mixed_registered_revisions_replay(self):
+        # Temporary test-only copy: simulates a later batch under the new scope;
+        # does not rewrite the recorded E10 batch or assert a new execution.
+        data=json.loads(MANIFESTS[1].read_bytes())
+        data["policy_blob"]=git_blob(active_policy_path())
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)/"synthetic-later-batch.json"
+            p.write_text(json.dumps(data),encoding="utf-8")
+            r=history(paths=(MANIFESTS[0],p))
+        self.assertEqual(r["recorded_runs"],5)
+        self.assertEqual(len(r["policy_blobs"]),2)
+        self.assertEqual(r["results"][:2],replay()["results"])
+        self.assertEqual([x["target_article"] for x in r["results"]],
+                         [x["target_article"] for x in history()["results"]])
