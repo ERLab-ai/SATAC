@@ -94,7 +94,16 @@ function App(){
  const [selected,setSelected]=useState<string|null>(null),[entity,setEntity]=useState<Entity|null>(null),[claim,setClaim]=useState<Claim|null>(null),[detailLoading,setDetailLoading]=useState(false),[detailError,setDetailError]=useState('');
  useEffect(()=>{
  const c=new AbortController();
- releases(c.signal).then(rows=>{if(c.signal.aborted)return;setAllReleases(rows);setRelease(rows.find(r=>r.is_current)?.release_id??rows[0]?.release_id??'');if(!rows.length)setReleaseError('لا توجد إصدارات معرفية متاحة.');}).catch(()=>{if(!c.signal.aborted)setReleaseError('تعذر الاتصال بقاعدة المعرفة.');});
+ releases(c.signal).then(rows=>{if(c.signal.aborted)return;setAllReleases(rows);
+ const params=new URLSearchParams(location.search),requestedRelease=params.get('release'),article=params.get('article');
+ const defaultRelease=rows.find(r=>r.is_current)?.release_id??rows[0]?.release_id??'';
+ if(requestedRelease&&!rows.some(r=>r.release_id===requestedRelease)){
+   setRelease(defaultRelease);setReleaseError('الإصدار المشار إليه في الرابط غير متاح.');return;
+ }
+ setRelease(requestedRelease??defaultRelease);
+ if(!rows.length){setReleaseError('لا توجد إصدارات معرفية متاحة.');return;}
+ if(article&&/^[a-z0-9_]{1,80}$/.test(article)){setArticleSelected(article);setArticleLayer(true);setPanel('encyclopedia');}
+ else if(article)setReleaseError('رابط المقال غير صالح.');}).catch(()=>{if(!c.signal.aborted)setReleaseError('تعذر الاتصال بقاعدة المعرفة.');});
  return ()=>c.abort();
  },[]);
  useEffect(()=>{
