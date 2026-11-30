@@ -20,7 +20,7 @@ def stage(conn, seed_id, expected_version):
 def main():
     import psycopg
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--seed", required=True, choices=("rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology"))
+    p.add_argument("--seed", required=True, choices=tuple(r["seed_id"] for r in history()["results"]))
     p.add_argument("--expected-version", required=True, type=UUID)
     p.add_argument("--stage", required=True, action="store_true")
     a = p.parse_args()
