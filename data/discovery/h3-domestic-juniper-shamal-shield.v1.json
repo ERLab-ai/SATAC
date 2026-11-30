@@ -1,0 +1,146 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e18-01",
+  "baseline_commit": "daeef6c0d9fe37e70604489bf6cf46e09b821556",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
+  "runs": [
+    {
+      "run_id": "h3-20261130-asir-juniper-change-01",
+      "seed_id": "asir-juniper-change",
+      "article_id": "juniper_dieback",
+      "definition_id": "environment_change",
+      "query": "Saudi Arabia Sarawat juniper dieback vegetation change climate water stress field studies",
+      "additional_queries": [],
+      "collection": "science_comparative_landscapes.v1.json",
+      "collection_blob": "f9b6fcdb363c98a6eaa8ed222154448e658cdac5",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "juniper"
+        ]
+      },
+      "sources": {
+        "juniper": {
+          "title": "Elevation, climate, and soil characteristics influence Juniperus procera dieback and restoration efforts in Southwestern Saudi Arabia",
+          "url": "https://www.nature.com/articles/s41598-025-13677-x",
+          "doi": "10.1038/s41598-025-13677-x",
+          "published": "2025-08-06",
+          "locator": "Scientific Reports 15, 28825; Materials and methods: Data collection; Results: Juniper dieback and environmental variables",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "التفاوت بين مواقع الرصد",
+          "text": "قارنت دراسة عام 2025 اثني عشر موقعًا في الطائف والباحة وعسير، وقاست التدهور بصريًا بوصفه نسبة الجزء الذابل إلى غطاء تاج الشجرة، ثم حسبت متوسطات المواقع. وتفاوتت النسب المرصودة بين 5% و72%، مع ارتباط عكسي بين التدهور والارتفاع (معامل ارتباط −0.48). وتساعد المقارنة على فهم تفاوت صحة الأشجار وخصائص التربة بين المواقع. ولا تعني النسب معدل فقد الغابات عبر الزمن أو نسبة الأشجار الميتة في المملكة، كما لا تثبت العلاقات الإحصائية سببًا منفردًا للتدهور.",
+          "source_ids": [
+            "juniper"
+          ]
+        }
+      ],
+      "scope_note": "مواقع الدراسة الاثنا عشر في السروات؛ لا تعميم على الغابات كافة ولا إحداثيات جديدة.",
+      "access_limits": [
+        "تختلف بعض قيم الارتفاع ونسبة الموقع إلى المنطقة بين الملخص وأقسام النتائج؛ لم تُسند القيم القصوى إلى موقع مسمى أو ارتفاع محدد. لم تعتمد توصيات التسميد أو تستنتج معدل تغير زمني."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-shamal-weather-01",
+      "seed_id": "shamal-weather",
+      "article_id": "shamal_dust_transport",
+      "definition_id": "weather_patterns",
+      "query": "Shamal winds eastern Saudi Arabia dust events seasonal circulation observations",
+      "additional_queries": [
+        "\"Shamals and climate variability\" 1973 2012 repository Al Senafi Anis"
+      ],
+      "collection": "physical_environments.v1.json",
+      "collection_blob": "c35d8901e52df627edc8d6e911fbb5d90650998c",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "dust"
+        ]
+      },
+      "sources": {
+        "shamal": {
+          "title": "Shamals and climate variability in the Northern Arabian/Persian Gulf from 1973 to 2012",
+          "url": "https://research.kfas.org.kw/en/publications/shamals-and-climate-variability-in-the-northern-arabianpersian-gu/",
+          "doi": "10.1002/joc.4302",
+          "published": "2015-12-01",
+          "locator": "Kuwait Foundation for the Advancement of Sciences, abstract and journal metadata, International Journal of Climatology 35, 4509–4528",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "الموسمية وسجل الرصد طويل الأمد",
+          "text": "حللت دراسة منشورة عام 2015 مشاهدات أرصاد سطحية في شمال الخليج العربي تشمل شمال شرق السعودية والكويت والبحرين خلال 1973–2012. ووجدت أن نحو 85% من أحداث رياح الشمال المرصودة وقعت في الصيف والشتاء، وأن هذه الأحداث اقترنت في المتوسط بزيادة سرعة الرياح وانخفاض مدى الرؤية والرطوبة. واختلفت استجابة الحرارة بين الموسمين. وتوضح النتائج أثر الموسمية في البيئة الجوية الإقليمية؛ ولا تمثل معدلات خاصة بمحطة سعودية منفردة أو تنبؤًا بالطقس الحالي.",
+          "source_ids": [
+            "shamal"
+          ]
+        }
+      ],
+      "scope_note": "نطاق الرصد الإقليمي الذي يشمل شمال شرق السعودية؛ لا إنشاء علاقات خارجية جديدة أو مسار للغبار.",
+      "access_limits": [
+        "تعذر فتح DOI مباشرة (cache miss)، فاستعمل ملخص السجل المؤسسي المقروء. لم تُنقل أعداد الأحداث أو اتجاهات تغيرها الطويلة دون مراجعة المنهجية الكاملة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-shield-earth-history-01",
+      "seed_id": "shield-earth-history",
+      "article_id": "shield_assembly",
+      "definition_id": "earth_history",
+      "query": "Saudi Arabian Shield Neoproterozoic crustal assembly geochronology terranes",
+      "additional_queries": [
+        "\"Deciphering crustal growth in the southernmost Arabian Shield\" abstract repository",
+        "Saudi Arabian Shield Stoeser Frost isotopic characterization terranes USGS publication"
+      ],
+      "collection": "deep_history.v1.json",
+      "collection_blob": "472c8d60e87f542d125ac61db1b1b7e23da51f27",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "shield",
+          "tectonics"
+        ]
+      },
+      "sources": {
+        "isotopes": {
+          "title": "Nd, Pb, Sr, and O isotopic characterization of Saudi Arabian Shield terranes",
+          "url": "https://www.usgs.gov/publications/nd-pb-sr-and-o-isotopic-characterization-saudi-arabian-shield-terranes",
+          "doi": "10.1016/j.chemgeo.2005.09.019",
+          "published": "2006",
+          "locator": "USGS publication abstract, Chemical Geology 226, 163–188; isotopic terrane groups",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "البصمات النظيرية وأصل وحدات القشرة",
+          "text": "ميزت دراسة منشورة عام 2006 بالاستناد إلى بيانات نظائر النيوديميوم والرصاص والسترونشيوم والأكسجين ثلاث مجموعات من وحدات الدرع العربي في السعودية: الأقواس الغربية والأقواس الشرقية ووحدة خيدة. وفسر الباحثان مجموعتي الأقواس بوصفهما وحدات ذات أصل قوسي محيطي من حقبة البروتيروزوي الحديث، مع اختلافات في تركيب المصادر، بينما وصفا خيدة بأنها وحدة من قشرة قارية أقدم. وطرحا أكثر من تفسير للفروق النظيرية بين المجموعتين. يساعد ذلك على فهم تعدد مصادر القشرة، دون اعتماد التقسيم بوصفه التصنيف النهائي لكل صخور الدرع.",
+          "source_ids": [
+            "isotopes"
+          ]
+        }
+      ],
+      "scope_note": "الجزء السعودي من الدرع العربي؛ لا حدود لوحدات صخرية أو إحداثيات جديدة، ولا تعميم على جميع أجزاء الدرع العربي النوبي.",
+      "access_limits": [
+        "تعذر فتح دراسة نمو القشرة في جنوب الدرع لدى ناشرها (403)، فلم تعتمد نتائجها. قرئ ملخص USGS لدراسة النظائر، لا النص الكامل أو الخرائط."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}
