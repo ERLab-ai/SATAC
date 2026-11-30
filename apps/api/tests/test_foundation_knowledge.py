@@ -99,7 +99,7 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                 self.assertEqual(get("/api/v1/articles/hatra_kingdom",revision)["article"],hatra_before)
                 self.assertEqual(get("/api/v1/articles/bukhara_city",next_release)["article"],enriched)
                 self.assertEqual(len(get("/api/v1/articles",next_release)["articles"]),500)
-                # XXXII-E9/E10/E12/E13/E14/E15/E16: exercise all domestic successors only in disposable CI.
+                # XXXII-E9/E10/E12/E13/E14/E15/E16/E18: exercise all domestic successors only in disposable CI.
                 from pipelines.stage_h3_domestic_enrichment import stage as stage_domestic
                 replacements = {}
                 originals = {}
@@ -123,7 +123,10 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                                   ("arar-urban-development","arar_local"),
                                   ("rijal-architecture","rijal_almaa_local"),
                                   ("kharj-water","al_kharj_local"),
-                                  ("thaj-trade","thaj_city")):
+                                  ("thaj-trade","thaj_city"),
+                                  ("asir-juniper-change","juniper_dieback"),
+                                  ("shamal-weather","shamal_dust_transport"),
+                                  ("shield-earth-history","shield_assembly")):
                     old_id = conn.execute("""SELECT m.version_id FROM knowledge.release_member m
                         JOIN knowledge.claim_version v ON v.id=m.version_id
                         WHERE m.release_id=%s AND v.claim_id=%s""",
@@ -150,7 +153,8 @@ class FoundationKnowledgeIntegration(unittest.TestCase):
                     ("saffaqah_acheulean",4,1),("dadanitic_writing",5,2),("najran_ukhdud",5,1),
                     ("raydah_reserve",5,1),("saq_aquifer",4,1),("mahd_gold_geology",5,1),
                     ("duma_neolithic_platform",4,1),("salwa_palace",4,1),("damman_riyadh_rail",5,1),
-                    ("arar_local",4,1),("rijal_almaa_local",5,2),("al_kharj_local",4,1),("thaj_city",5,2)):
+                    ("arar_local",4,1),("rijal_almaa_local",5,2),("al_kharj_local",4,1),("thaj_city",5,2),
+                    ("juniper_dieback",4,0),("shamal_dust_transport",4,1),("shield_assembly",4,1)):
                     original = originals[key]
                     updated = get("/api/v1/articles/"+key,domestic_release)["article"]
                     self.assertEqual(updated["id"],original["id"])
