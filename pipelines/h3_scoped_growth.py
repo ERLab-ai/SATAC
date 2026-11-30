@@ -5,6 +5,7 @@ Historical discoveries are retained for audit, not automatically scheduled/stage
 """
 import argparse
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -56,7 +57,7 @@ def validate_path(seed, roots):
 
 
 def validate(policy, index):
-    if policy["version"] != "satac-discovery-scope-v1":
+    if not re.fullmatch(r"satac-discovery-scope-v[1-9][0-9]*",policy["version"]):
         raise ValueError("unsupported scope policy")
     roots = set(policy["internal_path_roots"])
     if roots != {"makkah", "saudi_arabia"}:
@@ -87,7 +88,10 @@ def validate(policy, index):
     return definitions
 
 
-def report(root=ROOT, policy_path=POLICY, limit=6, resolution=4):
+def report(root=ROOT, policy_path=None, limit=6, resolution=4):
+    if policy_path is None:
+        from pipelines.scope_revisions import active_policy_path
+        policy_path = active_policy_path()
     if type(limit) is not int or not 1 <= limit <= 24:
         raise ValueError("limit must be 1..24")
     if type(resolution) is not int or not 0 <= resolution <= 15:
@@ -114,7 +118,7 @@ def report(root=ROOT, policy_path=POLICY, limit=6, resolution=4):
                       "executed":False,"local_presence_asserted":False,
                       "temporal_extent_asserted":False,"publication_decision":None}
             plans.append({**record,"scope_authorization_id":digest(record)})
-    return {"version":"satac-scoped-growth-v1","policy_fingerprint":policy_fingerprint,
+    return {"version":"satac-scoped-growth-v1","policy_version":policy["version"],"policy_fingerprint":policy_fingerprint,
             "catalog_fingerprint":index["catalog_fingerprint"],
             "registry_fingerprint":index["registry_fingerprint"],"resolution":resolution,
             "priority_policy":"domestic_then_regional_then_global_reviewed_topics",
@@ -126,7 +130,7 @@ def report(root=ROOT, policy_path=POLICY, limit=6, resolution=4):
             "coverage_basis":"reviewed seed anchors only; no verified national mask or completeness estimate"}
 
 
-def authorize(candidate, root=ROOT, policy_path=POLICY):
+def authorize(candidate, root=ROOT, policy_path=None):
     """Exact plan admission against the current trusted, reviewed scope registry.
 
     This is a research dispatch check, not validation of scientific truth, a
@@ -145,8 +149,11 @@ def main():
     p.add_argument("--limit",type=int,default=6)
     p.add_argument("--resolution",type=int,default=4)
     p.add_argument("--output",type=Path)
+    p.add_argument("--historical-v1",action="store_true",help="Show original E8 scope snapshot")
     a=p.parse_args()
-    raw=json.dumps(report(limit=a.limit,resolution=a.resolution),ensure_ascii=False,indent=2,sort_keys=True)+"\n"
+    from pipelines.scope_revisions import active_policy_path
+    path=POLICY if a.historical_v1 else active_policy_path()
+    raw=json.dumps(report(policy_path=path,limit=a.limit,resolution=a.resolution),ensure_ascii=False,indent=2,sort_keys=True)+"\n"
     if a.output:
         a.output.write_text(raw,encoding="utf-8")
     else:

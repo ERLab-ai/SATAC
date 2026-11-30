@@ -4,7 +4,15 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from pipelines.h3_scoped_growth import POLICY, authorize, report, historical_run_ids
+from pipelines.h3_scoped_growth import POLICY, authorize as scope_authorize, report as scope_report, historical_run_ids
+
+
+def report(**kwargs):
+    return scope_report(**{"policy_path": POLICY, **kwargs})
+
+
+def authorize(candidate):
+    return scope_authorize(candidate, policy_path=POLICY)
 
 
 class ScopedGrowthTests(unittest.TestCase):
