@@ -23,7 +23,8 @@ MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.j
              MANIFEST.with_name("h3-domestic-raydah-saq-mahd.v1.json"),
              MANIFEST.with_name("h3-domestic-duma-salwa-rail.v1.json"),
              MANIFEST.with_name("h3-domestic-arar-rijal-kharj-thaj.v1.json"),
-             MANIFEST.with_name("h3-domestic-juniper-shamal-shield.v1.json"))
+             MANIFEST.with_name("h3-domestic-juniper-shamal-shield.v1.json"),
+             MANIFEST.with_name("h3-domestic-wajid-habawnah-jazan.v1.json"))
 
 
 def source_identities(source):
