@@ -65,3 +65,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi-centered discovery scope correction — XXXII-E8](docs/inception/h3-scope-correction-ar.md). `python -m pipelines.h3_growth_cycle --limit 6 --resolution 4` is now the active reviewed-topic planner; E6/E7 historical output is for audit only.
 
 [Domestic research and editorial successors — XXXII-E9](docs/inception/h3-domestic-discovery-ar.md). Recorded Rabigh and Tayma research, source reuse, scope-validated staging and next-cycle query history.
+
+[Domestic knowledge integration — XXXII-E10](docs/inception/h3-domestic-integration-ar.md). Five reviewed domestic topics across two immutable batches; cumulative replay and stage-only editorial successors.

@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from pipelines.h3_domestic_discovery import MANIFEST, replay, next_cycle
+from pipelines.h3_domestic_discovery import MANIFEST, MANIFESTS, replay, next_cycle, history
 from pipelines.h3_growth_cycle import report as active_report
 
 
@@ -33,10 +33,10 @@ class DomesticDiscoveryTests(unittest.TestCase):
         r=next_cycle()
         self.assertEqual(r,active_report())
         self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["ahsa-water","jeddah-architecture","rabadhah-archaeology","kufa-pilgrimage","san-francisco-diplomacy"])
-        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate"})
+            ["kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
-        self.assertEqual(r["recorded_domestic_runs"],2)
+        self.assertEqual(r["recorded_domestic_runs"],5)
         self.assertEqual(r["new_searches_executed"],0)
         self.assertEqual(next_cycle(limit=2)["selected"],r["selected"][:2])
         self.assertEqual([p["seed_id"] for p in next_cycle(resolution=15)["selected"]],
@@ -52,3 +52,23 @@ class DomesticDiscoveryTests(unittest.TestCase):
                 p.write_text(json.dumps(m),encoding="utf-8")
                 with self.assertRaises(ValueError):
                     replay(path=p)
+
+    def test_second_batch_and_cumulative_history(self):
+        r=history()
+        self.assertEqual(r["recorded_runs"],5)
+        self.assertEqual(r["distinct_query_texts"],9)
+        self.assertEqual(len(r["batches"]),2)
+        self.assertEqual(r["results"][:2],replay()["results"])
+        ahsa,jeddah,rabadhah=r["results"][2:]
+        for row,key,sections,refs in ((ahsa,"ahsa_reused_irrigation",5,2),
+                                      (jeddah,"jeddah_coral_masonry",4,1),
+                                      (rabadhah,"rabadhah_station",4,1)):
+            self.assertEqual(row["target_article"],key)
+            self.assertEqual(row["sections_after"],sections)
+            self.assertEqual(row["new_source_count"],refs)
+            self.assertEqual(row["local_coverage"]["status"],"not_explored")
+        self.assertEqual(rabadhah["source_bibliography_keys"]["zub"],"zub")
+        self.assertIn("ahsa",ahsa["source_url_or_doi_matches"]["oasis"])
+        self.assertEqual(r["canonical_writes"],0)
+        with self.assertRaises(ValueError):
+            history(paths=(MANIFESTS[0],MANIFESTS[0]))

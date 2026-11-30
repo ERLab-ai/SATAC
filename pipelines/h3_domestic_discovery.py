@@ -17,13 +17,22 @@ from pipelines.spatial_knowledge_index import review_state
 MANIFEST = Path(__file__).resolve().parents[1] / "data/discovery/h3-domestic-rabigh-tayma.v1.json"
 
 
+MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.json"))
+
+
 def git_blob(path):
     raw = Path(path).read_bytes()
     return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
 
 
 def source_identities(source):
-    return {source_key(source["url"]), source_key("https://doi.org/" + source["doi"])}
+    identities = {source_key(source["url"])}
+    doi = source.get("doi")
+    if doi is not None:
+        if not isinstance(doi,str) or not doi.startswith("10.") or "/" not in doi:
+            raise ValueError("invalid DOI")
+        identities.add(source_key("https://doi.org/" + doi))
+    return identities
 
 
 def replay(root=ROOT, path=MANIFEST, policy_path=POLICY):
@@ -69,9 +78,8 @@ def replay(root=ROOT, path=MANIFEST, policy_path=POLICY):
         source_ids = list(article["sources"])
         mappings, source_matches, source_keys = {}, {}, set()
         for name, s in run["sources"].items():
-            if (not name.strip() or not all(s[k].strip() for k in ("title","locator","published","doi"))
-                or not s["doi"].startswith("10.")
-                or s["access"] not in {"readable_abstract","readable_publisher_sections"}):
+            if (not name.strip() or not all(s[k].strip() for k in ("title","locator","published"))
+                or s["access"] not in {"readable_abstract","readable_publisher_sections","readable_institutional_report"}):
                 raise ValueError("missing source metadata")
             identities = source_identities(s)
             if identities & source_keys:
@@ -123,16 +131,44 @@ def replay(root=ROOT, path=MANIFEST, policy_path=POLICY):
         "canonical_writes":0,"publication_decision":None}
 
 
+def history(root=ROOT, paths=MANIFESTS):
+    """Append-only batch replay with cross-batch scope and query identity guards."""
+    batches = [replay(root=root,path=p) for p in paths]
+    if not batches:
+        raise ValueError("no research batches")
+    basis = ("scope_policy_fingerprint","catalog_fingerprint","registry_fingerprint")
+    if any(any(b[k] != batches[0][k] for k in basis) for b in batches):
+        raise ValueError("research batch basis mismatch")
+    results, runs, seeds, queries, batch_ids = [], set(), set(), set(), set()
+    for b in batches:
+        if b["batch_id"] in batch_ids:
+            raise ValueError("duplicate batch")
+        batch_ids.add(b["batch_id"])
+        for r in b["results"]:
+            q = {normalized(s) for s in r["recorded_queries"]}
+            if r["run_id"] in runs or r["seed_id"] in seeds or q & queries:
+                raise ValueError("duplicate recorded research across batches")
+            runs.add(r["run_id"])
+            seeds.add(r["seed_id"])
+            queries.update(q)
+            results.append(r)
+    return {**{k:batches[0][k] for k in basis},
+            "batches":[b["batch_id"] for b in batches],"results":results,
+            "recorded_runs":len(results),"distinct_query_texts":len(queries),
+            "catalog_articles_compared":batches[0]["catalog_articles_compared"],
+            "local_tasks_completed":0,"canonical_writes":0,"publication_decision":None}
+
+
 def next_cycle(root=ROOT, limit=6, resolution=4):
     # Plan capacity and authorization are separate from research history.
     if type(limit) is not int or not 1 <= limit <= 24:
         raise ValueError("limit must be 1..24")
     raw = scope_report(root=root, limit=24, resolution=resolution)
-    history = replay(root=root)
-    if any(raw[k] != history[k if k!="policy_fingerprint" else "scope_policy_fingerprint"]
+    recorded_history = history(root=root)
+    if any(raw[k] != recorded_history[k if k!="policy_fingerprint" else "scope_policy_fingerprint"]
            for k in ("policy_fingerprint","catalog_fingerprint","registry_fingerprint")):
         raise ValueError("research basis changed; reconcile history")
-    used = {(r["seed_id"], normalized(r["recorded_queries"][0])):r for r in history["results"]}
+    used = {(r["seed_id"], normalized(r["recorded_queries"][0])):r for r in recorded_history["results"]}
     available, recorded = [], []
     for candidate in raw["selected"]:
         key = (candidate["seed_id"],normalized(candidate["query"]))
@@ -145,17 +181,18 @@ def next_cycle(root=ROOT, limit=6, resolution=4):
             available.append(candidate)
     return {**raw,"version":"satac-scoped-growth-v2",
             "selected":available[:limit],"budget_deferred":available[limit:],
-            "recorded_topic_queries":recorded,"recorded_domestic_runs":history["recorded_runs"],
-            "recorded_domestic_query_texts":history["distinct_query_texts"],
-            "domestic_history_fingerprint":digest(history),
+            "recorded_topic_queries":recorded,"recorded_domestic_runs":recorded_history["recorded_runs"],
+            "recorded_domestic_query_texts":recorded_history["distinct_query_texts"],
+            "domestic_history_fingerprint":digest(recorded_history),
             "local_tasks_completed":0,"new_searches_executed":0}
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output",type=Path)
+    p.add_argument("--history",action="store_true",help="Replay all recorded domestic batches")
     a=p.parse_args()
-    raw=json.dumps(replay(),ensure_ascii=False,indent=2,sort_keys=True)+"\n"
+    raw=json.dumps(history() if a.history else replay(),ensure_ascii=False,indent=2,sort_keys=True)+"\n"
     if a.output:
         a.output.write_text(raw,encoding="utf-8")
     else:
