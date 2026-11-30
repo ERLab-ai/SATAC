@@ -33,10 +33,10 @@ class DomesticDiscoveryTests(unittest.TestCase):
         r=next_cycle()
         self.assertEqual(r,active_report())
         self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["arar-urban-development","rijal-architecture","kharj-water","thaj-trade","kufa-pilgrimage","san-francisco-diplomacy"])
-        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure"})
+            ["kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
-        self.assertEqual(r["recorded_domestic_runs"],17)
+        self.assertEqual(r["recorded_domestic_runs"],21)
         self.assertEqual(len(r["budget_deferred"]),0)
         self.assertEqual([p["seed_id"] for p in r["selected"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
         self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),23)
@@ -140,7 +140,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(r["canonical_writes"],0)
 
     def test_sixth_batch_settlement_state_infrastructure(self):
-        r=history()
+        r=history(paths=MANIFESTS[:6])
         self.assertEqual(r["recorded_runs"],17)
         self.assertEqual(r["distinct_query_texts"],29)
         self.assertEqual(len(r["batches"]),6)
@@ -159,3 +159,31 @@ class DomesticDiscoveryTests(unittest.TestCase):
         for row,source in zip(sixth["results"],("duma","turaif","rail")):
             self.assertEqual(row["source_bibliography_keys"][source],source)
         self.assertEqual(r["canonical_writes"],0)
+
+    def test_seventh_batch_completes_domestic_seed_sample(self):
+        r=history()
+        self.assertEqual(r["recorded_runs"],21)
+        self.assertEqual(r["distinct_query_texts"],33)
+        self.assertEqual(len(r["batches"]),7)
+        self.assertEqual(len(r["policy_blobs"]),2)
+        self.assertEqual(r["catalog_articles_compared"],500)
+        self.assertEqual(r["results"][:17],history(paths=MANIFESTS[:6])["results"])
+        seventh=replay(path=MANIFESTS[6])
+        self.assertEqual(seventh["results"],r["results"][17:])
+        for row,key,sections,refs in zip(seventh["results"],
+            ("arar_local","rijal_almaa_local","al_kharj_local","thaj_city"),
+            (4,5,4,5),(1,2,1,2)):
+            self.assertEqual(row["target_article"],key)
+            self.assertEqual(row["sections_after"],sections)
+            self.assertEqual(row["new_source_count"],refs)
+            self.assertEqual(row["local_coverage"]["status"],"not_explored")
+            self.assertEqual(row["regional_coverage"]["status"],"partial")
+            self.assertIsNone(row["publication_decision"])
+        self.assertEqual(sum(x["sections_after"]-x["sections_before"] for x in r["results"]),31)
+        self.assertEqual(sum(x["new_source_count"] for x in r["results"]),25)
+        self.assertEqual(r["local_tasks_completed"],0)
+        self.assertEqual(r["canonical_writes"],0)
+        queue=next_cycle()
+        self.assertEqual([x["scope"] for x in queue["selected"]],["regional","global"])
+        self.assertEqual(queue["budget_deferred"],[])
+        self.assertEqual(next_cycle(limit=1)["budget_deferred"],queue["selected"][1:])
