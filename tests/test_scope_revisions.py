@@ -76,8 +76,8 @@ class ScopeRevisionTests(unittest.TestCase):
             with patch("pipelines.h3_domestic_discovery.active_policy_path",return_value=p):
                 r=next_cycle(limit=6)
             self.assertEqual(len(r["selected"]),6)
-            self.assertEqual(len(r["budget_deferred"]),7)
-            self.assertEqual(len(r["recorded_topic_queries"]),33)
+            self.assertEqual(len(r["budget_deferred"]),4)
+            self.assertEqual(len(r["recorded_topic_queries"]),36)
             self.assertEqual([p["seed_id"] for p in (r["selected"]+r["budget_deferred"])[-2:]],
                              ["kufa-pilgrimage","san-francisco-diplomacy"])
 

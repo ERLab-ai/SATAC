@@ -35,12 +35,12 @@ class DomesticDiscoveryTests(unittest.TestCase):
         r=next_cycle()
         self.assertEqual(r,active_report())
         self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["baljurashi-settlement","census-population","hejaz-migration","khawlani-agriculture","tabuk-landforms","wajh-maritime"])
-        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade","asir-juniper-change","shamal-weather","shield-earth-history","wajid-palaeolandscape","habawnah-watercourses","jazan-tectonics","qassim-rock-units","falah-education","hejaz-manuscripts","wolf-fauna","falconry-living-heritage","sadu-crafts"})
+            ["khawlani-agriculture","tabuk-landforms","wajh-maritime","kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade","asir-juniper-change","shamal-weather","shield-earth-history","wajid-palaeolandscape","habawnah-watercourses","jazan-tectonics","qassim-rock-units","falah-education","hejaz-manuscripts","wolf-fauna","falconry-living-heritage","sadu-crafts","baljurashi-settlement","census-population","hejaz-migration"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
-        self.assertEqual(r["recorded_domestic_runs"],33)
-        self.assertEqual(len(r["budget_deferred"]),2)
-        self.assertEqual([p["seed_id"] for p in r["budget_deferred"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual(r["recorded_domestic_runs"],36)
+        self.assertEqual(len(r["budget_deferred"]),0)
+        self.assertEqual([p["seed_id"] for p in r["selected"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
         self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),41)
         self.assertEqual(r["new_searches_executed"],0)
         self.assertEqual(next_cycle(limit=2)["selected"],r["selected"][:2])
@@ -271,7 +271,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(r["local_tasks_completed"],0)
 
     def test_eleventh_batch_fauna_living_heritage(self):
-        r=history()
+        r=history(paths=MANIFESTS[:11])
         self.assertEqual(r["recorded_runs"],33)
         self.assertEqual(r["distinct_query_texts"],53)
         self.assertEqual(len(r["batches"]),11)
@@ -293,5 +293,31 @@ class DomesticDiscoveryTests(unittest.TestCase):
             self.assertEqual(eleventh["results"][0]["source_bibliography_keys"][key],key)
         self.assertEqual(sum(x["sections_after"]-x["sections_before"] for x in r["results"]),49)
         self.assertEqual(sum(x["new_source_count"] for x in r["results"]),34)
+        self.assertEqual(r["canonical_writes"],0)
+        self.assertEqual(r["local_tasks_completed"],0)
+
+    def test_twelfth_batch_settlement_population(self):
+        r=history()
+        self.assertEqual(r["recorded_runs"],36)
+        self.assertEqual(r["distinct_query_texts"],57)
+        self.assertEqual(len(r["batches"]),12)
+        self.assertEqual(len(r["policy_blobs"]),3)
+        self.assertEqual(r["results"][:33],history(paths=MANIFESTS[:11])["results"])
+        twelfth=replay(path=MANIFESTS[11])
+        self.assertEqual(twelfth["results"],r["results"][33:])
+        self.assertEqual(twelfth["policy_blob"],"10be57d593e6011829ee2e0347dc65590346cc39")
+        for row,key,refs in zip(twelfth["results"],
+            ("baljurashi_local","saudi_census_1974","hajj_resident_networks"),(0,2,1)):
+            self.assertEqual(row["target_article"],key)
+            self.assertEqual(row["sections_after"],5)
+            self.assertEqual(row["new_source_count"],refs)
+            self.assertEqual(row["regional_coverage"]["status"],"partial")
+            self.assertEqual(row["local_coverage"]["status"],"not_explored")
+            self.assertIsNone(row["publication_decision"])
+        for key in ("baljurashi","market"):
+            self.assertEqual(twelfth["results"][0]["source_bibliography_keys"][key],key)
+        self.assertEqual(twelfth["results"][2]["source_bibliography_keys"]["jeddah"],"jeddah")
+        self.assertEqual(sum(x["sections_after"]-x["sections_before"] for x in r["results"]),55)
+        self.assertEqual(sum(x["new_source_count"] for x in r["results"]),37)
         self.assertEqual(r["canonical_writes"],0)
         self.assertEqual(r["local_tasks_completed"],0)
