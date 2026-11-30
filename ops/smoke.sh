@@ -116,3 +116,18 @@ test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON
 docker compose exec -T db dropdb -U satac_admin satac_restore
 echo 'PASS: live asset withholding at gateway and restored access decisions'
 echo 'PASS: isolated compose startup, migration ledger, stage idempotence, explicit release, gateway, backup and restore'
+
+# Complete the recorded enrichment release lifecycle in this disposable CI only.
+revision="dddd0000-0000-4000-8000-000000000003"
+docker compose run --rm -T --no-deps ops propose-enrichment-release --expected-current "$release" > "$work/enriched-proposal.json"
+python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert len(d["changes"])==41 and len(d["version_ids"])==3759 and sum(x["added_sections"] for x in d["changes"])==63 and sum(x["added_bibliography"] for x in d["changes"])==45' "$work/enriched-proposal.json"
+test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT release_id FROM knowledge.current_release;")" = "$release"
+enriched_hash="$(sha256sum "$work/enriched-proposal.json" | cut -d' ' -f1)"
+if docker compose run --rm -T --no-deps ops publish-enrichment-release --expected-current "$release" --release "$revision" --manifest-sha256 invalid < "$work/enriched-proposal.json"; then exit 1; fi
+docker compose run --rm -T --no-deps ops publish-enrichment-release --expected-current "$release" --release "$revision" --manifest-sha256 "$enriched_hash" < "$work/enriched-proposal.json"
+if docker compose run --rm -T --no-deps ops publish-enrichment-release --expected-current "$release" --release "$revision" --manifest-sha256 "$enriched_hash" < "$work/enriched-proposal.json"; then exit 1; fi
+test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT knowledge.verify_release('$release') AND knowledge.verify_release('$revision') AND (SELECT release_id FROM knowledge.current_release)='$revision' AND (SELECT count(*) FROM knowledge.release_member WHERE release_id='$revision')=3759 AND (SELECT count(*) FROM knowledge.release_member n JOIN knowledge.release_member o ON o.release_id='$release' AND n.version_id=o.version_id AND n.payload=o.payload WHERE n.release_id='$revision')=3718;")" = t
+test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT count(*)=41 AND sum(jsonb_array_length(n.article->'sections')-jsonb_array_length(o.article->'sections'))=63 AND sum(jsonb_array_length(n.article->'bibliography')-jsonb_array_length(o.article->'bibliography'))=45 FROM public_read.articles n JOIN public_read.articles o ON o.release_id='$release' AND o.work_id=n.work_id WHERE n.release_id='$revision' AND n.version_id<>o.version_id;")" = t
+curl -fsS http://127.0.0.1:18080/api/v1/articles/zub | python -c 'import json,sys;d=json.load(sys.stdin);assert len(d["article"]["sections"])==3 and len(d["article"]["bibliography"])==4'
+curl -fsS "http://127.0.0.1:18080/api/v1/articles/zub?release=$release" | python -c 'import json,sys;d=json.load(sys.stdin);assert len(d["article"]["sections"])==2 and len(d["article"]["bibliography"])==2'
+echo 'PASS: explicit enrichment publication, preserved archive, exact 41 replacements and 63 sections / 45 references'
