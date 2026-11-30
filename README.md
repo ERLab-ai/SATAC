@@ -111,3 +111,16 @@ docker compose run --rm -T --no-deps ops enrich --release ACTIVE_RELEASE_UUID
 ```
 
 الأمر الثاني يجهز المقالات الـ39 السعودية والمقالين المرتبطين خارج المملكة في معاملة واحدة. يحافظ على الأصل والإصدار العام ويرفض التعارض مع نسخة قائمة أو تغير الأصل؛ لا ينشر تلقائيًا. لا يلزم تكرار أمر منفصل لكل مقال. هذه آلية تشغيل للإثراءات المسجلة، وليست خدمة بحث شبكي ذاتية مستمرة. اختبار التشغيل في CI يستخدم قاعدة مؤقتة معزولة فقط.
+
+### إصدار الإثراءات بعد تجهيزها
+
+من أدوات الإدارة المعزولة، وبعد تشغيل أمر `ops enrich --release` على الإصدار النشط، ينشئ المشغّل بيان التحديث ثم يستخدم خدمة النشر المخولة ذاتها. لا يكتب محرك البحث مباشرة إلى الإصدار العام.
+
+```sh
+docker compose run --rm -T --no-deps ops propose-enrichment-release --expected-current ACTIVE_RELEASE_UUID > enrichment-proposal.json
+sha256sum enrichment-proposal.json
+# Authorized operator supplies the exact file digest and a new release UUID:
+docker compose run --rm -T --no-deps ops publish-enrichment-release --expected-current ACTIVE_RELEASE_UUID --release NEW_RELEASE_UUID --manifest-sha256 PROPOSAL_SHA256 < enrichment-proposal.json
+```
+
+يحفظ البيان نسخ المقالات المستبدلة والإضافات ويثبت بصمة المحتوى المتوقع، مع إبقاء جميع الأعضاء غير المعدّلين وإتاحة الإصدار السابق وفق ضوابط السحب. يرفض تغير الإصدار أو البيانات، ولا يضيف شرط اكتمال المراجعة أو المصادر. لا يتضمن الأمر بحثًا جديدًا ولا نشرًا تلقائيًا؛ اختبار الدورة في بيئة مؤقتة فقط.
