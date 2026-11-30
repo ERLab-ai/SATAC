@@ -93,3 +93,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi settlement and population — XXXII-E22](docs/inception/h3-settlement-population-discovery-ar.md). Twelfth domestic research batch: Baljurashi, census methodology, and historical Hejaz residence; integration verification remains incomplete.
 
 [Saudi scope-v3 domestic sample completion — XXXII-E23](docs/inception/h3-domestic-v3-completion-ar.md). Thirteenth domestic research batch: Khawlani coffee, raised coral terraces and Al Wajh maritime history; 39 recorded domestic topics pending exact-head CI, with explicit integration gap.
+
+[Domestic completion review — XXXII-E24](docs/inception/h3-domestic-completion-review-ar.md). Frozen E17/E23 comparison, five remaining child definitions, static inventory of 30 declared integration cases and nine missing cases; retain scope v3 pending verification.
