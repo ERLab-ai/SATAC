@@ -16,9 +16,14 @@ RUN python -c 'from apps.api.main import app; from contracts.route_graph import 
 EXPOSE 8000
 CMD ["python","-m","uvicorn","apps.api.main:app","--host","0.0.0.0","--port","8000","--no-proxy-headers","--no-access-log","--limit-concurrency","32","--timeout-keep-alive","5"]
 FROM base AS administration
+COPY pipelines/requirements-h3-ci.lock.txt /tmp/requirements-h3-ci.lock.txt
+RUN python -m pip install --no-cache-dir --require-hashes --no-deps --only-binary=:all: -r /tmp/requirements-h3-ci.lock.txt
 COPY ops/manage.py ops/manage.py
 COPY db/migrations db/migrations
 COPY pipelines pipelines
 COPY data/migration_samples data/migration_samples
+COPY data/discovery data/discovery
+COPY ontology/h3_grid.v1.json ontology/knowledge_definitions.v1.json ontology/
 USER 10001:10001
+RUN python -c "from pipelines.stage_h3_domestic_enrichment import batch_candidates; assert len(batch_candidates()) == 39 and len(batch_candidates(True)) == 2"
 ENTRYPOINT ["python","-m","ops.manage"]
