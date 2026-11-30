@@ -85,3 +85,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi climate and earth history — XXXII-E18](docs/inception/h3-climate-earth-history-discovery-ar.md). First scope-v3 research batch: Sarawat juniper dieback, Shamal winds and Arabian Shield isotopic history; three registered research scopes preserved.
 
 [Saudi earth and water history — XXXII-E19](docs/inception/h3-earth-water-discovery-ar.md). Ninth domestic research batch: Wajid glacial landscapes, Habawnah hydrology and Jazan salt diapir; historical measurements and scope-v3 provenance.
+
+[Saudi geology, education and manuscripts — XXXII-E20](docs/inception/h3-geology-education-manuscripts-discovery-ar.md). Tenth domestic research batch: Qasim Formation, Al-Falah schools and Hejaz manuscript lending; source limitations and historical institutional evidence.
