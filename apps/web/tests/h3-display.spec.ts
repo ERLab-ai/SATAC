@@ -60,3 +60,24 @@ test('H3 reference article lookup follows actual H3 and released catalog',async(
  expect((await request.get('/api/v1/h3/cells/'+cell_id+'/articles?release=00000000-0000-0000-0000-000000000000')).status()).toBe(404);
  expect((await request.get('/api/v1/h3/cells/'+cell_id+'/articles')).status()).toBe(422);
 });
+
+test('dated H3 context is opt-in and keeps the selected year',async({page})=>{
+ await page.goto('/');
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ await expect(page.getByLabel('الإصدار المعرفي')).not.toHaveValue('');
+ await page.getByLabel('السنة التاريخية').fill('550');
+ await page.getByRole('button',{name:'تطبيق الزمن',exact:true}).click();
+ await page.getByRole('button',{name:'الطبقات',exact:true}).click();
+ await page.getByRole('checkbox',{name:'الشبكة متعددة المقاييس (تجريبية)',exact:true}).check();
+ await page.getByRole('button',{name:'إغلاق الطبقات',exact:true}).click();
+ await page.getByRole('button',{name:'خلية مركز الخريطة H3',exact:true}).click();
+ const card=page.getByTestId('h3-place-card');
+ await expect(card.getByTestId('h3-topic-count')).toHaveCount(0);
+ await card.getByRole('button',{name:'استكشف السياق المرجعي دون تغيير السنة',exact:true}).click();
+ await expect(card.getByTestId('h3-context-note')).toBeVisible();
+ await expect(card.getByTestId('h3-topic-count')).toBeVisible();
+ await expect(page.getByLabel('السنة التاريخية')).toHaveValue('550');
+ await card.getByRole('button',{name:'إخفاء السياق المرجعي',exact:true}).click();
+ await expect(card.getByTestId('h3-topic-count')).toHaveCount(0);
+ await expect(page.getByLabel('السنة التاريخية')).toHaveValue('550');
+});
