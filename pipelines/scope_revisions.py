@@ -19,9 +19,10 @@ def revisions(catalog_path=CATALOG):
     records, blobs = {}, set()
     previous = None
     old = None
-    for row in c["revisions"]:
+    for number, row in enumerate(c["revisions"],1):
         version, name, blob = row["version"], row["file"], row["git_blob"]
-        if (version in records or blob in blobs or Path(name).name != name
+        if (version != "satac-discovery-scope-v"+str(number)
+            or version in records or blob in blobs or Path(name).name != name
             or row["parent"] != previous):
             raise ValueError("invalid scope revision lineage")
         path = catalog_path.parent / name
