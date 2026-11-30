@@ -89,3 +89,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi geology, education and manuscripts — XXXII-E20](docs/inception/h3-geology-education-manuscripts-discovery-ar.md). Tenth domestic research batch: Qasim Formation, Al-Falah schools and Hejaz manuscript lending; source limitations and historical institutional evidence.
 
 [Saudi fauna and living heritage — XXXII-E21](docs/inception/h3-fauna-living-heritage-discovery-ar.md). Eleventh domestic research batch: Arabian wolf, falconry and Al Sadu; database integration test extension remains incomplete.
+
+[Saudi settlement and population — XXXII-E22](docs/inception/h3-settlement-population-discovery-ar.md). Twelfth domestic research batch: Baljurashi, census methodology, and historical Hejaz residence; integration verification remains incomplete.
