@@ -33,10 +33,13 @@ class DomesticDiscoveryTests(unittest.TestCase):
         r=next_cycle()
         self.assertEqual(r,active_report())
         self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["kufa-pilgrimage","san-francisco-diplomacy"])
+            ["lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology"])
         self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
         self.assertEqual(r["recorded_domestic_runs"],5)
+        self.assertEqual(len(r["budget_deferred"]),12)
+        self.assertEqual([p["seed_id"] for p in r["budget_deferred"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),23)
         self.assertEqual(r["new_searches_executed"],0)
         self.assertEqual(next_cycle(limit=2)["selected"],r["selected"][:2])
         self.assertEqual([p["seed_id"] for p in next_cycle(resolution=15)["selected"]],
