@@ -77,3 +77,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Saudi natural resources and ecology — XXXII-E14](docs/inception/h3-natural-resources-discovery-ar.md). Fifth domestic research batch: Raydah, Saq and Mahd adh Dhahab; historical evidence and stage-only successors.
 
 [Saudi settlement, state and infrastructure — XXXII-E15](docs/inception/h3-settlement-state-infrastructure-discovery-ar.md). Sixth domestic research batch: Dumat al-Jandal, Salwa Palace and the Dammam–Riyadh railway; archaeological, institutional and archival catalogue evidence.
+
+[Saudi discovery sample completion — XXXII-E16](docs/inception/h3-domestic-sample-completion-ar.md). Seventh domestic research batch: Arar, Rijal Almaa, Al-Kharj and Thaj; cumulative coverage of the reviewed domestic scope-v2 seed sample.

@@ -1,0 +1,224 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e16-01",
+  "baseline_commit": "7b79cc69a5654ab435f101e29684d4746da669e7",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "5b28dedaa8d6636fb75fe839556f92bb599e3a00",
+  "runs": [
+    {
+      "run_id": "h3-20261130-arar-urban-development-01",
+      "seed_id": "arar-urban-development",
+      "article_id": "arar_local",
+      "definition_id": "urban_development",
+      "query": "Arar Saudi Arabia Tapline urban settlement history archives",
+      "additional_queries": [],
+      "collection": "regional_atlas.v1.json",
+      "collection_blob": "4ca445d8196f3b2bb08c492ffdfab0f7b6290bde",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "arar",
+          "north",
+          "valleys"
+        ]
+      },
+      "sources": {
+        "profile": {
+          "title": "Arar City Profile — Future Saudi Cities Programme",
+          "url": "https://saudiarabia.un.org/sites/default/files/2020-03/ARAR.pdf",
+          "doi": null,
+          "published": "2019",
+          "locator": "Title and copyright pages; §§2.1 (historical background), 4.1.1 The city's development patterns",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "من تجمع العاملين إلى المدينة",
+          "text": "يصف تقرير عرعر الصادر عام 2019 عن برنامج مستقبل المدن السعودية، بالشراكة بين وزارة الشؤون البلدية والقروية وموئل الأمم المتحدة، نشأة المدينة الحديثة سنة 1951 عقب إنشاء خط التابلاين. بدأت بسكن العاملين ومركز صحي بجوار محطة نفطية، ثم تطورت التجمعات السكنية المحيطة من الخيام إلى البناء بالطين فالمباني الأكثر دوامًا. ويربط التقرير نمو العمران أيضًا بمياه الوادي والطرق الإقليمية وفرص العمل. ويميز بين التوسع حول النواة حتى عام 1985 والتوسع اللاحق على محاور الطرق. هذا وصف تاريخي في تقرير 2019، وليس تقييمًا راهنًا للعمران أو إثباتًا لغياب الاستيطان الأقدم.",
+          "source_ids": [
+            "profile"
+          ]
+        }
+      ],
+      "scope_note": "تاريخ المدينة الحديثة في نطاق عرعر؛ لا استنتاج حدود عمرانية حديثة أو مسار البنية التحتية.",
+      "access_limits": [
+        "أمكن قراءة النص المستخرج من التقرير، لكن طلب معاينة صور الغلاف والصفحة المتعلقة بالعمران أعاد cache miss؛ لم تُستخدم الخرائط أو الأشكال أو الإحداثيات. لا قراءة لمراسلات التابلاين الأصلية."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-rijal-architecture-01",
+      "seed_id": "rijal-architecture",
+      "article_id": "rijal_almaa_local",
+      "definition_id": "architecture",
+      "query": "Rijal Almaa Saudi Arabia traditional stone architecture conservation building techniques",
+      "additional_queries": [],
+      "collection": "regional_atlas.v1.json",
+      "collection_blob": "4ca445d8196f3b2bb08c492ffdfab0f7b6290bde",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "rijal",
+          "heritageaseer",
+          "souda"
+        ]
+      },
+      "sources": {
+        "tentative": {
+          "title": "Rijal Almaa Heritage Village in Assir Region",
+          "url": "https://whc.unesco.org/en/tentativelists/6030/",
+          "doi": null,
+          "published": "2015-04-08 (submission date)",
+          "locator": "Architecture of Rijal Almaa; Rijal Almaa Museum; Commerce and Trade",
+          "access": "readable_institutional_report"
+        },
+        "stone": {
+          "title": "Stone Houses in Aseer — Saudipedia",
+          "url": "https://saudipedia.com/en/stone-houses-in-aseer",
+          "doi": null,
+          "published": "2023-05-16",
+          "locator": "Building stone houses in Aseer; Using clay to build stone houses",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "مواد البناء والمعرفة المحلية",
+          "text": "يصف ملف رجال ألمع في القائمة التمهيدية للتراث العالمي مباني القرية الحجرية متعددة الطوابق واستعمال الطين فيها. وتوضح سعوديبيديا، في وصف إقليمي لعمارة عسير، استخدام الحجر المحلي وجذوع الأشجار والطين المخلوط ببقايا المحاصيل، مع بناء بعض الجدران على طبقات متعاقبة. يوضح هذا السياق تنوع المعرفة الإنشائية في المنطقة، لكن لا يثبت استعمال كل تقنية في كل مبنى من مباني رجال ألمع.",
+          "source_ids": [
+            "tentative",
+            "stone"
+          ]
+        },
+        {
+          "title": "مشاركة المجتمع في صون العمارة",
+          "text": "يذكر ملف الترشيح السعودي لعام 2015 أن سكان رجال ألمع بادروا عام 1985 إلى إنشاء متحف للتراث، واختاروا حصن آل علوان ورمموه بالتعاون المحلي، وجمعوا قطعًا تبرع بها الأهالي. يوضح ذلك دور المعرفة المحلية والمشاركة الاجتماعية في صون المباني والموروث المادي، مع التمييز بين البناء التاريخي وأعمال الترميم. الملف مدرج في القائمة التمهيدية وليس دليلًا على إدراج القرية في قائمة التراث العالمي.",
+          "source_ids": [
+            "tentative"
+          ]
+        }
+      ],
+      "scope_note": "القرية التراثية وممارسات البناء الإقليمية؛ لا نقل تقنيات عامة إلى مبنى محدد دون دراسة.",
+      "access_limits": [
+        "اقتصر البحث على وصف ملف الترشيح المؤسسي والمقال الإقليمي؛ لا مسح إنشائي أو تحليل مواد أو تقييم ميداني لصلاحية الترميم."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-kharj-water-01",
+      "seed_id": "kharj-water",
+      "article_id": "al_kharj_local",
+      "definition_id": "water_management",
+      "query": "Al Kharj Saudi Arabia historical springs irrigation agricultural water management studies",
+      "additional_queries": [],
+      "collection": "regional_atlas.v1.json",
+      "collection_blob": "4ca445d8196f3b2bb08c492ffdfab0f7b6290bde",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "kharj",
+          "water",
+          "valleys"
+        ]
+      },
+      "sources": {
+        "quality": {
+          "title": "Geostatistical methods in evaluating spatial variability of groundwater quality in Al-Kharj Region, Saudi Arabia",
+          "url": "https://link.springer.com/article/10.1007/s13201-017-0552-2",
+          "doi": "10.1007/s13201-017-0552-2",
+          "published": "2017-03-17",
+          "locator": "Abstract; Materials and methods: Study area, Hydrogeology, Sample collection and analyses",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "نوعية المياه وإدارة الري",
+          "text": "حللت دراسة منشورة عام 2017 عينات مياه جوفية من 180 موضعًا في منطقة الخرج، وطبقت الاستيفاء الجيوإحصائي لدراسة التفاوت المكاني في الملوحة والنترات. تراوحت الموصلية الكهربائية في العينات بين 1.05 و10.15 ديسي سيمنز لكل متر، بمتوسط 3.0. وخلص الباحثون إلى أن ارتفاع الملوحة يقيد استخدام معظم العينات للشرب، وأن استخدامها للري يتطلب مراعاة القيود. وتفيد الدراسة في بيان أهمية مراقبة نوعية المياه إلى جانب كميتها، لكنها لا تمثل اختبارًا حديثًا لصلاحية مياه بئر بعينها أو تحديدًا لأعمار العيون التاريخية.",
+          "source_ids": [
+            "quality"
+          ]
+        }
+      ],
+      "scope_note": "عينات الدراسة في الخرج؛ لا حكم على جودة المياه الحالية أو حدود الخزان أو تاريخ إنشاء نظم الري.",
+      "access_limits": [
+        "دراسة التطور الزراعي القديم في واحة الخرج المنشورة عام 2026 ظهرت في البحث لكن الناشر أعاد 403، فلم تعتمد نتائجها؛ يبقى البحث الأثري التاريخي بحاجة إلى متابعة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-thaj-trade-01",
+      "seed_id": "thaj-trade",
+      "article_id": "thaj_city",
+      "definition_id": "trade",
+      "query": "Thaj eastern Saudi Arabia archaeological evidence trade exchange Hellenistic period",
+      "additional_queries": [],
+      "collection": "ancient_civilizations.v1.json",
+      "collection_blob": "2eae4887382b6220e24e38ec445caa3488257c0c",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "thaj",
+          "east",
+          "thaj_study"
+        ]
+      },
+      "sources": {
+        "season": {
+          "title": "The Thāj Archaeological Project: results of the first field season",
+          "url": "https://www.archaeopresspublishing.com/ojs/index.php/PSAS/article/view/1028",
+          "doi": null,
+          "published": "2018",
+          "locator": "Proceedings of the Seminar for Arabian Studies 48, 287–302; Summary and Introduction: Description of the site",
+          "access": "readable_publisher_sections",
+          "access_url": "https://www.researchgate.net/publication/328064218_The_Thaj_Archaeological_Project_results_of_the_first_field_season"
+        },
+        "ceramics": {
+          "title": "Ship, Raft or Camelback? Early Hellenistic Ceramic Imports of the Eastern Mediterranean From the Ancient Caravan City of Thāj, Northeast Saudi Arabia",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/aae.70002",
+          "doi": "10.1111/aae.70002",
+          "published": "2025",
+          "locator": "Arabian Archaeology and Epigraphy 36, 197–229; Introduction (p. 197–198) and §5.3",
+          "access": "readable_publisher_sections",
+          "access_url": "https://www.academia.edu/143547033/Oleksiak_Priestman_and_Rohmer_2025_Ship_Raft_or_Camelback_Early_Hellenistic_Ceramic_Imports_of_the_Eastern_Mediterranean_From_the_Ancient_Caravan_City_of_Th%C4%81j_Northeast_Saudi_Arabia"
+        }
+      },
+      "sections": [
+        {
+          "title": "المدينة وشبكات التبادل",
+          "text": "يضع تقرير الموسم الأثري الأول عام 2016، المنشور سنة 2018، ثاج عند تقاطع مسارات القوافل في شرق الجزيرة، ويربط دراسة المدينة بممرات وادي المياه والمنافذ الساحلية. وتساعد دراسة النسيج العمراني داخل السور وخارجه على فهم موقعها بوصفها مركزًا للتبادل، دون أن يثبت كل مسار مفترض أو أن تتطابق ثاج بالضرورة مع جرّهاء المذكورة في المصادر القديمة.",
+          "source_ids": [
+            "season"
+          ]
+        },
+        {
+          "title": "الفخار المستورد ودلالات التجارة",
+          "text": "وثقت دراسة منشورة سنة 2025 تجمعًا من أواني المائدة ذات الطلاء الأسود وجرار النقل الوافدة من شرقي المتوسط، ولا سيما في طبقات تعود إلى القرنين الرابع والثاني قبل الميلاد وما بينهما. وأحصت الدراسة 269 شظية من الفخار ذي الطلاء الأسود في المشروع الحديث، وناقشت تجمعات من حفريات سابقة أيضًا. تعزز هذه المواد فهم اتصالات ثاج بعيدة المدى، لكن مصدر القطعة لا يحدد مسار نقلها على وجه اليقين، ولا يثبت هوية التجار أو تطابق المدينة مع جرّهاء.",
+          "source_ids": [
+            "ceramics"
+          ]
+        }
+      ],
+      "scope_note": "الأدلة المستخرجة من ثاج داخل السعودية؛ لا استنتاج مسارات خارجية هندسية أو تبعية سياسية أو مواقع حفريات إضافية.",
+      "access_limits": [
+        "أعاد ناشر دراسة 2025 خطأ 403 وتعذر فتح صفحة ناشر تقرير 2018. قُرئت أقسام من نسخ المقالين المعاد نشرهما في Academia.edu وResearchGate، وسجلت روابط القراءة البديلة؛ لا ادعاء الاطلاع على جميع الأشكال والجداول. لم يستخدم ملف دراسة 2017 الموجود في الكتالوج."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}
