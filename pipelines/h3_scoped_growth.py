@@ -56,7 +56,7 @@ def validate_path(seed, roots):
 
 
 def validate(policy, index):
-    if policy["version"] != "satac-discovery-scope-v1":
+    if policy["version"] not in {"satac-discovery-scope-v1","satac-discovery-scope-v2"}:
         raise ValueError("unsupported scope policy")
     roots = set(policy["internal_path_roots"])
     if roots != {"makkah", "saudi_arabia"}:
@@ -145,8 +145,11 @@ def main():
     p.add_argument("--limit",type=int,default=6)
     p.add_argument("--resolution",type=int,default=4)
     p.add_argument("--output",type=Path)
+    p.add_argument("--historical-v1",action="store_true",help="Show original E8 scope snapshot")
     a=p.parse_args()
-    raw=json.dumps(report(limit=a.limit,resolution=a.resolution),ensure_ascii=False,indent=2,sort_keys=True)+"\n"
+    from pipelines.scope_revisions import active_policy_path
+    path=POLICY if a.historical_v1 else active_policy_path()
+    raw=json.dumps(report(policy_path=path,limit=a.limit,resolution=a.resolution),ensure_ascii=False,indent=2,sort_keys=True)+"\n"
     if a.output:
         a.output.write_text(raw,encoding="utf-8")
     else:
