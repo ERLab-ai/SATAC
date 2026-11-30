@@ -97,3 +97,5 @@ Executable P0 reference: [publication and correction contract](docs/inception/pu
 [Domestic completion review — XXXII-E24](docs/inception/h3-domestic-completion-review-ar.md). Frozen E17/E23 comparison, five remaining child definitions, static inventory of 30 declared integration cases and nine missing cases; retain scope v3 pending verification.
 
 [Foundation consolidation review — XXXII-E25](docs/inception/h3-consolidation-review-ar.md). Read-only consolidation snapshot, review route to main, independent legacy branch, unresolved nine integration cases and owner decision requirements. No merge or publication authorized.
+
+[Architecture and acceptance review — XXXII-E26](docs/inception/architecture-acceptance-review-e26-ar.md). Traceability against inception v1.2, A01–A22 evidence and limitations, measured isolated A13 benchmark, publication-policy reconciliation and consolidation CI trigger gap. Review-only; no phase closure.
