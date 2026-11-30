@@ -2,6 +2,8 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+from pipelines.scope_revisions import policy_for_blob
 
 from pipelines.h3_domestic_discovery import MANIFEST, MANIFESTS, replay, next_cycle, history
 from pipelines.h3_growth_cycle import report as active_report
@@ -33,13 +35,13 @@ class DomesticDiscoveryTests(unittest.TestCase):
         r=next_cycle()
         self.assertEqual(r,active_report())
         self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["kufa-pilgrimage","san-francisco-diplomacy"])
+            ["asir-juniper-change","shamal-weather","shield-earth-history","wajid-palaeolandscape","habawnah-watercourses","jazan-tectonics"])
         self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
         self.assertEqual(r["recorded_domestic_runs"],21)
-        self.assertEqual(len(r["budget_deferred"]),0)
-        self.assertEqual([p["seed_id"] for p in r["selected"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
-        self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),23)
+        self.assertEqual(len(r["budget_deferred"]),14)
+        self.assertEqual([p["seed_id"] for p in r["budget_deferred"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),41)
         self.assertEqual(r["new_searches_executed"],0)
         self.assertEqual(next_cycle(limit=2)["selected"],r["selected"][:2])
         self.assertEqual([p["seed_id"] for p in next_cycle(resolution=15)["selected"]],
@@ -183,7 +185,10 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(sum(x["new_source_count"] for x in r["results"]),25)
         self.assertEqual(r["local_tasks_completed"],0)
         self.assertEqual(r["canonical_writes"],0)
-        queue=next_cycle()
-        self.assertEqual([x["scope"] for x in queue["selected"]],["regional","global"])
-        self.assertEqual(queue["budget_deferred"],[])
-        self.assertEqual(next_cycle(limit=1)["budget_deferred"],queue["selected"][1:])
+        # Replay the completed v2 queue, not the expanded active v3 queue.
+        path=policy_for_blob("5b28dedaa8d6636fb75fe839556f92bb599e3a00")
+        with patch("pipelines.h3_domestic_discovery.active_policy_path",return_value=path):
+            queue=next_cycle()
+            self.assertEqual([x["scope"] for x in queue["selected"]],["regional","global"])
+            self.assertEqual(queue["budget_deferred"],[])
+            self.assertEqual(next_cycle(limit=1)["budget_deferred"],queue["selected"][1:])
