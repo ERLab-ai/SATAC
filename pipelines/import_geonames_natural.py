@@ -6,7 +6,6 @@ import hashlib
 import json
 import os
 from pathlib import Path
-from pipelines.import_genesis_places import uid
 
 SAMPLE = Path(__file__).resolve().parents[1] / "data/migration_samples/geonames_natural.v1.json"
 CODES = {"H.WAD":"وادٍ", "T.DUNE":"كثبان رملية", "T.ISL":"جزيرة",
@@ -54,6 +53,7 @@ def preview():
 
 
 def stage(conn):
+    from pipelines.import_genesis_places import uid
     data, checksum = load()
     versions = []
     with conn.transaction():
