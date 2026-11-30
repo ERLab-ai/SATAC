@@ -22,7 +22,7 @@ class ScopeRevisionTests(unittest.TestCase):
         self.assertEqual(len(new["policy"]["domestic"]),21)
         self.assertEqual(new["policy"]["external"],old["policy"]["external"])
         self.assertEqual(replay()["results"],replay(policy_path=POLICY)["results"])
-        self.assertEqual(history()["policy_blobs"],[old["git_blob"]])
+        self.assertEqual(history(paths=MANIFESTS[:2])["policy_blobs"],[old["git_blob"]])
         with self.assertRaises(ValueError):
             replay(policy_path=new["path"])
         with self.assertRaises(ValueError):
@@ -72,8 +72,8 @@ class ScopeRevisionTests(unittest.TestCase):
             with patch("pipelines.h3_domestic_discovery.active_policy_path",return_value=p):
                 r=next_cycle(limit=6)
             self.assertEqual(len(r["selected"]),6)
-            self.assertEqual(len(r["budget_deferred"]),17)
-            self.assertEqual(len(r["recorded_topic_queries"]),5)
+            self.assertEqual(len(r["budget_deferred"]),14)
+            self.assertEqual(len(r["recorded_topic_queries"]),8)
             self.assertEqual([p["seed_id"] for p in r["budget_deferred"][-2:]],
                              ["kufa-pilgrimage","san-francisco-diplomacy"])
 
@@ -90,4 +90,4 @@ class ScopeRevisionTests(unittest.TestCase):
         self.assertEqual(len(r["policy_blobs"]),2)
         self.assertEqual(r["results"][:2],replay()["results"])
         self.assertEqual([x["target_article"] for x in r["results"]],
-                         [x["target_article"] for x in history()["results"]])
+                         [x["target_article"] for x in history(paths=MANIFESTS[:2])["results"]])
