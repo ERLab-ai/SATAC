@@ -20,7 +20,8 @@ MANIFEST = Path(__file__).resolve().parents[1] / "data/discovery/h3-domestic-rab
 MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.json"),
              MANIFEST.with_name("h3-domestic-lunayyir-tuwaiq-farasan.v1.json"),
              MANIFEST.with_name("h3-domestic-saffaqah-dadan-najran.v1.json"),
-             MANIFEST.with_name("h3-domestic-raydah-saq-mahd.v1.json"))
+             MANIFEST.with_name("h3-domestic-raydah-saq-mahd.v1.json"),
+             MANIFEST.with_name("h3-domestic-duma-salwa-rail.v1.json"))
 
 
 def source_identities(source):
