@@ -1,0 +1,108 @@
+{
+  "version": "satac-external-discovery-v1",
+  "batch_id": "h3-20261130-external-01",
+  "baseline_commit": "0ee22e6fe1aa53709ed1c0a590b4d671fcbd7248",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "external",
+  "policy_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
+  "runs": [
+    {
+      "run_id": "h3-20261130-kufa-pilgrimage-01",
+      "seed_id": "kufa-pilgrimage",
+      "article_id": "zub",
+      "definition_id": "pilgrimage",
+      "query": "Kufa Makkah Darb Zubaydah Abbasid Hajj route infrastructure historical research",
+      "additional_queries": [],
+      "collection": "encyclopedia.v0.13.json",
+      "collection_blob": "0f7f8a35bc75a2603f22217117a63c78cb776801",
+      "expected_before": {
+        "sections": 2,
+        "sources": [
+          "zub",
+          "routes"
+        ]
+      },
+      "sources": {
+        "saudi": {
+          "title": "The Hajj Pilgrimage Routes: The Darb Zubaydah (Saudi Arabia)",
+          "url": "https://whc.unesco.org/en/tentativelists/6577",
+          "doi": null,
+          "published": "2022 (tentative-list record)",
+          "locator": "Description; Darb Zubaydah and description of component parts",
+          "access": "readable_institutional_report"
+        },
+        "iraq": {
+          "title": "The Hajj Pilgrimage Routes: The Darb Zubaydah (Iraq)",
+          "url": "https://whc.unesco.org/en/tentativelists/6576",
+          "doi": null,
+          "published": "2022 (tentative-list record)",
+          "locator": "Justification; development of the stations and water infrastructure",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "شبكة منشآت الحج بين العراق والحجاز",
+          "text": "يصف ملفا درب زبيدة في القائمة الإرشادية للتراث العالمي الطريق الممتد من الكوفة إلى مكة بطول يقارب 1300 كيلومتر. وتوثق أوصافهما تخطيط محطات منتظمة للراحة والماء، وإضافة محطات فرعية لاستيعاب الحجاج المشاة، مع آبار وبرك وسدود وعلامات للطريق. ومن الأمثلة المذكورة في الملف السعودي موقع فيد في الجزء الأوسط من الطريق. وتبرز الشواهد صلة الحج بالبنية التحتية والاتصال الإداري في العصر العباسي. والملفان من وثائق الترشيح الإرشادية، لا إثبات لمسار كل رحلة فردية أو أن الطريق مدرج بالفعل في قائمة التراث العالمي.",
+          "source_ids": [
+            "saudi",
+            "iraq"
+          ]
+        }
+      ],
+      "scope_note": "رابطة الحج بين الكوفة ومكة وفق مسار النطاق regional؛ لا تعميم على العراق أو جميع طرق الحج.",
+      "access_limits": [
+        "قرئ نص الملفين في موقع اليونسكو؛ لم تُعاين سجلات المسح الأثري الأصلية أو خرائط الطريق ولم تُستخرج الإحداثيات."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-san-francisco-diplomacy-01",
+      "seed_id": "san-francisco-diplomacy",
+      "article_id": "un",
+      "definition_id": "global_connections",
+      "query": "Saudi Arabia delegation United Nations San Francisco Conference 1945 Charter signature archival documents",
+      "additional_queries": [],
+      "collection": "encyclopedia.v0.13.json",
+      "collection_blob": "0f7f8a35bc75a2603f22217117a63c78cb776801",
+      "expected_before": {
+        "sections": 2,
+        "sources": [
+          "un",
+          "charter"
+        ]
+      },
+      "sources": {
+        "frus": {
+          "title": "United States Delegation Draft Memorandum Regarding Invitation to Saudi Arabia to Attend the United Nations Conference",
+          "url": "https://history.state.gov/historicaldocuments/frus1945Malta/d469",
+          "doi": null,
+          "published": "1945-02-11 (document date)",
+          "locator": "FRUS, Malta and Yalta, document 469, memorandum and editorial footnote 1",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "السياق الدبلوماسي السابق للمؤتمر",
+          "text": "تتضمن مجموعة الوثائق الدبلوماسية الأمريكية مذكرة مسودة مؤرخة في 11 فبراير 1945 تتناول مناقشة دعوة السعودية إلى مؤتمر سان فرانسيسكو، على خلفية ترتيبات مؤتمر يالطا. وتوضح الحاشية التحريرية أن المملكة انضمت إلى إعلان الأمم المتحدة في 1 مارس 1945 ومُثلت في مؤتمر سان فرانسيسكو. والمذكرة مسودة مشطوبة في الأصل؛ فلا تُعامل صياغتها بوصفها نص قرار نافذ أو دليلًا على كل مراحل التفاوض. وهي توثق سياق المشاركة الدبلوماسية دون استنتاج مسار سفر الوفد أو تفاصيل مواقفه.",
+          "source_ids": [
+            "frus"
+          ]
+        }
+      ],
+      "scope_note": "رابطة دبلوماسية بمؤتمر 1945 فقط وفق المسار global؛ لا بحث عام في الولايات المتحدة.",
+      "access_limits": [
+        "قرئ نص الوثيقة والحاشية في FRUS. أعاد دليل الأعضاء المؤسسين 429 وصفحة الميثاق 403؛ لم تستخدم تفاصيل جديدة من النصين غير المقروءين. بقي المرجع charter الموروث دون تعديل."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}
