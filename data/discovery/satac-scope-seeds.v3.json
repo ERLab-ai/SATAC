@@ -1,0 +1,604 @@
+{
+  "version": "satac-discovery-scope-v3",
+  "strategy": "docs/inception/SATAC_Inception_Strategy_Architecture_Roadmap_v1.2_2026-11-29_AR.md",
+  "sections": [
+    "1.1",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4"
+  ],
+  "review_basis": "Manually scoped seed topics; not a national boundary mask, not a general publication gate.",
+  "domestic": [
+    {
+      "id": "rabigh-coasts",
+      "scope": "domestic",
+      "anchor_article_id": "rabigh_local",
+      "definition_id": "coasts",
+      "place_terms": [
+        "رابغ",
+        "Rabigh"
+      ],
+      "query": "Rabigh Saudi Red Sea coastal sediment transport shoreline geomorphology",
+      "topic_basis": "تعميق الجغرافيا الطبيعية للساحل السعودي في نطاق رابغ"
+    },
+    {
+      "id": "tayma-palaeoclimate",
+      "scope": "domestic",
+      "anchor_article_id": "tayma_holocene_lake",
+      "definition_id": "palaeoclimate",
+      "place_terms": [
+        "تيماء",
+        "Tayma"
+      ],
+      "query": "Tayma Saudi Arabia Holocene palaeoclimate lake sediment chronology",
+      "topic_basis": "تاريخ المناخ الطبيعي داخل النطاق المرجعي"
+    },
+    {
+      "id": "ahsa-water",
+      "scope": "domestic",
+      "anchor_article_id": "ahsa_reused_irrigation",
+      "definition_id": "water_management",
+      "place_terms": [
+        "الأحساء",
+        "Al-Ahsa"
+      ],
+      "query": "Al Ahsa Saudi Arabia oasis irrigation drainage water management historical and modern studies",
+      "topic_basis": "تاريخ وإدارة المياه في الواحة السعودية"
+    },
+    {
+      "id": "jeddah-architecture",
+      "scope": "domestic",
+      "anchor_article_id": "jeddah_coral_masonry",
+      "definition_id": "architecture",
+      "place_terms": [
+        "جدة",
+        "Jeddah"
+      ],
+      "query": "Historic Jeddah coral stone construction conservation materials research",
+      "topic_basis": "تعميق تقنيات العمارة المحلية"
+    },
+    {
+      "id": "rabadhah-archaeology",
+      "scope": "domestic",
+      "anchor_article_id": "rabadhah_station",
+      "definition_id": "archaeology",
+      "place_terms": [
+        "الربذة",
+        "Al-Rabadhah"
+      ],
+      "query": "Al Rabadhah Saudi Arabia archaeology Abbasid settlement water facilities research",
+      "topic_basis": "تاريخ الاستيطان المحلي وطرق الحج"
+    },
+    {
+      "id": "lunayyir-volcanism",
+      "scope": "domestic",
+      "anchor_article_id": "harrat_lunayyir_2009",
+      "definition_id": "volcanism",
+      "place_terms": [
+        "حرة لونيّر",
+        "Harrat Lunayyir"
+      ],
+      "query": "Harrat Lunayyir Saudi Arabia 2009 dyke intrusion seismic geodetic evidence",
+      "topic_basis": "توسيع تفسير النشاط البركاني والتشوه الأرضي في غرب المملكة"
+    },
+    {
+      "id": "tuwaiq-fossils",
+      "scope": "domestic",
+      "anchor_article_id": "jurassic_tuwaiq_fossils",
+      "definition_id": "fossil_record",
+      "place_terms": [
+        "طويق",
+        "Tuwaiq"
+      ],
+      "query": "Tuwaiq Mountain central Saudi Arabia Jurassic fossils stratigraphy palaeoecology",
+      "topic_basis": "تعميق سجل البحار القديمة والأحافير في وسط المملكة"
+    },
+    {
+      "id": "farasan-habitats",
+      "scope": "domestic",
+      "anchor_article_id": "farasan_biosphere",
+      "definition_id": "habitats",
+      "place_terms": [
+        "جزر فرسان",
+        "Farasan Islands"
+      ],
+      "query": "Farasan Islands Saudi Arabia marine terrestrial habitats biodiversity conservation research",
+      "topic_basis": "الربط بين الموائل البحرية والبرية في جزر المملكة"
+    },
+    {
+      "id": "saffaqah-archaeology",
+      "scope": "domestic",
+      "anchor_article_id": "saffaqah_acheulean",
+      "definition_id": "archaeology",
+      "place_terms": [
+        "صفاقة",
+        "Saffaqah",
+        "Dawadmi"
+      ],
+      "query": "Saffaqah Dawadmi Saudi Arabia Acheulean archaeology dating lithic technology",
+      "topic_basis": "تاريخ الإنسان المبكر وصناعة الأدوات في نجد"
+    },
+    {
+      "id": "dadan-scripts",
+      "scope": "domestic",
+      "anchor_article_id": "dadanitic_writing",
+      "definition_id": "scripts",
+      "place_terms": [
+        "دادان",
+        "Dadan",
+        "Dadanitic"
+      ],
+      "query": "Dadanitic inscriptions AlUla Saudi Arabia epigraphy language chronology research",
+      "topic_basis": "تعميق تاريخ الكتابة واللغة في شمال غرب المملكة"
+    },
+    {
+      "id": "najran-archaeology",
+      "scope": "domestic",
+      "anchor_article_id": "najran_ukhdud",
+      "definition_id": "archaeology",
+      "place_terms": [
+        "الأخدود",
+        "Al-Ukhdud",
+        "Najran"
+      ],
+      "query": "Al Ukhdud Najran Saudi Arabia archaeology inscriptions settlement chronology",
+      "topic_basis": "تعميق تاريخ الاستيطان والنقوش في جنوب المملكة"
+    },
+    {
+      "id": "raydah-flora",
+      "scope": "domestic",
+      "anchor_article_id": "raydah_reserve",
+      "definition_id": "flora",
+      "place_terms": [
+        "جرف ريدة",
+        "Raydah",
+        "Asir"
+      ],
+      "query": "Raydah escarpment Asir Saudi Arabia juniper forest vegetation fog ecology research",
+      "topic_basis": "الغطاء النباتي وتدرج الارتفاع في جبال عسير"
+    },
+    {
+      "id": "saq-groundwater",
+      "scope": "domestic",
+      "anchor_article_id": "saq_aquifer",
+      "definition_id": "groundwater",
+      "place_terms": [
+        "خزان الساق",
+        "Saq aquifer"
+      ],
+      "query": "Saq sandstone aquifer Saudi Arabia groundwater recharge hydrogeology monitoring",
+      "topic_basis": "فهم المياه الجوفية في نطاق شمال ووسط المملكة"
+    },
+    {
+      "id": "mahd-minerals",
+      "scope": "domestic",
+      "anchor_article_id": "mahd_gold_geology",
+      "definition_id": "minerals_energy",
+      "place_terms": [
+        "مهد الذهب",
+        "Mahd adh Dhahab"
+      ],
+      "query": "Mahd adh Dhahab Saudi Arabia gold deposit hydrothermal geology mineralization",
+      "topic_basis": "تاريخ تكوّن الموارد المعدنية في الدرع العربي؛ دون إحداثيات تعدين مستنتجة"
+    },
+    {
+      "id": "duma-archaeology",
+      "scope": "domestic",
+      "anchor_article_id": "duma_neolithic_platform",
+      "definition_id": "archaeology",
+      "place_terms": [
+        "دومة الجندل",
+        "Dumat al Jandal"
+      ],
+      "query": "Dumat al Jandal Saudi Arabia Neolithic monumental platform oasis archaeology chronology",
+      "topic_basis": "الاستيطان المبكر والمنشآت الحجرية في الواحات الشمالية"
+    },
+    {
+      "id": "salwa-polities",
+      "scope": "domestic",
+      "anchor_article_id": "salwa_palace",
+      "definition_id": "polities",
+      "place_terms": [
+        "قصر سلوى",
+        "Salwa Palace",
+        "Diriyah"
+      ],
+      "query": "Salwa Palace At Turaif Diriyah First Saudi State governance archival archaeological research",
+      "topic_basis": "تاريخ مؤسسات الحكم في الدولة السعودية الأولى"
+    },
+    {
+      "id": "rail-infrastructure",
+      "scope": "domestic",
+      "anchor_article_id": "damman_riyadh_rail",
+      "definition_id": "infrastructure",
+      "place_terms": [
+        "الدمام",
+        "الرياض",
+        "Dammam Riyadh railway"
+      ],
+      "query": "Saudi Arabia Dammam Riyadh railway 1951 historical construction archival records",
+      "topic_basis": "تطور البنية التحتية والنقل في المملكة الحديثة"
+    },
+    {
+      "id": "arar-urban-development",
+      "scope": "domestic",
+      "anchor_article_id": "arar_local",
+      "definition_id": "urban_development",
+      "place_terms": [
+        "عرعر",
+        "Arar"
+      ],
+      "query": "Arar Saudi Arabia Tapline urban settlement history archives",
+      "topic_basis": "نشأة العمران الحديث في الحدود الشمالية ضمن سياقه التاريخي"
+    },
+    {
+      "id": "rijal-architecture",
+      "scope": "domestic",
+      "anchor_article_id": "rijal_almaa_local",
+      "definition_id": "architecture",
+      "place_terms": [
+        "رجال ألمع",
+        "Rijal Almaa"
+      ],
+      "query": "Rijal Almaa Saudi Arabia traditional stone architecture conservation building techniques",
+      "topic_basis": "العمارة المحلية في عسير وعلاقتها بالمواد والتضاريس"
+    },
+    {
+      "id": "kharj-water",
+      "scope": "domestic",
+      "anchor_article_id": "al_kharj_local",
+      "definition_id": "water_management",
+      "place_terms": [
+        "الخرج",
+        "Al Kharj"
+      ],
+      "query": "Al Kharj Saudi Arabia historical springs irrigation agricultural water management studies",
+      "topic_basis": "ربط تاريخ الماء والزراعة والاستيطان في الخرج"
+    },
+    {
+      "id": "thaj-trade",
+      "scope": "domestic",
+      "anchor_article_id": "thaj_city",
+      "definition_id": "trade",
+      "place_terms": [
+        "ثاج",
+        "Thaj"
+      ],
+      "query": "Thaj eastern Saudi Arabia archaeological evidence trade exchange Hellenistic period",
+      "topic_basis": "التبادل التجاري المرتبط بمدينة ثاج داخل المملكة"
+    },
+    {
+      "id": "asir-juniper-change",
+      "scope": "domestic",
+      "anchor_article_id": "juniper_dieback",
+      "definition_id": "environment_change",
+      "place_terms": [
+        "السروات",
+        "Asir",
+        "Al Baha",
+        "Taif"
+      ],
+      "query": "Saudi Arabia Sarawat juniper dieback vegetation change climate water stress field studies",
+      "topic_basis": "التغير البيئي في غابات السروات ضمن نطاق الدراسات السعودية"
+    },
+    {
+      "id": "shamal-weather",
+      "scope": "domestic",
+      "anchor_article_id": "shamal_dust_transport",
+      "definition_id": "weather_patterns",
+      "place_terms": [
+        "شرق السعودية",
+        "Shamal",
+        "Saudi Arabia"
+      ],
+      "query": "Shamal winds eastern Saudi Arabia dust events seasonal circulation observations",
+      "topic_basis": "الرياح الموسمية ونقل الغبار في نطاق شرق المملكة"
+    },
+    {
+      "id": "shield-earth-history",
+      "scope": "domestic",
+      "anchor_article_id": "shield_assembly",
+      "definition_id": "earth_history",
+      "place_terms": [
+        "الدرع العربي",
+        "Arabian Shield"
+      ],
+      "query": "Saudi Arabian Shield Neoproterozoic crustal assembly geochronology terranes",
+      "topic_basis": "تاريخ تكوّن القشرة في الجزء السعودي من الدرع العربي"
+    },
+    {
+      "id": "wajid-palaeolandscape",
+      "scope": "domestic",
+      "anchor_article_id": "wajid_paleozoic_glaciation",
+      "definition_id": "palaeolandscape",
+      "place_terms": [
+        "الواجد",
+        "Wajid",
+        "Saudi Arabia"
+      ],
+      "query": "Saudi Arabia Wajid sandstone Paleozoic glacial deposits palaeolandscape stratigraphy",
+      "topic_basis": "المشاهد الطبيعية القديمة في رواسب مجموعة الواجد"
+    },
+    {
+      "id": "habawnah-watercourses",
+      "scope": "domestic",
+      "anchor_article_id": "wadi_habawnah_water",
+      "definition_id": "watercourses",
+      "place_terms": [
+        "وادي حبونا",
+        "Wadi Habawnah",
+        "Najran"
+      ],
+      "query": "Wadi Habawnah Najran Saudi Arabia drainage hydrology runoff sediment studies",
+      "topic_basis": "تاريخ التصريف المائي في وادي حبونا بنجران"
+    },
+    {
+      "id": "jazan-tectonics",
+      "scope": "domestic",
+      "anchor_article_id": "jazan_salt_diapir",
+      "definition_id": "tectonics",
+      "place_terms": [
+        "جازان",
+        "Jazan salt diapir"
+      ],
+      "query": "Jazan Saudi Arabia salt diapir deformation geodesy structural geology research",
+      "topic_basis": "البنية الملحية وتشوه الأرض في جازان دون تقييم خطر راهن"
+    },
+    {
+      "id": "qassim-rock-units",
+      "scope": "domestic",
+      "anchor_article_id": "qasim_formation_ordinal",
+      "definition_id": "rock_units",
+      "place_terms": [
+        "القصيم",
+        "Qasim Formation"
+      ],
+      "query": "Qasim Formation Saudi Arabia Ordovician stratigraphy sedimentary facies research",
+      "topic_basis": "الوحدات الصخرية وبيئات الترسيب الأردوفيسية في القصيم"
+    },
+    {
+      "id": "falah-education",
+      "scope": "domestic",
+      "anchor_article_id": "al_falah_schools",
+      "definition_id": "education",
+      "place_terms": [
+        "مدارس الفلاح",
+        "Jeddah",
+        "Makkah"
+      ],
+      "query": "Al Falah schools Jeddah Makkah Saudi Arabia education history waqf archival records",
+      "topic_basis": "تاريخ التعليم الأهلي والمؤسسات الوقفية في الحجاز"
+    },
+    {
+      "id": "hejaz-manuscripts",
+      "scope": "domestic",
+      "anchor_article_id": "hejaz_manuscript_lending",
+      "definition_id": "manuscripts",
+      "place_terms": [
+        "الحجاز",
+        "مكة",
+        "Hejaz",
+        "Makkah"
+      ],
+      "query": "Hejaz Makkah Saudi Arabia manuscript libraries historical lending waqf records",
+      "topic_basis": "تاريخ تداول المخطوطات وإعارتها في مكتبات الحجاز"
+    },
+    {
+      "id": "wolf-fauna",
+      "scope": "domestic",
+      "anchor_article_id": "arabian_wolf_genetics",
+      "definition_id": "fauna",
+      "place_terms": [
+        "الذئب العربي",
+        "Arabian wolf",
+        "Saudi Arabia"
+      ],
+      "query": "Arabian wolf Saudi Arabia genetic diversity conservation research",
+      "topic_basis": "التنوع الوراثي وحفظ النوع داخل المملكة دون تحديد مواقع حساسة"
+    },
+    {
+      "id": "falconry-living-heritage",
+      "scope": "domestic",
+      "anchor_article_id": "falconry_heritage",
+      "definition_id": "living_heritage",
+      "place_terms": [
+        "الصقارة",
+        "Saudi Arabia",
+        "Hail"
+      ],
+      "query": "Saudi Arabia falconry intangible heritage knowledge transmission documentation",
+      "topic_basis": "الصقارة بوصفها تراثًا حيًا في السعودية؛ المعلم مرجع لا نطاق حصري"
+    },
+    {
+      "id": "sadu-crafts",
+      "scope": "domestic",
+      "anchor_article_id": "sadu_weaving",
+      "definition_id": "crafts",
+      "place_terms": [
+        "السدو",
+        "Al Sadu",
+        "Saudi Arabia"
+      ],
+      "query": "Saudi Arabia Al Sadu traditional weaving materials techniques oral heritage northern region",
+      "topic_basis": "الحرف النسيجية ومعارف البادية في المملكة"
+    },
+    {
+      "id": "baljurashi-settlement",
+      "scope": "domestic",
+      "anchor_article_id": "baljurashi_local",
+      "definition_id": "settlement",
+      "place_terms": [
+        "بلجرشي",
+        "Baljurashi",
+        "Al Baha"
+      ],
+      "query": "Baljurashi Al Baha Saudi Arabia historical settlements mountain markets heritage research",
+      "topic_basis": "تاريخ الاستيطان والأسواق الجبلية في الباحة"
+    },
+    {
+      "id": "census-population",
+      "scope": "domestic",
+      "anchor_article_id": "saudi_census_1974",
+      "definition_id": "population",
+      "place_terms": [
+        "السعودية",
+        "Saudi Arabia census"
+      ],
+      "query": "Saudi Arabia 1974 1992 population census historical methodology archival statistics",
+      "topic_basis": "تاريخ منهجيات التعداد السكاني السعودي"
+    },
+    {
+      "id": "hejaz-migration",
+      "scope": "domestic",
+      "anchor_article_id": "hajj_resident_networks",
+      "definition_id": "migration",
+      "place_terms": [
+        "الحجاز",
+        "مكة",
+        "جدة",
+        "Hejaz"
+      ],
+      "query": "Hejaz Makkah Jeddah Saudi Arabia historical pilgrim long term residence migration archival studies",
+      "topic_basis": "أشكال الإقامة الطويلة وانتقال السكان المرتبطة بالحج دون افتراض هوية كل مقيم"
+    },
+    {
+      "id": "khawlani-agriculture",
+      "scope": "domestic",
+      "anchor_article_id": "khawlani_coffee",
+      "definition_id": "agriculture",
+      "place_terms": [
+        "البن الخولاني",
+        "جازان",
+        "Khawlani coffee"
+      ],
+      "query": "Khawlani coffee Jazan Saudi Arabia traditional mountain agriculture cultivation knowledge research",
+      "topic_basis": "المعارف الزراعية المرتبطة بالبن في جبال الجنوب"
+    },
+    {
+      "id": "tabuk-landforms",
+      "scope": "domestic",
+      "anchor_article_id": "raised_coral_terraces",
+      "definition_id": "landforms",
+      "place_terms": [
+        "تبوك",
+        "شمال البحر الأحمر",
+        "Tabuk",
+        "Red Sea"
+      ],
+      "query": "Northern Saudi Red Sea raised coral terraces coastal geomorphology dating uplift",
+      "topic_basis": "أشكال الساحل القديمة والمصاطب المرجانية في نطاق شمال المملكة"
+    },
+    {
+      "id": "wajh-maritime",
+      "scope": "domestic",
+      "anchor_article_id": "al_wajh_local",
+      "definition_id": "maritime",
+      "place_terms": [
+        "الوجه",
+        "Al Wajh",
+        "Tabuk"
+      ],
+      "query": "Al Wajh Saudi Arabia Red Sea historic port maritime navigation archival research",
+      "topic_basis": "التاريخ البحري لمرفأ الوجه داخل المملكة"
+    }
+  ],
+  "external": [
+    {
+      "id": "kufa-pilgrimage",
+      "scope": "regional",
+      "anchor_article_id": "zub",
+      "definition_id": "pilgrimage",
+      "place_terms": [
+        "الكوفة",
+        "Kufa",
+        "درب زبيدة"
+      ],
+      "query": "Kufa Makkah Darb Zubaydah Abbasid Hajj route infrastructure historical research",
+      "topic_basis": "البحث في منشآت طريق الحج المرتبط بمكة، لا جميع موضوعات العراق",
+      "path": [
+        {
+          "from": "makkah",
+          "to": "kufa",
+          "type": "RELIGIOUS",
+          "direction": "bidirectional",
+          "time": "العصر العباسي",
+          "topic": "طريق الحج من الكوفة إلى مكة ومنشآته",
+          "evidence": {
+            "url": "https://whc.unesco.org/en/tentativelists/6577/",
+            "locator": "Description: Darb Zubaydah linking Kufa to Makkah; infrastructure and Abbasid pilgrimage route"
+          },
+          "topic_id": "kufa-pilgrimage",
+          "definition_id": "pilgrimage"
+        }
+      ],
+      "target_key": "kufa"
+    },
+    {
+      "id": "san-francisco-diplomacy",
+      "scope": "global",
+      "anchor_article_id": "un",
+      "definition_id": "global_connections",
+      "place_terms": [
+        "سان فرانسيسكو",
+        "San Francisco",
+        "Saudi Arabia"
+      ],
+      "query": "Saudi Arabia delegation United Nations San Francisco Conference 1945 Charter signature archival documents",
+      "topic_basis": "مشاركة السعودية في مؤتمر تأسيس الأمم المتحدة فقط",
+      "path": [
+        {
+          "from": "saudi_arabia",
+          "to": "san_francisco_conference_1945",
+          "type": "DIPLOMATIC",
+          "direction": "outbound",
+          "time": "1945",
+          "topic": "مشاركة السعودية وتوقيع ميثاق الأمم المتحدة",
+          "evidence": {
+            "url": "https://research.un.org/en/unmembers/founders",
+            "locator": "Founding Members: San Francisco Conference and Saudi Arabia, 26 June 1945"
+          },
+          "topic_id": "san-francisco-diplomacy",
+          "definition_id": "global_connections"
+        }
+      ],
+      "target_key": "san_francisco_conference_1945"
+    }
+  ],
+  "historical_runs": [
+    {
+      "run_id": "h3-20261129-bukhara-01",
+      "disposition": "needs_topic_link",
+      "reason": "الحفريات والتوابل في بخارى؛ لم يثبت مسار الصلة المحدد لكل إضافة بالسعودية."
+    },
+    {
+      "run_id": "h3-20261129-wasit-01",
+      "disposition": "needs_topic_link",
+      "reason": "الري والحرف في محافظة واسط؛ لا تكفي صلة العراق العامة بدرب الحج."
+    },
+    {
+      "run_id": "h3-20261129-hatra-01",
+      "disposition": "needs_topic_link",
+      "reason": "جيولوجيا الحضر ومواد البناء؛ الهوية العربية للمملكة التاريخية لا تثبت صلة موضوعية بالنطاق الداخلي."
+    },
+    {
+      "run_id": "h3-20261129-san-francisco-coasts-01",
+      "disposition": "out_of_current_scope",
+      "reason": "دوران المياه؛ علاقة مؤتمر 1945 لا تشمل هيدرولوجيا الخليج."
+    },
+    {
+      "run_id": "h3-20261129-kut-architecture-01",
+      "disposition": "needs_topic_link",
+      "reason": "الكوت الحديثة والسدة؛ لا مسار موثق يربط هذا الموضوع بالسعودية."
+    },
+    {
+      "run_id": "h3-20261129-sf-sediment-01",
+      "disposition": "out_of_current_scope",
+      "reason": "نقل الرواسب؛ الصلة الدبلوماسية ليست مسارًا لهذا الموضوع."
+    }
+  ],
+  "internal_path_roots": [
+    "makkah",
+    "saudi_arabia"
+  ]
+}

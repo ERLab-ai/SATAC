@@ -1,0 +1,190 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e13-01",
+  "baseline_commit": "130f14141e9b092831d368bca5f05c2bea014275",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "5b28dedaa8d6636fb75fe839556f92bb599e3a00",
+  "runs": [
+    {
+      "run_id": "h3-20261130-saffaqah-archaeology-01",
+      "seed_id": "saffaqah-archaeology",
+      "article_id": "saffaqah_acheulean",
+      "definition_id": "archaeology",
+      "query": "Saffaqah Dawadmi Saudi Arabia Acheulean archaeology dating lithic technology",
+      "additional_queries": [
+        "Acheulean technology and landscape use Dawadmi PMC6063418 10.1371 journal pone 0200497"
+      ],
+      "collection": "deep_history.v1.json",
+      "collection_blob": "472c8d60e87f542d125ac61db1b1b7e23da51f27",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "saffaqah",
+          "dawadmi"
+        ]
+      },
+      "sources": {
+        "dawadmi": {
+          "title": "Acheulean technology and landscape use at Dawadmi, central Arabia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6063418/",
+          "doi": "10.1371/journal.pone.0200497",
+          "published": "2018-07-27",
+          "locator": "PLOS ONE: Discussion and Conclusions; NLM metadata links PMC6063418 to the same DOI",
+          "access": "readable_publisher_sections",
+          "access_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0200497",
+          "identity_url": "https://pubmed.ncbi.nlm.nih.gov/30052630/"
+        },
+        "survey": {
+          "title": "Multi-scale Acheulean landscape survey in the Arabian Desert",
+          "url": "https://www.um.edu.mt/library/oar/handle/123456789/97179",
+          "doi": null,
+          "published": "2015",
+          "locator": "University of Malta repository, abstract; Quaternary International 382, 58–81",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "اختيار الموارد واستعمال المشهد الطبيعي",
+          "text": "جمع مسح منشور عام 2015 بين دراسة تجمعات الأدوات الحجرية والبيئات المحيطة بها في نطاق الدوادمي، ورصد ارتباطًا واضحًا بالصخور الأنديزيتية ومواضعها المجاورة. وأظهرت دراسة عام 2018 أن الأدوات ثنائية الوجه المصنوعة من الرقائق الكبيرة أو الحصى كانت عنصرًا مستمرًا في التقنية الآشولية عبر الطبقات المدروسة، وأن بعض الأدوات نُقلت بعيدًا عن مواضع صناعتها. ورجح الباحثون أهمية موارد الماء والصخر في اختيار مواضع النشاط البشري، دون إثبات مسار هجرة بعينه أو إشغال متصل طوال الفترة.",
+          "source_ids": [
+            "survey",
+            "dawadmi"
+          ]
+        }
+      ],
+      "scope_note": "نطاق الدراسات الأثرية الإقليمية في الدوادمي؛ لا إحداثيات للقى أو الحفريات، ولا تأريخ إضافي لكل أداة.",
+      "access_limits": [
+        "صفحات NCBI الخاصة بدراسة التأريخ أعادت CAPTCHA، فلم تستخدم لتحديد أعمار إضافية. قرئت دراسة التقنية من الناشر؛ بيانات NLM تربط نسختها بالمرجع الموجود. تعذر فتح إشعار التصحيح المنشور سنة 2018، ولم يُفترض محتواه. النص الكامل لدراسة المسح 2015 مقيد."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-dadan-scripts-01",
+      "seed_id": "dadan-scripts",
+      "article_id": "dadanitic_writing",
+      "definition_id": "scripts",
+      "query": "Dadanitic inscriptions AlUla Saudi Arabia epigraphy language chronology research",
+      "additional_queries": [],
+      "collection": "ancient_civilizations.v1.json",
+      "collection_blob": "2eae4887382b6220e24e38ec445caa3488257c0c",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "scripts",
+          "peninsula",
+          "dadan"
+        ]
+      },
+      "sources": {
+        "genres": {
+          "title": "The distribution of the Dadanitic inscriptions according to their content and palaeographical features",
+          "url": "https://archaeopresspublishing.com/ojs/index.php/PSAS/article/view/1274",
+          "doi": null,
+          "published": "2015-06-01",
+          "locator": "Abstract, PSAS 45, 139–149",
+          "access": "readable_abstract"
+        },
+        "calendar": {
+          "title": "Dadanitic b-rʾy as referring to a local calendar?",
+          "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/dadanitic-bry-as-referring-to-a-local-calendar/2FCEA493904920CB4DE5E23D3F50A701",
+          "doi": "10.1017/S0041977X20000038",
+          "published": "2020",
+          "locator": "Introduction, §§1.1–1.2; proposed interpretation of dating formula",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "وظائف الكتابة في المجتمع",
+          "text": "صنفت دراسة منشورة عام 2015 النقوش الدادانية المدروسة في العلا ومدائن صالح بحسب مضمونها إلى نصوص نذرية وجنائزية وملكية ونصوص تحمل صيغ تأريخ. كما ميزت بين أساليب كتابة رسمية وغير رسمية وأشكال حروف متباينة. ولا يكفي هذا التصنيف وحده لإقامة تسلسل زمني دقيق لجميع النقوش.",
+          "source_ids": [
+            "genres"
+          ]
+        },
+        {
+          "title": "التأريخ بسنوات الحكم",
+          "text": "تحمل بعض النصوص الدادانية تواريخ تحسب وفق سنوات حكم الملوك المحليين. وقد اقترحت دراسة عام 2020 تفسير صيغة إضافية في بعض النصوص، المعروفة في النقل العلمي باسم b-rʾy، على أنها تتصل بنظام تقويمي محلي، بدل تفسيرها المعتاد باعتبارها إشارة إلى مسؤول. يظل ذلك تفسيرًا بحثيًا، ولا يحول سنة الحكم وحدها إلى تاريخ ميلادي مطلق دون قرائن مستقلة.",
+          "source_ids": [
+            "calendar"
+          ]
+        }
+      ],
+      "scope_note": "نقوش الواحتين المدروسة؛ لا تعميم زمني أو لغوي على جميع السكان ولا نقل حرفي لنص أثري.",
+      "access_limits": [
+        "النص الكامل لدراسة 2015 يتطلب اشتراكًا، فاقتصر الاستدلال على الملخص."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-najran-archaeology-01",
+      "seed_id": "najran-archaeology",
+      "article_id": "najran_ukhdud",
+      "definition_id": "archaeology",
+      "query": "Al Ukhdud Najran Saudi Arabia archaeology inscriptions settlement chronology",
+      "additional_queries": [
+        "Al Ukhdud Najran archaeological project 2025 CNRS pottery survey excavation Najran Saudi",
+        "هيئة التراث انتهاء الموسم 2025 البعثة السعودية الفرنسية الأخدود 4 سبتمبر 2025 483"
+      ],
+      "collection": "ancient_civilizations.v1.json",
+      "collection_blob": "2eae4887382b6220e24e38ec445caa3488257c0c",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "najran",
+          "metlate"
+        ]
+      },
+      "sources": {
+        "najran": {
+          "title": "Al-Okhdood Archaeological City - Saudipedia",
+          "url": "https://saudipedia.com/en/al-okhdood-archaeological-city",
+          "doi": null,
+          "published": "Page displays 09/02/2021; includes 2023 discoveries; update date not established",
+          "locator": "The musnad inscriptions in the al-Okhdood City",
+          "access": "readable_institutional_report"
+        },
+        "season": {
+          "title": "Over 1000 artifacts unearthed at Al-Ukhdood site in Najran",
+          "url": "https://saudigazette.com.sa/article/654726/SAUDI-ARABIA/Over-1000-artifacts-unearthed-at-Al-Ukhdood-site-in-Najran",
+          "doi": null,
+          "published": "2025-09-04",
+          "locator": "Saudi Gazette report attributing 2025 joint mission results to the Heritage Commission, paragraphs on fieldwork and finds",
+          "access": "readable_news_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "الكتابة والماء في الحياة اليومية",
+          "text": "تورد سعوديبيديا أن أحد نقوش المسند المكتشفة في أعمال هيئة التراث عام 2023 يذكر أعمال ري مرتبطة بمسكن صاحبه. ويقدم هذا النص شاهدًا على استعمال الكتابة في توثيق أعمال تتصل بالماء والعمران، دون أن يكفي وحده لإعادة بناء شبكة الري في المدينة أو الجزم بوظيفة المبنى.",
+          "source_ids": [
+            "najran"
+          ]
+        },
+        {
+          "title": "الموسم الأثري المشترك لعام 2025",
+          "text": "نقلت صحيفة Saudi Gazette في سبتمبر 2025 عن هيئة التراث نتائج الموسم الأول للبعثة السعودية الفرنسية في الأخدود. وشملت الأعمال المسح الرقمي والنمذجة ثلاثية الأبعاد والتنقيب، وكشفت عن أساسات مبانٍ تضم غرفًا وأفنية، ولقى من الفخار والزجاج والمعادن، وشواهد على نشاط صهر المعادن. ونسب التقرير بعض السمات المعمارية إلى القرن الثالث قبل الميلاد. تبقى هذه نتائج معلنة للموسم، وليست تأريخًا لجميع طبقات الموقع أو تقريرًا نهائيًا منشورًا للتنقيبات.",
+          "source_ids": [
+            "season"
+          ]
+        }
+      ],
+      "scope_note": "الأخدود في نجران؛ نتائج أعمال محددة، لا إحداثيات جديدة ولا ربط يقيني بين كل اللقى أو أحداث الذاكرة الدينية.",
+      "access_limits": [
+        "تعذر فتح النص الكامل لتقرير وزارة الثقافة الفرنسية ومستودعي أطروحة الفخار، ولم تتوفر أسطر مقروءة لصفحة واس. استعمل التقرير الصحفي المقروء المنسوب إلى هيئة التراث، لا بوصفه دراسة محكمة. تعذر فتح دراسة الفخار لعام 2026؛ لم تعتمد."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}

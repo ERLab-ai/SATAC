@@ -1,0 +1,177 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e15-01",
+  "baseline_commit": "1dc3b1518018e069f831f00f135975550983d07b",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "5b28dedaa8d6636fb75fe839556f92bb599e3a00",
+  "runs": [
+    {
+      "run_id": "h3-20261130-duma-archaeology-01",
+      "seed_id": "duma-archaeology",
+      "article_id": "duma_neolithic_platform",
+      "definition_id": "archaeology",
+      "query": "Dumat al Jandal Saudi Arabia Neolithic monumental platform oasis archaeology chronology",
+      "additional_queries": [],
+      "collection": "deep_history.v1.json",
+      "collection_blob": "472c8d60e87f542d125ac61db1b1b7e23da51f27",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "duma",
+          "oases"
+        ]
+      },
+      "sources": {
+        "duma": {
+          "title": "Marking the sacral landscape of a north Arabian oasis: a sixth-millennium BC monumental stone platform and surrounding burials",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/marking-the-sacral-landscape-of-a-north-arabian-oasis-a-sixthmillennium-bc-monumental-stone-platform-and-surrounding-burials/E1E0BB6B88D2F6025935F8587633E9FA",
+          "doi": "10.15184/aqy.2020.81",
+          "published": "2020-06",
+          "locator": "Abstract, Antiquity 94 (375), 601–621",
+          "access": "readable_abstract"
+        },
+        "mission": {
+          "title": "Dûmat al-Jandal — Archéologie, ministère de la Culture",
+          "url": "https://archeologie.culture.gouv.fr/en/dumat-al-jandal",
+          "doi": null,
+          "published": "undated; accessed 2026-11-30",
+          "locator": "The oasis of Dûmat al-Jandal; The earliest remains; Research program",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "تأريخ مراحل الاستخدام في الواحة",
+          "text": "أظهرت دراسة منشورة عام 2020 أن المنصة الحجرية المطلة على واحة دومة الجندل شهدت مراحل بناء واستعمال متقطع امتدت إلى الألف الأول قبل الميلاد. وأسفر التنقيب عن بقايا حيوية ومواد ثقافية، ويورد العرض العلمي للبعثة الأثرية المشتركة تواريخ بالكربون المشع لعظام من المقابر القريبة تدل على تكرر الحضور البشري منذ النصف الثاني من الألف السادس قبل الميلاد حتى الألف الأول قبل الميلاد. وفسر الباحثون هذا التتابع في سياق الاستخدامات الجنائزية والشعائرية وحياة المجتمعات الرعوية. لا يثبت ذلك إقامة دائمة متصلة أو نشأة مدينة مكتملة في العصر الحجري الحديث.",
+          "source_ids": [
+            "duma",
+            "mission"
+          ]
+        }
+      ],
+      "scope_note": "المنصة والمقابر المدروسة في واحة دومة الجندل؛ لا تعميم على جميع المواقع أو مراحل المدينة، ولا إحداثيات إضافية.",
+      "access_limits": [
+        "النص الكامل لدراسة Antiquity غير متاح في صفحة الناشر؛ استعمل الملخص، إلى جانب العرض المؤسسي للبعثة. لم تُستعمل نتائج دراسة المدافن الأحدث لعام 2026 أو تعميمها على المنصة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-salwa-polities-01",
+      "seed_id": "salwa-polities",
+      "article_id": "salwa_palace",
+      "definition_id": "polities",
+      "query": "Salwa Palace At Turaif Diriyah First Saudi State governance archival archaeological research",
+      "additional_queries": [],
+      "collection": "saudi_state_history.v1.json",
+      "collection_blob": "9ca45ca5cd6ef98458041223118376752f5e21b0",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "salwa",
+          "diriyah",
+          "turaif"
+        ]
+      },
+      "sources": {
+        "dgda": {
+          "title": "Heritage and Culture — Diriyah Gate Development Authority",
+          "url": "https://www.dgda.gov.sa/en/heritage-and-culture",
+          "doi": null,
+          "published": "undated; accessed 2026-11-30",
+          "locator": "Salwa Palace; At-Turaif Mosque",
+          "access": "readable_institutional_report"
+        },
+        "turaif": {
+          "title": "At-Turaif District in ad-Dir'iyah — UNESCO World Heritage Centre",
+          "url": "https://whc.unesco.org/en/list/1329/",
+          "doi": null,
+          "published": "2010 (inscription year); page undated",
+          "locator": "Property description",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "انتقال مقر الحكم ووظائف القصر",
+          "text": "تصف هيئة تطوير بوابة الدرعية انتقال مقر الحكم من غصيبة إلى الطريف، ووضع أساس قصر سلوى في عهد الإمام عبدالعزيز بن محمد. وتشير إلى مجالس الحكم وقاعات الاجتماعات واستقبال الضيوف ومرافق الحراسة والتخزين، وهي وظائف توضح الصلة بين ممارسة الحكم وتنظيم المبنى. ويقع مسجد الطريف بجوار القصر ضمن المجموعة العمرانية المطلة على وادي حنيفة. ويضع وصف اليونسكو هذا النسيج ضمن تنامي دور الطريف السياسي والديني في القرن الثامن عشر وبداية القرن التاسع عشر. لا يحدد هذا الوصف وظائف كل غرفة أو تاريخ كل وحدة إنشائية.",
+          "source_ids": [
+            "dgda",
+            "turaif"
+          ]
+        }
+      ],
+      "scope_note": "قصر سلوى وسياقه العمراني في الطريف، دون إسقاط نتائج حفريات مجمعات أخرى على القصر أو تحديد مراحل غير موثقة.",
+      "access_limits": [
+        "صفحة سعوديبيديا الخاصة بالقصر تعذر فتحها (timeout)، ولم تستخدم للإضافة. قرئ ملخص دراسة المجمع B لعام 2024؛ موضوعها ليس قصر سلوى، فلم تستخدم نتائجها لتوصيفه. لا ادعاء قراءة وثائق حكم أصلية."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-rail-infrastructure-01",
+      "seed_id": "rail-infrastructure",
+      "article_id": "damman_riyadh_rail",
+      "definition_id": "infrastructure",
+      "query": "Saudi Arabia Dammam Riyadh railway 1951 historical construction archival records",
+      "additional_queries": [],
+      "collection": "saudi_state_history.v1.json",
+      "collection_blob": "9ca45ca5cd6ef98458041223118376752f5e21b0",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "rail",
+          "transport"
+        ]
+      },
+      "sources": {
+        "archive": {
+          "title": "DAMMAM DHAHRAN PROJECT — British Library, IOR/R/15/2/475, Qatar Digital Library",
+          "url": "https://www.qdl.qa/en/archive/81055/vdc_100000000241.0x0002aa",
+          "doi": null,
+          "published": "1946-11-29 to 1950-12-23 (archival file dates)",
+          "locator": "About this record: Content; Archive reference IOR/R/15/2/475; History of this record",
+          "access": "readable_institutional_report"
+        },
+        "rail": {
+          "title": "What Was the First Railway Inaugurated in Saudi Arabia? — Saudipedia",
+          "url": "https://saudipedia.com/en/what-was-the-first-railway-inaugurated-in-saudi-arabia",
+          "doi": null,
+          "published": "2023-02-19",
+          "locator": "Article body: commercial port, commencement in October 1947, inauguration in October 1951",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "المشروع في السجل الأرشيفي",
+          "text": "يصف فهرس مكتبة قطر الرقمية ملفًا محفوظًا في المكتبة البريطانية بالمعرف IOR/R/15/2/475، تغطي مراسلاته الفترة من أواخر 1946 إلى نهاية 1950. وتشمل موضوعاته مشروعات أرامكو في الدمام والظهران، ومنها مقترح رصيف بحري ومقترح خط حديدي بين الدمام والرياض. ويورد الفهرس طولًا مقترحًا يبلغ 330 ميلًا في الورقة الرابعة. يمثل ذلك وصفًا لمشروع مقترح في السجل الأرشيفي، وليس قياسًا لطول الخط المنفذ أو قراءة مباشرة لمتن المراسلات.",
+          "source_ids": [
+            "archive"
+          ]
+        },
+        {
+          "title": "الميناء ومرحلة إنشاء الخط",
+          "text": "تربط سعوديبيديا نشأة مشروع السكة بالتخطيط لميناء تجاري على ساحل الخليج يخدم نقل معدات التنقيب عن النفط واستقبال ناقلاته. وتحدد بداية الإنشاء في أكتوبر 1947 والافتتاح في أكتوبر 1951 في الرياض. ويكمل هذا التسلسل قراءة المقترحات السابقة للافتتاح، مع التمييز بين التخطيط والتنفيذ والتشغيل. لا يثبت وحده تفاصيل المسار الهندسي أو مساهمة كل جهة في الإنشاء.",
+          "source_ids": [
+            "rail"
+          ]
+        }
+      ],
+      "scope_note": "المشروع التاريخي بين الدمام والرياض؛ لا رسم مسار هندسي أو افتراض تطابق الخط التاريخي مع الشبكات الحديثة.",
+      "access_limits": [
+        "قرئ فهرس الملف الأرشيفي ولم تُقرأ صور الأوراق الأصلية. صفحة تاريخ SAR أعادت 401، فاستعمل المرجع الموجود في سعوديبيديا. لم يعتمد يوم محدد للافتتاح أو طول الخط المنفذ."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}

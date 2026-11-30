@@ -1,0 +1,179 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e21-01",
+  "baseline_commit": "c84a0aaf443c25de8156d4c76f6fb8f792980b1a",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
+  "runs": [
+    {
+      "run_id": "h3-20261130-wolf-fauna-01",
+      "seed_id": "wolf-fauna",
+      "article_id": "arabian_wolf_genetics",
+      "definition_id": "fauna",
+      "query": "Arabian wolf Saudi Arabia genetic diversity conservation research",
+      "additional_queries": [
+        "\"Genetic variation and subspecific status of the grey wolf\" Saudi Arabia Bray 2014 abstract repository"
+      ],
+      "collection": "foundation_knowledge.v1.json",
+      "collection_blob": "47585ed331182a4368818eacc96c673ac4adaea8",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "wolf",
+          "wolfgen"
+        ]
+      },
+      "sources": {
+        "wolfgen": {
+          "title": "Genetic variation and subspecific status of the grey wolf (Canis lupus) in Saudi Arabia",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1616504714000603",
+          "doi": "10.1016/j.mambio.2014.06.005",
+          "published": "2014-07-05 (online)",
+          "locator": "Mammalian Biology 79, 409–413; abstract, methods, results and discussion, publisher text reproduced on Academia.edu",
+          "access": "readable_publisher_sections",
+          "access_url": "https://www.academia.edu/167996761/Genetic_variation_and_subspecific_status_of_the_grey_wolf_Canis_lupus_in_Saudi_Arabia"
+        },
+        "wolf": {
+          "title": "Conservation of the Threatened Arabian Wolf (Canis lupus arabs) in a Mountainous Habitat in Northwestern Saudi Arabia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40723397/",
+          "doi": "10.3390/biology14070839",
+          "published": "2025-07-09",
+          "locator": "Biology 14(7), 839; PubMed abstract",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "التنوع الوراثي وحدود الاستدلال",
+          "text": "حللت دراسة منشورة عام 2014 منطقتين من الحمض النووي للمتقدرات، وتمكنت من جمع تسلسلات قابلة للمقارنة للمنطقتين لدى 37 فردًا. وأظهرت العينات تباينًا وراثيًا وقرابة أكبر بمجموعة الذئاب الأوراسية مقارنة بالذئب الهندي. وأوصى الباحثون بالإبقاء على التصنيف تحت النوعي للذئب العربي مع الحاجة إلى دراسات أعمق. ولأن الدراسة اعتمدت على واسمات متقدرية وعينات محدودة، فلا تحسم مقدار التداخل الوراثي مع الكلاب أو غياب سلالات أخرى في المملكة، ولا تقدم تعدادًا سكانيًا راهنًا.",
+          "source_ids": [
+            "wolfgen"
+          ]
+        },
+        {
+          "title": "الرصد الميداني وأولويات الحفظ",
+          "text": "ناقشت دراسة ميدانية منشورة عام 2025 تهديدات الذئب العربي في البيئات الجبلية بشمال غرب المملكة، ومنها تعارض الأنشطة البشرية وتربية الماشية مع بقاء الحيوانات البرية. ودعت إلى دراسة التفاعل مع الكلاب حرة التجوال وإلى تدابير تحد من آثار التهديدات. ولا يعني رصد التفاعل بين النوعين إثبات حدوث تهجين وراثي، كما أن المشاهدات الموضعية لا تكفي لتقدير أعداد الذئاب في المملكة أو تحديد اتجاه تغيرها عبر الزمن.",
+          "source_ids": [
+            "wolf"
+          ]
+        }
+      ],
+      "scope_note": "دراسات الذئب في المملكة؛ لا نشر لمواضع الرصد أو العينات أو تقدير للأعداد الراهنة.",
+      "access_limits": [
+        "تعذر فتح ScienceDirect وسجل جامعة الملك سعود وموقع Wildsolutions؛ قرئ النص المعاد نشره في Academia.edu، وملخص PubMed للدراسة الميدانية. صفحة المراجعة Diversity 2025 أعادت 429 فلم تعتمد. لم تستخدم خرائط العينات أو مواقع المشاهدات أو تقديرات الأعداد."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-falconry-living-heritage-01",
+      "seed_id": "falconry-living-heritage",
+      "article_id": "falconry_heritage",
+      "definition_id": "living_heritage",
+      "query": "Saudi Arabia falconry intangible heritage knowledge transmission documentation",
+      "additional_queries": [
+        "Saudi falconry heritage training transmission Saudi Falcons Club Saudipedia falconry"
+      ],
+      "collection": "cultural_heritage.v1.json",
+      "collection_blob": "347cdd4b1da462985a966999c2e1198bde1911f0",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "falcon"
+        ]
+      },
+      "sources": {
+        "club": {
+          "title": "What Does Falconry Mean in Saudi Culture? — Saudipedia",
+          "url": "https://saudipedia.com/en/what-does-falconry-mean-in-saudi-culture",
+          "doi": null,
+          "published": "2023-01-26",
+          "locator": "Article body; establishment of Saudi Falcons Club and its preservation, training and research roles",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "المؤسسات وانتقال الخبرة بين الأجيال",
+          "text": "تذكر سعوديبيديا أن نادي الصقور السعودي أُسس بأمر ملكي في يوليو 2017، وأن من أدواره صون تقاليد الصقارة والتوعية والتدريب والبحث وبرامج حماية الصقور. ويوضح ذلك إضافة إطار مؤسسي حديث إلى انتقال المهارات والخبرات بين الممارسين. ولا تثبت الأهداف المعلنة وحدها مقدار الأثر على أعداد الطيور البرية أو مستوى إتقان الممارسين، ويظل حفظ التراث الثقافي متميزًا عن التقييم البيولوجي للأنواع.",
+          "source_ids": [
+            "club"
+          ]
+        }
+      ],
+      "scope_note": "تاريخ صون الصقارة في السعودية؛ لا تحديد مسارات الطيور أو تعميم الممارسة على منطقة واحدة.",
+      "access_limits": [
+        "صفحات اليونسكو للعنصر والقرار أعادت صفحة تحقق، وموقع النادي انتهت مهلة فتحه؛ لم تعد قراءة مرجع falcon ضمن هذه الدفعة. استخدم وصف سعوديبيديا المؤسسي دون أعداد الصقور أو أحكام الصيد أو ادعاءات أثرية غير متحققة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-sadu-crafts-01",
+      "seed_id": "sadu-crafts",
+      "article_id": "sadu_weaving",
+      "definition_id": "crafts",
+      "query": "Saudi Arabia Al Sadu traditional weaving materials techniques oral heritage northern region",
+      "additional_queries": [],
+      "collection": "cultural_heritage.v1.json",
+      "collection_blob": "347cdd4b1da462985a966999c2e1198bde1911f0",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "sadu",
+          "sadu2020",
+          "eastern"
+        ]
+      },
+      "sources": {
+        "north": {
+          "title": "Handicrafts in Northern Borders Province — Saudipedia",
+          "url": "https://saudipedia.com/en/handicrafts-in-northern-borders-province",
+          "doi": null,
+          "published": "2025-01-21",
+          "locator": "Al-Sadu craft in the Northern Borders Province; Handicrafts in the traditional market of Arar",
+          "access": "readable_institutional_report"
+        },
+        "weaving": {
+          "title": "Weaving — Saudipedia",
+          "url": "https://saudipedia.com/en/weaving",
+          "doi": null,
+          "published": "2021-08-24",
+          "locator": "Types of weaving and its tools; Weaving products in Saudi regions",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "الأدوات ومراحل إعداد الألياف",
+          "text": "تصف سعوديبيديا إعداد ألياف السدو في الحدود الشمالية من الصوف وشعر الماعز ووبر الإبل، بما يشمل الفرز والتنظيف والغزل والصبغ. ويستخدم المنفاش لتفريق الألياف، فيما يساعد المغزل على تحويلها إلى خيوط. وتذكر في وصف أدوات السدو أوتادًا خشبية تثبت امتداد الخيوط وأداة البين التي تساعد في جمعها. وتكشف هذه الأدوات صلة الصنعة بالمواد المحلية، مع احتمال اختلاف التفاصيل والأسماء بين الممارسات والمناطق.",
+          "source_ids": [
+            "north",
+            "weaving"
+          ]
+        },
+        {
+          "title": "الصنعة في السوق ونقل المهارة",
+          "text": "تذكر سعوديبيديا تنظيم فعالية ليالي السدو عام 2024 في الحدود الشمالية، بما شمل عروضًا حية وورشًا مبسطة للتعريف بالحرفة. كما تصف السوق التراثية في عرعر التي أنشئت عام 2016، وإتاحة محلات للحرفيات لعرض منتجاتهن. وتوضح هذه الأمثلة صورًا معاصرة لانتقال المهارة وتسويق المنتجات، دون إثبات حجم الإنتاج أو عدد الممارسات أو نجاح برامج التدريب على المدى الطويل.",
+          "source_ids": [
+            "north"
+          ]
+        }
+      ],
+      "scope_note": "حرفة السدو في الحدود الشمالية ضمن سياق المملكة؛ لا استنتاج موطن حصري أو انتشار تاريخي مستمر.",
+      "access_limits": [
+        "تعذر فتح صفحة اليونسكو مباشرة (صفحة تحقق) ولم تعرض صفحة SPA نصًا مقروءًا؛ استعملت مقالتا سعوديبيديا المقروءتان، دون تعديل بيانات الإدراج السابقة أو اعتماد وثائق الترشيح غير المقروءة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}

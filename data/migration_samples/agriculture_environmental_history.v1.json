@@ -1,0 +1,1152 @@
+{
+  "collection": "satac-agriculture-environmental-history-v1",
+  "anchor_note": "المعالم موروثة ومرجعية؛ ليست مواقع العينات أو الآثار الحساسة أو إعادة بناء هندسة الأحواض. نصوص أصلية استنادًا إلى صفحات المؤسسات وملخصات الدراسات؛ مراجعة تحريرية لازمة.",
+  "sources": {
+    "tayma": [
+      "The early Holocene humid period in NW Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S1040618211002424"
+    ],
+    "short": [
+      "The unexpectedly short Holocene Humid Period in Northern Arabia",
+      "https://www.nature.com/articles/s43247-022-00368-y"
+    ],
+    "pollen": [
+      "When the desert was green: Grassland expansion during the early Holocene in northwestern Arabia",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1040618215001913"
+    ],
+    "sabkha": [
+      "Holocene chemical precipitates in the continental sabkha of Tayma",
+      "https://www.sciencedirect.com/science/article/pii/S0140196312001267"
+    ],
+    "debate": [
+      "The middle Holocene climatic records from Arabia: Reassessing lacustrine environments",
+      "https://www.sciencedirect.com/science/article/pii/S0921818115000624"
+    ],
+    "response": [
+      "Lakes or wetlands? A comment",
+      "https://www.sciencedirect.com/science/article/pii/S092181811630220X"
+    ],
+    "rub": [
+      "Monsoonal imprint on late Quaternary landscapes of the Rub’ al Khali Desert",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11968403/"
+    ],
+    "jubbah": [
+      "Middle-late Quaternary palaeoclimate variability from lake and wetland deposits in the Nefud Desert",
+      "https://www.sciencedirect.com/science/article/pii/S0277379118302105"
+    ],
+    "rabyah": [
+      "Epipalaeolithic occupation and palaeoenvironments of the southern Nefud desert",
+      "https://www.sciencedirect.com/science/article/pii/S0305440314002775"
+    ],
+    "mundafan": [
+      "Middle Palaeolithic and Neolithic Occupations around Mundafan Palaeolake",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3722113/"
+    ],
+    "speleothem": [
+      "Recurrent humid phases in Arabia over the past 8 million years",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12018461/"
+    ],
+    "southcave": [
+      "The Stalagmite Record of Southern Arabia",
+      "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.749488/full"
+    ],
+    "alathar": [
+      "Human footprints provide snapshot of last interglacial ecology in the Arabian interior",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7500939/"
+    ],
+    "dispersal": [
+      "Multiple hominin dispersals into Southwest Asia over the past 400,000 years",
+      "https://www.nature.com/articles/s41586-021-03863-y"
+    ],
+    "dadan": [
+      "New clues to the development of the oasis of Dadan",
+      "https://www.archaeopresspublishing.com/ojs/index.php/PSAS/article/view/1171"
+    ],
+    "qura": [
+      "Bridging the Late Antique Gap in Northwest Arabia",
+      "https://doi.org/10.1111/aae.70009"
+    ],
+    "kharj": [
+      "The Late Agricultural Development of Central Arabian Oases",
+      "https://doi.org/10.1111/aae.70028"
+    ],
+    "faw": [
+      "UNESCO — The Cultural Landscape of Al-Faw Archaeological Area",
+      "https://whc.unesco.org/en/list/1712/"
+    ],
+    "terrace": [
+      "The effect of terracing on rainwater harvesting, regeneration and growth of Juniperus procera",
+      "https://academicjournals.org/articles/3088"
+    ],
+    "ahsa": [
+      "UNESCO — Al-Ahsa Oasis, an Evolving Cultural Landscape",
+      "https://whc.unesco.org/en/list/1563/"
+    ],
+    "reuse": [
+      "An Assessment of Irrigation Water Quality with Respect to the Reuse of Treated Wastewater in Al-Ahsa Oasis",
+      "https://www.mdpi.com/2073-4441/15/13/2488"
+    ],
+    "palm": [
+      "Crop water requirements of date palm based on actual applied water and Penman–Monteith calculations in Saudi Arabia",
+      "https://link.springer.com/article/10.1007/s13201-019-0936-6"
+    ],
+    "deficit": [
+      "Effects of Deficit Irrigation Scheduling on Water Use, Gas Exchange, Yield, and Fruit Quality of Date Palm",
+      "https://www.mdpi.com/2073-4395/11/11/2256"
+    ],
+    "olive": [
+      "Innovative Mechanical Pruning for Sustainable Precision Olive Orchard Management",
+      "https://www.mdpi.com/2077-0472/16/16/1744"
+    ],
+    "olive2": [
+      "Advancing Sustainable Agriculture Through Digital Technology: The Role of the Agricultural Guide App",
+      "https://www.mdpi.com/2071-1050/17/6/2340"
+    ],
+    "rainfed": [
+      "FAO — Strengthening Rainfed Cereal Production in Saudi Arabia",
+      "https://www.fao.org/neareast/news/details/Strengthening-Rainfed-Cereal-Production-in-Saudi-Arabia-/en"
+    ],
+    "rainfed2": [
+      "FAO — ICRISAT partnership for dryland crops",
+      "https://www.fao.org/countryprofiles/news-archive/detail-news/en/c/1707817/"
+    ],
+    "gene": [
+      "Conservation of genetic resources for five traditional crops from Jazan at the KACST Gene-Bank",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6864203/"
+    ],
+    "grazing": [
+      "Effects of open grazing and livestock exclusion on floristic composition and diversity in Western Saudi Arabia",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4486470/"
+    ],
+    "soil": [
+      "Applications of Electromagnetic Induction and Electrical Resistivity Tomography for Digital Monitoring and Assessment of the Soil: Al-Ahsa Oasis",
+      "https://www.mdpi.com/2076-3417/12/4/2067"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "tayma_holocene_lake",
+        "title": "بحيرة تيماء القديمة: سجل الرطوبة في الهولوسين",
+        "subtitle": "الرواسب والنمذجة الهيدرولوجية",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "dam",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          38.549847,
+          27.627411
+        ],
+        "summary": "تكشف رواسب تيماء عن مرحلة أكثر رطوبة في الهولوسين المبكر، وعن تقلص البحيرة لاحقًا.",
+        "sections": [
+          {
+            "title": "السجل الرسوبي",
+            "text": "تجمع الدراسات بين الرواسب والأحياء المجهرية لتوصيف البيئة المائية القديمة."
+          },
+          {
+            "title": "التأريخ",
+            "text": "رصدت دراسة تقلصًا تدريجيًا على الأقل بعد 8500 سنة معايرة قبل الحاضر (cal BP)."
+          },
+          {
+            "title": "التفسير",
+            "text": "تختلف فرضيات منشأ الرطوبة، ولا تعني بحيرة تيماء أن جميع الجزيرة كانت رطبة في الوقت نفسه."
+          }
+        ],
+        "sources": [
+          "tayma",
+          "short"
+        ],
+        "related": [
+          "oasis_tayma",
+          "tayma_early_agriculture",
+          "tayma_pollen_record",
+          "tayma_inland_sabkha"
+        ],
+        "keywords": "بحيرة تيماء القديمة: سجل الرطوبة في الهولوسين الرواسب والنمذجة الهيدرولوجية"
+      },
+      "anchor": "article:oasis_tayma"
+    },
+    {
+      "article": {
+        "id": "tayma_pollen_record",
+        "title": "حبوب اللقاح القديمة في تيماء",
+        "subtitle": "أرشيف الغطاء النباتي القديم",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          38.549847,
+          27.627411
+        ],
+        "summary": "تستعين أبحاث تيماء بحبوب اللقاح المحفوظة في رواسب البحيرة لإعادة بناء الغطاء النباتي في الهولوسين.",
+        "sections": [
+          {
+            "title": "الشواهد",
+            "text": "تشير دراسة إلى اتساع البيئات العشبية في شمال غرب الجزيرة خلال الهولوسين المبكر."
+          },
+          {
+            "title": "المنهج",
+            "text": "يتأثر سجل اللقاح بإنتاج النباتات ونقل الحبوب وحفظها، ولا يساوي جردًا لجميع الأنواع المحلية."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تساعد مقارنته بالرواسب والتأريخ في اختبار تغيرات البيئة."
+          }
+        ],
+        "sources": [
+          "pollen",
+          "tayma"
+        ],
+        "related": [
+          "tayma_holocene_lake",
+          "green_arabia",
+          "tayma_early_agriculture",
+          "nafud_dune_vegetation"
+        ],
+        "keywords": "حبوب اللقاح القديمة في تيماء أرشيف الغطاء النباتي القديم"
+      },
+      "anchor": "article:oasis_tayma"
+    },
+    {
+      "article": {
+        "id": "tayma_inland_sabkha",
+        "title": "سبخة تيماء الداخلية: الترسيب الكيميائي",
+        "subtitle": "تاريخ التبخر والأملاح",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          38.549847,
+          27.627411
+        ],
+        "summary": "تحتفظ السبخة القارية في تيماء برواسب كيميائية وحيوية تعكس تبدل الظروف المائية خلال الهولوسين.",
+        "sections": [
+          {
+            "title": "المواد",
+            "text": "تصف الدراسة طبقات غنية ببقايا كائنات وأراغونيت وحبيبات سرئية في رواسب المرحلة الرطبة."
+          },
+          {
+            "title": "التحول",
+            "text": "يمكن أن يتغير التركيب المعدني مع توازن التغذية والتبخر وتركيز الأملاح."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تُستنتج ملوحة المياه القديمة من شكل السبخة الحالية وحده."
+          }
+        ],
+        "sources": [
+          "sabkha",
+          "tayma"
+        ],
+        "related": [
+          "tayma_holocene_lake",
+          "coastal_sabkhas",
+          "tayma_pollen_record",
+          "oasis_tayma"
+        ],
+        "keywords": "سبخة تيماء الداخلية: الترسيب الكيميائي تاريخ التبخر والأملاح"
+      },
+      "anchor": "article:oasis_tayma"
+    },
+    {
+      "article": {
+        "id": "arabian_lakes_wetlands_debate",
+        "title": "البحيرات والأراضي الرطبة القديمة: خلاف التفسير",
+        "subtitle": "تمييز الأدلة الرسوبية عن التعميم المناخي",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "اختلفت دراسات منشورة حول دلالة رواسب الهولوسين في الجزيرة: هل تمثل بحيرات دائمة أم أراضي رطبة متقطعة؟",
+        "sections": [
+          {
+            "title": "إعادة التقييم",
+            "text": "شككت مراجعة في تعميم زيادة كبيرة للهطول الموسمي بناء على بعض السجلات."
+          },
+          {
+            "title": "الرد العلمي",
+            "text": "استند رد منشور إلى قرائن رسوبية وأحيائية على وجود بحيرات في مواقع منها جبة وتيماء والمندفن."
+          },
+          {
+            "title": "النتيجة التحريرية",
+            "text": "يُعرض الخلاف صراحة؛ لا يحسم وصف موقع منفرد خريطة المناخ الإقليمي."
+          }
+        ],
+        "sources": [
+          "debate",
+          "response",
+          "short"
+        ],
+        "related": [
+          "tayma_holocene_lake",
+          "jubbah_lake_cycles",
+          "mundafan_paleolake",
+          "green_arabia"
+        ],
+        "keywords": "البحيرات والأراضي الرطبة القديمة: خلاف التفسير تمييز الأدلة الرسوبية عن التعميم المناخي"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "rub_khali_paleoriver",
+        "title": "الربع الخالي: الأنهار القديمة وتغير المشهد",
+        "subtitle": "أثر الهطول الموسمي في تشكيل السطح",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "dam",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          50,
+          19.5
+        ],
+        "summary": "أعادت دراسة متعددة الأدلة بناء مشهد مائي قديم في الربع الخالي من رواسب بحيرية ونهرية ووادي تصريف كبير.",
+        "sections": [
+          {
+            "title": "العمليات",
+            "text": "تربط الدراسة التحولات السريعة في السطح بارتفاع الهطول الموسمي في مرحلة رطبة."
+          },
+          {
+            "title": "الأدلة",
+            "text": "استُخدمت بيانات طبقية وجيومورفولوجية وأحفورية وجيوكيميائية وتأريخية."
+          },
+          {
+            "title": "الأطلس",
+            "text": "المعلم إقليمي؛ لا يُرسم مجرى النهر القديم دون هندسة منشورة قابلة للاستخدام."
+          }
+        ],
+        "sources": [
+          "rub"
+        ],
+        "related": [
+          "rub_al_khali",
+          "mundafan_paleolake",
+          "green_arabia",
+          "wadi_habawnah_water"
+        ],
+        "keywords": "الربع الخالي: الأنهار القديمة وتغير المشهد أثر الهطول الموسمي في تشكيل السطح"
+      },
+      "anchor": "article:rub_al_khali"
+    },
+    {
+      "article": {
+        "id": "jubbah_lake_cycles",
+        "title": "جبة: دورات تشكل البحيرات والأراضي الرطبة",
+        "subtitle": "سجل رباعي طويل في النفود",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "dam",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "تكشف دراسة حوض جبة المغلق عن تكرر تشكل المسطحات المائية خلال نحو 360 ألف سنة مضت.",
+        "sections": [
+          {
+            "title": "الأرشيف",
+            "text": "تُقرأ طبقات البحيرات والأراضي الرطبة مع نتائج التأريخ لاستكشاف تعدد الفترات."
+          },
+          {
+            "title": "التفاوت",
+            "text": "السجل متقطع مكانيًا وزمنيًا؛ لا يدل على استمرار بحيرة طوال المدة."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تتيح المقارنة بمواقع النفود الأخرى بحث ارتباط الرطوبة بالنشاط البشري دون افتراض تطابقها."
+          }
+        ],
+        "sources": [
+          "jubbah",
+          "dispersal"
+        ],
+        "related": [
+          "great_nafud",
+          "jubbah_rock_art_sequence",
+          "al_rabyah_paleoenvironment",
+          "arabian_lakes_wetlands_debate"
+        ],
+        "keywords": "جبة: دورات تشكل البحيرات والأراضي الرطبة سجل رباعي طويل في النفود"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "al_rabyah_paleoenvironment",
+        "title": "الربيعة في حوض جبة: الإنسان والبيئة المائية",
+        "subtitle": "نهاية البليستوسين والهولوسين المبكر",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "وثقت دراسة موقع الربيعة رواسب مائية وأرضًا رطبة تحتوي مجموعة أثرية.",
+        "sections": [
+          {
+            "title": "التأريخ",
+            "text": "قدرت الدراسة نهاية توسع بحيرة في أواخر البليستوسين بنحو 12.2 ألف سنة باستخدام التألق المحفز بصريًا."
+          },
+          {
+            "title": "المعيشة",
+            "text": "اقترح الباحثون أن بقاء مياه عذبة في الحوض ساعد جماعات الصيد والجمع على الاستمرار في ظروف إقليمية أشد جفافًا."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم للنفود، لا إحداثية الموقع الأثري."
+          }
+        ],
+        "sources": [
+          "rabyah",
+          "jubbah"
+        ],
+        "related": [
+          "jubbah_lake_cycles",
+          "great_nafud",
+          "green_arabia",
+          "jubbah_rock_art_sequence"
+        ],
+        "keywords": "الربيعة في حوض جبة: الإنسان والبيئة المائية نهاية البليستوسين والهولوسين المبكر"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "mundafan_paleolake",
+        "title": "المندفن: بحيرة قديمة على أطراف الربع الخالي",
+        "subtitle": "شواهد الاستيطان وتغير المناخ",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "dam",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          50,
+          19.5
+        ],
+        "summary": "تجمع أبحاث المندفن بين آثار العصر الحجري الأوسط والحديث وبين الرواسب البحيرية والتأريخ.",
+        "sections": [
+          {
+            "title": "الشواهد",
+            "text": "سُجلت مواقع أثرية قرب شواطئ البحيرة القديمة، وبقايا حيوانية في رواسب المنطقة."
+          },
+          {
+            "title": "التفسير",
+            "text": "تربط الدراسة بعض الاستيطان بفترات أكثر رطوبة وتناقش اختلاف تقديرات الأعمار السابقة."
+          },
+          {
+            "title": "المكان",
+            "text": "المعلم للربع الخالي؛ لا يحدد مواقع الآثار أو حدود البحيرة."
+          }
+        ],
+        "sources": [
+          "mundafan",
+          "response"
+        ],
+        "related": [
+          "rub_al_khali",
+          "rub_khali_paleoriver",
+          "green_arabia",
+          "arabian_lakes_wetlands_debate"
+        ],
+        "keywords": "المندفن: بحيرة قديمة على أطراف الربع الخالي شواهد الاستيطان وتغير المناخ"
+      },
+      "anchor": "article:rub_al_khali"
+    },
+    {
+      "article": {
+        "id": "arabian_speleothem_long_record",
+        "title": "رواسب الكهوف: ثمانية ملايين سنة من تغير الرطوبة",
+        "subtitle": "أرشيف مناخي طويل للجزيرة",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "أفادت دراسة لرواسب كهوف داخل الجزيرة بتكرر مراحل رطبة خلال الثمانية ملايين سنة الماضية.",
+        "sections": [
+          {
+            "title": "الشواهد",
+            "text": "يمثل نمو الرواسب الكهفية في ظروف مناسبة سجلًا لإتاحة المياه، مع ضرورة تفسير الإشارات ضمن سياق الموقع."
+          },
+          {
+            "title": "الزمن",
+            "text": "يمتد سجل الدراسة إلى نحو 8 ملايين سنة مضت؛ لا يدل ذلك على رطوبة متصلة طوال هذه الفترة."
+          },
+          {
+            "title": "المقارنة",
+            "text": "يمكن موازنة سجل الكهوف الداخلي بسجلات جنوب الجزيرة. المعلم مرجع صحراوي لا موقع كهف."
+          }
+        ],
+        "sources": [
+          "speleothem",
+          "southcave"
+        ],
+        "related": [
+          "green_arabia",
+          "jubbah_lake_cycles",
+          "rub_khali_paleoriver",
+          "tayma_holocene_lake"
+        ],
+        "keywords": "رواسب الكهوف: ثمانية ملايين سنة من تغير الرطوبة أرشيف مناخي طويل للجزيرة"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "alathar_lake_ecology",
+        "title": "بحيرة الأثر: آثار أقدام وبيئة الفترة بين الجليدية الأخيرة",
+        "subtitle": "قراءة لحظة بيئية من الرواسب والآثار",
+        "category": "المناخ القديم والتاريخ البيئي",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          41,
+          28.8
+        ],
+        "summary": "وثقت دراسة في النفود آثار أقدام بشرية وحيوانية حول بحيرة قديمة، تقدم نافذة على البيئة قبل نحو 120 ألف سنة.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "تشير الطحالب المجهرية وتحليل الرواسب إلى بحيرة ضحلة عذبة منخفضة المغذيات خلال معظم وجودها."
+          },
+          {
+            "title": "الشواهد",
+            "text": "فسّر الباحثون آثارًا بشرية بأنها تعود على الأرجح إلى الإنسان العاقل؛ يظل ذلك استدلالًا بحثيًا."
+          },
+          {
+            "title": "المعلم",
+            "text": "لا تعرض الموسوعة موضع الآثار الدقيق، ولا تستنتج مسار هجرة من نقطة واحدة."
+          }
+        ],
+        "sources": [
+          "alathar",
+          "dispersal"
+        ],
+        "related": [
+          "great_nafud",
+          "al_wusta",
+          "green_arabia",
+          "jubbah_lake_cycles"
+        ],
+        "keywords": "بحيرة الأثر: آثار أقدام وبيئة الفترة بين الجليدية الأخيرة قراءة لحظة بيئية من الرواسب والآثار"
+      },
+      "anchor": "article:great_nafud"
+    },
+    {
+      "article": {
+        "id": "dadan_early_date_palms",
+        "title": "دادان: أقدم الشواهد المؤرخة لزراعة النخيل",
+        "subtitle": "التنقيب الأثري في أطراف الواحة",
+        "category": "الجغرافيا الزراعية التاريخية",
+        "art": "oasis",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "أفاد بحث تنقيب تل السليمية عن شواهد مبكرة مؤرخة لزراعة النخيل محليًا في واحة دادان.",
+        "sections": [
+          {
+            "title": "التأريخ",
+            "text": "تعود الشواهد المنشورة إلى القرنين الثاني عشر والحادي عشر قبل الميلاد."
+          },
+          {
+            "title": "المنهج",
+            "text": "تتضافر دراسة البقايا النباتية والسياق الطبقي والتأريخ لتفسير نشأة الواحة."
+          },
+          {
+            "title": "الحدود",
+            "text": "أقدم دليل منشور ليس بالضرورة تاريخ البداية الفعلية للزراعة."
+          }
+        ],
+        "sources": [
+          "dadan"
+        ],
+        "related": [
+          "dadan_kingdom",
+          "tayma_early_agriculture",
+          "date_palm_culture",
+          "wadi_qura_cotton"
+        ],
+        "keywords": "دادان: أقدم الشواهد المؤرخة لزراعة النخيل التنقيب الأثري في أطراف الواحة"
+      },
+      "anchor": "article:dadan_kingdom"
+    },
+    {
+      "article": {
+        "id": "wadi_qura_cotton",
+        "title": "وادي القرى: زراعة القطن في أواخر العصور القديمة",
+        "subtitle": "تحول المحاصيل في واحة العلا",
+        "category": "الجغرافيا الزراعية التاريخية",
+        "art": "oasis",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "تذكر دراسة وادي القرى بقايا نباتية تدعم إدخال القطن إلى اقتصاد الواحة في أواخر العصور القديمة.",
+        "sections": [
+          {
+            "title": "الزمن",
+            "text": "تضع الدراسة إدخال زراعة القطن في القرن الخامس أو أوائل القرن السادس الميلادي."
+          },
+          {
+            "title": "الموئل",
+            "text": "يُحتمل أن تكون ظروف الواحة الرطبة نسبيًا قد ساعدت على تكييف المحصول."
+          },
+          {
+            "title": "الدلالة",
+            "text": "لا تثبت البقايا وحدها حجم إنتاج المنسوجات أو وجهات تجارتها."
+          }
+        ],
+        "sources": [
+          "qura"
+        ],
+        "related": [
+          "dadan_kingdom",
+          "dadan_early_date_palms",
+          "wadi_qura_palaeosoil",
+          "al_kharj_ancient_agriculture"
+        ],
+        "keywords": "وادي القرى: زراعة القطن في أواخر العصور القديمة تحول المحاصيل في واحة العلا"
+      },
+      "anchor": "article:dadan_kingdom"
+    },
+    {
+      "article": {
+        "id": "wadi_qura_palaeosoil",
+        "title": "وادي القرى: التربة الزراعية القديمة",
+        "subtitle": "آثار التسميد والري في أواخر العصور القديمة",
+        "category": "الجغرافيا الزراعية التاريخية",
+        "art": "oasis",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "حددت دراسة جيولوجية أثرية تربة قديمة قرب قرية من أواخر العصور القديمة في وادي القرى.",
+        "sections": [
+          {
+            "title": "التأريخ",
+            "text": "أُرخت إحدى طبقات التربة إلى 434–644م (تأريخ معاير)."
+          },
+          {
+            "title": "الممارسات",
+            "text": "تشير التحاليل الفيزيائية والكيميائية والأحيائية إلى احتمال استعمال التسميد والري رغم رداءة بعض خصائص التربة."
+          },
+          {
+            "title": "حدود الدليل",
+            "text": "لا يمكن تحويل العينة إلى خريطة كاملة للحقول أو شبكة الري."
+          }
+        ],
+        "sources": [
+          "qura"
+        ],
+        "related": [
+          "wadi_qura_cotton",
+          "dadan_kingdom",
+          "dadan_early_date_palms",
+          "al_kharj_ancient_agriculture"
+        ],
+        "keywords": "وادي القرى: التربة الزراعية القديمة آثار التسميد والري في أواخر العصور القديمة"
+      },
+      "anchor": "article:dadan_kingdom"
+    },
+    {
+      "article": {
+        "id": "al_kharj_ancient_agriculture",
+        "title": "الخرج القديمة: نشأة اقتصاد الواحة الزراعي",
+        "subtitle": "البقايا النباتية والحيوانية في اليمامة",
+        "category": "الجغرافيا الزراعية التاريخية",
+        "art": "oasis",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          47.327,
+          24.1587
+        ],
+        "summary": "تبحث دراسة اليمامة الأثرية تأخر تشكل الواحات الزراعية في وسط الجزيرة مقارنة بأجزاء من الشمال والشرق.",
+        "sections": [
+          {
+            "title": "التأريخ",
+            "text": "تشير نتائج التنقيب إلى نشأة المستوطنة في النصف الثاني من الألف الأول قبل الميلاد أو بعده."
+          },
+          {
+            "title": "المحاصيل",
+            "text": "تسجل البقايا النباتية النخيل والقمح، مع ضرورة التمييز بين القائمة الأثرية والمحاصيل المعروفة من النصوص المتأخرة."
+          },
+          {
+            "title": "الاقتصاد",
+            "text": "تساعد البقايا الحيوانية والنباتية على فهم الأنشطة الزراعية والرعوية، لكنها لا تكفي لحصر كل الإنتاج."
+          }
+        ],
+        "sources": [
+          "kharj"
+        ],
+        "related": [
+          "al_kharj_local",
+          "faw_oasis_water",
+          "dadan_early_date_palms",
+          "wadi_qura_palaeosoil"
+        ],
+        "keywords": "الخرج القديمة: نشأة اقتصاد الواحة الزراعي البقايا النباتية والحيوانية في اليمامة"
+      },
+      "anchor": "article:al_kharj_local"
+    },
+    {
+      "article": {
+        "id": "faw_oasis_water",
+        "title": "الفاو: منظومة المياه والمشهد الزراعي",
+        "subtitle": "الواحة عند حافة طويق",
+        "category": "الجغرافيا الزراعية التاريخية",
+        "art": "dam",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          45.17,
+          19.77
+        ],
+        "summary": "يتضمن المشهد الثقافي للفاو بقايا واحة ومنظومة قديمة لإدارة المياه ضمن المجال الأثري المسجل لدى اليونسكو.",
+        "sections": [
+          {
+            "title": "الموقع",
+            "text": "تلتقي عنده صخور هضبة طويق وحافة الربع الخالي، ويتصل العمران القديم بالمورد المائي."
+          },
+          {
+            "title": "الدليل",
+            "text": "يميز وصف الموقع بين آثار المدينة وبقايا الواحة ومنظومة المياه وغيرها من عناصر المشهد."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تعيد المقالة رسم القنوات أو الحقول من معلم المدينة، ولا تجزم بمعدل تدفق تاريخي."
+          }
+        ],
+        "sources": [
+          "faw"
+        ],
+        "related": [
+          "faw",
+          "stones_faw",
+          "al_kharj_ancient_agriculture",
+          "groundwater_resources"
+        ],
+        "keywords": "الفاو: منظومة المياه والمشهد الزراعي الواحة عند حافة طويق"
+      },
+      "anchor": "article:faw"
+    },
+    {
+      "article": {
+        "id": "sarawat_terrace_hydrology",
+        "title": "مدرجات السروات: حصاد المطر وصيانة التربة",
+        "subtitle": "صلة البنية الزراعية بصحة غابات العرعر",
+        "category": "الزراعة والتربة والموارد",
+        "art": "terrace",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "قارنت دراسة في غابات أبها والنماص بين مواقع ذات مدرجات مصانة وأخرى ذات مدرجات متدهورة.",
+        "sections": [
+          {
+            "title": "الماء",
+            "text": "تبحث الدراسة صلة حالة المدرجات بالجريان السطحي وحصاد المطر."
+          },
+          {
+            "title": "النبات",
+            "text": "درست تجدد العرعر ونموه في سياق اختلاف حالة المدرجات."
+          },
+          {
+            "title": "الإدارة",
+            "text": "لا تكفي نتائج الغابات لتحديد أداء كل مدرج زراعي؛ يتطلب التقييم قياسات خاصة بالموقع."
+          }
+        ],
+        "sources": [
+          "terrace"
+        ],
+        "related": [
+          "sarawat_geography",
+          "sarawat_forests",
+          "orographic_rainfall",
+          "region_aseer"
+        ],
+        "keywords": "مدرجات السروات: حصاد المطر وصيانة التربة صلة البنية الزراعية بصحة غابات العرعر"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "ahsa_red_rice",
+        "title": "الأرز الحساوي الأحمر: محصول الواحة",
+        "subtitle": "تنوع المحاصيل في المشهد الزراعي",
+        "category": "الزراعة والتربة والموارد",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "يعد وصف اليونسكو استمرار زراعة الأرز الأحمر المحلي إلى جانب النخيل من عناصر المشهد الزراعي التقليدي في الأحساء.",
+        "sections": [
+          {
+            "title": "التنوع",
+            "text": "تبرز زراعته أن الواحة ليست نظامًا أحادي المحصول."
+          },
+          {
+            "title": "الماء",
+            "text": "تتصل دراسة المحصول بظروف الري والتربة في الواحة؛ لا تقدم وثيقة التراث تقديرًا للاحتياجات المائية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تُستنتج مساحة الزراعة الحالية أو إنتاجيتها من الوصف التراثي."
+          }
+        ],
+        "sources": [
+          "ahsa"
+        ],
+        "related": [
+          "ahsa",
+          "date_palm_culture",
+          "ahsa_reused_irrigation",
+          "irrigated_soil_salinity"
+        ],
+        "keywords": "الأرز الحساوي الأحمر: محصول الواحة تنوع المحاصيل في المشهد الزراعي"
+      },
+      "anchor": "article:ahsa"
+    },
+    {
+      "article": {
+        "id": "ahsa_reused_irrigation",
+        "title": "الأحساء: إعادة استخدام مياه الري والصرف",
+        "subtitle": "نوعية المياه وتفاوتها الموسمي",
+        "category": "الزراعة والتربة والموارد",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "بحثت دراسة عام 2023 التفاوت المكاني والموسمي في نوعية مياه الري في الأحساء بعد مزج مياه الصرف الزراعي والمياه المعالجة.",
+        "sections": [
+          {
+            "title": "القياس",
+            "text": "تتطلب إعادة الاستخدام فحص الخصائص الكيميائية والملوحة وغيرها من مؤشرات النوعية."
+          },
+          {
+            "title": "الإدارة",
+            "text": "يختلف تقييم الصلاحية باختلاف المحصول والتربة وطريقة الري."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تعني نتيجة الدراسة أن جميع المياه المعاد استخدامها صالحة لكل الأغراض."
+          }
+        ],
+        "sources": [
+          "reuse",
+          "soil"
+        ],
+        "related": [
+          "ahsa",
+          "irrigated_soil_salinity",
+          "ahsa_soil_geophysics",
+          "ahsa_red_rice"
+        ],
+        "keywords": "الأحساء: إعادة استخدام مياه الري والصرف نوعية المياه وتفاوتها الموسمي"
+      },
+      "anchor": "article:ahsa"
+    },
+    {
+      "article": {
+        "id": "date_palm_water_productivity",
+        "title": "النخيل: الاحتياجات المائية وإنتاجية الري",
+        "subtitle": "المقارنة بين الأقاليم وتجارب الري الناقص",
+        "category": "الزراعة والتربة والموارد",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "قارنت دراسة احتياجات النخيل المائية في ثماني مناطق سعودية بكمية المياه المستخدمة، فيما درست تجارب أخرى الري الناقص لصنف الخلاص.",
+        "sections": [
+          {
+            "title": "المناخ",
+            "text": "تؤثر الحرارة والرطوبة والرياح في التبخر والنتح؛ وتختلف المتطلبات بين المواقع والمواسم."
+          },
+          {
+            "title": "التجربة",
+            "text": "تبحث التجارب أثر جدولة الري على الإنتاج وجودة الثمار وكفاءة استعمال المياه."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يجوز اعتماد معدل ري موحد لكل الأصناف والترب دون قياسات محلية."
+          }
+        ],
+        "sources": [
+          "palm",
+          "deficit"
+        ],
+        "related": [
+          "date_palm_culture",
+          "groundwater_resources",
+          "ahsa",
+          "ahsa_reused_irrigation"
+        ],
+        "keywords": "النخيل: الاحتياجات المائية وإنتاجية الري المقارنة بين الأقاليم وتجارب الري الناقص"
+      },
+      "anchor": "article:ahsa"
+    },
+    {
+      "article": {
+        "id": "jouf_olive_agrosystems",
+        "title": "الجوف: نظم زراعة الزيتون الحديثة",
+        "subtitle": "الري والتقليم والإرشاد الزراعي",
+        "category": "الزراعة والتربة والموارد",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "تناولت دراسات مزارع الزيتون المكثفة في الجوف إدارة الأشجار والري والتقليم والإرشاد الزراعي.",
+        "sections": [
+          {
+            "title": "النظام",
+            "text": "تصف إحدى الدراسات بستانًا تجاريًا مكثفًا يستخدم الري بالتنقيط والميكنة."
+          },
+          {
+            "title": "الإرشاد",
+            "text": "بحثت دراسة أخرى علاقة استخدام تطبيق الإرشاد الزراعي بتبني الممارسات المستدامة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تمثل المزرعة التجريبية جميع البساتين، ولا تعني كثافة الزراعة استدامتها تلقائيًا."
+          }
+        ],
+        "sources": [
+          "olive",
+          "olive2"
+        ],
+        "related": [
+          "region_jawf",
+          "groundwater_resources",
+          "date_palm_water_productivity",
+          "irrigated_soil_salinity"
+        ],
+        "keywords": "الجوف: نظم زراعة الزيتون الحديثة الري والتقليم والإرشاد الزراعي"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "southwest_rainfed_crops",
+        "title": "الزراعة المطرية في جنوب غرب المملكة",
+        "subtitle": "الذرة الرفيعة والدخن والسمسم",
+        "category": "الزراعة والتربة والموارد",
+        "art": "terrace",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "توضح برامج الفاو والجهات السعودية أهمية المحاصيل البعلية في جنوب غرب المملكة ضمن نظم صغار المزارعين.",
+        "sections": [
+          {
+            "title": "المحاصيل",
+            "text": "تستهدف البرامج الذرة الرفيعة والدخن اللؤلؤي والسمسم لتحسين الإنتاجية."
+          },
+          {
+            "title": "المناخ",
+            "text": "تعتمد الزراعة المطرية على توقيت الهطول وتوزيعه، ولا تضمن الأمطار وحدها نجاح الموسم."
+          },
+          {
+            "title": "الاقتصاد",
+            "text": "تدخل هذه المحاصيل في الغذاء والأعلاف والزيوت؛ وتبقى نتائج البرامج وأهدافها منفصلة."
+          }
+        ],
+        "sources": [
+          "rainfed",
+          "rainfed2"
+        ],
+        "related": [
+          "region_jazan",
+          "saudi_rainfall_seasonality",
+          "jazan_crop_genebank",
+          "sarawat_terrace_hydrology"
+        ],
+        "keywords": "الزراعة المطرية في جنوب غرب المملكة الذرة الرفيعة والدخن والسمسم"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "jazan_crop_genebank",
+        "title": "جازان: الموارد الوراثية للمحاصيل التقليدية",
+        "subtitle": "حفظ التنوع الزراعي في بنوك الجينات",
+        "category": "الزراعة والتربة والموارد",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "وثقت دراسة جمع موارد وراثية لخمسة محاصيل محلية من جازان لحفظها في بنك الجينات بمدينة الملك عبدالعزيز للعلوم والتقنية.",
+        "sections": [
+          {
+            "title": "المحاصيل",
+            "text": "تضم المجموعة الذرة الرفيعة والشعير والدخن والسمسم والغوار."
+          },
+          {
+            "title": "الحفظ",
+            "text": "يساعد جمع العينات وحفظها على إتاحة مواد للدراسة والتحسين مستقبلًا."
+          },
+          {
+            "title": "الحدود",
+            "text": "العينات المحفوظة لا تمثل بالضرورة كامل التنوع الوراثي في مزارع المنطقة."
+          }
+        ],
+        "sources": [
+          "gene",
+          "rainfed2"
+        ],
+        "related": [
+          "southwest_rainfed_crops",
+          "region_jazan",
+          "tihama_plant_communities",
+          "baha_vegetation_gradient"
+        ],
+        "keywords": "جازان: الموارد الوراثية للمحاصيل التقليدية حفظ التنوع الزراعي في بنوك الجينات"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "western_rangeland_exclosure",
+        "title": "المراعي الغربية: أثر استبعاد الرعي",
+        "subtitle": "تجربة طويلة الأمد لاستعادة الغطاء النباتي",
+        "category": "الزراعة والتربة والموارد",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "قارنت دراسة منشورة الغطاء النباتي في غرب المملكة بعد 35 عامًا من منع الرعي في مواقع الدراسة مع مواقع مفتوحة للرعي.",
+        "sections": [
+          {
+            "title": "المؤشرات",
+            "text": "درست تركيب النباتات ووفرتها وتنوعها وأشكال الحياة النباتية."
+          },
+          {
+            "title": "النتائج",
+            "text": "تشير الدراسة إلى أن استبعاد الرعي قد يساعد على استعادة الغطاء في بعض المراعي المتدهورة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تثبت النتائج أن المنع الدائم أفضل سياسة في كل موئل؛ يتطلب التعميم مراعاة ظروف الموقع."
+          }
+        ],
+        "sources": [
+          "grazing"
+        ],
+        "related": [
+          "region_makkah",
+          "desert_wadi_woodlands",
+          "nafud_dune_vegetation",
+          "tihama_plant_communities"
+        ],
+        "keywords": "المراعي الغربية: أثر استبعاد الرعي تجربة طويلة الأمد لاستعادة الغطاء النباتي"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "ahsa_soil_geophysics",
+        "title": "الأحساء: المسح الجيوفيزيائي للتربة الزراعية",
+        "subtitle": "التوصيل الكهربائي والمقاومية",
+        "category": "الزراعة والتربة والموارد",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "تناولت دراسة استخدام الحث الكهرومغناطيسي والتصوير بالمقاومية الكهربائية لتقييم خصائص التربة الزراعية في الأحساء.",
+        "sections": [
+          {
+            "title": "المؤشرات",
+            "text": "تتأثر القياسات الكهربائية بالمحتوى المائي والأملاح وخصائص التربة؛ ويلزم تفسيرها مع العينات."
+          },
+          {
+            "title": "الصرف",
+            "text": "تناقش الدراسة تراكم مياه الري وتكون منسوب مائي ضحل في أجزاء من منطقة الدراسة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يثبت قياس منفرد خريطة الملوحة الكاملة؛ يتطلب المعايرة والتحقق الميداني."
+          }
+        ],
+        "sources": [
+          "soil",
+          "reuse"
+        ],
+        "related": [
+          "ahsa",
+          "ahsa_reused_irrigation",
+          "irrigated_soil_salinity",
+          "groundwater_resources"
+        ],
+        "keywords": "الأحساء: المسح الجيوفيزيائي للتربة الزراعية التوصيل الكهربائي والمقاومية"
+      },
+      "anchor": "article:ahsa"
+    }
+  ]
+}

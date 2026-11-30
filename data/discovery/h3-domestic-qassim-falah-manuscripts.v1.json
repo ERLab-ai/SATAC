@@ -1,0 +1,175 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e20-01",
+  "baseline_commit": "d6338fb2a538d3d814fd12c9de4feed0eb514b8a",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
+  "runs": [
+    {
+      "run_id": "h3-20261130-qassim-rock-units-01",
+      "seed_id": "qassim-rock-units",
+      "article_id": "qasim_formation_ordinal",
+      "definition_id": "rock_units",
+      "query": "Qasim Formation Saudi Arabia Ordovician stratigraphy sedimentary facies research",
+      "additional_queries": [],
+      "collection": "science_comparative_landscapes.v1.json",
+      "collection_blob": "f9b6fcdb363c98a6eaa8ed222154448e658cdac5",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "qasim",
+          "saq"
+        ]
+      },
+      "sources": {
+        "ichnofossils": {
+          "title": "Ichnofossil insights into the Middle-Upper Ordovician Qasim Formation: implications for lithostratigraphy and paleoenvironmental interpretation in Saudi Arabia",
+          "url": "https://faculty.ksu.edu.sa/en/asmohamed/publication/437977",
+          "doi": "10.1080/08912963.2025.2545345",
+          "published": "2025",
+          "locator": "King Saud University academic publication record; abstract",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "آثار الكائنات وتفسير بيئات الترسيب",
+          "text": "دمجت دراسة منشورة عام 2025 بين تجمعات الأحافير الأثرية في تكوين القصيم وتراكيب الرواسب وحجم حبيباتها وشدة الاضطراب الحيوي. وفسر الباحثون تجمعات سكوليثوس (Skolithos) في سياق بيئات ساحلية مرتفعة الطاقة، وكروزيانا (Cruziana) ضمن البيئات الانتقالية من أسفل المنطقة الساحلية إلى البحر المفتوح، وزوفيكوس (Zoophycos) في سياق البيئات الأبعد عن الساحل والأقل طاقة. وتفيد هذه المقارنة في إعادة بناء التدرج البيئي في العصر الأردوفيسي الأوسط والمتأخر؛ ولا يكفي أثر منفرد لإسناد طبقة إلى بيئة بعينها، كما لا يحدد معلم القصيم حدود التكوين.",
+          "source_ids": [
+            "ichnofossils"
+          ]
+        }
+      ],
+      "scope_note": "تكوين القصيم الأردوفيسي في السعودية؛ لا استنتاج حدود جيولوجية أو موضع مقطع طبقي.",
+      "access_limits": [
+        "تعذر فتح DOI للدراسة الموروثة 2001 (cache miss) وصفحة ناشرها (403). استعمل ملخص الدراسة 2025 في سجل جامعة الملك سعود، ولم تعتمد نتائج النص الكامل أو الخرائط. لم تستخدم الدراسة الأخرى عن تحول الصخور قرب التداخلات النارية؛ لا توسيع إلى تقييم مكامن."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-falah-education-01",
+      "seed_id": "falah-education",
+      "article_id": "al_falah_schools",
+      "definition_id": "education",
+      "query": "Al Falah schools Jeddah Makkah Saudi Arabia education history waqf archival records",
+      "additional_queries": [
+        "\"The Transformation of Education in the Hijaz, 1925–1945\" open edition"
+      ],
+      "collection": "civilizational_institutions.v1.json",
+      "collection_blob": "097e8fa47276179370d8fc1ff4d512e410727f12",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "fal",
+          "education"
+        ]
+      },
+      "sources": {
+        "fal": {
+          "title": "Al-Falah Private Schools — Saudipedia",
+          "url": "https://saudipedia.com/en/al-falah-private-schools",
+          "doi": null,
+          "published": "2022-10-23",
+          "locator": "Opening paragraph; Education at al-Falah Private Schools",
+          "access": "readable_institutional_report"
+        },
+        "transformation": {
+          "title": "The Transformation of Education in the Hijaz, 1925–1945",
+          "url": "https://journals.openedition.org/cy/4917",
+          "doi": "10.4000/cy.4917",
+          "published": "2019 issue; online 2020-03-12",
+          "locator": "Arabian Humanities 12; §15 and §61, publisher text reproduced on ResearchGate",
+          "access": "readable_publisher_sections",
+          "access_url": "https://www.researchgate.net/publication/340026075_The_Transformation_of_Education_in_the_Hijaz_1925-1945"
+        }
+      },
+      "sections": [
+        {
+          "title": "التأسيس واستمرار المؤسسة الوقفية",
+          "text": "تؤرخ سعوديبيديا تأسيس مدرسة الفلاح في جدة بعام 1905م، وفي مكة المكرمة بعام 1912م. وتصف المقالة المنشورة عام 2022 المدارس بوصفها مؤسسات تعليمية أهلية وقفية تستند في تمويلها إلى الأوقاف وإعانة حكومية سنوية، وتطبق المنهج التعليمي العام. ويميز هذا الوصف بين تاريخ التأسيس وصيغة العمل المؤسسي في الفترة التي تناولتها المقالة؛ فلا يستنتج منه شكل المنهج أو التمويل في كل مرحلة تاريخية.",
+          "source_ids": [
+            "fal"
+          ]
+        },
+        {
+          "title": "التعليم الأهلي في السجل التاريخي",
+          "text": "أوردت دراسة عن تحول التعليم في الحجاز بين 1925 و1945 أن مدرسة الفلاح في مكة كانت تضم قرابة 800 طالب عام 1936، وهو أكبر عدد طلاب بين المدارس التسع والأربعين التي تناولها ذلك الإحصاء. كما ذكرت أن إيراد رسم جمركي إضافي بنسبة واحد في المئة على البضائع الواردة إلى جدة عام 1945 خُصص لمدارس الفلاح، في سياق مبادرة التجار. ويبين ذلك تنوع أدوات تمويل التعليم الأهلي في تلك الفترة. والأرقام من الدراسة التاريخية وليست تعدادًا معاصرًا، ولا ادعاء بمعاينة السجلات الأصلية.",
+          "source_ids": [
+            "transformation"
+          ]
+        }
+      ],
+      "scope_note": "المؤسستان في جدة ومكة، والتمويل والتعليم ضمن فترات المصادر المحددة؛ لا استنتاج لشبكة فروع خارجية.",
+      "access_limits": [
+        "صفحة SPA أعادت صفر أسطر مقروءة، وصفحة OpenEdition تعذر فتحها. قرئت §§15 و61 من نسخة الناشر ذات DOI على ResearchGate. توجد تواريخ تأسيس متباينة في مقتطفات نتائج البحث؛ نسب تاريخا 1905 و1912 إلى سعوديبيديا دون حسم الاختلاف أو الاعتماد على المقتطفات غير المقروءة. لم تُقرأ حجج الوقف أو دفاتر المدارس الأصلية."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-hejaz-manuscripts-01",
+      "seed_id": "hejaz-manuscripts",
+      "article_id": "hejaz_manuscript_lending",
+      "definition_id": "manuscripts",
+      "query": "Hejaz Makkah Saudi Arabia manuscript libraries historical lending waqf records",
+      "additional_queries": [],
+      "collection": "civilizational_institutions.v1.json",
+      "collection_blob": "097e8fa47276179370d8fc1ff4d512e410727f12",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "libraries"
+        ]
+      },
+      "sources": {
+        "libraries": {
+          "title": "History of Libraries in Hejaz — Saudipedia",
+          "url": "https://saudipedia.com/en/history-of-libraries-in-hejaz",
+          "doi": null,
+          "published": "2023-05-21",
+          "locator": "History of libraries in Makkah al-Mukarramah; History of libraries in al-Madinah al-Munawwarah",
+          "access": "readable_institutional_report"
+        },
+        "handlist": {
+          "title": "Handlist of Manuscripts in the Library of Makkah al-Mukarramah: History Section",
+          "url": "https://digitallibrary.al-furqan.com/our_publications_item/bookid/100515",
+          "doi": null,
+          "published": "1994",
+          "locator": "Al-Furqan Islamic Heritage Foundation publication record; Summary; ISBN 9781873992104",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "ضمان الإعارة وتنظيم الكتب",
+          "text": "تنقل سعوديبيديا عن تاريخ مكتبات الحجاز أن مكتبة رباط عثمان بن عفان في المدينة المنورة كانت تتيح إعارة الكتب خارجها مقابل سند تسليم يبقى لديها إلى حين الرد. وتذكر كذلك أن مكتبة بني فهد في مكة أتاحت كتبها للإعارة قبل وقفها على أبناء صاحبها وأحفاده، وأن مكتبة قايتباي في مكة سنة 1477م كان لها موظف وسجل لفهرسة الكتب. وتوضح الأمثلة اختلاف تنظيم الانتفاع بالكتب وإدارتها بين المؤسسات والأسر، ولا تثبت اتباع جميع المكتبات نظام ضمان موحدًا.",
+          "source_ids": [
+            "libraries"
+          ]
+        },
+        {
+          "title": "الفهرسة الحديثة للمخطوطات التاريخية",
+          "text": "يصف سجل مؤسسة الفرقان للتراث الإسلامي فهرس قسم التاريخ في مكتبة مكة المكرمة، الذي صدر عام 1994 في 147 صفحة، ويضم وصف 124 مخطوطًا. وتشمل موضوعاته السيرة النبوية وتاريخ الحجاز والأنساب والإجازات. ويساعد الفهرس الباحث على تحديد مواد لدراسة انتقال المعرفة، لكنه فهرس حديث لمجموعة محددة وليس سجل إعارة قديمًا أو إحصاء لكل مخطوطات المكتبة.",
+          "source_ids": [
+            "handlist"
+          ]
+        }
+      ],
+      "scope_note": "مكتبات مكة والمدينة؛ لا استنتاج لانتقال مخطوط بعينه أو حدود شبكة الإعارة.",
+      "access_limits": [
+        "قرئ وصف الناشر للفهرس وبياناته الببليوغرافية، لا أوصاف المخطوطات الفردية. لم تُقرأ سجلات الإعارة أو وثائق الوقف الأصلية؛ اعتمدت الرواية التاريخية المنسوبة إلى سعوديبيديا ومصدرها الثانوي."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}

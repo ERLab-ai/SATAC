@@ -1,0 +1,17 @@
+import type {FeatureCollection,MultiLineString} from 'geojson';
+import {get} from './api';
+export type H3Display={grid_version:string;resolution:number;candidate_count:number;drawn_count:number;complete_viewport_coverage:false;geometry_semantics:string;data:FeatureCollection<MultiLineString,{id:string;resolution:number}>};
+// A wide screen at low zoom can span more than one world even when copies are hidden.
+export function normalizeDisplayBounds(bounds:number[]){
+ const [w,s,e,n]=bounds;
+ const span=e>=w?e-w:e-w+360;
+ const west=((w+180)%360+360)%360-180;
+ return [span>=360?-180:west,Math.max(-90,s),span>=360?180:west+span,Math.min(90,n)];
+}
+export function loadH3Viewport(bounds:number[],zoom:number,signal:AbortSignal){
+ return get<H3Display>('/api/v1/h3/viewport',{bbox:normalizeDisplayBounds(bounds).join(','),zoom:String(zoom)},signal);
+}
+
+export type H3Place={release_id:string;grid_version:string;cell_id:string;resolution:number;area_km2:number;area_model:string;center_lonlat:[number,number];articles:import('./api').ArticleSummary[];article_role:'reference_anchor_only';truncated:boolean;spatial_domain:'unclassified'};
+export function loadH3Place(cell:string,release:string,era:string,signal:AbortSignal){return get<H3Place>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/articles',{release,era},signal);}
+export function locateH3Point(lon:number,lat:number,resolution:number,signal:AbortSignal){return get<{grid_version:string;cell_id:string;resolution:number}>('/api/v1/h3/point',{lon:String(((lon+180)%360+360)%360-180),lat:String(lat),resolution:String(resolution)},signal);}

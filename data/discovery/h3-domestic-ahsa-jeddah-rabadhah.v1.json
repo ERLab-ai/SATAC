@@ -1,0 +1,164 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e10-01",
+  "baseline_commit": "9b2eb123dae316816f8ec35fd1f129b504e2ba4c",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "421066c64fe71c9ce9166d8ca0c00aeb4e2aae6e",
+  "runs": [
+    {
+      "run_id": "h3-20261130-ahsa-water-01",
+      "seed_id": "ahsa-water",
+      "article_id": "ahsa_reused_irrigation",
+      "definition_id": "water_management",
+      "query": "Al Ahsa Saudi Arabia oasis irrigation drainage water management historical and modern studies",
+      "additional_queries": [],
+      "collection": "agriculture_environmental_history.v1.json",
+      "collection_blob": "11fafce3c963221c025fc2f1a2b793650f3f2aa6",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "reuse",
+          "soil"
+        ]
+      },
+      "sources": {
+        "drainage": {
+          "title": "Drainage Water Quality Evaluation for Irrigation in Al-Ahsa Oasis, Saudi Arabia",
+          "url": "https://scialert.net/fulltext/index.php?doi=rjet.2015.90.106",
+          "doi": "10.3923/rjet.2015.90.106",
+          "published": "2015",
+          "locator": "Results: Main drains D-1 and D-2; Classification of the drainage water; Discussion",
+          "access": "readable_publisher_sections"
+        },
+        "oasis": {
+          "title": "Al-Ahsa Oasis, an Evolving Cultural Landscape",
+          "url": "https://whc.unesco.org/en/list/1563/",
+          "doi": null,
+          "published": "2018 inscription",
+          "locator": "Outstanding Universal Value, Criteria (iii), (v), Integrity",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "من العيون إلى منظومة الري والصرف",
+          "text": "ترتبط الزراعة والاستيطان في الأحساء تاريخيًا بالمياه الجوفية القريبة من السطح والعيون والآبار، وبقنوات توزيع المياه. ويصف ملف التراث العالمي الواحة بوصفها مشهدًا ثقافيًا تطورت فيه الصلات بين بساتين النخيل والمستوطنات ومصادر المياه وشبكات القنوات والصرف. وتوضح هذه الصلات أهمية إدارة الماء في استمرارية الزراعة.",
+          "source_ids": [
+            "oasis"
+          ]
+        },
+        {
+          "title": "الملوحة في مياه المصارف",
+          "text": "ميزت دراسة منشورة عام 2015 بين مصرفين رئيسيين في الواحة؛ وصنفت مياه المصرف الأول ضمن فئة مرتفعة جدًا في الملوحة والصوديوم، بينما تفاوت تصنيف مياه المصرف الثاني. ووجدت الدراسة غلبة الصوديوم والكلوريد والبيكربونات في تصنيف المياه. وهذه نتائج عينات تاريخية محددة، لا تقييم لصلاحية المياه الحالية للري؛ تتطلب إعادة الاستخدام تقييمًا حديثًا مستقلًا.",
+          "source_ids": [
+            "drainage"
+          ]
+        }
+      ],
+      "scope_note": "نطاق الواحة ومياه المصرفين المدروسين؛ لا تعميم على كل الآبار أو الخلية أو المياه الحالية.",
+      "access_limits": [
+        "تعذر فتح دراستي MDPI لعام 2023 (HTTP 429) وسجل KFUPM (cache miss) وصفحة PMC (CAPTCHA)؛ لم تستخدم كمصادر للإضافات."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-jeddah-architecture-01",
+      "seed_id": "jeddah-architecture",
+      "article_id": "jeddah_coral_masonry",
+      "definition_id": "architecture",
+      "query": "Historic Jeddah coral stone construction conservation materials research",
+      "additional_queries": [],
+      "collection": "civilizational_institutions.v1.json",
+      "collection_blob": "097e8fa47276179370d8fc1ff4d512e410727f12",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "jeddah_decision",
+          "jeddah_arch"
+        ]
+      },
+      "sources": {
+        "thermal": {
+          "title": "Climate responsive lessons from an architectural and ethnographic study of Hijazi traditional dwellings in Jeddah, Saudi Arabia",
+          "url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2023.1127615/full",
+          "doi": "10.3389/fbuil.2023.1127615",
+          "published": "2023-05-19",
+          "locator": "2.1.1–2.1.2 Methods; Discussion; Conclusion",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "المادة والتكيف الحراري",
+          "text": "درست ورقة علمية عام 2023 بيت باعشن في جدة التاريخية باستخدام قياسات الحرارة والرطوبة داخل المبنى وخارجه وتجارب للتهوية في الشتاء والصيف خلال 2021 و2022. وتوضح الدراسة دور الجدران الحاملة المبنية من حجر المنقبي والمغطاة بالنورة في تأخير انتقال الحرارة، وتكاملها مع التهوية الطبيعية. وأظهرت التجارب فائدة التهوية الليلية في ظروف البيت المدروس، ولا تمثل ضمانًا لأداء مماثل في جميع المباني أو دعوة لاستخراج مرجان جديد.",
+          "source_ids": [
+            "thermal"
+          ]
+        }
+      ],
+      "scope_note": "دراسة حالة بيت باعشن في جدة التاريخية؛ لا تعميم القياسات على جميع المساكن.",
+      "access_limits": [],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-rabadhah-archaeology-01",
+      "seed_id": "rabadhah-archaeology",
+      "article_id": "rabadhah_station",
+      "definition_id": "archaeology",
+      "query": "Al Rabadhah Saudi Arabia archaeology Abbasid settlement water facilities research",
+      "additional_queries": [],
+      "collection": "heritage_connections.v1.json",
+      "collection_blob": "4f77a3a2996533d859aba4bd8ca59f8a881e7616",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "zub",
+          "rabadhah",
+          "madinah"
+        ]
+      },
+      "sources": {
+        "ksu": {
+          "title": "Al-Rabadha — Museum, College of Tourism and Archaeology, King Saud University",
+          "url": "https://museum.ksu.edu.sa/ar/node/2890",
+          "doi": null,
+          "published": "2023-02-19 (page last updated)",
+          "locator": "Site description, excavations, buildings and finds",
+          "access": "readable_institutional_report"
+        },
+        "zub": {
+          "title": "The Hajj Pilgrimage Routes: The Darb Zubaydah (Saudi Arabia)",
+          "url": "https://whc.unesco.org/en/tentativelists/6577/",
+          "doi": null,
+          "published": "2022 (tentative list submission)",
+          "locator": "Description, Al-Rabadhah subsection",
+          "access": "readable_institutional_report"
+        }
+      },
+      "sections": [
+        {
+          "title": "من الحمى إلى المدينة العباسية",
+          "text": "يصف متحف كلية السياحة والآثار بجامعة الملك سعود تطور الربذة من حمى للرعي في صدر الإسلام إلى بلدة في العصر الأموي ثم مركز عمراني مزدهر في القرن الثالث الهجري. وتضم نتائج التنقيب أحياء سكنية محصنة ومنشآت للصناعة ومسجدين وخزانات منزلية للمياه، فضلًا عن بركة دائرية. ويذكر ملف درب زبيدة في القائمة التمهيدية للتراث العالمي خزانين أحدهما دائري والآخر مربع. وتدل هذه المنشآت، إلى جانب اللقى المعدنية والخزفية، على تنوع وظائف البلدة وخدمات الطريق.",
+          "source_ids": [
+            "ksu",
+            "zub"
+          ]
+        }
+      ],
+      "scope_note": "الربذة التاريخية في النطاق السعودي، لا تحديد إحداثيات للمنشآت أو حدود عمرانية من معلم المقال.",
+      "access_limits": [],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}

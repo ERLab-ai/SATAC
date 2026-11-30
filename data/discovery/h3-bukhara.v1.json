@@ -1,0 +1,121 @@
+{
+  "version": "h3-discovery-run-v1",
+  "run_id": "h3-20261129-bukhara-01",
+  "baseline_commit": "73eab41eff5701027d4060bbd65d04ac5db4a6d6",
+  "executed_date": "2026-11-29",
+  "catalog_fingerprint": "5e41d129a33e0ec60fcf819601f7bb4aef1664b511fcfbf11cc067e4cd3a381a",
+  "registry_fingerprint": "789595bfc298971f54d54f0be3a920a6e2c57ef5518142e1880906687b5801b1",
+  "queue": {
+    "resolution": 4,
+    "limit": 6,
+    "selected_task_id": "c3dcd189523f65b643f8b959e24f7c6fc09bf8356fbb80370606ddfa619b5b5c",
+    "unexecuted_task_ids": [
+      "ce3a35af8ac59a491d5f4b0bb35dcee840e2a0683ebf0d48374c524741f695e9",
+      "14284bb9ab4d0af37d53685e352cc7f78e1a9216fb4d9a7539c78b24152c379e",
+      "e47c480d38b7ec2013fa2d17d6547cabeaea968ec9d2775fde7068efa825183e",
+      "78795974a240f153526caa6a511aa441a4ab0b82f166f09e5be8663209f2093e",
+      "642600f3cb94433fc258b2aa826233451b60466bce55db82d9f79497460972b3"
+    ],
+    "reason": "لم تُثبت أسماء الأماكن المناسبة لتلك المهام في هذه الدورة؛ ليست نتائج سلبية."
+  },
+  "cell_id": "8421981ffffffff",
+  "anchor_article_id": "bukhara_city",
+  "anchor": [
+    64.46489,
+    39.85224
+  ],
+  "definition_id": "archaeology",
+  "horizontal_definition_ids": [
+    "agriculture",
+    "trade"
+  ],
+  "spatial_scope": "regional",
+  "temporal_scope": "historical",
+  "place_terms": [
+    "بخارى",
+    "Bukhara"
+  ],
+  "queries": [
+    "Bukhara archaeology excavations ancient Bukhara cultural layers archaeological excavations Uzbekistan Bukhara Ark earliest settlement",
+    "Bukhara archaeological excavations UNESCO Bukhara city archaeological discoveries Magoki Attori archaeological layers"
+  ],
+  "executed": true,
+  "search_language": "en",
+  "search_source_scope": "public web; selected institutional report and research article",
+  "cost": null,
+  "tool_version": null,
+  "coverage": {
+    "status": "partial",
+    "reason": "بحث في المدينة وسياقها فقط؛ لا مراجعة لجميع معارف الخلية ولا إسناد دقيق لمواقع الحفريات."
+  },
+  "access_attempts": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361866/",
+      "outcome": "blocked_browser_challenge",
+      "alternative": "https://doi.org/10.1007/s12520-023-01827-z"
+    }
+  ],
+  "sources": {
+    "nyu": {
+      "title": "ISAW’s Excavations in Bukhara (Uzbekistan) Featured in Archaeology Magazine",
+      "url": "https://isaw.nyu.edu/news/excavations-bukhara-archaeology-magazine",
+      "published": "2025-01-10",
+      "access": "readable_institutional_report",
+      "locator": "Paragraphs beginning Since 2020 and Five extensive seasons; next paragraph on connectivity."
+    },
+    "plants": {
+      "title": "Food globalization in southern Central Asia: archaeobotany at Bukhara between antiquity and the Middle Ages",
+      "url": "https://doi.org/10.1007/s12520-023-01827-z",
+      "published": "2023",
+      "access": "readable_publisher_sections",
+      "locator": "Abstract; Results; Discussion: New tastes and flavors; Conclusion."
+    }
+  },
+  "comparison": {
+    "target_article": "bukhara_city",
+    "compared_articles": [
+      "bukhara_city",
+      "samarkand_city"
+    ],
+    "basis": "المقال الحالي عن بخارى: العمران والعلم والمقارنة العامة؛ مقال سمرقند: علاقات حضارية عامة. الإضافتان تتناولان شواهد الحفريات وبقايا النباتات في بخارى؛ الجدة مثبتة بالنسبة إلى نص مقال بخارى، لا ادعاء بالجدة الدلالية في كامل الكتالوج.",
+    "novelty": "new_detail_relative_to_target_article",
+    "catalog_semantic_novelty": "not_assessed"
+  },
+  "proposed_patch": {
+    "article_id": "bukhara_city",
+    "operation": "append_sections_and_sources",
+    "sections": [
+      {
+        "title": "ما تكشفه الحفريات",
+        "text": "منذ عام 2020، كشفت حفريات إنقاذية في وسط بخارى عن شواهد تساعد على فهم نمو المدينة قبل ازدهارها الإسلامي. وأفاد فريق الحفريات في تقرير نشر عام 2025 بأنه يرجح وجود حصن من النصف الأول للقرن الثالث قبل الميلاد، ويربطه بمستعمرة عسكرية سلوقية. كما حدد سورين متعاقبين من القرن الخامس وأواخر القرن السابع الميلاديين، وهما شاهدان على توسع المدينة في أواخر العصور القديمة.",
+        "source_ids": [
+          "nyu"
+        ],
+        "definition_ids": [
+          "archaeology",
+          "urban_development"
+        ],
+        "temporal_note": "تواريخ الشواهد وتفسير فريق التنقيب؛ لا تعميم على الخلية."
+      },
+      {
+        "title": "التوابل وطرق التجارة",
+        "text": "درست أبحاث منشورة عام 2023 بقايا نباتية من حفريات بخارى تؤرخ عيناتها بين القرنين الثالث والحادي عشر الميلاديين. وشملت المكتشفات بقايا السماق والكزبرة وحبة واحدة من الفلفل الأسود. وتساعد هذه البقايا على قراءة تنوع الغذاء والتبادل التجاري؛ ورجح الباحثون أن السماق وصل من غرب آسيا، دون أن تثبت المكتشفات مسارًا تجاريًا بعينه أو شيوع الفلفل الأسود بين السكان.",
+        "source_ids": [
+          "plants"
+        ],
+        "definition_ids": [
+          "archaeology",
+          "agriculture",
+          "trade"
+        ],
+        "temporal_note": "نطاق عينات الدراسة، لا استمرار استعمال كل نبات طوال الفترة."
+      }
+    ],
+    "spatial_role": "regional_context",
+    "local_presence_asserted": false,
+    "temporal_extent_asserted": false,
+    "disposition": "editorial_enrichment_candidate",
+    "publication_decision": null
+  },
+  "note": "مقترح إثراء لمقال قائم، ليس نشرًا ولا إضافة إلى عداد المقالات."
+}

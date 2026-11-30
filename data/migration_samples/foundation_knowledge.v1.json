@@ -1,0 +1,1199 @@
+{
+  "collection": "satac-foundation-knowledge-v1",
+  "anchor_note": "معالم موروثة مرجعية أو إقليمية لا تحدد العينات أو المنشآت أو المسارات أو مواقع الأنواع الحساسة. مسودات تستند إلى صفحات ومداخل الدراسات المتاحة؛ لا اعتماد علمي أو نشر إنتاجي.",
+  "sources": {
+    "jibalah": [
+      "U-Pb geochronology and cyclostratigraphy of the middle Ediacaran upper Jibalah Group, eastern Arabian Shield",
+      "https://www.sciencedirect.com/science/article/pii/S0301926822001188"
+    ],
+    "dhaiqa": [
+      "Sedimentary architecture of the Ediacaran mixed carbonate-siliciclastic system, NW Arabian plate",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0301926825001986"
+    ],
+    "ophiolite": [
+      "Precambrian ophiolites of Arabia: Geologic settings, U Pb geochronology, Pb-isotope characteristics, and implications for continental accretion — USGS",
+      "https://www.usgs.gov/publications/precambrian-ophiolites-arabia-geologic-settings-u-pb-geochronology-pb-isotope"
+    ],
+    "wajid": [
+      "Lithofacies, depositional environments and stratigraphic architecture of the Wajid Group outcrops in southern Saudi Arabia",
+      "https://pubs.geoscienceworld.org/gpl/geoarabia/article/20/1/49/566956/Lithofacies-depositional-environments-and"
+    ],
+    "wajid_old": [
+      "Nonglacial origin for conglomerate beds in the Wajid Sandstone of Saudi Arabia — USGS",
+      "https://pubs.usgs.gov/publication/ofr7421"
+    ],
+    "khuff": [
+      "Sedimentology and diagenetic evolution of the Upper Permian Khuff Formation in Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S0264817225001795"
+    ],
+    "nautiloid": [
+      "Nautiloids of the Permian-Triassic Khuff Formation, central Saudi Arabia",
+      "https://pubs.geoscienceworld.org/gpl/geoarabia/article/11/1/81/567090/Nautiloids-of-the-Permian-Triassic-Khuff-Formation"
+    ],
+    "salt": [
+      "Use of Geophysical and Radar Interferometric Techniques to Monitor Land Deformation Associated with the Jazan Salt Diapir, Jazan city, Saudi Arabia",
+      "https://doi.org/10.1007/s10712-020-09623-3"
+    ],
+    "radhuma": [
+      "Quantitative hydro-geophysical analysis of a complex structural karst aquifer in Eastern Saudi Arabia",
+      "https://pubmed.ncbi.nlm.nih.gov/30809015/"
+    ],
+    "wolf": [
+      "Conservation of the Threatened Arabian Wolf (Canis lupus arabs) in a Mountainous Habitat in Northwestern Saudi Arabia",
+      "https://pubmed.ncbi.nlm.nih.gov/40723397/"
+    ],
+    "wolfgen": [
+      "Genetic variation and subspecific status of the grey wolf (Canis lupus) in Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S1616504714000603"
+    ],
+    "ibex": [
+      "Current status of the Nubian ibex Capra nubiana in the Kingdom of Saudi Arabia",
+      "https://www.cambridge.org/core/journals/oryx/article/current-status-of-the-nubian-ibex-capra-nubiana-in-the-kingdom-of-saudi-arabia/406F6AD31717C69C3A6AEA9941CDEE77"
+    ],
+    "dust": [
+      "Physical and chemical properties of deposited airborne particulates over the Arabian Red Sea coastal plain",
+      "https://acp.copernicus.org/articles/17/11467/2017/"
+    ],
+    "dustclim": [
+      "Major Changes in Extreme Dust Events Dynamics Over the Arabian Peninsula During 2003–2017 Driven by Atmospheric Conditions",
+      "https://doi.org/10.1029/2020jd032931"
+    ],
+    "circles": [
+      "New evidence for Neolithic occupation in north-west Arabia: Standing Stone Circles on the Harrat ‘Uwayrid",
+      "https://doi.org/10.1080/00758914.2024.2350826"
+    ],
+    "rcu": [
+      "First Detailed Description Of Long-Term Neolithic Occupation Sites — Royal Commission for AlUla",
+      "https://www.rcu.gov.sa/en/media-resources/news-press/scc"
+    ],
+    "duma": [
+      "The Rediscovery of the Necropolis of the Ancient Dumah/Dumata (Dūmat al-Jandal, Saudi Arabia)",
+      "https://doi.org/10.1111/aae.70020"
+    ],
+    "mustatil": [
+      "First results from the mustatils of the Harrat Khaybar: New insights into neolithic cult in Northwest Saudi Arabia",
+      "https://doi.org/10.1371/journal.pone.0358444"
+    ],
+    "qura": [
+      "Bridging the Late Antique Gap in Northwest Arabia: New Archaeological Evidence on the Occupation of Wādī al-Qurā",
+      "https://doi.org/10.1111/aae.70009"
+    ],
+    "dadan": [
+      "The ẓll of ancient Dadān: Ritual and documentary practice",
+      "https://doi.org/10.1111/aae.12205"
+    ],
+    "faw": [
+      "The Cultural Landscape of Al-Faw Archaeological Area — UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/1712/"
+    ],
+    "silk": [
+      "Silk Roads: Zarafshan-Karakum Corridor — UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/1675/"
+    ],
+    "cairo": [
+      "Historic Cairo — UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/89/"
+    ],
+    "map": [
+      "Arabia, mid-19th-century map — Qatar Digital Library, QNL 12884",
+      "https://www.qdl.qa/archive/qnlhc/12884"
+    ],
+    "hajj": [
+      "File 61/13 I (D 133) Wahabis and Pilgrimage to Hedjaz — Qatar Digital Library",
+      "https://www.qdl.qa/en/archive/81055/vdc_100000000193.0x000224"
+    ],
+    "plan": [
+      "Growth and expansion in post-war urban design strategies: C. A. Doxiadis and the first strategic plan for Riyadh Saudi Arabia (1968-1972)",
+      "https://repository.gatech.edu/items/05786198-f960-4818-afb6-95555180a9d1"
+    ],
+    "plan2": [
+      "City-Building Practices in Riyadh, A Case of Master Planning from the Gulf",
+      "https://escholarship.org/uc/item/0348823m"
+    ],
+    "ports": [
+      "Saudi Ports Authority — Saudipedia",
+      "https://saudipedia.com/en/saudi-ports-authority"
+    ],
+    "rail": [
+      "SAR — Our Network",
+      "https://www.sar.com.sa/about-sar/railnetwork/"
+    ],
+    "railhist": [
+      "SAR — Our History",
+      "https://www.sar.com.sa/about-sar/ourstory/"
+    ],
+    "ro": [
+      "Design features of a 20 migd SWRO desalination plant, Al Jubail, Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/abs/pii/S001191649800068X"
+    ],
+    "water": [
+      "Production of Desalinated Water in Saudi Arabia — Saudipedia",
+      "https://saudipedia.com/en/production-of-desalinated-water-in-saudi-arabia"
+    ],
+    "census": [
+      "GASTAT: Saudi Arabia is One Year Away Until the Saudi Arabia Census 2020 — historical announcement",
+      "https://stats.gov.sa/en/w/gastat-saudi-arabia-is-one-year-away-until-the-saudi-arabia-census-2020"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "jibalah_ediacaran_basins",
+        "title": "مجموعة جبلة: أحواض الإدياكاري في الدرع العربي",
+        "subtitle": "رواسب بركانية وتأريخ إشعاعي",
+        "category": "الجيولوجيا والتاريخ الطبيعي العميق",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "summary": "تبحث الدراسات تتابعات رسوبية وبركانية في أحواض صغيرة من الدرع العربي تعود إلى الإدياكاري.",
+        "sections": [
+          {
+            "title": "الأحواض",
+            "text": "تتصل بعض الأحواض بمنظومة صدوع نجد."
+          },
+          {
+            "title": "التأريخ",
+            "text": "تساعد قياسات اليورانيوم والرصاص في ضبط أعمار الوحدات."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم إقليمي؛ لا يُفترض اتصال كل الأحواض في الماضي."
+          }
+        ],
+        "sources": [
+          "jibalah"
+        ],
+        "related": [
+          "arabian_shield",
+          "shield_assembly",
+          "dhaiqa_ediacaran_basin",
+          "bir_umq_ophiolites"
+        ],
+        "keywords": "مجموعة جبلة: أحواض الإدياكاري في الدرع العربي رواسب بركانية وتأريخ إشعاعي"
+      },
+      "anchor": "article:arabian_shield"
+    },
+    {
+      "article": {
+        "id": "dhaiqa_ediacaran_basin",
+        "title": "حوض ضيقة: الرواسب الكربوناتية والفتاتية القديمة",
+        "subtitle": "تفسير بنية الحوض في شمال غرب المملكة",
+        "category": "الجيولوجيا والتاريخ الطبيعي العميق",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          36.473,
+          26.2402
+        ],
+        "summary": "حللت دراسة تتابعات مجموعة جبلة المكشوفة في حوض ضيقة ضمن نطاق الوجه.",
+        "sections": [
+          {
+            "title": "الطبقات",
+            "text": "تجمع التتابعات بين مكونات كربوناتية وفتاتية."
+          },
+          {
+            "title": "التفسير",
+            "text": "يرجح البحث تطور الحوض تحت تأثير البنية التكتونية المحلية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يحسم ذلك اتصال الأحواض المتزامنة؛ المعلم للوجه وليس المقطع."
+          }
+        ],
+        "sources": [
+          "dhaiqa",
+          "jibalah"
+        ],
+        "related": [
+          "al_wajh_local",
+          "jibalah_ediacaran_basins",
+          "arabian_shield",
+          "shield_assembly"
+        ],
+        "keywords": "حوض ضيقة: الرواسب الكربوناتية والفتاتية القديمة تفسير بنية الحوض في شمال غرب المملكة"
+      },
+      "anchor": "article:al_wajh_local"
+    },
+    {
+      "article": {
+        "id": "bir_umq_ophiolites",
+        "title": "أوفيوليت بئر عمق: شواهد القشرة المحيطية القديمة",
+        "subtitle": "الدرزات والتحام الكتل الصخرية",
+        "category": "الجيولوجيا والتاريخ الطبيعي العميق",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "summary": "تتناول أبحاث الأوفيوليت في الدرع العربي الصخور المرتبطة بمناطق التحام القشرة القديمة، ومنها بئر عمق.",
+        "sections": [
+          {
+            "title": "المنهج",
+            "text": "تستخدم الدراسات أعمار الزركون ونظائر الرصاص للمقارنة."
+          },
+          {
+            "title": "الدلالة",
+            "text": "تسهم الصخور في إعادة بناء تشكل القشرة القارية."
+          },
+          {
+            "title": "الحدود",
+            "text": "أعمار الحبيبات ليست بالضرورة عمر كل وحدة؛ المعلم إقليمي."
+          }
+        ],
+        "sources": [
+          "ophiolite"
+        ],
+        "related": [
+          "arabian_shield",
+          "shield_assembly",
+          "red_sea_rift",
+          "jibalah_ediacaran_basins"
+        ],
+        "keywords": "أوفيوليت بئر عمق: شواهد القشرة المحيطية القديمة الدرزات والتحام الكتل الصخرية"
+      },
+      "anchor": "article:arabian_shield"
+    },
+    {
+      "article": {
+        "id": "wajid_paleozoic_glaciation",
+        "title": "الواجد: رواسب الفترات الجليدية في حقب الحياة القديمة",
+        "subtitle": "السنامة والجويل وتاريخ غوندوانا",
+        "category": "الجيولوجيا والتاريخ الطبيعي العميق",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          44.783,
+          20.4697
+        ],
+        "summary": "تميز الدراسات الطبقية الحديثة في مجموعة الواجد بين وحدات ذات بيئات ترسيب مختلفة، تشمل شواهد فترات جليدية قديمة.",
+        "sections": [
+          {
+            "title": "الرواسب",
+            "text": "تُدرس التراكيب الرسوبية وعلاقتها بحركة الجليد والمياه."
+          },
+          {
+            "title": "تاريخ البحث",
+            "text": "عارضت دراسة أقدم تفسير منشأ بعض الحصى بالجليد؛ لا يلزم أن تتعارض نتائج وحدات مختلفة."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم إقليمي؛ لا تعمم النتيجة على جميع صخور الواجد."
+          }
+        ],
+        "sources": [
+          "wajid",
+          "wajid_old"
+        ],
+        "related": [
+          "wajid_aquifer_isotopes",
+          "qasim_formation_ordinal",
+          "arabian_platform",
+          "wadi_dawasir_local"
+        ],
+        "keywords": "الواجد: رواسب الفترات الجليدية في حقب الحياة القديمة السنامة والجويل وتاريخ غوندوانا"
+      },
+      "anchor": "article:wadi_dawasir_local"
+    },
+    {
+      "article": {
+        "id": "khuff_permian_carbonates",
+        "title": "تكوين الخف: البحار بين البرمي والثلاثي",
+        "subtitle": "الترسيب الكربوناتي والأحافير",
+        "category": "الجيولوجيا والتاريخ الطبيعي العميق",
+        "art": "rock",
+        "eras": [
+          "deep"
+        ],
+        "location": [
+          52.262966101694914,
+          21.4
+        ],
+        "summary": "يمثل تكوين الخف مرحلة واسعة من الترسيب الكربوناتي البحري على الرصيف العربي، وتبحث الدراسات خصائص وحداته البرمية والثلاثية.",
+        "sections": [
+          {
+            "title": "التتابع",
+            "text": "تتغير خصائص الطبقات مع بيئات الترسيب والتحوير اللاحق."
+          },
+          {
+            "title": "الأحافير",
+            "text": "تساعد أحافير رأسيات الأرجل وغيرها في دراسة البيئات والأعمار."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم الحوض لا يحدد البئر أو المكمن أو امتداد كل وحدة."
+          }
+        ],
+        "sources": [
+          "khuff",
+          "nautiloid"
+        ],
+        "related": [
+          "rub_khali_basin",
+          "arabian_platform",
+          "ghawar_uplift",
+          "jurassic_tuwaiq_fossils"
+        ],
+        "keywords": "تكوين الخف: البحار بين البرمي والثلاثي الترسيب الكربوناتي والأحافير"
+      },
+      "anchor": "article:rub_khali_basin"
+    },
+    {
+      "article": {
+        "id": "jazan_salt_diapir",
+        "title": "قبة الملح في جازان: تشوه الأرض والجيولوجيا",
+        "subtitle": "الرصد الجيوفيزيائي والراداري",
+        "category": "الجغرافيا والموارد والحياة الفطرية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "بحثت دراسة متكاملة تشوه سطح الأرض المرتبط ببنية ملحية في جازان.",
+        "sections": [
+          {
+            "title": "الأدوات",
+            "text": "جمعت الدراسة قياسات التداخل الراداري والجاذبية والرصد الزلزالي."
+          },
+          {
+            "title": "الدلالة",
+            "text": "يفيد الجمع بين القياسات في دراسة التشوه وتقييم المخاطر محليًا."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم للمنطقة؛ لا يقدم تقييمًا لسلامة عقار بعينه."
+          }
+        ],
+        "sources": [
+          "salt"
+        ],
+        "related": [
+          "region_jazan",
+          "farasan_coastal_evolution",
+          "coastal_sabkhas",
+          "red_sea_rift"
+        ],
+        "keywords": "قبة الملح في جازان: تشوه الأرض والجيولوجيا الرصد الجيوفيزيائي والراداري"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "umm_er_radhuma_karst",
+        "title": "خزان أم الرضمة: المياه في الصخور الكارستية",
+        "subtitle": "الشقوق والبنية الهيدرولوجية",
+        "category": "الجغرافيا والموارد والحياة الفطرية",
+        "art": "dam",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "تبحث دراسة الخزان الكربوناتي في شرق المملكة علاقة البنية المطوية والخواص الصخرية بحركة المياه الجوفية.",
+        "sections": [
+          {
+            "title": "المنهج",
+            "text": "تجمع القياسات الهيدرولوجية وسجلات الآبار الجيوفيزيائية."
+          },
+          {
+            "title": "التفسير",
+            "text": "تتباين حركة الماء تبعًا للنفاذية والشقوق والبنية المحلية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تمثل النتائج معدل تغذية جميع أجزاء الخزان."
+          }
+        ],
+        "sources": [
+          "radhuma"
+        ],
+        "related": [
+          "region_eastern",
+          "groundwater_resources",
+          "wajid_aquifer_isotopes",
+          "ahsa"
+        ],
+        "keywords": "خزان أم الرضمة: المياه في الصخور الكارستية الشقوق والبنية الهيدرولوجية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "arabian_wolf_genetics",
+        "title": "الذئب العربي: التباين الوراثي وحفظ الموائل",
+        "subtitle": "دراسات وراثية وميدانية",
+        "category": "الجغرافيا والموارد والحياة الفطرية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "تتناول أبحاث الذئب في المملكة تنوعه الوراثي والتهديدات التي يواجهها في البيئات الجبلية.",
+        "sections": [
+          {
+            "title": "التصنيف",
+            "text": "تدعم إحدى الدراسات الاحتفاظ بالتصنيف تحت النوعي للذئب العربي."
+          },
+          {
+            "title": "الحفظ",
+            "text": "تناقش الأبحاث المحلية التهديدات وسبل تقليلها."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم إقليمي؛ لا تُنشر مواقع الحيوانات ولا تقديرات غير موثقة لأعدادها."
+          }
+        ],
+        "sources": [
+          "wolf",
+          "wolfgen"
+        ],
+        "related": [
+          "region_tabuk",
+          "arabian_leopard",
+          "arabian_gazelle_conservation",
+          "conservation_reintroduction"
+        ],
+        "keywords": "الذئب العربي: التباين الوراثي وحفظ الموائل دراسات وراثية وميدانية"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "nubian_ibex_monitoring",
+        "title": "الوعل النوبي: الرصد الميداني وإعادة التوطين",
+        "subtitle": "تقييم التوزع عبر المسوحات",
+        "category": "الجغرافيا والموارد والحياة الفطرية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.8643,
+          23.4976
+        ],
+        "summary": "استفادت دراسة حديثة من رصد الحياة البرية بالكاميرات لتحديث المعرفة بتوزع الوعل النوبي في المملكة.",
+        "sections": [
+          {
+            "title": "الرصد",
+            "text": "يمكن أن توفر المسوحات الموجهة لأنواع أخرى بيانات عن الوعل."
+          },
+          {
+            "title": "الحفظ",
+            "text": "تتناول الدراسة إعادة التوطين ضمن جهود دعم التجمعات."
+          },
+          {
+            "title": "الحدود",
+            "text": "غياب الرصد لا يثبت الغياب؛ المعلم عام ولا يحدد مواضع الحيوانات."
+          }
+        ],
+        "sources": [
+          "ibex"
+        ],
+        "related": [
+          "ibex_reserve",
+          "arabian_leopard",
+          "conservation_reintroduction",
+          "arabian_gazelle_conservation"
+        ],
+        "keywords": "الوعل النوبي: الرصد الميداني وإعادة التوطين تقييم التوزع عبر المسوحات"
+      },
+      "anchor": "article:ibex_reserve"
+    },
+    {
+      "article": {
+        "id": "redsea_dust_deposition",
+        "title": "ترسب الغبار على سهل البحر الأحمر",
+        "subtitle": "التركيب المعدني والانتقال الجوي",
+        "category": "الجغرافيا والموارد والحياة الفطرية",
+        "art": "dune",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "حللت دراسة ميدانية الغبار المترسب قرب ساحل البحر الأحمر من حيث تركيبه الفيزيائي والكيميائي والمعدني.",
+        "sections": [
+          {
+            "title": "القياسات",
+            "text": "توفر العينات أساسًا لدراسة خصائص الجسيمات."
+          },
+          {
+            "title": "المناخ",
+            "text": "تبحث دراسات إقليمية أخرى علاقة الظروف الجوية بأحداث الغبار وطرق ترسبه."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تمثل عينات موقع واحد كل الساحل أو تركيز الجسيمات في الهواء في كل وقت."
+          }
+        ],
+        "sources": [
+          "dust",
+          "dustclim"
+        ],
+        "related": [
+          "shamal_dust_transport",
+          "red_sea_water_circulation",
+          "saudi_rainfall_seasonality",
+          "region_makkah"
+        ],
+        "keywords": "ترسب الغبار على سهل البحر الأحمر التركيب المعدني والانتقال الجوي"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "uwayrid_standing_stone_circles",
+        "title": "دوائر الحجارة القائمة في عويرض: شواهد السكن",
+        "subtitle": "الاستيطان في العصر الحجري الحديث",
+        "category": "الآثار والتاريخ الاجتماعي",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9099,
+          26.6348
+        ],
+        "summary": "وصفت دراسة أثرية منشآت دائرية ذات حجارة قائمة، وقدمت أدلة على السكن طويل الأمد في شمال غرب الجزيرة.",
+        "sections": [
+          {
+            "title": "الشواهد",
+            "text": "تجمع الدراسة بين المسح والتنقيب والمواد المستخرجة."
+          },
+          {
+            "title": "التفسير",
+            "text": "اقترح الباحثون أن الحجارة شكلت جزءًا من أساس مساكن مسقوفة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يثبت هذا شكل كل مسكن أو نمط الإقامة طوال السنة."
+          }
+        ],
+        "sources": [
+          "circles",
+          "rcu"
+        ],
+        "related": [
+          "uwayrid_biosphere",
+          "neolithic_herding",
+          "uwayrid_desert_kites",
+          "khaybar_natah"
+        ],
+        "keywords": "دوائر الحجارة القائمة في عويرض: شواهد السكن الاستيطان في العصر الحجري الحديث"
+      },
+      "anchor": "article:uwayrid_biosphere"
+    },
+    {
+      "article": {
+        "id": "duma_ancient_necropolis",
+        "title": "مدافن دومة الجندل القديمة: سجل الاستيطان",
+        "subtitle": "ربط المدافن بتاريخ الواحة",
+        "category": "الآثار والتاريخ الاجتماعي",
+        "art": "tomb",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "تتناول دراسة أثرية إعادة اكتشاف مدافن دومة القديمة ضمن برنامج بحثي عن تعاقب الاستيطان في الواحة.",
+        "sections": [
+          {
+            "title": "السياق",
+            "text": "تكشف دراسات العمران عن مراحل آشورية ونبطية ومتأخرة."
+          },
+          {
+            "title": "المنهج",
+            "text": "تساعد مقارنة اللقى والعمارة الجنائزية في فهم صلة المدافن بالمستوطنة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تُسقط تواريخ الاستيطان كلها على كل مدفن؛ المعلم للواحة."
+          }
+        ],
+        "sources": [
+          "duma"
+        ],
+        "related": [
+          "oasis_duma",
+          "duma_iron_age_water",
+          "qedar_polity",
+          "dumaitic_script"
+        ],
+        "keywords": "مدافن دومة الجندل القديمة: سجل الاستيطان ربط المدافن بتاريخ الواحة"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "khaybar_mustatil_excavations",
+        "title": "مستطيلات حرة خيبر: نتائج التنقيب ومقارنة الطقوس",
+        "subtitle": "المنشآت الجماعية في العصر الحجري الحديث",
+        "category": "الآثار والتاريخ الاجتماعي",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "summary": "تعرض دراسة منشورة في سبتمبر 2026 نتائج أعمال أثرية بدأت عام 2023 على مستطيلات حرة خيبر.",
+        "sections": [
+          {
+            "title": "الدراسة",
+            "text": "تجمع النتائج بين التنقيب ومقارنة المواد المكتشفة بمنشآت العلا."
+          },
+          {
+            "title": "التفسير",
+            "text": "يرى الباحثون احتمال وجود تقليد طقسي واسع مشترك."
+          },
+          {
+            "title": "الحدود",
+            "text": "يبقى التفسير الطقسي استنتاجًا بحثيًا، لا وصفًا مباشرًا لمعتقدات السكان."
+          }
+        ],
+        "sources": [
+          "mustatil"
+        ],
+        "related": [
+          "khaybar_natah",
+          "mustatils_landscape",
+          "neolithic_herding",
+          "uwayrid_standing_stone_circles"
+        ],
+        "keywords": "مستطيلات حرة خيبر: نتائج التنقيب ومقارنة الطقوس المنشآت الجماعية في العصر الحجري الحديث"
+      },
+      "anchor": "article:khaybar_natah"
+    },
+    {
+      "article": {
+        "id": "wadi_qura_late_antique_village",
+        "title": "قرية وادي القرى في أواخر العصور القديمة",
+        "subtitle": "استيطان بين القرنين الثالث والسابع الميلاديين",
+        "category": "الآثار والتاريخ الاجتماعي",
+        "art": "oasis",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "وثق مشروع دادان قرية من أواخر العصور القديمة جنوب الموقع القديم، وتبحث الدراسة إشغال وادي القرى بين القرنين الثالث والسابع.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "تُدرس بقايا الأبنية والطبقات واللقى معًا."
+          },
+          {
+            "title": "الدلالة",
+            "text": "تضيف النتائج شواهد لفترة كانت قليلة التمثيل أثريًا."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم لواحة دادان ولا يحدد موقع القرية أو حدودها."
+          }
+        ],
+        "sources": [
+          "qura"
+        ],
+        "related": [
+          "dadan_kingdom",
+          "wadi_qura_palaeosoil",
+          "wadi_qura_cotton",
+          "qurh_mabiyat"
+        ],
+        "keywords": "قرية وادي القرى في أواخر العصور القديمة استيطان بين القرنين الثالث والسابع الميلاديين"
+      },
+      "anchor": "article:dadan_kingdom"
+    },
+    {
+      "article": {
+        "id": "dadan_zll_ritual",
+        "title": "نقوش الظل في دادان: الممارسة الطقسية والتوثيق",
+        "subtitle": "قراءة نصوص محلية من الألف الأول قبل الميلاد",
+        "category": "الآثار والتاريخ الاجتماعي",
+        "art": "rock",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.9,
+          26.8
+        ],
+        "summary": "تبحث دراسة في النقوش الدادانية التي تسجل ممارسة يرد اسمها بصيغة ẓll، وتناقش وظيفتها الطقسية والتوثيقية.",
+        "sections": [
+          {
+            "title": "النصوص",
+            "text": "تتضمن بعض الصيغ أسماء ودعوات مرتبطة بأصحاب النقوش."
+          },
+          {
+            "title": "المنهج",
+            "text": "تُقارن الصيغ المتكررة والسياقات اللغوية."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يفترض المقال معنى نهائيًا للمصطلح المختلف في تفسيره."
+          }
+        ],
+        "sources": [
+          "dadan"
+        ],
+        "related": [
+          "dadan_kingdom",
+          "dadanitic_writing",
+          "ociana_corpus",
+          "lihyan_kingdom"
+        ],
+        "keywords": "نقوش الظل في دادان: الممارسة الطقسية والتوثيق قراءة نصوص محلية من الألف الأول قبل الميلاد"
+      },
+      "anchor": "article:dadan_kingdom"
+    },
+    {
+      "article": {
+        "id": "faw_intercultural_landscape",
+        "title": "الفاو: المشهد الثقافي والتبادل عبر الجزيرة",
+        "subtitle": "العمران والمسالك في قراءة التراث العالمي",
+        "category": "الاتصال الثقافي عبر القارات",
+        "art": "route",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          45.17,
+          19.77
+        ],
+        "summary": "يعرض ملف التراث العالمي للفاو مشهدًا ثقافيًا يضم آثارًا متعاقبة للإنسان والمدينة والواحة والمسالك.",
+        "sections": [
+          {
+            "title": "التبادل",
+            "text": "يربط الملف قيمة الموقع باتصالات مع جنوب الجزيرة والشمال الغربي والخليج."
+          },
+          {
+            "title": "المنهج",
+            "text": "تُدرس المدينة ضمن المشهد الأوسع لا بوصفها مباني منفردة."
+          },
+          {
+            "title": "الحدود",
+            "text": "الاتصال الثقافي لا يثبت سيطرة سياسية على جميع المناطق المذكورة."
+          }
+        ],
+        "sources": [
+          "faw"
+        ],
+        "related": [
+          "faw",
+          "faw_oasis_water",
+          "incense_network",
+          "dilmun_faw_corridor"
+        ],
+        "keywords": "الفاو: المشهد الثقافي والتبادل عبر الجزيرة العمران والمسالك في قراءة التراث العالمي"
+      },
+      "anchor": "article:faw"
+    },
+    {
+      "article": {
+        "id": "zarafshan_karakum_exchange",
+        "title": "ممر زرافشان وقرة قوم: شبكات التجارة البرية",
+        "subtitle": "مقارنة المسالك الصحراوية بين آسيا والجزيرة",
+        "category": "الاتصال الثقافي عبر القارات",
+        "art": "route",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          67.03225,
+          39.67905
+        ],
+        "summary": "يوثق ملف اليونسكو ممرًا تاريخيًا يتصل بطرق الحرير ويمتد عبر أودية وصحارى آسيا الوسطى.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "تربط الشبكة مواقع استيطان وتجارة وخدمات للمسافرين."
+          },
+          {
+            "title": "المقارنة",
+            "text": "يتيح الممر مقارنة اقتصاد المحطات مع مسالك الجزيرة العربية."
+          },
+          {
+            "title": "الحدود",
+            "text": "المقارنة لا تثبت طريقًا مباشرًا إلى الجزيرة؛ المعلم لسمرقند."
+          }
+        ],
+        "sources": [
+          "silk"
+        ],
+        "related": [
+          "samarkand_city",
+          "bukhara_city",
+          "incense_network",
+          "indian_ocean_monsoon"
+        ],
+        "keywords": "ممر زرافشان وقرة قوم: شبكات التجارة البرية مقارنة المسالك الصحراوية بين آسيا والجزيرة"
+      },
+      "anchor": "article:samarkand_city"
+    },
+    {
+      "article": {
+        "id": "cairo_pilgrimage_crossroads",
+        "title": "القاهرة التاريخية: العلم والتجارة وطرق الحج",
+        "subtitle": "عمران مدينة عند تقاطع القارات",
+        "category": "الاتصال الثقافي عبر القارات",
+        "art": "route",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "يصف ملف التراث العالمي القاهرة التاريخية بوصفها مركزًا للتجارة والمعرفة وموضعًا على طرق الحج.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "تضم طبقات المدينة مدارس وأسواقًا ومنشآت خدمية وتاريخًا دينيًا متعددًا."
+          },
+          {
+            "title": "الاتصال",
+            "text": "تُدرس القاهرة ضمن الشبكات البرية والبحرية المؤدية إلى الحجاز."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم جدة للصلة الإقليمية وليس موضع القاهرة أو حدودها."
+          }
+        ],
+        "sources": [
+          "cairo"
+        ],
+        "related": [
+          "jeddah",
+          "egyptian_hajj",
+          "cairo_geniza_indian_ocean",
+          "mamluk_hejaz"
+        ],
+        "keywords": "القاهرة التاريخية: العلم والتجارة وطرق الحج عمران مدينة عند تقاطع القارات"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "arabia_pilgrimage_map_19c",
+        "title": "خريطة الجزيرة العربية في القرن التاسع عشر: تمثيل مسالك الحج",
+        "subtitle": "قراءة وثيقة خرائطية تاريخية",
+        "category": "الاتصال الثقافي عبر القارات",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.83,
+          21.42
+        ],
+        "summary": "تحفظ مكتبة قطر الوطنية خريطة بريطانية من منتصف القرن التاسع عشر تعرض الجزيرة ومناطق مجاورة ومسالك للحج.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يميز وصف الوثيقة مسالك من الشام وسيناء والخليج ومجالات أخرى."
+          },
+          {
+            "title": "المنهج",
+            "text": "يجب قراءة اصطلاحات الخريطة ومقاصد إنتاجها قبل مقارنتها بالواقع التاريخي."
+          },
+          {
+            "title": "الحدود",
+            "text": "الخريطة ليست إثباتًا لمسار كل قافلة أو حدود دولة معاصرة."
+          }
+        ],
+        "sources": [
+          "map"
+        ],
+        "related": [
+          "makkah",
+          "syrian_hajj",
+          "egyptian_hajj",
+          "piri_reis_navigation"
+        ],
+        "keywords": "خريطة الجزيرة العربية في القرن التاسع عشر: تمثيل مسالك الحج قراءة وثيقة خرائطية تاريخية"
+      },
+      "anchor": "article:makkah"
+    },
+    {
+      "article": {
+        "id": "hajj_archival_correspondence",
+        "title": "أرشيف الحج في النصف الأول من القرن العشرين",
+        "subtitle": "المراسلات والنقل وخدمات الحجاج",
+        "category": "الاتصال الثقافي عبر القارات",
+        "art": "route",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "تضم مجموعة أرشيفية رقمية مراسلات وتقارير عن الحج إلى مكة والمدينة من سجلات الإدارة البريطانية.",
+        "sections": [
+          {
+            "title": "الموضوعات",
+            "text": "يورد الفهرس موضوعات النقل والصحة والتكاليف وإرشاد الحجاج."
+          },
+          {
+            "title": "المنهج",
+            "text": "تُقرأ الوثائق في سياق الجهة المنتجة وتقارن بالسجلات المحلية."
+          },
+          {
+            "title": "الحدود",
+            "text": "الفهرس لا يمثل تحققًا من كل ادعاء في المراسلات."
+          }
+        ],
+        "sources": [
+          "hajj"
+        ],
+        "related": [
+          "jeddah",
+          "hajj_steamship_era",
+          "hajj_resident_networks",
+          "saudi_diplomacy"
+        ],
+        "keywords": "أرشيف الحج في النصف الأول من القرن العشرين المراسلات والنقل وخدمات الحجاج"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "riyadh_doxiadis_plan",
+        "title": "مخطط دوكسيادس للرياض: التخطيط بين 1968 و1972",
+        "subtitle": "تاريخ التوسع الحضري",
+        "category": "العمران والمؤسسات الحديثة",
+        "art": "industry",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.72,
+          24.64
+        ],
+        "summary": "تبحث دراسات التخطيط العمراني المخطط الاستراتيجي الذي أعده فريق دوكسيادس للرياض بين 1968 و1972.",
+        "sections": [
+          {
+            "title": "السياق",
+            "text": "أُعد المخطط في مرحلة تحول عمراني واقتصادي."
+          },
+          {
+            "title": "التخطيط",
+            "text": "تناقش الدراسات أساليب استيعاب نمو المدينة والتغيرات اللاحقة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا يُخلط بين المخطط المقترح والمدينة التي نُفذت فعليًا."
+          }
+        ],
+        "sources": [
+          "plan",
+          "plan2"
+        ],
+        "related": [
+          "riyadh",
+          "riyadh_urban",
+          "saudi_development_plans",
+          "riyadh_metro"
+        ],
+        "keywords": "مخطط دوكسيادس للرياض: التخطيط بين 1968 و1972 تاريخ التوسع الحضري"
+      },
+      "anchor": "article:riyadh"
+    },
+    {
+      "article": {
+        "id": "saudi_ports_institution",
+        "title": "تنظيم الموانئ السعودية: المؤسسة العامة للموانئ",
+        "subtitle": "الإدارة البحرية والتكامل اللوجستي",
+        "category": "العمران والمؤسسات الحديثة",
+        "art": "port",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "تذكر المصادر المؤسسية إنشاء المؤسسة العامة للموانئ سنة 1976 لتنظيم قطاع الموانئ.",
+        "sections": [
+          {
+            "title": "الشبكة",
+            "text": "تضم الموانئ على البحر الأحمر والخليج مرافق ذات وظائف مختلفة."
+          },
+          {
+            "title": "المؤسسة",
+            "text": "يُدرس تطور الإدارة إلى جانب تطور الأرصفة والنقل."
+          },
+          {
+            "title": "الحدود",
+            "text": "معلم جدة مرجعي؛ لا يعرض المقال طاقات تشغيلية راهنة."
+          }
+        ],
+        "sources": [
+          "ports"
+        ],
+        "related": [
+          "jeddah",
+          "uqayr_port",
+          "yanbu_industry",
+          "north_mining_railway"
+        ],
+        "keywords": "تنظيم الموانئ السعودية: المؤسسة العامة للموانئ الإدارة البحرية والتكامل اللوجستي"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "north_mining_railway",
+        "title": "سكة التعدين الشمالية: ربط المناجم بالساحل",
+        "subtitle": "الفوسفات والبوكسيت وسلاسل النقل",
+        "category": "العمران والمؤسسات الحديثة",
+        "art": "route",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "summary": "توضح شركة الخطوط الحديدية السعودية أن شبكة الشمال تربط مناطق التعدين بمرافق المعالجة والتصدير في رأس الخير.",
+        "sections": [
+          {
+            "title": "السلع",
+            "text": "تشمل حركة الشحن خام الفوسفات والبوكسيت."
+          },
+          {
+            "title": "التكامل",
+            "text": "يرتبط النقل بالتصنيع والموانئ ضمن سلسلة اقتصادية متصلة."
+          },
+          {
+            "title": "الحدود",
+            "text": "المعلم إقليمي ولا يرسم مسار السكك أو طاقتها التشغيلية."
+          }
+        ],
+        "sources": [
+          "rail",
+          "railhist"
+        ],
+        "related": [
+          "phosphate_resources",
+          "bauxite_resources",
+          "region_northern_borders",
+          "saudi_ports_institution"
+        ],
+        "keywords": "سكة التعدين الشمالية: ربط المناجم بالساحل الفوسفات والبوكسيت وسلاسل النقل"
+      },
+      "anchor": "article:region_northern_borders"
+    },
+    {
+      "article": {
+        "id": "jubail_reverse_osmosis",
+        "title": "التناضح العكسي في الجبيل: تطور تقنيات التحلية",
+        "subtitle": "من المحطات الصغيرة إلى التصميم الصناعي",
+        "category": "العمران والمؤسسات الحديثة",
+        "art": "industry",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "summary": "تتناول دراسة هندسية منشورة عام 1998 تصميم محطة للتناضح العكسي في الجبيل، وتذكر بدايات تشغيل هذه التقنية في المملكة منذ 1978.",
+        "sections": [
+          {
+            "title": "التقنية",
+            "text": "تعتمد العملية على أغشية تفصل الماء عن جزء كبير من الأملاح."
+          },
+          {
+            "title": "التاريخ",
+            "text": "تطورت تقنيات التحلية وأحجام المحطات عبر مراحل متعددة."
+          },
+          {
+            "title": "الحدود",
+            "text": "لا تعكس مواصفات دراسة تاريخية أداء المحطات الحالي."
+          }
+        ],
+        "sources": [
+          "ro",
+          "water"
+        ],
+        "related": [
+          "jubail_industry",
+          "desalination_history",
+          "arabian_gulf_water_exchange",
+          "groundwater_resources"
+        ],
+        "keywords": "التناضح العكسي في الجبيل: تطور تقنيات التحلية من المحطات الصغيرة إلى التصميم الصناعي"
+      },
+      "anchor": "article:jubail_industry"
+    },
+    {
+      "article": {
+        "id": "saudi_census_1974",
+        "title": "تعداد 1974: بداية السلسلة الرسمية للتعدادات السعودية",
+        "subtitle": "تاريخ القياس الديموغرافي",
+        "category": "العمران والمؤسسات الحديثة",
+        "art": "industry",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.72,
+          24.64
+        ],
+        "summary": "تذكر الهيئة العامة للإحصاء أن أول تعداد رسمي في المملكة أُجري سنة 1974، وتلاه تعداد 1992 وتعدادات لاحقة.",
+        "sections": [
+          {
+            "title": "السلسلة",
+            "text": "تتيح التعدادات دراسة التغير السكاني وتوزيع المساكن."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تحتاج المقارنة بين الدورات إلى مراعاة التعريفات ومناهج العد."
+          },
+          {
+            "title": "الحدود",
+            "text": "الإعلان التاريخي عن تعداد 2020 كان خطة آنذاك، وليس إثباتًا لتنفيذه في ذلك العام."
+          }
+        ],
+        "sources": [
+          "census"
+        ],
+        "related": [
+          "saudi_census",
+          "riyadh_urban",
+          "saudi_development_plans",
+          "women_education"
+        ],
+        "keywords": "تعداد 1974: بداية السلسلة الرسمية للتعدادات السعودية تاريخ القياس الديموغرافي"
+      },
+      "anchor": "article:riyadh"
+    }
+  ]
+}

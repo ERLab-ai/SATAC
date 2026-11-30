@@ -1,0 +1,183 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261130-e14-01",
+  "baseline_commit": "ef5b5b4a9df340b966efb4db97ac48b80c493b2b",
+  "date": "2026-11-30",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "5b28dedaa8d6636fb75fe839556f92bb599e3a00",
+  "runs": [
+    {
+      "run_id": "h3-20261130-raydah-flora-01",
+      "seed_id": "raydah-flora",
+      "article_id": "raydah_reserve",
+      "definition_id": "flora",
+      "query": "Raydah escarpment Asir Saudi Arabia juniper forest vegetation fog ecology research",
+      "additional_queries": [
+        "\"Climate mitigation potential of forest conservation\" Raydah 2026 e04231",
+        "\"10.1016/j.gecco.2026.e04231\" Raydah abstract repository",
+        "\"Numerical study of fog deposition on vegetation\" Raydah abstract DOI"
+      ],
+      "collection": "biodiversity_living_atlas.v1.json",
+      "collection_blob": "94f4d95809f3b2aee31802930f7d8b99411b1b80",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "ncw",
+          "forests",
+          "land"
+        ]
+      },
+      "sources": {
+        "ncw": {
+          "title": "المركز الوطني لتنمية الحياة الفطرية — المناطق المحمية",
+          "url": "https://www.ncw.gov.sa/protected-areas",
+          "doi": null,
+          "published": "undated; accessed 2026-11-30",
+          "locator": "جرف ريدة: المنطقة المحمية والأنواع النباتية البارزة",
+          "access": "readable_institutional_report"
+        },
+        "fog": {
+          "title": "Numerical study of fog deposition on vegetation for atmosphere-land interactions in semi-arid and arid regions",
+          "url": "https://hero.epa.gov/reference/2467434/",
+          "doi": "10.1016/j.agrformet.2009.11.016",
+          "published": "2010",
+          "locator": "EPA HERO bibliographic record and abstract; publisher indexed Study area and observational data identifies Raydah",
+          "access": "readable_abstract",
+          "study_area_url": "https://www.sciencedirect.com/science/article/abs/pii/S0168192309002810"
+        }
+      },
+      "sections": [
+        {
+          "title": "تنوع النباتات في الغابة الجبلية",
+          "text": "يسجل المركز الوطني لتنمية الحياة الفطرية نحو 348 نوعًا نباتيًا في محمية جرف ريدة، منها العرعر الإفريقي الشرقي والعتم وأنواع من الطلحيات والسدر. ويربط وصف المحمية تنوعها بمنحدرات السروات والأمطار والضباب والتربة الغنية بالمواد العضوية. ويمثل العدد جردًا معلنًا للمحمية، لا تعدادًا ميدانيًا لكل خلية مكانية أو مؤشرًا لاتجاه تغير التنوع عبر الزمن.",
+          "source_ids": [
+            "ncw"
+          ]
+        },
+        {
+          "title": "الضباب وتوازن الماء والحرارة",
+          "text": "استخدمت دراسة منشورة عام 2010 نموذجًا للأرصاد الجوية وآخر للتفاعل بين سطح الأرض والغلاف الجوي لدراسة ترسب مياه الضباب على الغطاء الشجري في البيئة شبه الجافة، مع التركيز على جرف ريدة. وأشارت نتائج المحاكاة إلى أن تبخر الماء من سطح الأوراق قد يقلل حاجة النبات إلى النتح ويخفف الإجهاد الحراري والمائي. وأقر الباحثون بأن نموذج الأرصاد بالغ في تقدير محتوى الضباب من الماء السائل، ولذلك لا تمثل النتائج قياسًا مباشرًا لكمية المياه التي تستفيد منها كل شجرة.",
+          "source_ids": [
+            "fog"
+          ]
+        }
+      ],
+      "scope_note": "المحمية والدراسة النموذجية في جرف ريدة؛ لا تحديد لمواضع الأنواع الحساسة أو تعميم على كل غابات عسير.",
+      "access_limits": [
+        "صفحة KBA تعذر فتحها. دراسة مخزون الكربون 2026 ظهرت في نتائج البحث لكن صفحة الناشر أعادت 403 ونسخة الملخص البديلة تعذر فتحها؛ لم تستخدم نتائجها. استعمل ملخص دراسة الضباب من EPA HERO ووصف منطقة الدراسة المفهرس لدى الناشر، لا النص الكامل. لم تنقل الإحداثيات الظاهرة في مقتطف الناشر."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-saq-groundwater-01",
+      "seed_id": "saq-groundwater",
+      "article_id": "saq_aquifer",
+      "definition_id": "groundwater",
+      "query": "Saq sandstone aquifer Saudi Arabia groundwater recharge hydrogeology monitoring",
+      "additional_queries": [
+        "\"Assessment of modern recharge to arid region aquifers\" Saq DOI 2019"
+      ],
+      "collection": "geology_resources.v1.json",
+      "collection_blob": "c897ce3abb8990a3eea211d2e8b37b6e22bc0ea6",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "water"
+        ]
+      },
+      "sources": {
+        "recharge": {
+          "title": "Assessment of modern recharge to arid region aquifers using an integrated geophysical, geochemical, and remote sensing approach",
+          "url": "https://digitalcommons.uri.edu/cve_facpubs/73/",
+          "doi": "10.1016/j.jhydrol.2018.09.061",
+          "published": "2019-02",
+          "locator": "University of Rhode Island repository, abstract and publisher citation, Journal of Hydrology 569, 600–611",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "تقدير التغذية الحديثة بالمناهج المتكاملة",
+          "text": "جمعت دراسة منشورة عام 2019 بين تحليل نظائر الماء والاستشعار عن بعد ببيانات GRACE ونمذجة الأمطار والجريان (SWAT)، لتمييز منشأ المياه الجوفية وتقدير التغذية الحديثة لنظام الساق. وقدرت التغذية السنوية وفق تحليل GRACE بنحو 5.21 ± 0.10 مليارات متر مكعب خلال 2002–2016، بينما تناولت نمذجة SWAT التغذية المحتملة خلال 1998–2014. تختلف الفترتان والمنهجيتان، ولا تمثل التغذية المحتملة بالضرورة ماءً وصل فعليًا إلى الخزان. لا يُستنتج من هذه التقديرات الإقليمية معدل التجدد في بئر محددة أو حالة الخزان الراهنة.",
+          "source_ids": [
+            "recharge"
+          ]
+        }
+      ],
+      "scope_note": "النظام الإقليمي المدروس في نطاق السعودية، مع عدم مساواة نقطة بريدة بحدود الخزان أو موقع البئر.",
+      "access_limits": [
+        "صفحة الناشر أعادت 403؛ استعمل ملخص مستودع جامعة رود آيلاند. لا اعتماد لنسبة التغذية إلى السحب أو مقارنة رقمية بين مخرجات GRACE وSWAT دون التحقق من الافتراضات والنص الكامل."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261130-mahd-minerals-01",
+      "seed_id": "mahd-minerals",
+      "article_id": "mahd_gold_geology",
+      "definition_id": "minerals_energy",
+      "query": "Mahd adh Dhahab Saudi Arabia gold deposit hydrothermal geology mineralization",
+      "additional_queries": [
+        "Mahd adh Dhahab USGS 1979 Precambrian epithermal gold deposit ofr791190"
+      ],
+      "collection": "geology_resources.v1.json",
+      "collection_blob": "c897ce3abb8990a3eea211d2e8b37b6e22bc0ea6",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "gold",
+          "alter"
+        ]
+      },
+      "sources": {
+        "alter": {
+          "title": "Geology and hydrothermal alteration at the Madh adh Dhahab epithermal precious-metal deposit, Kingdom of Saudi Arabia",
+          "url": "https://pubs.usgs.gov/publication/ofr84640",
+          "doi": "10.3133/ofr84640",
+          "published": "1984",
+          "locator": "USGS publication abstract, Open-File Report 84-640; alternate USGS record explicitly identifies Index ID ofr84640 and DOI",
+          "access": "readable_abstract",
+          "access_url": "https://www.usgs.gov/publications/geology-and-hydrothermal-alteration-madh-adh-dhahab-epithermal-precious-metal-deposit"
+        },
+        "district": {
+          "title": "Geology and ore deposits of the Mahd Adh Dhahab District, Kingdom of Saudi Arabia",
+          "url": "https://www.usgs.gov/publications/geology-and-ore-deposits-mahd-adh-dhahab-district-kingdom-saudi-arabia",
+          "doi": "10.3133/ofr76865",
+          "published": "1976",
+          "locator": "USGS publication abstract, Open-File Report 76-865, historical production periods",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "مراحل التمعدن والتحول الحراري المائي",
+          "text": "ميز تقرير هيئة المسح الجيولوجي الأمريكية لعام 1984 خمس مراحل للتمعدن في مهد الذهب. ووصف عروقًا من الكوارتز تحتوي معادن ثمينة وأساسية، وتغيرات معدنية في الصخور المحيطة بها. وربط معظم التحولات، وفق تفسير الباحثين، بدوران مياه ذات منشأ مطري سخنتها كتلة صخرية نارية من الريوليت. وتساعد هذه التغيرات على تفسير تطور النظام الحراري المائي، دون تحويلها إلى تقدير للاحتياطي أو توصيف لمناطق تعدين جديدة.",
+          "source_ids": [
+            "alter"
+          ]
+        },
+        {
+          "title": "من المورد الجيولوجي إلى تاريخ الاستغلال",
+          "text": "أشار تقرير جيولوجي منشور عام 1976 إلى فترات استغلال تاريخية في مهد الذهب، منها فترة قديمة قدرها بنحو 950 ق.م، وأخرى بين 750 و1258م، وفترة إنتاج موثق بين 1939 و1954م. وميز التقرير بين الإنتاج التاريخي المبكر الذي لم تحدد كميته والإنتاج الحديث المسجل آنذاك. وهذه قراءة للتاريخ وفق التقرير، لا حصر نهائي لفترات النشاط أو بيان عن الإنتاج الراهن.",
+          "source_ids": [
+            "district"
+          ]
+        }
+      ],
+      "scope_note": "مكمن مهد الذهب كما تصفه التقارير الجيولوجية التاريخية؛ لا إحداثيات استخراج أو بيانات إنتاج راهنة أو احتياطيات جديدة.",
+      "access_limits": [
+        "صفحات Publications Warehouse للتقريرين 1979 و1984 أعادت 403؛ قرئ ملخص التقرير 1984 من سجل USGS البديل المطابق لمعرف التقرير وDOI. قرئ ملخص تقرير 1976، لا النص الكامل. لم يستخدم تقرير 1979 لإضافات جديدة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}

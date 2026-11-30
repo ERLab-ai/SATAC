@@ -1,0 +1,242 @@
+{
+  "version": "satac-gap-candidate-pool-v1",
+  "baseline_commit": "4ba1dc3425019c3cce19d9c6e2ceabf7fddad65a",
+  "policy_blob": "5b28dedaa8d6636fb75fe839556f92bb599e3a00",
+  "basis": "Manually reviewed catalog anchors; target definitions without a recorded direct domestic query; not automated geographic membership or a research execution.",
+  "candidates": [
+    {
+      "id": "shamal-weather",
+      "scope": "domestic",
+      "anchor_article_id": "shamal_dust_transport",
+      "definition_id": "weather_patterns",
+      "place_terms": [
+        "شرق السعودية",
+        "Shamal",
+        "Saudi Arabia"
+      ],
+      "query": "Shamal winds eastern Saudi Arabia dust events seasonal circulation observations",
+      "topic_basis": "الرياح الموسمية ونقل الغبار في نطاق شرق المملكة"
+    },
+    {
+      "id": "asir-juniper-change",
+      "scope": "domestic",
+      "anchor_article_id": "juniper_dieback",
+      "definition_id": "environment_change",
+      "place_terms": [
+        "السروات",
+        "Asir",
+        "Al Baha",
+        "Taif"
+      ],
+      "query": "Saudi Arabia Sarawat juniper dieback vegetation change climate water stress field studies",
+      "topic_basis": "التغير البيئي في غابات السروات ضمن نطاق الدراسات السعودية"
+    },
+    {
+      "id": "shield-earth-history",
+      "scope": "domestic",
+      "anchor_article_id": "shield_assembly",
+      "definition_id": "earth_history",
+      "place_terms": [
+        "الدرع العربي",
+        "Arabian Shield"
+      ],
+      "query": "Saudi Arabian Shield Neoproterozoic crustal assembly geochronology terranes",
+      "topic_basis": "تاريخ تكوّن القشرة في الجزء السعودي من الدرع العربي"
+    },
+    {
+      "id": "wajid-palaeolandscape",
+      "scope": "domestic",
+      "anchor_article_id": "wajid_paleozoic_glaciation",
+      "definition_id": "palaeolandscape",
+      "place_terms": [
+        "الواجد",
+        "Wajid",
+        "Saudi Arabia"
+      ],
+      "query": "Saudi Arabia Wajid sandstone Paleozoic glacial deposits palaeolandscape stratigraphy",
+      "topic_basis": "المشاهد الطبيعية القديمة في رواسب مجموعة الواجد"
+    },
+    {
+      "id": "habawnah-watercourses",
+      "scope": "domestic",
+      "anchor_article_id": "wadi_habawnah_water",
+      "definition_id": "watercourses",
+      "place_terms": [
+        "وادي حبونا",
+        "Wadi Habawnah",
+        "Najran"
+      ],
+      "query": "Wadi Habawnah Najran Saudi Arabia drainage hydrology runoff sediment studies",
+      "topic_basis": "تاريخ التصريف المائي في وادي حبونا بنجران"
+    },
+    {
+      "id": "jazan-tectonics",
+      "scope": "domestic",
+      "anchor_article_id": "jazan_salt_diapir",
+      "definition_id": "tectonics",
+      "place_terms": [
+        "جازان",
+        "Jazan salt diapir"
+      ],
+      "query": "Jazan Saudi Arabia salt diapir deformation geodesy structural geology research",
+      "topic_basis": "البنية الملحية وتشوه الأرض في جازان دون تقييم خطر راهن"
+    },
+    {
+      "id": "qassim-rock-units",
+      "scope": "domestic",
+      "anchor_article_id": "qasim_formation_ordinal",
+      "definition_id": "rock_units",
+      "place_terms": [
+        "القصيم",
+        "Qasim Formation"
+      ],
+      "query": "Qasim Formation Saudi Arabia Ordovician stratigraphy sedimentary facies research",
+      "topic_basis": "الوحدات الصخرية وبيئات الترسيب الأردوفيسية في القصيم"
+    },
+    {
+      "id": "falah-education",
+      "scope": "domestic",
+      "anchor_article_id": "al_falah_schools",
+      "definition_id": "education",
+      "place_terms": [
+        "مدارس الفلاح",
+        "Jeddah",
+        "Makkah"
+      ],
+      "query": "Al Falah schools Jeddah Makkah Saudi Arabia education history waqf archival records",
+      "topic_basis": "تاريخ التعليم الأهلي والمؤسسات الوقفية في الحجاز"
+    },
+    {
+      "id": "hejaz-manuscripts",
+      "scope": "domestic",
+      "anchor_article_id": "hejaz_manuscript_lending",
+      "definition_id": "manuscripts",
+      "place_terms": [
+        "الحجاز",
+        "مكة",
+        "Hejaz",
+        "Makkah"
+      ],
+      "query": "Hejaz Makkah Saudi Arabia manuscript libraries historical lending waqf records",
+      "topic_basis": "تاريخ تداول المخطوطات وإعارتها في مكتبات الحجاز"
+    },
+    {
+      "id": "wolf-fauna",
+      "scope": "domestic",
+      "anchor_article_id": "arabian_wolf_genetics",
+      "definition_id": "fauna",
+      "place_terms": [
+        "الذئب العربي",
+        "Arabian wolf",
+        "Saudi Arabia"
+      ],
+      "query": "Arabian wolf Saudi Arabia genetic diversity conservation research",
+      "topic_basis": "التنوع الوراثي وحفظ النوع داخل المملكة دون تحديد مواقع حساسة"
+    },
+    {
+      "id": "falconry-living-heritage",
+      "scope": "domestic",
+      "anchor_article_id": "falconry_heritage",
+      "definition_id": "living_heritage",
+      "place_terms": [
+        "الصقارة",
+        "Saudi Arabia",
+        "Hail"
+      ],
+      "query": "Saudi Arabia falconry intangible heritage knowledge transmission documentation",
+      "topic_basis": "الصقارة بوصفها تراثًا حيًا في السعودية؛ المعلم مرجع لا نطاق حصري"
+    },
+    {
+      "id": "sadu-crafts",
+      "scope": "domestic",
+      "anchor_article_id": "sadu_weaving",
+      "definition_id": "crafts",
+      "place_terms": [
+        "السدو",
+        "Al Sadu",
+        "Saudi Arabia"
+      ],
+      "query": "Saudi Arabia Al Sadu traditional weaving materials techniques oral heritage northern region",
+      "topic_basis": "الحرف النسيجية ومعارف البادية في المملكة"
+    },
+    {
+      "id": "baljurashi-settlement",
+      "scope": "domestic",
+      "anchor_article_id": "baljurashi_local",
+      "definition_id": "settlement",
+      "place_terms": [
+        "بلجرشي",
+        "Baljurashi",
+        "Al Baha"
+      ],
+      "query": "Baljurashi Al Baha Saudi Arabia historical settlements mountain markets heritage research",
+      "topic_basis": "تاريخ الاستيطان والأسواق الجبلية في الباحة"
+    },
+    {
+      "id": "census-population",
+      "scope": "domestic",
+      "anchor_article_id": "saudi_census_1974",
+      "definition_id": "population",
+      "place_terms": [
+        "السعودية",
+        "Saudi Arabia census"
+      ],
+      "query": "Saudi Arabia 1974 1992 population census historical methodology archival statistics",
+      "topic_basis": "تاريخ منهجيات التعداد السكاني السعودي"
+    },
+    {
+      "id": "hejaz-migration",
+      "scope": "domestic",
+      "anchor_article_id": "hajj_resident_networks",
+      "definition_id": "migration",
+      "place_terms": [
+        "الحجاز",
+        "مكة",
+        "جدة",
+        "Hejaz"
+      ],
+      "query": "Hejaz Makkah Jeddah Saudi Arabia historical pilgrim long term residence migration archival studies",
+      "topic_basis": "أشكال الإقامة الطويلة وانتقال السكان المرتبطة بالحج دون افتراض هوية كل مقيم"
+    },
+    {
+      "id": "khawlani-agriculture",
+      "scope": "domestic",
+      "anchor_article_id": "khawlani_coffee",
+      "definition_id": "agriculture",
+      "place_terms": [
+        "البن الخولاني",
+        "جازان",
+        "Khawlani coffee"
+      ],
+      "query": "Khawlani coffee Jazan Saudi Arabia traditional mountain agriculture cultivation knowledge research",
+      "topic_basis": "المعارف الزراعية المرتبطة بالبن في جبال الجنوب"
+    },
+    {
+      "id": "tabuk-landforms",
+      "scope": "domestic",
+      "anchor_article_id": "raised_coral_terraces",
+      "definition_id": "landforms",
+      "place_terms": [
+        "تبوك",
+        "شمال البحر الأحمر",
+        "Tabuk",
+        "Red Sea"
+      ],
+      "query": "Northern Saudi Red Sea raised coral terraces coastal geomorphology dating uplift",
+      "topic_basis": "أشكال الساحل القديمة والمصاطب المرجانية في نطاق شمال المملكة"
+    },
+    {
+      "id": "wajh-maritime",
+      "scope": "domestic",
+      "anchor_article_id": "al_wajh_local",
+      "definition_id": "maritime",
+      "place_terms": [
+        "الوجه",
+        "Al Wajh",
+        "Tabuk"
+      ],
+      "query": "Al Wajh Saudi Arabia Red Sea historic port maritime navigation archival research",
+      "topic_basis": "التاريخ البحري لمرفأ الوجه داخل المملكة"
+    }
+  ]
+}

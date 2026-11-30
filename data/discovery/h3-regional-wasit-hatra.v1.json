@@ -1,0 +1,140 @@
+{
+  "version": "h3-regional-discovery-v1",
+  "baseline_commit": "8186718292afe7e8c95502b36d76445d59d3a827",
+  "verified_run": 46297848935,
+  "date": "2026-11-29",
+  "resolution": 4,
+  "limit": 6,
+  "cost": null,
+  "tool_version": null,
+  "runs": [
+    {
+      "run_id": "h3-20261129-wasit-01",
+      "scope": "regional",
+      "place_terms": [
+        "محافظة واسط",
+        "Wasit Governorate",
+        "Nawmaniyeh"
+      ],
+      "queries": [
+        "Wasit Iraq medieval agriculture irrigation canals historical Wasit Iraq archaeology agriculture medieval Iraq Wasit",
+        "Wasit Iraq archaeological excavations ceramics pottery glass crafts medieval Wasit site Iraq research",
+        "Wasit archaeological survey Tell Yassir hydrography pottery Wasit archaeological survey project results irrigation canals"
+      ],
+      "tasks": [
+        {
+          "cell_id": "842c801ffffffff",
+          "definition_id": "agriculture",
+          "task_id": "ce3a35af8ac59a491d5f4b0bb35dcee840e2a0683ebf0d48374c524741f695e9",
+          "hint": "WASIT_463E321N_S"
+        },
+        {
+          "cell_id": "842c805ffffffff",
+          "definition_id": "crafts",
+          "task_id": "78795974a240f153526caa6a511aa441a4ab0b82f166f09e5be8663209f2093e",
+          "hint": "WASIT_463E321N_S"
+        }
+      ],
+      "sources": {
+        "survey": {
+          "title": "Wasit Archaeological Survey",
+          "url": "https://www.aiwa.unifi.it/vp-25-wasit-archaeological-survey.html",
+          "published": "updated 2026-07-13",
+          "locator": "Attività 2024; Attività 2025",
+          "access": "readable_institutional_report"
+        }
+      },
+      "observations": [
+        {
+          "definition_id": "agriculture",
+          "text": "في موسم 2025 درس فريق مسح محافظة واسط العلاقة بين شبكات الري وتوزيع المستوطنات جنوب النعمانية، مع اهتمام بالفترتين الساسانية والإسلامية. يصف التقرير نطاق البحث لا نتيجة تحدد المحاصيل أو مساحة الري.",
+          "source_ids": [
+            "survey"
+          ]
+        },
+        {
+          "definition_id": "crafts",
+          "text": "في موسم 2024 جُمعت ودرست مواد أثرية يغلب عليها الفخار، إضافة إلى آجر منقوش ونقود وأدوات. لا يثبت العثور على هذه اللقى وجود ورش تصنيع محلية أو تأريخ كل قطعة.",
+          "source_ids": [
+            "survey"
+          ]
+        }
+      ],
+      "coverage": "partial",
+      "disposition": "regional_observation_candidates",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null,
+      "scope_note": "اسم المدينة التاريخية من دليل الجوار فقط؛ البحث في المحافظة الحديثة، لا مضلع الخلية ولا المدينة التاريخية تحديدًا."
+    },
+    {
+      "run_id": "h3-20261129-hatra-01",
+      "scope": "regional",
+      "place_terms": [
+        "الحضر",
+        "Hatra",
+        "Fatha Formation"
+      ],
+      "queries": [
+        "Hatra Iraq geological setting formation geology Hatra archaeological site Iraq limestone geology study",
+        "Hatra Iraq geology archaeological site limestone Fatha formation Sissakian geology monuments Iraq Hatra journal",
+        "Geology of the archeological hills and monuments examples from Iraq Sissakian Hatra Scienpress 2016"
+      ],
+      "tasks": [
+        {
+          "cell_id": "842c16dffffffff",
+          "definition_id": "earth_history",
+          "task_id": "642600f3cb94433fc258b2aa826233451b60466bce55db82d9f79497460972b3",
+          "hint": "hatra_kingdom"
+        }
+      ],
+      "sources": {
+        "geology": {
+          "title": "Geology of the Archeological Hills and Monuments, Examples from Iraq",
+          "url": "https://www.diva-portal.org/smash/get/diva2%3A985804/FULLTEXT01.pdf",
+          "published": "2016",
+          "locator": "pp. 11–12, Hatra, discussion of limestone and Fatha Formation",
+          "access": "readable_pdf_text_screenshot_unavailable"
+        },
+        "unesco": {
+          "title": "UNESCO — Hatra",
+          "url": "https://whc.unesco.org/en/list/277/",
+          "published": "undated page",
+          "locator": "Outstanding Universal Value, Brief synthesis",
+          "access": "readable_institutional_report"
+        }
+      },
+      "coverage": "partial",
+      "disposition": "editorial_enrichment_candidate",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null,
+      "scope_note": "العمر الميوسيني للتكوين الجيولوجي لا يؤرخ إنشاء المدينة ولا يثبت امتداد التكوين في كامل الخلية.",
+      "patch": {
+        "article_id": "hatra_kingdom",
+        "title": "جيولوجيا المكان ومواد البناء",
+        "text": "توضح دراسة جيولوجية منشورة عام 2016 أن الحجر الجيري المستخدم في عدد من منشآت الحضر استُخرج من تكوين الفتحة العائد إلى الميوسين الأوسط في محيط وادي الثرثار. وتصف الدراسة أثر سماكة الطبقات الصخرية في تقسيم كتل البناء. ويبين وصف اليونسكو تنوع مواد العمارة في المدينة واعتمادها على محاجر قريبة. وهكذا تلتقي قصة الأرض القديمة مع تقنيات البناء التاريخية، دون أن يعني عمر الصخور عمر المدينة.",
+        "source_ids": [
+          "geology",
+          "unesco"
+        ]
+      }
+    }
+  ],
+  "unexecuted": [
+    {
+      "task_id": "14284bb9ab4d0af37d53685e352cc7f78e1a9216fb4d9a7539c78b24152c379e",
+      "reason": "لا اسم مرجعي في الدليل أو الجوار لهذه المهمة."
+    },
+    {
+      "task_id": "e47c480d38b7ec2013fa2d17d6547cabeaea968ec9d2775fde7068efa825183e",
+      "reason": "مقال السعودية والأمم المتحدة ليس دليلًا كافيًا لتحديد نطاق بحث السواحل."
+    }
+  ],
+  "prior_run": "h3-20261129-bukhara-01",
+  "access_limits": [
+    "تعذر فتح صفحة MDPI (429) ولم تستخدم في المرشحات.",
+    "تعذر تصوير صفحات PDF 11–12؛ النص المستخرج كان متاحًا، لم تستخدم الصور.",
+    "تعذر فتح بعض روابط البحث الأولية واستبدلت بالصفحات المقروءة."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "classification": "center_samples_not_land_sea_polygon_classification",
+  "land_centers": 2480,
+  "land_centers_with_opposite_neighbor": 259,
+  "land_centers_without_opposite_neighbor": 2221,
+  "metric_records_matched": 2480,
+  "nonland_centers": 803,
+  "nonland_centers_with_opposite_neighbor": 256,
+  "nonland_centers_without_opposite_neighbor": 547,
+  "sample_count": 3283,
+  "scope": "34–60 E; 12–34 N; inherited modern center mask; nonland includes inland water/other nonland",
+  "source_sha256": {
+    "data/cell_metrics.json": "a9330962f405beaea3786a1bb5626c2e2a4db9555bd2a8a64bd4c6126141491f",
+    "data/worldtiles.json": "4c8e268ba75045b73be09b4f2bcabffd955479493b5a6a7bbee4fc21b212b0ed",
+    "prepare_cells.py": "fc9334c309702a76a29e15827bd0ba8381e3b89fd1971d6c643cdda6be9d254d",
+    "prepare_world.py": "ecd9ec87c9f34180628e6c27d1fae392bea69e0fc154da5bdfaddb932618c7eb"
+  }
+}
