@@ -470,6 +470,37 @@ def h3_cell_articles(cell: str,release: UUID=Query(...),
             filters.append("article->'eras' ? %s");args.append(era)
         rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(filters)
                           +" ORDER BY article->>'id' LIMIT 501",args).fetchall()
+        # Independent, release-scoped reference layers. Never infer dates from points.
+        directory_rows=conn.execute("""SELECT entity_id,directory FROM public_read.directory
+            WHERE release_id=%s ORDER BY entity_id LIMIT 2001""",(rid,)).fetchall()
+        geology_rows=conn.execute("""SELECT geology FROM public_read.geology
+            WHERE release_id=%s AND geology->>'type'='volcano'
+            ORDER BY version_id LIMIT 501""",(rid,)).fetchall()
+        geosite_rows=conn.execute("""SELECT topic FROM public_read.extended_topics
+            WHERE release_id=%s AND topic->>'type'='geosite'
+            ORDER BY version_id LIMIT 501""",(rid,)).fetchall()
+    reference_points=[]
+    def add_point(kind, ident, record):
+        try:
+            point=[record["lon"],record["lat"]]
+            if point_cell(point,info["resolution"])!=cell:
+                return
+        except (KeyError,ValueError,TypeError):
+            return
+        name=record.get("name") or record.get("title")
+        if not isinstance(name,str) or not name.strip():
+            return
+        reference_points.append({"kind":kind,"id":str(ident),"name":name,
+                                 "location":point,"role":"reference_point_only"})
+    for item in directory_rows[:2000]:
+        d=item["directory"]
+        add_point(d["collection"]+"_directory",item["entity_id"],d["record"])
+    for item in geology_rows[:500]:
+        d=item["geology"]["record"]
+        add_point("volcano",d["id"],d)
+    for item in geosite_rows[:500]:
+        d=item["topic"]
+        add_point("geosite",d["id"],d["record"])
     keys=("id","title","subtitle","category","art","eras","location","summary","short_name","heritage_status")
     articles=[]
     for r in rows[:500]:
@@ -484,6 +515,8 @@ def h3_cell_articles(cell: str,release: UUID=Query(...),
             "resolution":info["resolution"],"area_km2":info["area_km2"],
             "area_model":info["area_model"],"center_lonlat":info["center_lonlat"],
             "articles":articles,"article_role":"reference_anchor_only",
+            "reference_points":reference_points,"reference_points_role":"reference_point_only",
+            "reference_points_truncated":len(directory_rows)>2000 or len(geology_rows)>500 or len(geosite_rows)>500,
             "truncated":len(rows)>500,"local_presence_asserted":False,
             "temporal_extent_asserted":False,"spatial_domain":"unclassified"}
 
