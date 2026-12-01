@@ -2,6 +2,7 @@ import {useEffect,useState} from 'react';
 import {loadH3Place,loadH3Natural,type H3NaturalPoint,type H3Place} from './H3Display';
 import {placeDefinitions} from './placeDefinitions';
 import {eraLabels} from './legacyVisuals';
+import H3PhysicalProfile from './H3PhysicalProfile';
 function NaturalPoints({cell,release}:{cell:string;release:string}){
  const [points,setPoints]=useState<H3NaturalPoint[]>([]),[cursor,setCursor]=useState<string|null>(null);
  const [complete,setComplete]=useState(false),[started,setStarted]=useState(false),[loading,setLoading]=useState(false),[error,setError]=useState('');
@@ -59,6 +60,7 @@ export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens
  {dated&&<><button className="secondary" aria-pressed={contextual} onClick={()=>setContext(v=>!v)}>{contextual?'إخفاء السياق المرجعي':'استكشف السياق المرجعي دون تغيير السنة'}</button>{contextual&&<p className="muted" data-testid="h3-context-note">المقالات التالية من جميع الحقب الموضوعية، للقراءة السياقية فقط. لا تثبت مطابقة السنة المختارة ولا تضيف معالم إلى الخريطة التاريخية.</p>}</>}
  {dated&&!contextual?<p>يمكن قراءة السياق المرجعي مع بقاء السنة التاريخية المختارة.</p>:!release?<p>لا يوجد إصدار متاح.</p>:error?<p role="alert">{error}</p>:!row?<p role="status">جارٍ تحميل القصص…</p>:<>
  <p>المستوى {row.resolution} · {row.area_km2.toLocaleString('ar',{maximumSignificantDigits:5})} كم² (مساحة H3 المرجعية)</p>
+ <H3PhysicalProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  {row.truncated&&<p role="status">نتيجة جزئية: فُحصت أول 500 مادة مطابقة للحقبة فقط.</p>}
  <p data-testid="h3-topic-count">{rows.length} موضوعًا مرجعيًا</p>
  {!rows.length&&<p>لا توجد نتائج مرجعية ضمن المواد المفحوصة. لا يعني ذلك غياب المعرفة أو الظواهر.</p>}

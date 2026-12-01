@@ -1,0 +1,71 @@
+name: GeoNames combined atlas release rehearsal
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'ops/geonames_release.py'
+      - 'ops/manage.py'
+      - 'data/discovery/geonames-regional-pinned.v1.json'
+      - 'tests/rehearse_geonames_combined_release.py'
+      - '.github/workflows/geonames-combined-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  combined-release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    services:
+      postgis:
+        image: postgis/postgis:16-3.4@sha256:44126d872ac91993766c341e369c539e8196614321765d36a6f1bab0419a5fa5
+        env:
+          POSTGRES_USER: satac_admin
+          POSTGRES_PASSWORD: disposable-ci-only
+          POSTGRES_DB: satac_geonames_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U satac_admin -d satac_geonames_ci"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      SATAC_GEONAMES_REHEARSAL: '1'
+      SATAC_TEST_DSN: postgresql://satac_admin:disposable-ci-only@127.0.0.1:5432/satac_geonames_ci
+      SATAC_READER_DSN: postgresql://geonames_ci_reader:disposable-reader-only@127.0.0.1:5432/satac_geonames_ci
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: |
+          python -m pip install pip==26.3
+          python -m pip install --no-deps -r apps/api/requirements.lock.txt
+          python -m pip install --require-hashes --no-deps --only-binary=:all: -r pipelines/requirements-h3-ci.lock.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: geonames-*-candidate-snapshot
+          path: ${{ runner.temp }}/pinned-artifacts
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 46589083313
+      - name: Collect exact pinned country archives
+        run: |
+          mkdir -p "$RUNNER_TEMP/pinned-archives"
+          for country in SA YE OM AE QA BH KW; do
+            cp "$RUNNER_TEMP/pinned-artifacts/geonames-$country-candidate-snapshot/geonames/$country.zip" "$RUNNER_TEMP/pinned-archives/$country.zip"
+          done
+      - name: Install disposable database migrations
+        env:
+          DB_CONTAINER: ${{ job.services.postgis.id }}
+        run: |
+          for file in db/migrations/*.sql; do
+            docker exec -i "$DB_CONTAINER" psql -U satac_admin -d satac_geonames_ci -v ON_ERROR_STOP=1 < "$file"
+          done
+          docker exec -i "$DB_CONTAINER" psql -U satac_admin -d satac_geonames_ci -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE ROLE geonames_ci_reader LOGIN PASSWORD 'disposable-reader-only' NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS;
+          GRANT satac_reader TO geonames_ci_reader;
+          SQL
+      - name: Rehearse full additive release and H3 full-density scan
+        run: PYTHONPATH=. python tests/rehearse_geonames_combined_release.py "$RUNNER_TEMP/pinned-archives"

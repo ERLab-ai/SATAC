@@ -18,7 +18,7 @@ CMD ["python","-m","uvicorn","apps.api.main:app","--host","0.0.0.0","--port","80
 FROM base AS administration
 COPY pipelines/requirements-h3-ci.lock.txt /tmp/requirements-h3-ci.lock.txt
 RUN python -m pip install --no-cache-dir --require-hashes --no-deps --only-binary=:all: -r /tmp/requirements-h3-ci.lock.txt
-COPY ops/manage.py ops/enrichment_release.py ops/
+COPY ops/manage.py ops/enrichment_release.py ops/geonames_release.py ops/
 COPY db/migrations db/migrations
 COPY pipelines pipelines
 COPY data/migration_samples data/migration_samples
