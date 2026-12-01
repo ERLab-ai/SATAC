@@ -1,7 +1,35 @@
 import {useEffect,useState} from 'react';
-import {loadH3Place,type H3Place} from './H3Display';
+import {loadH3Place,loadH3Natural,type H3NaturalPoint,type H3Place} from './H3Display';
 import {placeDefinitions} from './placeDefinitions';
 import {eraLabels} from './legacyVisuals';
+function NaturalPoints({cell,release}:{cell:string;release:string}){
+ const [points,setPoints]=useState<H3NaturalPoint[]>([]),[cursor,setCursor]=useState<string|null>(null);
+ const [complete,setComplete]=useState(false),[started,setStarted]=useState(false),[loading,setLoading]=useState(false),[error,setError]=useState('');
+ const [request,setRequest]=useState<{after:string|null;attempt:number}|null>(null);
+ const [scanned,setScanned]=useState(0);
+ useEffect(()=>{
+   if(!request)return;
+   const c=new AbortController();
+   setLoading(true);setError('');
+   loadH3Natural(cell,release,request.after,c.signal).then(page=>{
+     if(c.signal.aborted)return;
+     if(page.release_id!==release||page.cell_id!==cell||page.role!=='reference_point_only'||(!page.complete&&(!page.next_after||page.next_after===request.after)))throw Error('invalid page');
+     setPoints(prev=>[...prev,...page.points]);setScanned(prev=>prev+page.scanned_source_points);
+     setCursor(page.next_after);setComplete(page.complete);setStarted(true);
+   }).catch(()=>{if(!c.signal.aborted)setError('تعذر تحميل المعالم الطبيعية.');}).finally(()=>{if(!c.signal.aborted)setLoading(false);});
+   return ()=>c.abort();
+ },[cell,release,request]);
+ function next(){setLoading(true);setRequest(prev=>({after:cursor,attempt:(prev?.attempt??0)+1}));}
+ return <section aria-label="المعالم الطبيعية من GeoNames" data-testid="h3-natural-features">
+ <h3>المعالم الطبيعية والمائية</h3>
+ <p className="muted">نقاط مرجعية من GeoNames، لا حدود للظواهر ولا إثبات لوجودها في سنة تاريخية. ترخيص CC BY 4.0.</p>
+ {started&&<p role="status">{points.length} معلمًا في الخلية{complete?' · اكتمل الفحص':' · نتيجة جزئية'} (فُحص {scanned} سجلًا مصدريًا)</p>}
+ {error&&<p role="alert">{error}</p>}
+ {complete&&!points.length&&<p>لا توجد نقاط من هذا المصدر في الإصدار المختار؛ لا يعني ذلك غياب المعرفة.</p>}
+ <ul className="items">{points.map(p=><li key={p.version_id}><span lang={p.language} dir="auto">{p.name}</span><small>{p.scientific_note}</small><small dir="ltr">{p.location.map(n=>n.toFixed(4)).join(', ')}</small><a href={p.source_url} target="_blank" rel="noopener noreferrer">المصدر: GeoNames</a></li>)}</ul>
+ {!complete&&<button className="secondary" disabled={loading} onClick={next}>{loading?'جارٍ الفحص…':error?'إعادة المحاولة':started?'متابعة فحص المعالم':'استكشف المعالم الطبيعية'}</button>}
+ </section>;
+}
 export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens,onArticle,onClose}:{cell:string;release:string;active:boolean;theme:string;dated:boolean;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void}){
  const [data,setData]=useState<{key:string;value:H3Place}|null>(null),[error,setError]=useState('');
  const [context,setContext]=useState(false);
@@ -47,6 +75,7 @@ export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens
  })}
  </>}
  </section>
+ <NaturalPoints key={release+':'+cell} cell={cell} release={release}/>
  </>}
  </aside>;
 }
