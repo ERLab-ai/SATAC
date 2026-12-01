@@ -25,7 +25,7 @@ REGIONS=("af","as","eu")
 LEVELS=(4,5)
 MAX_ARCHIVE=96*1024*1024
 MAX_RAW=350*1024*1024
-ROOT="https://data.hydrosheds.org/file/HydroBASINS/standard/"
+ROOT="https://data.hydrosheds.org/file/hydrobasins/standard/"
 ATTRIBUTION="HydroBASINS v1c, HydroSHEDS; Lehner, B., Grill, G. (2013), Hydrological Processes 27:2171–2186, doi:10.1002/hyp.9740"
 
 
