@@ -1,0 +1,36 @@
+name: H3 sampled land-area inventory
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/h3_land_area.py'
+      - 'tests/check_h3_land_area.py'
+      - '.github/workflows/h3-land-area.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  land-area:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt numpy==2.2.6 shapely==2.1.2 pyshp==2.3.1
+      - run: PYTHONPATH=. python tests/check_h3_land_area.py
+      - name: Download Natural Earth land polygons
+        run: |
+          mkdir -p "$RUNNER_TEMP/land-area"
+          curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 90 --max-filesize 16777216 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip -o "$RUNNER_TEMP/land-area/ne_10m_land.zip"
+      - name: Compute sampled area and resolution sensitivity
+        run: python -m pipelines.h3_land_area --archive "$RUNNER_TEMP/land-area/ne_10m_land.zip" --output "$RUNNER_TEMP/land-area/h3-land-area.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-land-area-inventory
+          path: ${{ runner.temp }}/land-area/
+          if-no-files-found: error
+          retention-days: 30
