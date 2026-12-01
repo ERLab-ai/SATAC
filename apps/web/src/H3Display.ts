@@ -16,3 +16,11 @@ export type H3ReferencePoint={kind:string;id:string;name:string;location:[number
 export type H3Place={release_id:string;grid_version:string;cell_id:string;resolution:number;area_km2:number;area_model:string;center_lonlat:[number,number];articles:import('./api').ArticleSummary[];article_role:'reference_anchor_only';reference_points?:H3ReferencePoint[];reference_points_role?:'reference_point_only';reference_points_truncated?:boolean;truncated:boolean;spatial_domain:'unclassified'};
 export function loadH3Place(cell:string,release:string,era:string,signal:AbortSignal){return get<H3Place>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/articles',{release,era},signal);}
 export function locateH3Point(lon:number,lat:number,resolution:number,signal:AbortSignal){return get<{grid_version:string;cell_id:string;resolution:number}>('/api/v1/h3/point',{lon:String(((lon+180)%360+360)%360-180),lat:String(lat),resolution:String(resolution)},signal);}
+
+export type H3NaturalPoint={version_id:string;entity_id:string;name:string;language:string;scientific_note:string|null;location:[number,number];source_url:string;role:'reference_point_only'};
+export type H3NaturalPage={release_id:string;cell_id:string;resolution:number;points:H3NaturalPoint[];scanned_source_points:number;next_after:string|null;complete:boolean;role:'reference_point_only';temporal_extent_asserted:false};
+export function loadH3Natural(cell:string,release:string,after:string|null,signal:AbortSignal){
+ const params:Record<string,string>={release,limit:'100'};
+ if(after)params.after=after;
+ return get<H3NaturalPage>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/natural-features',params,signal);
+}
