@@ -4,6 +4,7 @@ import {placeDefinitions} from './placeDefinitions';
 import {eraLabels} from './legacyVisuals';
 import H3PhysicalProfile from './H3PhysicalProfile';
 import H3WaterProfile from './H3WaterProfile';
+import H3GradientProfile from './H3GradientProfile';
 function NaturalPoints({cell,release}:{cell:string;release:string}){
  const [points,setPoints]=useState<H3NaturalPoint[]>([]),[cursor,setCursor]=useState<string|null>(null);
  const [complete,setComplete]=useState(false),[started,setStarted]=useState(false),[loading,setLoading]=useState(false),[error,setError]=useState('');
@@ -62,6 +63,7 @@ export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens
  {dated&&!contextual?<p>يمكن قراءة السياق المرجعي مع بقاء السنة التاريخية المختارة.</p>:!release?<p>لا يوجد إصدار متاح.</p>:error?<p role="alert">{error}</p>:!row?<p role="status">جارٍ تحميل القصص…</p>:<>
  <p>المستوى {row.resolution} · {row.area_km2.toLocaleString('ar',{maximumSignificantDigits:5})} كم² (مساحة H3 المرجعية)</p>
  <H3PhysicalProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
+ <H3GradientProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3WaterProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  {row.truncated&&<p role="status">نتيجة جزئية: فُحصت أول 500 مادة مطابقة للحقبة فقط.</p>}
  <p data-testid="h3-topic-count">{rows.length} موضوعًا مرجعيًا</p>
