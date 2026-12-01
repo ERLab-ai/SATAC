@@ -1,0 +1,57 @@
+name: H3 physical reference asset packaging
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/package_h3_physical_assets.py'
+      - 'pipelines/h3_physical_profiles.py'
+      - 'apps/web/src/H3PhysicalProfile.tsx'
+      - 'apps/web/src/H3PlaceCard.tsx'
+      - '.github/workflows/h3-physical-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: h3-land-area-inventory
+          path: ${{ runner.temp }}/land-area
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 46612120488
+      - uses: actions/download-artifact@v4
+        with:
+          name: h3-physical-relief-inventory
+          path: ${{ runner.temp }}/relief-area
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 46624622041
+      - name: Package pinned measurements without publication
+        run: |
+          python -m pipelines.package_h3_physical_assets \
+            --land-report "$RUNNER_TEMP/land-area/h3-land-area.json" \
+            --relief-report "$RUNNER_TEMP/relief-area/h3-relief-area.json" \
+            --land-archive "$RUNNER_TEMP/land-area/ne_10m_land.zip" \
+            --relief-archive "$RUNNER_TEMP/relief-area/etopo.nc" \
+            --output "$RUNNER_TEMP/physical-candidate"
+      - name: Check packaged assets against real profiles and log sample cells
+        run: |
+          PYTHONPATH=. python tests/check_h3_physical_assets.py "$RUNNER_TEMP/physical-candidate" "$RUNNER_TEMP/relief-area/h3-physical-profiles.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-physical-reference-candidate-v1
+          path: ${{ runner.temp }}/physical-candidate/
+          if-no-files-found: error
+          retention-days: 30
