@@ -1,0 +1,56 @@
+name: H3 gradient reference asset packaging
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/package_h3_gradient_assets.py'
+      - 'pipelines/h3_surface_gradient.py'
+      - 'pipelines/h3_relief_area.py'
+      - 'tests/check_h3_gradient_assets.py'
+      - 'apps/web/src/H3GradientProfile.tsx'
+      - 'apps/web/src/H3PlaceCard.tsx'
+      - '.github/workflows/h3-gradient-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt numpy==2.2.6 netCDF4==1.7.2 cftime==1.6.4.post1
+      - uses: actions/download-artifact@v4
+        with:
+          name: h3-physical-relief-inventory
+          path: ${{ runner.temp }}/relief
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 46624622041
+      - uses: actions/download-artifact@v4
+        with:
+          name: h3-surface-gradient-candidate
+          path: ${{ runner.temp }}/gradient
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 46641609650
+      - name: Recompute and compare original verified gradient report
+        run: |
+          python -m pipelines.h3_surface_gradient --source "$RUNNER_TEMP/relief/etopo.nc" --output "$RUNNER_TEMP/recomputed-gradient.json"
+          cmp "$RUNNER_TEMP/recomputed-gradient.json" "$RUNNER_TEMP/gradient/h3-surface-gradient.json"
+          PYTHONPATH=. python tests/check_h3_gradient_inventory.py "$RUNNER_TEMP/recomputed-gradient.json" "$RUNNER_TEMP/relief/h3-relief-area.json"
+      - name: Package exact reference values
+        run: python -m pipelines.package_h3_gradient_assets --report "$RUNNER_TEMP/recomputed-gradient.json" --output "$RUNNER_TEMP/gradient-candidate"
+      - run: PYTHONPATH=. python tests/check_h3_gradient_assets.py "$RUNNER_TEMP/recomputed-gradient.json" "$RUNNER_TEMP/gradient-candidate"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-gradient-reference-candidate-v1
+          path: ${{ runner.temp }}/gradient-candidate/
+          if-no-files-found: error
+          retention-days: 30
