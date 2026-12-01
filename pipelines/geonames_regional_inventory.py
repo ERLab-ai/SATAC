@@ -26,8 +26,14 @@ def reconcile(root):
         report=json.loads((folder/"map-preview"/(country+".report.json")).read_text(encoding="utf-8"))
         candidates,source=read_country(archive,country)
         candidate_file=folder/"map-preview"/(country+".candidates.jsonl")
+        # Independently reproduce the exact JSONL bytes, rather than accepting
+        # an artifact and its own self-reported hash as sufficient evidence.
+        expected_hash=hashlib.sha256()
+        for candidate in candidates:
+            expected_hash.update((json.dumps(candidate,ensure_ascii=False,sort_keys=True)+"\n").encode("utf-8"))
         if (report["source"]!=source or report["catalog_fingerprint"]!=catalog["catalog_fingerprint"]
             or report["records"]!=len(candidates)
+            or report["candidate_sha256"]!=expected_hash.hexdigest()
             or report["candidate_sha256"]!=hashlib.sha256(candidate_file.read_bytes()).hexdigest()):
             raise ValueError("artifact mismatch: "+country)
         sources[country]=source
