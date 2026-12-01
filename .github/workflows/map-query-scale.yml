@@ -1,0 +1,73 @@
+name: Bounded public map query benchmark
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'apps/api/main.py'
+      - 'tests/rehearse_map_query_scale.py'
+      - '.github/workflows/map-query-scale.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scale:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgis:
+        image: postgis/postgis:16-3.4@sha256:44126d872ac91993766c341e369c539e8196614321765d36a6f1bab0419a5fa5
+        env:
+          POSTGRES_USER: satac_admin
+          POSTGRES_PASSWORD: disposable-ci-only
+          POSTGRES_DB: satac_benchmark
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U satac_admin -d satac_benchmark"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      SATAC_BENCHMARK_ONLY: '1'
+      SATAC_TEST_DSN: postgresql://satac_admin:disposable-ci-only@127.0.0.1:5432/satac_benchmark
+      SATAC_READER_DSN: postgresql://map_ci_reader:disposable-reader-only@127.0.0.1:5432/satac_benchmark
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: bdcc4c01990c54785783f9805739727881ef2a47
+          path: .benchmark-baseline
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: |
+          python -m pip install pip==26.3
+          python -m pip install --no-deps -r apps/api/requirements.lock.txt
+          python -m pip install --require-hashes --no-deps --only-binary=:all: -r pipelines/requirements-h3-ci.lock.txt
+      - name: Install disposable database and scale fixture
+        env:
+          DB_CONTAINER: ${{ job.services.postgis.id }}
+        run: |
+          for file in db/migrations/*.sql; do
+            docker exec -i "$DB_CONTAINER" psql -U satac_admin -d satac_benchmark -v ON_ERROR_STOP=1 < "$file"
+          done
+          docker exec -i "$DB_CONTAINER" psql -U satac_admin -d satac_benchmark -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE ROLE map_ci_reader LOGIN PASSWORD 'disposable-reader-only' NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS;
+          GRANT satac_reader TO map_ci_reader;
+          SQL
+          (printf "SET satac.benchmark_only='on';\n"; cat db/tests/performance_fixture.sql) | docker exec -i "$DB_CONTAINER" psql -U satac_admin -d satac_benchmark -v ON_ERROR_STOP=1
+      - name: Same-host baseline and candidate
+        run: |
+          python pipelines/benchmark_api.py --scale --server-root .benchmark-baseline --output benchmark-results/before.json
+          python pipelines/benchmark_api.py --scale --output benchmark-results/after.json
+          python pipelines/compare_performance.py benchmark-results/before.json benchmark-results/after.json benchmark-results/comparison.json
+      - name: Verify pagination and live masking after benchmark
+        run: PYTHONPATH=. python tests/rehearse_map_query_scale.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: map-query-scale-benchmark
+          path: benchmark-results/
+          if-no-files-found: warn
+          retention-days: 30
