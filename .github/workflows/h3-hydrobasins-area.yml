@@ -5,12 +5,28 @@ on:
     paths:
       - 'pipelines/h3_hydrobasins_area.py'
       - 'tests/check_h3_hydrobasins_area.py'
+      - 'tests/check_h3_hydrobasins_report.py'
+      - 'tests/check_h3_hydrobasins_archives.py'
       - '.github/workflows/h3-hydrobasins-area.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
+  synthetic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt numpy==2.2.6 shapely==2.1.2 pyshp==2.3.1
+      - run: PYTHONPATH=. python tests/check_h3_hydrobasins_area.py
+      - run: PYTHONPATH=. python tests/check_h3_hydrobasins_archives.py
   watershed:
+    needs: synthetic
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -32,6 +48,8 @@ jobs:
       - name: Sample basin memberships at H3-4 and H3-5
         run: |
           python -m pipelines.h3_hydrobasins_area --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json"
+      - name: Validate actual report against source archives
+        run: PYTHONPATH=. python tests/check_h3_hydrobasins_report.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins"
       - uses: actions/upload-artifact@v4
         with:
           name: h3-hydrobasins-candidate
