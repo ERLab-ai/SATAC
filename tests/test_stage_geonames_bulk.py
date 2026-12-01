@@ -47,3 +47,17 @@ class BulkStagePlanTests(unittest.TestCase):
             self.assertEqual(list(iter_plans(path,"SA",checksum,after=7)),[])
             with self.assertRaises(ValueError):
                 list(iter_plans(path,"SA","0"*64))
+
+    def test_resume_excludes_initial_batch_source_ids(self):
+        from pipelines.import_geonames_natural import load
+        initial,_=load()
+        old_id=initial["records"][0]["id"]
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"SA.zip"
+            with zipfile.ZipFile(path,"w") as z:
+                z.writestr("SA.txt",line(1)+line(old_id)+line(old_id+100000000))
+            checksum=hashlib.sha256(path.read_bytes()).hexdigest()
+            plans=list(iter_plans(path,"SA",checksum,limit=1))
+            self.assertEqual([p["records"][0]["source_id"] for p in plans],[1,old_id+100000000])
+            self.assertEqual(plans[0]["remaining"],1)
+            self.assertEqual(list(iter_plans(path,"SA",checksum,after=old_id)),[prepare(path,"SA",checksum,after=old_id)])
