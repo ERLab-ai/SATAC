@@ -1,0 +1,32 @@
+import hashlib
+from pathlib import Path
+import tempfile
+import unittest
+import zipfile
+
+from pipelines.stage_geonames_bulk import prepare
+from test_geonames_bulk_map import line
+
+
+class BulkStagePlanTests(unittest.TestCase):
+    def test_pinned_pagination_and_source_names(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"SA.zip"
+            with zipfile.ZipFile(path,"w") as z:
+                z.writestr("SA.txt",line(1)+line(2,aliases="first,second")+line(3,aliases="وادي أول,وادي آخر"))
+            checksum=hashlib.sha256(path.read_bytes()).hexdigest()
+            plan=prepare(path,"SA",checksum,limit=2)
+            self.assertEqual(plan["entities"],2)
+            self.assertEqual(plan["name_versions"],3)
+            self.assertEqual(plan["next_after"],2)
+            self.assertEqual(plan,prepare(path,"SA",checksum,limit=2))
+            self.assertEqual(sum(n["geometry"] is not None for r in plan["records"] for n in r["names"]),2)
+            last=prepare(path,"SA",checksum,after=plan["next_after"])
+            self.assertEqual(last["entities"],1)
+            self.assertEqual(last["records"][0]["names"][0]["lang"],"en")
+            self.assertIsNone(last["next_after"])
+            self.assertIsNone(last["publication_decision"])
+            with self.assertRaises(ValueError):
+                prepare(path,"SA","0"*64)
+            with self.assertRaises(ValueError):
+                prepare(path,"SA",checksum,limit=501)
