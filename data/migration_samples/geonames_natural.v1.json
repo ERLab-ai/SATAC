@@ -1,0 +1,110 @@
+{
+  "version": "satac-geonames-natural-v1",
+  "retrieved_date": "2026-11-30",
+  "attribution": "GeoNames (https://www.geonames.org/); CC BY 4.0; selected fields and Arabic display labels adapted by SATAC",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "license_source": "https://www.geonames.org/about.html",
+  "crs": "EPSG:4326",
+  "role": "approximate_reference_point_not_extent",
+  "records": [
+    {
+      "id": 399547,
+      "country": "SA",
+      "name_ar": "وادي لهو",
+      "name_source": "Wādī Lahw",
+      "arabic_name_status": "transliterated",
+      "feature_code": "H.WAD",
+      "lon": 43.62833,
+      "lat": 18.96667,
+      "source_url": "https://www.geonames.org/399547"
+    },
+    {
+      "id": 400286,
+      "country": "SA",
+      "name_ar": "وادي مطحر",
+      "name_source": "Wādī Matḩar",
+      "arabic_name_status": "transliterated",
+      "feature_code": "H.WAD",
+      "lon": 37.36833,
+      "lat": 25.82583,
+      "source_url": "https://www.geonames.org/400286"
+    },
+    {
+      "id": 106946,
+      "country": "SA",
+      "name_ar": "وادي الدوير",
+      "name_source": "Wādī adh Dhuwayr",
+      "arabic_name_status": "transliterated",
+      "feature_code": "H.WAD",
+      "lon": 44.25,
+      "lat": 18.48333,
+      "source_url": "https://www.geonames.org/106946"
+    },
+    {
+      "id": 409721,
+      "country": "SA",
+      "name_ar": "وادي جلات الكبير",
+      "name_source": "Wādī Jalāt al Kabīr",
+      "arabic_name_status": "transliterated",
+      "feature_code": "H.WAD",
+      "lon": 40.06111,
+      "lat": 22.11639,
+      "source_url": "https://www.geonames.org/409721"
+    },
+    {
+      "id": 397026,
+      "country": "SA",
+      "name_ar": "خل الغرابة",
+      "name_source": "Khall al Ghurābah",
+      "arabic_name_status": "source",
+      "feature_code": "T.DUNE",
+      "lon": 45.08932,
+      "lat": 25.54338,
+      "source_url": "https://www.geonames.org/397026"
+    },
+    {
+      "id": 104600,
+      "country": "SA",
+      "name_ar": "نازية المُصلّى",
+      "name_source": "Nāziyat al Muşallá",
+      "arabic_name_status": "source",
+      "feature_code": "T.DUNE",
+      "lon": 40.53333,
+      "lat": 29.66667,
+      "source_url": "https://www.geonames.org/104600"
+    },
+    {
+      "id": 106055,
+      "country": "SA",
+      "name_ar": "جزيرة حرقوس",
+      "name_source": "Jazīrat Ḩarqūs",
+      "arabic_name_status": "source",
+      "feature_code": "T.ISL",
+      "lon": 49.68278,
+      "lat": 27.93917,
+      "source_url": "https://www.geonames.org/106055"
+    },
+    {
+      "id": 106748,
+      "country": "SA",
+      "name_ar": "جزر فرح",
+      "name_source": "Jazā‘ir Faraḩ",
+      "arabic_name_status": "transliterated",
+      "feature_code": "T.ISLS",
+      "lon": 40.98566,
+      "lat": 19.27366,
+      "source_url": "https://www.geonames.org/106748"
+    },
+    {
+      "id": 110322,
+      "country": "SA",
+      "name_ar": "جبال الدَّواسر",
+      "name_source": "Jibāl ad Dawāsir",
+      "arabic_name_status": "source",
+      "feature_code": "T.HLL",
+      "lon": 43.07441,
+      "lat": 25.55585,
+      "source_url": "https://www.geonames.org/110322"
+    }
+  ]
+}
