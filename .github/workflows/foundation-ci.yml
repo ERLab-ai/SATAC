@@ -46,7 +46,9 @@ jobs:
         run: python -m pipelines.h3_directory_hints
   database:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    # Full functional, browser, paired scale and access regressions can exceed 20 min.
+    # Only the job budget changes; SQL deadlines and benchmark targets are unchanged.
+    timeout-minutes: 40
     services:
       db:
         image: postgis/postgis:16-3.4@sha256:44126d872ac91993766c341e369c539e8196614321765d36a6f1bab0419a5fa5

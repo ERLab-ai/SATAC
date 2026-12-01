@@ -1,0 +1,39 @@
+name: H3 surface water inventory
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/h3_surface_water.py'
+      - 'pipelines/h3_land_area.py'
+      - 'tests/check_h3_surface_water.py'
+      - '.github/workflows/h3-surface-water.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  surface-water:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt numpy==2.2.6 shapely==2.1.2 pyshp==2.3.1
+      - run: PYTHONPATH=. python tests/check_h3_surface_water.py
+      - name: Download Natural Earth water themes
+        run: |
+          mkdir -p "$RUNNER_TEMP/surface-water"
+          for stem in ne_10m_lakes ne_10m_rivers_lake_centerlines; do
+            curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 90 --max-filesize 16777216 "https://naturalearth.s3.amazonaws.com/10m_physical/$stem.zip" -o "$RUNNER_TEMP/surface-water/$stem.zip"
+          done
+      - name: Compute sampled lake area and mapped centerline length
+        run: python -m pipelines.h3_surface_water --archive-dir "$RUNNER_TEMP/surface-water" --output "$RUNNER_TEMP/surface-water/h3-surface-water.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-surface-water-candidate
+          path: ${{ runner.temp }}/surface-water/
+          if-no-files-found: error
+          retention-days: 30
