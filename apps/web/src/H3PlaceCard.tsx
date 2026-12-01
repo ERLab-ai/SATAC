@@ -23,7 +23,7 @@ function NaturalPoints({cell,release}:{cell:string;release:string}){
  return <section aria-label="المعالم الطبيعية من GeoNames" data-testid="h3-natural-features">
  <h3>المعالم الطبيعية والمائية</h3>
  <p className="muted">نقاط مرجعية من GeoNames، لا حدود للظواهر ولا إثبات لوجودها في سنة تاريخية. ترخيص CC BY 4.0.</p>
- {started&&<p role="status">{points.length} معلمًا في الخلية{complete?' · اكتمل الفحص':' · نتيجة جزئية'} (فُحص {scanned} سجلًا مصدريًا)</p>}
+ {started&&<p role="status">{points.length} معلمًا في الخلية{complete?' · اكتمل الفحص':' · نتيجة جزئية'} (فُحص {scanned} مرشحًا مكانيًا)</p>}
  {error&&<p role="alert">{error}</p>}
  {complete&&!points.length&&<p>لا توجد نقاط من هذا المصدر في الإصدار المختار؛ لا يعني ذلك غياب المعرفة.</p>}
  <ul className="items">{points.map(p=><li key={p.version_id}><span lang={p.language} dir="auto">{p.name}</span><small>{p.scientific_note}</small><small dir="ltr">{p.location.map(n=>n.toFixed(4)).join(', ')}</small><a href={p.source_url} target="_blank" rel="noopener noreferrer">المصدر: GeoNames</a></li>)}</ul>
