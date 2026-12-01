@@ -1,5 +1,7 @@
 """Live-source integration rehearsal, strictly limited to a disposable CI database."""
 import json
+from collections import defaultdict
+from time import perf_counter
 import os
 from pathlib import Path
 import sys
@@ -9,6 +11,7 @@ import psycopg
 from fastapi.testclient import TestClient
 from apps.api.main import app
 from pipelines.geonames_bulk_map import COUNTRIES
+from pipelines.h3_foundation import point_cell,cell_info,point_prefilter_bounds
 from pipelines.geonames_regional_inventory import reconcile
 from pipelines.import_geonames_natural import stage as stage_initial
 from pipelines.stage_geonames_bulk import iter_plans, stage
@@ -102,6 +105,53 @@ def main(root):
         assert first["version_id"] not in {f["properties"]["version_id"] for f in features(BASE,first)}
         for country,sample in samples.items():
             assert sample["version_id"] in {f["properties"]["version_id"] for f in features(NEXT,sample)},country
+        if full:
+            # Compare every real source point against its candidate bounds,
+            # then compare both benchmark cells with independent direct assignment.
+            geo=conn.execute("SELECT version_id,ST_X(geom),ST_Y(geom) FROM knowledge.geometry_attestation").fetchall()
+            benchmark=[]
+            for res in (4,7):
+                grouped=defaultdict(set)
+                bounds={}
+                for vid,lon,lat in geo:
+                    cell=point_cell([lon,lat],res)
+                    if cell not in bounds:
+                        bounds[cell]=point_prefilter_bounds(cell_info(cell,0))
+                    w,s,e,n=bounds[cell]
+                    assert w<=lon<=e and s<=lat<=n,(cell,lon,lat)
+                    grouped[cell].add(str(vid))
+                target=max(grouped,key=lambda c:len(grouped[c])) if res==4 else min(grouped,key=lambda c:len(grouped[c]))
+                expected=grouped[target]
+                cursor=None
+                found=[]
+                timings=[]
+                scanned=0
+                for _ in range(20):
+                    params={"release":str(NEXT),"limit":200}
+                    if cursor:
+                        params["after"]=cursor
+                    start=perf_counter()
+                    response=client.get("/api/v1/h3/cells/"+target+"/natural-features",params=params)
+                    timings.append(round((perf_counter()-start)*1000,1))
+                    assert response.status_code==200,response.text
+                    page=response.json()
+                    assert page["candidate_prefilter"]=="conservative_spherical_cap_bbox"
+                    scanned+=page["scanned_source_points"]
+                    found.extend(p["version_id"] for p in page["points"])
+                    if page["complete"]:
+                        assert page["next_after"] is None
+                        break
+                    assert page["next_after"] and page["next_after"]!=cursor
+                    cursor=page["next_after"]
+                else:
+                    raise AssertionError("pagination did not terminate")
+                assert set(found)==expected and len(found)==len(expected)
+                assert scanned<len(geo)
+                assert len(timings)<9
+                benchmark.append({"resolution":res,"cell":target,"points":len(expected),
+                                  "pages":len(timings),"scanned_candidates":scanned,"page_ms":timings})
+            print(json.dumps({"all_source_points_within_prefilter":len(geo),
+                              "h3_prefilter_benchmarks":benchmark}),flush=True)
         print(json.dumps({"regional_records":report["records"],"baseline_entities":9,
               "full_rehearsal":full,"total_batches":total_batches,"deferred_no_name":deferred,"countries_sampled":sorted(samples),
               "new_entities":entities,"new_name_versions":len(added),
