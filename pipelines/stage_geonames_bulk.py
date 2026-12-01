@@ -18,16 +18,37 @@ def uid(key):
     return uuid5(NS,key)
 
 
-def prepare(archive, country, expected_sha, after=0, limit=MAX_BATCH):
-    if type(after) is not int or after < 0 or type(limit) is not int or not 1 <= limit <= MAX_BATCH:
-        raise ValueError("invalid batch bounds")
+def pinned_rows(archive, country, expected_sha):
     rows, source = read_country(archive,country)
     if source["archive_sha256"] != expected_sha:
         raise ValueError("archive digest mismatch")
     initial,_ = load_initial()
     known = {r["id"] for r in initial["records"]}
-    eligible = [r for r in rows if r["source_id"] > after and r["source_id"] not in known]
-    batch = eligible[:limit]
+    return [r for r in rows if r["source_id"] not in known],source
+
+
+def prepare(archive, country, expected_sha, after=0, limit=MAX_BATCH):
+    if type(after) is not int or after < 0 or type(limit) is not int or not 1 <= limit <= MAX_BATCH:
+        raise ValueError("invalid batch bounds")
+    rows, source = pinned_rows(archive,country,expected_sha)
+    eligible = [r for r in rows if r["source_id"] > after]
+    return build_plan(eligible[:limit],source,after,len(eligible)-min(limit,len(eligible)))
+
+
+def iter_plans(archive, country, expected_sha, after=0, limit=MAX_BATCH):
+    """Read and verify the source once; each batch has the original CLI identity."""
+    if type(after) is not int or after < 0 or type(limit) is not int or not 1 <= limit <= MAX_BATCH:
+        raise ValueError("invalid batch bounds")
+    rows, source = pinned_rows(archive,country,expected_sha)
+    eligible = [r for r in rows if r["source_id"] > after]
+    for offset in range(0,len(eligible),limit):
+        batch=eligible[offset:offset+limit]
+        yield build_plan(batch,source,after,len(eligible)-offset-len(batch))
+        after=batch[-1]["source_id"]
+
+
+def build_plan(batch,source,after,remaining):
+    expected_sha=source["archive_sha256"]
     records = []
     for r in batch:
         ident = str(r["source_id"])
@@ -53,8 +74,8 @@ def prepare(archive, country, expected_sha, after=0, limit=MAX_BATCH):
         records.append({"source_id":r["source_id"],"entity_id":str(eid),"source_url":r["source_url"],
                         "source_line":r["source_line"],"names":names,"disposition":"stage_candidate"})
     return {"format":"satac-geonames-stage-v1","source":source,"records":records,
-            "after":after,"next_after":batch[-1]["source_id"] if len(eligible)>len(batch) else None,
-            "remaining":len(eligible)-len(batch),
+            "after":after,"next_after":batch[-1]["source_id"] if remaining else None,
+            "remaining":remaining,
             "entities":sum(bool(r["names"]) for r in records),
             "name_versions":sum(len(r["names"]) for r in records),
             "publication_decision":None}
