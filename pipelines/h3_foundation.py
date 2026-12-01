@@ -79,6 +79,37 @@ def cell_info(cell, neighbor_radius=1):
             "hierarchy_semantics":"logical_not_exact_geometric_containment"}
 
 
+def point_prefilter_bounds(info):
+    """Conservative spherical-cap candidate bounds, never a containment test.
+
+    A cap of radius <90 degrees is geodesically convex: it contains the
+    minor great-circle boundary arcs joining its enclosed vertices. Inflate
+    the vertex radius for numerical safety. Use no restriction for coarse
+    cells, and no longitude restriction for polar/dateline cases. Direct H3
+    point assignment remains authoritative.
+    """
+    if info["resolution"] < 4:
+        return [-180.0,-90.0,180.0,90.0]
+    lon,lat=map(math.radians,info["center_lonlat"])
+    def angle(point):
+        x,y=map(math.radians,point)
+        a=math.sin((y-lat)/2)**2+math.cos(lat)*math.cos(y)*math.sin((x-lon)/2)**2
+        return 2*math.asin(math.sqrt(max(0.0,min(1.0,a))))
+    # Generous 0.1 degree pad also keeps near-boundary rounding conservative.
+    radius=max(map(angle,info["boundary_lonlat"]))+math.radians(0.1)
+    if radius>=math.pi/2:
+        return [-180.0,-90.0,180.0,90.0]
+    south=max(-90.0,math.degrees(lat-radius))
+    north=min(90.0,math.degrees(lat+radius))
+    if south<=-90 or north>=90:
+        return [-180.0,south,180.0,north]
+    delta=math.asin(min(1.0,math.sin(radius)/math.cos(lat)))
+    west,east=math.degrees(lon-delta),math.degrees(lon+delta)
+    if west<=-180 or east>=180:
+        return [-180.0,south,180.0,north]
+    return [west,south,east,north]
+
+
 def direct_levels(point):
     """Do not derive geographic containment at coarse resolution from a fine ID."""
     return [point_cell(point,r) for r in RESOLUTIONS]
