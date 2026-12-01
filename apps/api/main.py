@@ -527,15 +527,16 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
                         after: UUID | None=None):
     """Release-visible GeoNames points only; direct H3 point assignment, no dates."""
     try:
-        from pipelines.h3_foundation import valid_cell, cell_info, point_cell, load_spec
+        from pipelines.h3_foundation import valid_cell, cell_info, point_cell, load_spec, point_prefilter_bounds
         load_spec()
         info=cell_info(valid_cell(cell),0)
+        west,south,east,north=point_prefilter_bounds(info)
     except (ImportError,OSError):
         raise HTTPException(503,"grid_unavailable") from None
     except ValueError:
         raise HTTPException(422,"invalid_h3_cell") from None
     # Only published, non-withheld references and geometry, never private source tables.
-    # Scan a bounded page of source points; the cursor advances even for a sparse cell.
+    # Scan bounded spatial candidates; direct point_cell remains authoritative.
     scan_limit=5000
     if not H3_SLOTS.acquire(blocking=False):
         raise HTTPException(503,"grid_busy")
@@ -554,7 +555,9 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
                     AND x->>'locator' ~ '^https://www[.]geonames[.]org/[0-9]+ [|]' LIMIT 1) source
                 WHERE c.release_id=%s AND c.payload->>'predicate'='NAME'
                   AND (%s::uuid IS NULL OR c.version_id>%s::uuid)
-                ORDER BY c.version_id LIMIT %s""",(rid,after,after,scan_limit+1)).fetchall()
+                  AND (g->'geometry'->'coordinates'->>0)::double precision BETWEEN %s AND %s
+                  AND (g->'geometry'->'coordinates'->>1)::double precision BETWEEN %s AND %s
+                ORDER BY c.version_id LIMIT %s""",(rid,after,after,west,east,south,north,scan_limit+1)).fetchall()
         points=[]
         scanned=0
         cursor=None
@@ -575,6 +578,7 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
         more=scanned<len(rows)
         return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
                 "points":points,"scanned_source_points":scanned,"next_after":cursor if more else None,
+                "candidate_prefilter":"conservative_spherical_cap_bbox",
                 "complete":not more,"role":"reference_point_only","temporal_extent_asserted":False}
     finally:
         H3_SLOTS.release()
