@@ -1,0 +1,36 @@
+name: GeoNames country snapshot preview
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/geonames_bulk_map.py'
+      - '.github/workflows/geonames-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt
+      - name: Fetch official Saudi country archive
+        run: |
+          mkdir -p "$RUNNER_TEMP/geonames" "$RUNNER_TEMP/map-preview"
+          curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 90 --max-filesize 33554432 https://download.geonames.org/export/dump/SA.zip -o "$RUNNER_TEMP/geonames/SA.zip"
+      - name: Inventory source and H3 gaps
+        run: python -m pipelines.geonames_bulk_map --country SA --archive "$RUNNER_TEMP/geonames/SA.zip" --output "$RUNNER_TEMP/map-preview"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: saudi-geonames-candidate-snapshot
+          path: |
+            ${{ runner.temp }}/map-preview/
+            ${{ runner.temp }}/geonames/SA.zip
+          if-no-files-found: error
+          retention-days: 30
