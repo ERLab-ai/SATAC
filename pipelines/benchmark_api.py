@@ -27,6 +27,16 @@ def measure(client, label, path, params, key, expected, count, warmup):
         t = time.perf_counter()
         response = client.get(path, params=params)
         elapsed = (time.perf_counter()-t)*1000
+        if response.status_code!=200:
+            # Isolated fixtures only. Log status/code and elapsed time, not response payloads.
+            code="unknown"
+            try:
+                candidate=response.json().get("error",{}).get("code")
+                if isinstance(candidate,str) and candidate in ("database_unavailable","map_scan_budget_exceeded","reader_configuration_invalid"):
+                    code=candidate
+            except (ValueError,AttributeError):
+                pass
+            print("BENCHMARK_HTTP_FAILURE "+json.dumps({"case":label,"status":response.status_code,"code":code,"elapsed_ms":round(elapsed,3)}),flush=True)
         response.raise_for_status()
         body = response.json()
         if body.get("release_id") != params["release"]:
@@ -83,7 +93,7 @@ def main():
         ("route","/api/v1/routes/path",{"start":"MAKKA_398E213N_S_JAZI","end":"MADINA_396E244N_S_JAZI"},"meters",392496,20,5)])
     if args.scale:
         assert sum(1 for i in range(10000) if 40<=34+(i%100)*.25<=43 and 20<=12+(i//100)*.22<=24 and 100+(i%10)*100<=550<=199+(i%10)*100)==36
-    server=subprocess.Popen([sys.executable,"-m","uvicorn","apps.api.main:app","--host","127.0.0.1","--port","8765","--no-access-log"],cwd=args.server_root.resolve(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    server=subprocess.Popen([sys.executable,"-m","uvicorn","apps.api.main:app","--host","127.0.0.1","--port","8765","--no-access-log"],cwd=args.server_root.resolve(),stdout=subprocess.DEVNULL,stderr=None)
     try:
         with httpx.Client(base_url="http://127.0.0.1:8765",timeout=15,trust_env=False) as client:
             for _ in range(100):

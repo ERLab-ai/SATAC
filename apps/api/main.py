@@ -1,5 +1,6 @@
 """SATAC public read API candidate. Never connects as database owner."""
 import json
+import logging
 import os
 import re
 from pathlib import Path
@@ -71,6 +72,8 @@ def http_error(request: Request, exc: HTTPException):
 
 @app.exception_handler(psycopg.Error)
 def database_error(request: Request, exc: psycopg.Error):
+    # Record only the standard SQLSTATE; never emit SQL, DSN, payload or error text.
+    logging.getLogger("uvicorn.error").warning("public_read_db_failure sqlstate=%s", exc.sqlstate or "unknown")
     return JSONResponse(status_code=503, content={"error": {"code": "database_unavailable"}})
 
 
@@ -233,7 +236,9 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
             )
             SELECT version_id,CASE WHEN matched IS NOT NULL THEN payload::text END AS raw,matched
             FROM matched ORDER BY version_id"""
-            chunk=conn.execute(sql,[*scan_args,chunk_size,*time_args,*geom_args]).fetchall()
+            # Cursor-dependent selectivity: prevent automatic prepared statements
+            # from switching the later chunks to a generic execution plan.
+            chunk=conn.execute(sql,[*scan_args,chunk_size,*time_args,*geom_args],prepare=False).fetchall()
             rows.extend(r for r in chunk if r["matched"] is not None)
             if len(rows)>limit or len(chunk)<chunk_size:
                 break

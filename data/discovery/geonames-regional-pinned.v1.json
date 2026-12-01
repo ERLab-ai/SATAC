@@ -1,0 +1,43 @@
+{
+  "format": "satac-geonames-pinned-region-v1",
+  "source_run": 46589083313,
+  "records": 40145,
+  "name_versions": 57889,
+  "archives": {
+    "SA": {
+      "sha256": "a4b7343d5aa2c24c285918ca2fb686ae8b5a44dfab2a23858c945112c4fb69fb",
+      "records": 18505,
+      "artifact": 15458332960
+    },
+    "YE": {
+      "sha256": "330b193e7312fd55719d224c76aa03ff52c7efea3265c994df43681e8e971932",
+      "records": 11139,
+      "artifact": 15457628266
+    },
+    "OM": {
+      "sha256": "d175e98ca46bee83b2f07dcdbc6a1527136f57ea5df7c9d9a6b6cb5b3eaae366",
+      "records": 4516,
+      "artifact": 15458960479
+    },
+    "AE": {
+      "sha256": "4b3875302b8e5f1808cda1a8e5c06513a7eaa48c7abe5a6a21cc45c5b9eaa631",
+      "records": 2340,
+      "artifact": 15457754277
+    },
+    "QA": {
+      "sha256": "b80b27e0143ff51241448aa462154b371c9473f44bbccbde0b9ae0e769432bc1",
+      "records": 3076,
+      "artifact": 15458631530
+    },
+    "BH": {
+      "sha256": "9a7ea1b06440fd2e277a3483ff7c5c3315f8c3727044b7831c0690e67db7e16d",
+      "records": 180,
+      "artifact": 15457613153
+    },
+    "KW": {
+      "sha256": "24b290772da6736d2217787eb07d471f0ed0bdd780c91e035dcd2c40f275a04b",
+      "records": 389,
+      "artifact": 15458288176
+    }
+  }
+}
