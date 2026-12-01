@@ -123,6 +123,15 @@ def main():
     sub=p.add_subparsers(dest="command",required=True)
     sub.add_parser("migrate")
     sub.add_parser("stage")
+    for command in ("stage-geonames","propose-geonames-release","publish-geonames-release"):
+        geo=sub.add_parser(command)
+        geo.add_argument("--archive-dir",required=True,type=Path)
+        if command!="stage-geonames":
+            geo.add_argument("--expected-current",required=True,type=UUID)
+        if command=="publish-geonames-release":
+            geo.add_argument("--release",required=True,type=UUID)
+            geo.add_argument("--manifest-sha256",required=True)
+
     enrich=sub.add_parser("enrich", help="Preview or stage recorded article enrichment; never publishes")
     enrich.add_argument("--release",type=UUID,help="Explicit active release for staging; omit for offline preview")
     enrich_plan=sub.add_parser("propose-enrichment-release")
@@ -200,6 +209,9 @@ def main():
                 external=stage_batch(conn,a.release,external=True)
                 result={"expected_release":str(a.release),"count":domestic["count"]+external["count"],
                         "staged":domestic["staged"]+external["staged"],"publication_decision":None}
+        elif a.command in ("stage-geonames","propose-geonames-release","publish-geonames-release"):
+            from ops.geonames_release import run
+            result=run(conn,a)
         elif a.command=="migrate":result=migrate(conn)
         elif a.command=="stage":result=stage(conn)
         elif a.command=="publish-initial":result=publish_initial(conn,a)
