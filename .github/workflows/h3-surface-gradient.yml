@@ -6,6 +6,7 @@ on:
       - 'pipelines/h3_surface_gradient.py'
       - 'pipelines/h3_relief_area.py'
       - 'tests/check_h3_surface_gradient.py'
+      - 'tests/check_h3_gradient_inventory.py'
       - '.github/workflows/h3-surface-gradient.yml'
   workflow_dispatch:
 permissions:
