@@ -1,0 +1,49 @@
+name: H3 water reference asset packaging
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/package_h3_water_assets.py'
+      - 'pipelines/h3_surface_water.py'
+      - 'pipelines/h3_land_area.py'
+      - 'tests/check_h3_water_assets.py'
+      - 'apps/web/src/H3WaterProfile.tsx'
+      - 'apps/web/src/H3PlaceCard.tsx'
+      - '.github/workflows/h3-water-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt numpy==2.2.6 shapely==2.1.2 pyshp==2.3.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: h3-surface-water-candidate
+          path: ${{ runner.temp }}/water-source
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 46673151260
+      - name: Recompute and compare exact original report
+        run: |
+          python -m pipelines.h3_surface_water --archive-dir "$RUNNER_TEMP/water-source" --output "$RUNNER_TEMP/recomputed-water.json"
+          cmp "$RUNNER_TEMP/recomputed-water.json" "$RUNNER_TEMP/water-source/h3-surface-water.json"
+      - name: Package water profiles
+        run: python -m pipelines.package_h3_water_assets --archive-dir "$RUNNER_TEMP/water-source" --output "$RUNNER_TEMP/water-candidate"
+      - name: Check every packaged cell against original report
+        run: PYTHONPATH=. python tests/check_h3_water_assets.py "$RUNNER_TEMP/water-source" "$RUNNER_TEMP/water-candidate"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-water-reference-candidate-v1
+          path: ${{ runner.temp }}/water-candidate/
+          if-no-files-found: error
+          retention-days: 30
