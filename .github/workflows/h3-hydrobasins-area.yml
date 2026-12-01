@@ -27,7 +27,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/hydrobasins" "$RUNNER_TEMP/watershed-report"
           for region in af as eu; do
             file="hybas_${region}_lev05_v1c.zip"
-            curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 180 --max-filesize 100663296 "https://data.hydrosheds.org/file/HydroBASINS/standard/$file" -o "$RUNNER_TEMP/hydrobasins/$file"
+            curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 180 --max-filesize 100663296 "https://data.hydrosheds.org/file/hydrobasins/standard/$file" -o "$RUNNER_TEMP/hydrobasins/$file"
           done
       - name: Sample basin memberships at H3-4 and H3-5
         run: |
