@@ -11,7 +11,7 @@ from apps.api.main import app
 from pipelines.geonames_bulk_map import COUNTRIES
 from pipelines.geonames_regional_inventory import reconcile
 from pipelines.import_geonames_natural import stage as stage_initial
-from pipelines.stage_geonames_bulk import prepare, stage
+from pipelines.stage_geonames_bulk import iter_plans, stage
 
 BASE=UUID("dddd0000-0000-4000-8000-000000000011")
 NEXT=UUID("dddd0000-0000-4000-8000-000000000012")
@@ -37,41 +37,73 @@ def main(root):
         publish(conn,BASE,baseline)
         added=[]
         first=None
+        samples={}
         entities=0
+        deferred=0
+        total_batches=0
+        full=os.environ.get('SATAC_GEONAMES_FULL')=='1'
         for country in COUNTRIES:
             folder=root/("geonames-"+country+"-candidate-snapshot")
             archive=folder/"geonames"/(country+".zip")
-            plan=prepare(archive,country,report["sources"][country]["archive_sha256"])
+            plans=iter_plans(archive,country,report["sources"][country]["archive_sha256"])
             saved=json.loads((folder/"map-preview"/"first-stage-plan.json").read_text())
-            assert saved==plan
-            ids=stage(conn,plan)
-            assert ids==stage(conn,plan)
-            assert len(ids)==plan["name_versions"]
-            added.extend(ids)
-            entities+=plan["entities"]
-            if first is None:
-                first=next(n for r in plan["records"] for n in r["names"] if n["geometry"] is not None)
-            print(json.dumps({"country":country,"staged_entities":plan["entities"],"staged_name_versions":len(ids),"idempotent":True}))
+            country_entities=0
+            country_versions=0
+            country_deferred=0
+            batches=0
+            for plan in plans:
+                if batches==0:
+                    assert saved==plan
+                ids=stage(conn,plan)
+                if batches==0 or plan["next_after"] is None:
+                    assert ids==stage(conn,plan)
+                assert len(ids)==plan["name_versions"]
+                added.extend(ids)
+                country_entities+=plan["entities"]
+                country_versions+=len(ids)
+                country_deferred+=len(plan["records"])-plan["entities"]
+                if batches==0:
+                    sample=next((n for r in plan["records"] for n in r["names"] if n["geometry"] is not None),None)
+                    if sample:
+                        samples[country]=sample
+                        if first is None:
+                            first=sample
+                batches+=1
+                if not full:
+                    break
+            entities+=country_entities
+            deferred+=country_deferred
+            total_batches+=batches
+            print(json.dumps({"country":country,"staged_entities":country_entities,
+                  "staged_name_versions":country_versions,"deferred_no_name":country_deferred,
+                  "batches":batches,"boundary_batch_replay":True}),flush=True)
+        if full:
+            assert entities+deferred+9==report["records"]
+        assert conn.execute("SELECT count(*) FROM knowledge.legacy_crosswalk WHERE namespace='geonames'").fetchone()==(entities+9,)
+        assert conn.execute("SELECT count(*) FROM knowledge.geometry_attestation").fetchone()==(entities+9,)
         assert len(added)==len(set(added))
         assert not set(map(str,baseline)) & set(added)
         assert conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()==(BASE,)
         assert conn.execute("SELECT count(*) FROM public_read.release_claims WHERE release_id=%s",(BASE,)).fetchone()==(len(baseline),)
         assert conn.execute("SELECT count(*) FROM public_read.release_claims WHERE version_id=ANY(%s::uuid[])",([UUID(x) for x in added],)).fetchone()==(0,)
         client=TestClient(app)
-        lon,lat=first["geometry"]
-        bbox=",".join(map(str,[lon-.0001,lat-.0001,lon+.0001,lat+.0001]))
-        def features(release,**extra):
+        def features(release,sample,**extra):
+            lon,lat=sample["geometry"]
+            bbox=",".join(map(str,[lon-.0001,lat-.0001,lon+.0001,lat+.0001]))
             response=client.get("/api/v1/map/features",params={"release":str(release),"bbox":bbox,"limit":200,**extra})
             assert response.status_code==200,response.text
             return response.json()["features"]
-        assert first["version_id"] not in {f["properties"]["version_id"] for f in features(BASE)}
+        assert first["version_id"] not in {f["properties"]["version_id"] for f in features(BASE,first)}
         publish(conn,NEXT,[*baseline,*added])
         assert conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()==(NEXT,)
         assert conn.execute("SELECT count(*) FROM public_read.release_claims WHERE release_id=%s",(NEXT,)).fetchone()==(len(baseline)+len(added),)
-        assert first["version_id"] in {f["properties"]["version_id"] for f in features(NEXT)}
-        assert first["version_id"] not in {f["properties"]["version_id"] for f in features(NEXT,as_of="1000")}
-        assert first["version_id"] not in {f["properties"]["version_id"] for f in features(BASE)}
+        assert first["version_id"] in {f["properties"]["version_id"] for f in features(NEXT,first)}
+        assert first["version_id"] not in {f["properties"]["version_id"] for f in features(NEXT,first,as_of="1000")}
+        assert first["version_id"] not in {f["properties"]["version_id"] for f in features(BASE,first)}
+        for country,sample in samples.items():
+            assert sample["version_id"] in {f["properties"]["version_id"] for f in features(NEXT,sample)},country
         print(json.dumps({"regional_records":report["records"],"baseline_entities":9,
+              "full_rehearsal":full,"total_batches":total_batches,"deferred_no_name":deferred,"countries_sampled":sorted(samples),
               "new_entities":entities,"new_name_versions":len(added),
               "fixture_release_members":len(baseline)+len(added),"idempotent":True,
               "unpublished_isolation":True,"public_map_visible":True,"historical_exclusion":True,
