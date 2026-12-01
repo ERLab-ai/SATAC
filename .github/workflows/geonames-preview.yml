@@ -30,6 +30,12 @@ jobs:
           curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 90 --max-filesize 33554432 https://download.geonames.org/export/dump/${{ matrix.country }}.zip -o "$RUNNER_TEMP/geonames/${{ matrix.country }}.zip"
       - name: Inventory source and H3 gaps
         run: python -m pipelines.geonames_bulk_map --country ${{ matrix.country }} --archive "$RUNNER_TEMP/geonames/${{ matrix.country }}.zip" --output "$RUNNER_TEMP/map-preview"
+      - name: Prepare first digest-pinned staging batch (no DB)
+        run: |
+          archive="$RUNNER_TEMP/geonames/${{ matrix.country }}.zip"
+          checksum=$(sha256sum "$archive" | cut -d ' ' -f 1)
+          python -m pipelines.stage_geonames_bulk --country ${{ matrix.country }} --archive "$archive" --sha256 "$checksum" --limit 500 > "$RUNNER_TEMP/map-preview/first-stage-plan.json"
+          python -c 'import json,sys; d=json.load(open(sys.argv[1])); print({k:d[k] for k in ("entities","name_versions","remaining","next_after","publication_decision")})' "$RUNNER_TEMP/map-preview/first-stage-plan.json"
       - uses: actions/upload-artifact@v4
         with:
           name: geonames-${{ matrix.country }}-candidate-snapshot
