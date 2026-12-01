@@ -189,10 +189,12 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
     if predicate is not None:
         conditions.append("payload->>'predicate'=%s")
         args.append(predicate)
-    if bounds is not None:
-        conditions.append("public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])")
-        args.extend([*bounds, ["possible","certain"] if certainty == "any" else [certainty]])
     if bbox is not None:
+        # Read ordered chunks of the existing access-masked view. Materialize each
+        # bounded chunk once, so temporal and spatial expressions cannot repeatedly
+        # expand the same lateral public projection. Never consult private payloads.
+        # The externally visible cursor is still the last matching claim, not the
+        # internal scan cursor. A request either returns a complete page or errors.
         boxes = parse_bbox(bbox)
         clauses = ["public.ST_Intersects(public.ST_GeomFromGeoJSON(g->'geometry'),public.ST_MakeEnvelope(%s,%s,%s,%s,4326))" for _ in boxes]
         geom_filter = "(g ? 'geometry') AND ("+" OR ".join(clauses)+")"
@@ -200,14 +202,48 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
         if lens is not None:
             geom_filter += " AND g->>'role'=%s"
             geom_args.append(lens)
-        # Only matching, already-public snapshot geometries; no join to private tables.
-        selected = "(SELECT jsonb_agg(g ORDER BY ord) FROM jsonb_array_elements(coalesce(payload->'geometries','[]'::jsonb)) WITH ORDINALITY AS a(g,ord) WHERE "+geom_filter+")"
-        sql = "SELECT version_id,payload::text AS raw,matched FROM (SELECT version_id,payload,"+selected+" AS matched FROM public_read.release_claims WHERE "+" AND ".join(conditions)+") s WHERE matched IS NOT NULL ORDER BY version_id LIMIT %s"
-        params = [*geom_args,*args,limit+1]
+        temporal = "TRUE"
+        time_args = []
+        if bounds is not None:
+            temporal = "public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"
+            time_args = [*bounds, ["possible","certain"] if certainty == "any" else [certainty]]
+        chunk_size = 1024
+        scan_after = None
+        rows = []
+        import time
+        deadline = time.monotonic()+12
+        while len(rows)<=limit:
+            scan_conditions = conditions.copy()
+            scan_args = args.copy()
+            if scan_after is not None:
+                scan_conditions.append("version_id>%s")
+                scan_args.append(scan_after)
+            if time.monotonic()>=deadline:
+                raise HTTPException(503,"map_scan_budget_exceeded")
+            sql = """WITH visible AS MATERIALIZED (
+                SELECT version_id,payload FROM public_read.release_claims WHERE """+" AND ".join(scan_conditions)+"""
+                ORDER BY version_id LIMIT %s
+            ), matched AS MATERIALIZED (
+                SELECT version_id,payload,CASE WHEN """+temporal+""" THEN (
+                    SELECT jsonb_agg(g ORDER BY ord)
+                    FROM jsonb_array_elements(coalesce(payload->'geometries','[]'::jsonb))
+                      WITH ORDINALITY AS a(g,ord)
+                    WHERE """+geom_filter+"""
+                ) END AS matched FROM visible
+            )
+            SELECT version_id,CASE WHEN matched IS NOT NULL THEN payload::text END AS raw,matched
+            FROM matched ORDER BY version_id"""
+            chunk=conn.execute(sql,[*scan_args,chunk_size,*time_args,*geom_args]).fetchall()
+            rows.extend(r for r in chunk if r["matched"] is not None)
+            if len(rows)>limit or len(chunk)<chunk_size:
+                break
+            scan_after=chunk[-1]["version_id"]
     else:
+        if bounds is not None:
+            conditions.append("public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])")
+            args.extend([*bounds, ["possible","certain"] if certainty == "any" else [certainty]])
         sql = "SELECT version_id,payload::text AS raw FROM public_read.release_claims WHERE "+" AND ".join(conditions)+" ORDER BY version_id LIMIT %s"
-        params = [*args,limit+1]
-    rows = conn.execute(sql,params).fetchall()
+        rows = conn.execute(sql,[*args,limit+1]).fetchall()
     page = rows[:limit]
     return rid,page,(str(page[-1]["version_id"]) if len(rows)>limit else None)
 
