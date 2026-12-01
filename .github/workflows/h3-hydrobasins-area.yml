@@ -4,6 +4,10 @@ on:
     branches: [main]
     paths:
       - 'pipelines/h3_hydrobasins_area.py'
+      - 'pipelines/package_h3_hydrobasins_assets.py'
+      - 'tests/check_h3_hydrobasins_assets.py'
+      - 'apps/web/src/H3HydroBASINSProfile.tsx'
+      - 'apps/web/src/H3PlaceCard.tsx'
       - 'tests/check_h3_hydrobasins_area.py'
       - 'tests/check_h3_hydrobasins_report.py'
       - 'tests/check_h3_hydrobasins_archives.py'
@@ -55,6 +59,16 @@ jobs:
           python -m pipelines.h3_hydrobasins_area --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json"
       - name: Validate actual report against source archives
         run: PYTHONPATH=. python tests/check_h3_hydrobasins_report.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins"
+      - name: Package pinned report for reference card
+        run: python -m pipelines.package_h3_hydrobasins_assets --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --output "$RUNNER_TEMP/hydrobasins-candidate"
+      - name: Compare every shard with source report
+        run: PYTHONPATH=. python tests/check_h3_hydrobasins_assets.py "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" "$RUNNER_TEMP/hydrobasins-candidate"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-hydrobasins-reference-candidate-v1
+          path: ${{ runner.temp }}/hydrobasins-candidate/
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: h3-hydrobasins-candidate
