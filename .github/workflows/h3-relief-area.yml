@@ -1,0 +1,47 @@
+name: H3 ETOPO relief inventory
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/h3_relief_area.py'
+      - 'pipelines/h3_physical_profiles.py'
+      - 'tests/check_h3_relief_area.py'
+      - '.github/workflows/h3-relief-area.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  relief-area:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt numpy==2.2.6 netCDF4==1.7.2 cftime==1.6.4.post1
+      - run: PYTHONPATH=. python tests/check_h3_relief_area.py
+      - name: Download bounded NOAA ETOPO subset
+        run: |
+          mkdir -p "$RUNNER_TEMP/relief-area"
+          curl --fail --silent --show-error --globoff --proto '=https' --connect-timeout 15 --max-time 180 --max-filesize 33554432 'https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_60s.nc?z%5B6120:1:7439%5D%5B2040:1:3599%5D' -o "$RUNNER_TEMP/relief-area/etopo.nc"
+      - name: Compute H3 relief measurements
+        run: python -m pipelines.h3_relief_area --source "$RUNNER_TEMP/relief-area/etopo.nc" --output "$RUNNER_TEMP/relief-area/h3-relief-area.json"
+      - uses: actions/download-artifact@v4
+        with:
+          name: h3-land-area-inventory
+          path: ${{ runner.temp }}/land-area
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 46612120488
+      - name: Build independent physical-layer profiles
+        run: python -m pipelines.h3_physical_profiles --land "$RUNNER_TEMP/land-area/h3-land-area.json" --relief "$RUNNER_TEMP/relief-area/h3-relief-area.json" --output "$RUNNER_TEMP/relief-area/h3-physical-profiles.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-physical-relief-inventory
+          path: ${{ runner.temp }}/relief-area/
+          if-no-files-found: error
+          retention-days: 30
