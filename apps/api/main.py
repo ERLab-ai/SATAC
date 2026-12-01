@@ -521,6 +521,65 @@ def h3_cell_articles(cell: str,release: UUID=Query(...),
             "temporal_extent_asserted":False,"spatial_domain":"unclassified"}
 
 
+@app.get("/api/v1/h3/cells/{cell}/natural-features")
+def h3_natural_features(cell: str, release: UUID=Query(...),
+                        limit: int=Query(100,ge=1,le=200),
+                        after: UUID | None=None):
+    """Release-visible GeoNames points only; direct H3 point assignment, no dates."""
+    try:
+        from pipelines.h3_foundation import valid_cell, cell_info, point_cell, load_spec
+        load_spec()
+        info=cell_info(valid_cell(cell),0)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    # Only published, non-withheld references and geometry, never private source tables.
+    # Scan a bounded page of source points; the cursor advances even for a sparse cell.
+    scan_limit=5000
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        with reader() as conn:
+            rid=resolve_release(conn,release)
+            rows=conn.execute("""SELECT c.version_id,c.payload->>'subject_id' AS entity_id,
+                c.payload->>'object_text' AS name,c.payload->>'language' AS language,
+                c.payload->>'scientific_note' AS note,g->'geometry'->'coordinates' AS point,
+                ref->>'locator' AS locator
+                FROM public_read.release_claims c
+                CROSS JOIN LATERAL (SELECT x AS g FROM jsonb_array_elements(coalesce(c.payload->'geometries','[]'::jsonb)) x
+                    WHERE x->>'role'='location' AND x->'geometry'->>'type'='Point' LIMIT 1) geom
+                CROSS JOIN LATERAL (SELECT x AS ref FROM jsonb_array_elements(coalesce(c.payload->'references','[]'::jsonb)) x
+                    WHERE x->>'title' LIKE 'GeoNames — %%'
+                    AND x->>'locator' ~ '^https://www[.]geonames[.]org/[0-9]+ [|]' LIMIT 1) source
+                WHERE c.release_id=%s AND c.payload->>'predicate'='NAME'
+                  AND (%s::uuid IS NULL OR c.version_id>%s::uuid)
+                ORDER BY c.version_id LIMIT %s""",(rid,after,after,scan_limit+1)).fetchall()
+        points=[]
+        scanned=0
+        cursor=None
+        for row in rows[:scan_limit]:
+            scanned+=1
+            cursor=str(row["version_id"])
+            try:
+                match=point_cell(row["point"],info["resolution"])==cell
+            except ValueError:
+                match=False
+            if not match:
+                continue
+            points.append({"version_id":cursor,"entity_id":row["entity_id"],"name":row["name"],
+                "language":row["language"],"scientific_note":row["note"],"location":row["point"],
+                "source_url":row["locator"].split(" | ",1)[0],"role":"reference_point_only"})
+            if len(points)>=limit:
+                break
+        more=scanned<len(rows)
+        return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
+                "points":points,"scanned_source_points":scanned,"next_after":cursor if more else None,
+                "complete":not more,"role":"reference_point_only","temporal_extent_asserted":False}
+    finally:
+        H3_SLOTS.release()
+
+
 @app.get("/api/v1/articles/{slug}")
 def article(slug: str,release: UUID | None=None,include_inbound: bool=False,include_related_anchors: bool=False):
     if not re.fullmatch(r"[a-z0-9_]{1,80}",slug): raise HTTPException(404,"article_not_found")
