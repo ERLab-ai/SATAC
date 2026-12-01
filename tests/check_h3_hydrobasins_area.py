@@ -1,9 +1,24 @@
 """Analytic sampling checks with two overlapping catchment polygons."""
 import math
-from shapely.geometry import box
-from pipelines.h3_hydrobasins_area import sample, LEVELS, RADIUS
+import numpy as np
+from shapely import points, prepare, STRtree
+from shapely.geometry import box, Polygon
+from pipelines.h3_hydrobasins_area import sample, LEVELS, RADIUS, interior_hits
+
+def check_prepared_equivalence():
+    g=np.asarray([Polygon([(0,0),(4,0),(4,4),(0,4)],
+        holes=[[(1,1),(1,3),(3,3),(3,1)]]),box(2,0,5,4)],dtype=object)
+    p=points([0,.5,1,2,3,4,4.5,5,9],[2,2,2,2,.5,2,2,2,9])
+    tree=STRtree(g)
+    expected=set(zip(*tree.query(p,predicate="within")))
+    prepare(g)
+    assert set(zip(*interior_hits(tree,g,p)))==expected=={(1,0),(4,0),(4,1),(5,1),(6,1)}
+    assert len(interior_hits(tree,g,points([9],[9]))[0])==0
+    print("PASS: prepared containment matches within for holes, boundaries, overlap and empty hits")
+
 
 def main():
+    check_prepared_equivalence()
     bounds=(40.,20.,40.2,20.2)
     # 2 of 8 columns only first, 2 overlap, 2 only second, 2 unmatched.
     geometry=[box(40.,20.,40.1,20.2),box(40.05,20.,40.15,20.2)]

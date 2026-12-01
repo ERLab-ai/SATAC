@@ -15,7 +15,7 @@ import zipfile
 import h3
 import numpy as np
 import shapefile
-from shapely import make_valid, points, STRtree
+from shapely import make_valid, points, STRtree, prepare, contains
 from shapely.geometry import box, shape
 
 BOUNDS=(34.,12.,60.,34.)
@@ -84,9 +84,18 @@ def load_archives(folder):
     return geometries,metadata,sources
 
 
+def interior_hits(tree, geometries, sample_points):
+    """BBox candidates refined with prepared contains (inverse of within)."""
+    i,j=tree.query(sample_points)
+    keep=contains(geometries[j],sample_points[i])
+    return i[keep],j[keep]
+
+
 def sample(geometries,metadata,bounds=BOUNDS,step=STEP):
-    if len(geometries)!=len(metadata) or not geometries:
+    if len(geometries)!=len(metadata) or len(geometries)==0:
         raise ValueError("invalid basin index")
+    geometries=np.asarray(geometries,dtype=object)
+    prepare(geometries)
     tree=STRtree(geometries)
     w,s,e,n=bounds
     nx,ny=round((e-w)/step),round((n-s)/step)
@@ -94,7 +103,7 @@ def sample(geometries,metadata,bounds=BOUNDS,step=STEP):
     groups={res:defaultdict(lambda:{"samples":0,"area":0.,"unassigned":0,"unassigned_area":0.,"ambiguous":0,"ambiguous_area":0.,"basins":defaultdict(lambda:[0,0.])}) for res in LEVELS}
     for row in range(ny):
         y=s+(row+.5)*step
-        hits=tree.query(points(xs,np.full(nx,y)),predicate="within")
+        hits=interior_hits(tree,geometries,points(xs,np.full(nx,y)))
         matched=defaultdict(set)
         for i,j in zip(*hits):
             matched[int(i)].add(metadata[int(j)]["basin_id"])

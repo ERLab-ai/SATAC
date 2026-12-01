@@ -8,6 +8,7 @@ on:
       - 'tests/check_h3_hydrobasins_report.py'
       - 'tests/check_h3_hydrobasins_archives.py'
       - '.github/workflows/h3-hydrobasins-area.yml'
+      - 'data/discovery/hydrobasins-level5-v1c.sha256'
   workflow_dispatch:
 permissions:
   contents: read
@@ -45,6 +46,10 @@ jobs:
             file="hybas_${region}_lev05_v1c.zip"
             curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 180 --max-filesize 100663296 "https://data.hydrosheds.org/file/hydrobasins/standard/$file" -o "$RUNNER_TEMP/hydrobasins/$file"
           done
+      - name: Verify pinned source archives
+        run: |
+          cd "$RUNNER_TEMP/hydrobasins"
+          sha256sum --check "$GITHUB_WORKSPACE/data/discovery/hydrobasins-level5-v1c.sha256"
       - name: Sample basin memberships at H3-4 and H3-5
         run: |
           python -m pipelines.h3_hydrobasins_area --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json"
