@@ -1,0 +1,31 @@
+name: NASA POWER climate source discovery
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/discover_nasa_power_climate.py'
+      - 'tests/check_nasa_power_climate_discovery.py'
+      - '.github/workflows/nasa-power-climate-discovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: PYTHONPATH=. python tests/check_nasa_power_climate_discovery.py
+      - name: Acquire bounded regional climatology pilot
+        run: python -m pipelines.discover_nasa_power_climate --output "$RUNNER_TEMP/climate-discovery"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nasa-power-climate-discovery-candidate
+          path: ${{ runner.temp }}/climate-discovery/report.json
+          if-no-files-found: error
+          retention-days: 30
