@@ -1,0 +1,32 @@
+name: USGS mapped geology source discovery
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/discover_usgs_bedrock.py'
+      - 'tests/check_usgs_bedrock_discovery.py'
+      - '.github/workflows/usgs-bedrock-discovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 shapely==2.1.2
+      - run: PYTHONPATH=. python tests/check_usgs_bedrock_discovery.py
+      - name: Acquire source schema, IDs and unsimplified geometry batches
+        run: python -m pipelines.discover_usgs_bedrock --output "$RUNNER_TEMP/bedrock-discovery"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: usgs-bedrock-source-discovery-candidate
+          path: ${{ runner.temp }}/bedrock-discovery/report.json
+          if-no-files-found: error
+          retention-days: 30
