@@ -6,6 +6,12 @@ on:
       - 'pipelines/h3_geologic_provinces.py'
       - 'tests/check_h3_geologic_provinces.py'
       - 'tests/check_h3_geologic_provinces_report.py'
+      - 'pipelines/package_h3_geologic_provinces.py'
+      - 'tests/check_h3_geologic_province_assets.py'
+      - 'tests/check_h3_geology_ui.mjs'
+      - 'apps/web/src/h3GeologyProfileValidation.ts'
+      - 'apps/web/src/H3GeologyProfile.tsx'
+      - 'apps/web/src/H3PlaceCard.tsx'
       - '.github/workflows/h3-geologic-provinces.yml'
   workflow_dispatch:
 permissions:
@@ -37,6 +43,21 @@ jobs:
         run: python -m pipelines.h3_geologic_provinces --source "$RUNNER_TEMP/geology-source/provinces.geojson" --ids "$RUNNER_TEMP/geology-source/ids.json" --output "$RUNNER_TEMP/geology-candidate/h3-geologic-provinces.json"
       - name: Independently verify source identity and every H3 sample grid cell
         run: PYTHONPATH=. python tests/check_h3_geologic_provinces_report.py --report "$RUNNER_TEMP/geology-candidate/h3-geologic-provinces.json" --source "$RUNNER_TEMP/geology-source/provinces.geojson" --ids "$RUNNER_TEMP/geology-source/ids.json" --output "$RUNNER_TEMP/geology-candidate/verification.json"
+      - name: Package the verified province report
+        run: python -m pipelines.package_h3_geologic_provinces --report "$RUNNER_TEMP/geology-candidate/h3-geologic-provinces.json" --output "$RUNNER_TEMP/geology-reference"
+      - name: Compare all shards and source metadata
+        run: PYTHONPATH=. python tests/check_h3_geologic_province_assets.py "$RUNNER_TEMP/geology-candidate/h3-geologic-provinces.json" "$RUNNER_TEMP/geology-reference"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate every profile with the frontend parser
+        run: node --experimental-strip-types tests/check_h3_geology_ui.mjs "$RUNNER_TEMP/geology-reference"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-geologic-provinces-reference-candidate-v1
+          path: ${{ runner.temp }}/geology-reference/
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: h3-geologic-provinces-discovery-candidate
