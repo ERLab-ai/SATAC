@@ -8,6 +8,7 @@ on:
       - 'pipelines/compare_soilgrids_native.py'
       - 'pipelines/soilgrids_vrt_rect.py'
       - 'tests/check_soilgrids_vrt_rect.py'
+      - 'tests/check_soilgrids_scoped_geometry.py'
       - 'tests/check_soilgrids_native_comparison.py'
       - 'tests/check_soilgrids_native_flow.py'
       - '.github/workflows/soilgrids-ph-discovery.yml'
@@ -28,6 +29,7 @@ jobs:
       - run: python -m pip install numpy==2.2.6 rasterio==1.4.3 pyproj==3.7.1
       - run: PYTHONPATH=. python tests/check_soilgrids_ph_discovery.py
       - run: PYTHONPATH=. python tests/check_soilgrids_vrt_rect.py
+      - run: PYTHONPATH=. python tests/check_soilgrids_scoped_geometry.py
       - run: PYTHONPATH=. python tests/check_soilgrids_native_comparison.py
       - run: PYTHONPATH=. python tests/check_soilgrids_native_flow.py
       - name: Compare official native VRT subsets with WCS

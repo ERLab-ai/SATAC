@@ -63,3 +63,25 @@ def rectangle_evidence(root, windows):
                     selected_fractional[key] += 1
     return {"counts": {tag: dict(c) for tag, c in counts.items()}, "examples": examples,
             "fractional_sources_intersecting_windows": dict(selected_fractional)}
+
+
+def scoped_rectangles(source, windows, size):
+    """Validate geometry globally; exclude non-native mappings only far outside pilot.
+
+    No rounding or VRT execution. A one-pixel guard around each pilot window
+    also rejects non-native mappings that touch or approach its edges.
+    """
+    from fractions import Fraction
+    src = decimal_rect(source.find("SrcRect"))
+    dst = decimal_rect(source.find("DstRect"))
+    x, y, w, h = map(Fraction, dst)
+    if x+w > size[0] or y+h > size[1]:
+        raise ValueError("destination outside global extent")
+    fractional = any(v != v.to_integral_value() for v in src+dst)
+    resized = src[2:] != dst[2:]
+    if not fractional and not resized:
+        return tuple(map(int, src)), tuple(map(int, dst))
+    for key, (a, b, c, d) in windows.items():
+        if x <= a+c+1 and x+w >= a-1 and y <= b+d+1 and y+h >= b-1:
+            raise ValueError("non-native source mapping near pilot: " + key)
+    return None

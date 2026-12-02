@@ -17,7 +17,7 @@ from rasterio.io import MemoryFile
 from rasterio.windows import Window
 from pyproj import CRS, Transformer
 
-from pipelines.soilgrids_vrt_rect import rect, rectangle_evidence
+from pipelines.soilgrids_vrt_rect import scoped_rectangles, rectangle_evidence
 from pipelines.discover_soilgrids_ph import (
     COVERAGES, DEPTHS, STATS, PROJ, ATTRIBUTION, query, xml, raster_diagnostics, audit
 )
@@ -106,7 +106,7 @@ def path_evidence(root,coverage):
     return result
 
 
-def parse_manifest(raw,coverage,windows):
+def parse_manifest(raw,coverage,windows,excluded=None):
     root=xml(raw)
     require(root.tag=="VRTDataset" and root.get("subClass") is None,"VRT contract")
     require((int(root.get("rasterXSize","0")),int(root.get("rasterYSize","0")))==SIZE,"global dimensions")
@@ -121,11 +121,15 @@ def parse_manifest(raw,coverage,windows):
         if e.tag in ("NoDataValue","ColorInterp","Description","Metadata"):continue
         require(e.tag=="ComplexSource","unsupported VRT element")
         count+=1
-        dst=rect(e.find("DstRect"));src=rect(e.find("SrcRect"))
-        require(dst[2:]==src[2:] and dst[0]+dst[2]<=SIZE[0] and dst[1]+dst[3]<=SIZE[1],"source resampling or extent")
         require(e.findtext("NODATA")=="-32768" and e.findtext("SourceBand")=="1","source nodata/band")
         require(all(child.tag in ("SourceFilename","SourceBand","SourceProperties","SrcRect","DstRect","NODATA") for child in e),"unsupported source transform")
         name=source_path(e.find("SourceFilename"),coverage)
+        mapping=scoped_rectangles(e,windows,SIZE)
+        if mapping is None:
+            if excluded is not None:
+                excluded.append({"source":name,"src":dict(e.find("SrcRect").attrib),"dst":dict(e.find("DstRect").attrib)})
+            continue
+        src,dst=mapping
         for key,w in windows.items():
             overlap=intersection(dst,w)
             if overlap:selected[key].append((name,src,dst,overlap))
@@ -221,7 +225,9 @@ def discover(output):
                                  "source_path_evidence":path_evidence(root,coverage),
                                  "rectangle_evidence":rectangle_evidence(root,windows)}
             try:
-                selected,count=parse_manifest(raw,coverage,windows)
+                excluded=[]
+                manifests[coverage]["excluded_remote_non_native_mappings"]=excluded
+                selected,count=parse_manifest(raw,coverage,windows,excluded)
             except Exception:
                 # Preserve the exact bounded public source manifest as inert XML
                 # for diagnosis, never open as an executable GDAL VRT.

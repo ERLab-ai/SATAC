@@ -53,6 +53,12 @@ def main():
     raw_manifest=manifest(source("tileSG-017-028",0,0)+source("tileSG-018-028",10,10))
     chosen,n=parse_manifest(raw_manifest,coverage,windows)
     assert n==2 and chosen=={"test":[(good,(0,0,2,2),(0,0,2,2),(1,1,1,1))]}
+    excluded=[]
+    distant=raw_manifest.replace(b'<DstRect xOff="10" yOff="10" xSize="2"',b'<DstRect xOff="10.5" yOff="10" xSize="4"')
+    assert parse_manifest(distant,coverage,windows,excluded)==(chosen,n)
+    assert len(excluded)==1 and excluded[0]["dst"]["xOff"]=="10.5"
+    reject(lambda:parse_manifest(distant.replace(b'xOff="10.5"',b'xOff="4.5"').replace(b'yOff="10"',b'yOff="1"'),coverage,windows))
+    reject(lambda:parse_manifest(distant.replace(b'tileSG-018-028_1-2.tif',b'../tileSG-018-028_1-2.tif'),coverage,windows))
     for bad in (raw_manifest.replace(b"<NoDataValue>-32768",b"<NoDataValue>0"),
                 raw_manifest.replace(b"<NODATA>-32768",b"<NODATA>0"),
                 raw_manifest.replace(b'<DstRect xOff="0" yOff="0" xSize="2"',b'<DstRect xOff="0" yOff="0" xSize="3"'),
