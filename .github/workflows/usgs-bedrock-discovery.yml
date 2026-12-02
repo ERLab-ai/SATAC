@@ -8,6 +8,12 @@ on:
       - 'pipelines/h3_mapped_geology.py'
       - 'tests/check_h3_mapped_geology.py'
       - 'tests/check_h3_mapped_geology_report.py'
+      - 'pipelines/package_h3_mapped_geology.py'
+      - 'tests/check_h3_mapped_geology_assets.py'
+      - 'tests/check_h3_mapped_geology_ui.mjs'
+      - 'apps/web/src/H3MappedGeologyProfile.tsx'
+      - 'apps/web/src/h3MappedGeologyValidation.ts'
+      - 'apps/web/src/H3PlaceCard.tsx'
       - '.github/workflows/usgs-bedrock-discovery.yml'
   workflow_dispatch:
 permissions:
@@ -34,6 +40,21 @@ jobs:
           python -m pipelines.h3_mapped_geology --discovery-dir "$RUNNER_TEMP/bedrock-discovery" --output "$RUNNER_TEMP/mapped-geology-candidate/h3-mapped-geology.json"
       - name: Independently verify cell grid and GLG conservation
         run: PYTHONPATH=. python tests/check_h3_mapped_geology_report.py --report "$RUNNER_TEMP/mapped-geology-candidate/h3-mapped-geology.json" --discovery "$RUNNER_TEMP/bedrock-discovery/report.json" --output "$RUNNER_TEMP/mapped-geology-candidate/verification.json"
+      - name: Package pinned mapped geology reference
+        run: python -m pipelines.package_h3_mapped_geology --report "$RUNNER_TEMP/mapped-geology-candidate/h3-mapped-geology.json" --output "$RUNNER_TEMP/mapped-geology-reference"
+      - name: Verify every shard and legend entry
+        run: PYTHONPATH=. python tests/check_h3_mapped_geology_assets.py "$RUNNER_TEMP/mapped-geology-candidate/h3-mapped-geology.json" "$RUNNER_TEMP/mapped-geology-reference"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check frontend parser against all real profiles
+        run: node --experimental-strip-types tests/check_h3_mapped_geology_ui.mjs "$RUNNER_TEMP/mapped-geology-reference"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-mapped-geology-reference-candidate-v1
+          path: ${{ runner.temp }}/mapped-geology-reference/
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: h3-mapped-geology-candidate
