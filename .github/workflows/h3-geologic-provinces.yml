@@ -5,6 +5,7 @@ on:
     paths:
       - 'pipelines/h3_geologic_provinces.py'
       - 'tests/check_h3_geologic_provinces.py'
+      - 'tests/check_h3_geologic_provinces_report.py'
       - '.github/workflows/h3-geologic-provinces.yml'
   workflow_dispatch:
 permissions:
@@ -28,8 +29,14 @@ jobs:
           layer='https://services.arcgis.com/v01gqwM5QqNysAAi/ArcGIS/rest/services/Arabian_Geology/FeatureServer/0'
           curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 180 --max-filesize 1048576 "$layer/query?where=1%3D1&returnIdsOnly=true&f=json" -o "$RUNNER_TEMP/geology-source/ids.json"
           curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 180 --max-filesize 134217728 "$layer/query?where=1%3D1&outFields=OBJECTID%2CNAME%2CPNUM%2CCODE%2CPRV2BG_ID&returnGeometry=true&outSR=4326&orderByFields=OBJECTID&f=geojson" -o "$RUNNER_TEMP/geology-source/provinces.geojson"
+      - name: Verify pinned source response bytes
+        run: |
+          cd "$RUNNER_TEMP/geology-source"
+          printf '%s\n' 'bcdb41047b9fd3f2a84cbf143bc5a916017f74feac9fcd9898cd091ecc50f3d1  provinces.geojson' '8f10fb7f84ab6908bc5a4be1d238ad91330231372c0d38ba69b5b30ad3a6f25d  ids.json' | sha256sum --check -
       - name: Sample full source province geometry
         run: python -m pipelines.h3_geologic_provinces --source "$RUNNER_TEMP/geology-source/provinces.geojson" --ids "$RUNNER_TEMP/geology-source/ids.json" --output "$RUNNER_TEMP/geology-candidate/h3-geologic-provinces.json"
+      - name: Independently verify source identity and every H3 sample grid cell
+        run: PYTHONPATH=. python tests/check_h3_geologic_provinces_report.py --report "$RUNNER_TEMP/geology-candidate/h3-geologic-provinces.json" --source "$RUNNER_TEMP/geology-source/provinces.geojson" --ids "$RUNNER_TEMP/geology-source/ids.json" --output "$RUNNER_TEMP/geology-candidate/verification.json"
       - uses: actions/upload-artifact@v4
         with:
           name: h3-geologic-provinces-discovery-candidate
