@@ -45,6 +45,7 @@ def reproduce(folder,output):
     run("tests/check_h3_hydrobasins_archives.py")
     run("-m","pipelines.h3_hydrobasins_area","--archive-dir",folder,"--output",report)
     run("tests/check_h3_hydrobasins_report.py","--report",report,"--archive-dir",folder)
+    run("tests/check_h3_hydrobasins_geometry.py","--report",report,"--archive-dir",folder,"--output",output/"geometry-audit.json")
     run("tests/check_h3_hydrobasins_topology.py","--report",report,"--archive-dir",folder,"--output",output/"topology-audit.json")
     run("-m","pipelines.package_h3_hydrobasins_assets","--report",report,"--output",assets)
     run("tests/check_h3_hydrobasins_assets.py",report,assets)
@@ -57,7 +58,7 @@ def reproduce(folder,output):
     evidence={"format":"satac-hydrobasins-local-reproduction-v1","source_pins":pins,
               "report_sha256":digest,"versions":{"python":sys.version.split()[0],"h3":h3.versions(),
               "numpy":numpy.__version__,"shapely":shapely.__version__,"pyshp":shapefile.__version__},
-              "checks_passed":["source_pins","synthetic_area","synthetic_archives","actual_sampling","report_validation","topology_audit","packaging","all_shard_comparison"],
+              "checks_passed":["source_pins","synthetic_area","synthetic_archives","actual_sampling","report_validation","independent_sample_geometry","topology_audit","packaging","all_shard_comparison"],
               "publication_decision":None}
     (output/"verification.json").write_text(json.dumps(evidence,sort_keys=True,allow_nan=False)+"\n")
     print(json.dumps(evidence,sort_keys=True))

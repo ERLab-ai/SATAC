@@ -7,6 +7,7 @@ on:
       - 'pipelines/package_h3_hydrobasins_assets.py'
       - 'tests/check_h3_hydrobasins_assets.py'
       - 'tests/check_h3_hydrobasins_topology.py'
+      - 'tests/check_h3_hydrobasins_geometry.py'
       - 'pipelines/reproduce_h3_hydrobasins.py'
       - 'apps/web/src/H3HydroBASINSProfile.tsx'
       - 'apps/web/src/H3PlaceCard.tsx'
@@ -67,6 +68,8 @@ jobs:
           python -m pipelines.h3_hydrobasins_area --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json"
       - name: Validate actual report against source archives
         run: PYTHONPATH=. python tests/check_h3_hydrobasins_report.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins"
+      - name: Independently verify every sampled basin membership
+        run: PYTHONPATH=. python tests/check_h3_hydrobasins_geometry.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/geometry-audit.json"
       - name: Audit raw basin attributes and bounded downstream references
         run: PYTHONPATH=. python tests/check_h3_hydrobasins_topology.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/topology-audit.json"
       - name: Package pinned report for reference card
