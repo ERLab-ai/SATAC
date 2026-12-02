@@ -1,0 +1,203 @@
+"""Compare bounded native SoilGrids VRT subsets against WCS without guessing NoData.
+
+Parse official VRT as data, fetch only intersecting source TIFFs; never execute
+arbitrary VRT XML. No resampling, publication, H3 aggregation or WCS repair.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path, PurePosixPath
+import re
+from urllib.request import Request, urlopen
+from urllib.parse import quote
+
+import numpy as np
+from rasterio.io import MemoryFile
+from rasterio.windows import Window
+from pyproj import CRS, Transformer
+
+from pipelines.discover_soilgrids_ph import (
+    COVERAGES, DEPTHS, STATS, PROJ, ATTRIBUTION, query, xml, raster_diagnostics, audit
+)
+
+BASE="https://files.isric.org/soilgrids/latest/data/phh2o/"
+ORIGIN=(-19949750,8361000)
+SIZE=(159246,58034)
+NODATA=-32768
+MEAN_PINS={"phh2o_0-5cm_mean":"28bf9ceef0ee29a2d29926929b1760eddb6749b4f31ed212e8d536a226892f0d",
+           "phh2o_5-15cm_mean":"13d606847b751b974d3bc86dee7bb81f3fc773d8d099f07d392a139e3c22db99"}
+MAX_MANIFEST=4*1024*1024
+MAX_TILE=16*1024*1024
+MAX_TOTAL=160*1024*1024
+
+
+def require(ok,msg):
+    if not ok: raise ValueError(msg)
+
+
+def rect(e):
+    require(e is not None,"missing source rectangle")
+    try:
+        v=tuple(int(e.attrib[k]) for k in ("xOff","yOff","xSize","ySize"))
+    except (ValueError,KeyError): raise ValueError("noninteger source rectangle") from None
+    require(v[0]>=0 and v[1]>=0 and min(v[2:])>0,"invalid rectangle")
+    return v
+
+
+def intersection(a,b):
+    x=max(a[0],b[0]);y=max(a[1],b[1])
+    e=min(a[0]+a[2],b[0]+b[2]);s=min(a[1]+a[3],b[1]+b[3])
+    return (x,y,e-x,s-y) if e>x and s>y else None
+
+
+def source_path(e,coverage):
+    require(e is not None and e.get("relativeToVRT")=="1" and e.text,"source path")
+    name=e.text.strip()
+    require(re.fullmatch(r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*\.tif",name) is not None and all(x not in (".","..") for x in name.split("/")),"unsafe source path")
+    require(PurePosixPath(name).parts[0]==coverage,"source layer mismatch")
+    return name
+
+
+def parse_manifest(raw,coverage,windows):
+    root=xml(raw)
+    require(root.tag=="VRTDataset" and root.get("subClass") is None,"VRT contract")
+    require((int(root.get("rasterXSize","0")),int(root.get("rasterYSize","0")))==SIZE,"global dimensions")
+    require(CRS.from_wkt(root.findtext("SRS")).equals(PROJ,ignore_axis_order=True),"manifest CRS")
+    require(tuple(float(x) for x in root.findtext("GeoTransform").split(","))==(ORIGIN[0],250,0,ORIGIN[1],0,-250),"global transform")
+    bands=root.findall("VRTRasterBand")
+    require(len(bands)==1,"band count");band=bands[0]
+    require(band.get("band")=="1" and band.get("dataType")=="Int16" and band.get("subClass") is None and band.findtext("NoDataValue")=="-32768","native nodata contract")
+    require(root.find("MaskBand") is None and band.find("MaskBand") is None and band.find("HideNoDataValue") is None,"unsupported VRT mask")
+    selected={key:[] for key in windows};count=0
+    for e in band:
+        if e.tag in ("NoDataValue","ColorInterp","Description","Metadata"):continue
+        require(e.tag=="ComplexSource","unsupported VRT element")
+        count+=1
+        dst=rect(e.find("DstRect"));src=rect(e.find("SrcRect"))
+        require(dst[2:]==src[2:] and dst[0]+dst[2]<=SIZE[0] and dst[1]+dst[3]<=SIZE[1],"source resampling or extent")
+        require(e.findtext("NODATA")=="-32768" and e.findtext("SourceBand")=="1","source nodata/band")
+        require(all(child.tag in ("SourceFilename","SourceBand","SourceProperties","SrcRect","DstRect","NODATA") for child in e),"unsupported source transform")
+        name=source_path(e.find("SourceFilename"),coverage)
+        for key,w in windows.items():
+            overlap=intersection(dst,w)
+            if overlap:selected[key].append((name,src,dst,overlap))
+    require(0<count<=10000 and all(len(v)<=4 for v in selected.values()),"source inventory bounds")
+    return selected,count
+
+
+def bounds_for(window):
+    x,y,w,h=window
+    return (ORIGIN[0]+250*x,ORIGIN[1]-250*(y+h),ORIGIN[0]+250*(x+w),ORIGIN[1]-250*y)
+
+
+def pilot_windows():
+    project=Transformer.from_crs("EPSG:4326",PROJ,always_xy=True)
+    out={}
+    for name,lon,lat in (("interior",45,24),("coast",39.12,21.5)):
+        x,y=project.transform(lon,lat)
+        out[name]=(round((x-ORIGIN[0])/250)-40,round((ORIGIN[1]-y)/250)-40,80,80)
+    require(bounds_for(out["interior"])==(4855000,2661750,4875000,2681750),"pilot grid changed")
+    return out
+
+
+def native_subset(window,selected,fetch):
+    x,y,w,h=window;out=np.full((h,w),NODATA,dtype=np.int16)
+    occupied=np.zeros((h,w),dtype=bool)
+    for name,src,dst,ov in selected:
+        ox,oy,ow,oh=ov
+        sub=Window(src[0]+ox-dst[0],src[1]+oy-dst[1],ow,oh)
+        raw=fetch(name)
+        with MemoryFile(raw) as mem,mem.open() as ds:
+            require(ds.driver=="GTiff" and ds.count==1 and ds.dtypes==("int16",) and ds.nodata==NODATA,"native tile contract")
+            require(ds.width<=4096 and ds.height<=4096 and ds.crs is not None and CRS.from_wkt(ds.crs.to_wkt()).equals(PROJ,ignore_axis_order=True),"native tile geometry")
+            require(ds.scales==(1.0,) and ds.offsets==(0.0,),"native scaling")
+            t=ds.transform
+            require((t.a,t.b,t.d,t.e)==(250,0,0,-250),"native pixel grid")
+            require(t.c+250*src[0]==ORIGIN[0]+250*dst[0] and t.f-250*src[1]==ORIGIN[1]-250*dst[1],"native tile misalignment")
+            require(sub.col_off+ow<=ds.width and sub.row_off+oh<=ds.height,"source window out of bounds")
+            a=ds.read(1,window=sub);mask=ds.read_masks(1,window=sub)
+            require(a.shape==(oh,ow) and np.array_equal(mask==0,a==NODATA),"native mask mismatch")
+            require(np.all((a==NODATA)|((a>=0)&(a<=140))),"native pH range")
+        dest=(slice(oy-y,oy-y+oh),slice(ox-x,ox-x+ow))
+        require(not occupied[dest].any(),"overlapping VRT sources")
+        out[dest]=a;occupied[dest]=True
+    return out,int((~occupied).sum())
+
+
+def compare(native,wcs):
+    require(native.shape==wcs.shape,"comparison shape")
+    missing=native==NODATA;valid=~missing
+    return {"pixels":int(native.size),"native_valid":int(valid.sum()),"native_nodata":int(missing.sum()),
+            "native_valid_zero":int(((native==0)&valid).sum()),
+            "wcs_valid_match":int(((native==wcs)&valid).sum()),
+            "wcs_valid_mismatch":int(((native!=wcs)&valid).sum()),
+            "native_nodata_wcs_zero":int((missing&(wcs==0)).sum()),
+            "native_nodata_wcs_sentinel":int((missing&(wcs==NODATA)).sum()),
+            "native_nodata_wcs_other":int((missing&(wcs!=0)&(wcs!=NODATA)).sum()),
+            "native_valid_raw_min":int(native[valid].min()) if valid.any() else None,
+            "native_valid_raw_max":int(native[valid].max()) if valid.any() else None}
+
+
+def discover(output):
+    output=Path(output);output.mkdir(parents=True,exist_ok=False)
+    responses=[];cache={};total=0
+    def fetch(url,limit):
+        nonlocal total
+        if url in cache:return cache[url]
+        with urlopen(Request(url,headers={"User-Agent":"SATAC-SoilGrids-native-pilot/1.0"}),timeout=90) as r:
+            require(r.geturl().startswith(("https://files.isric.org/","https://maps.isric.org/")),"unexpected redirect")
+            b=r.read(limit+1)
+        require(0<len(b)<=limit,"response limit")
+        total+=len(b);require(total<=MAX_TOTAL,"pilot aggregate byte budget")
+        cache[url]=b;responses.append({"url":url,"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest()})
+        return b
+    windows=pilot_windows();records={k:{} for k in windows};native_arrays={k:{} for k in windows};manifests={}
+    def persist(errors):
+        report={"format":"satac-soilgrids-native-ph-comparison-v1","attribution":ATTRIBUTION,
+                "windows":{k:{"grid_window":v,"bounds_native":bounds_for(v)} for k,v in windows.items()},
+                "native_nodata":NODATA,"native_origin":ORIGIN,"pixel_size_m":250,"conversion_divisor":10,
+                "responses":responses,"manifest_inventory":manifests,"comparisons":records,"errors":errors,
+                "wcs_repaired":False,"h3_membership_computed":False,"publication_decision":None}
+        raw=(json.dumps(report,sort_keys=True,allow_nan=False)+"\n").encode()
+        (output/"comparison.json").write_bytes(raw)
+        print(json.dumps({"comparison_sha256":hashlib.sha256(raw).hexdigest(),"comparisons":{k:{c:v["counts"] for c,v in m.items()} for k,m in records.items()},"errors":errors,"response_bytes":total},sort_keys=True))
+        return raw
+    try:
+        for coverage in COVERAGES:
+            raw=fetch(BASE+coverage+".vrt",MAX_MANIFEST)
+            pin=hashlib.sha256(raw).hexdigest()
+            if coverage in MEAN_PINS:require(pin==MEAN_PINS[coverage],"mean manifest changed")
+            selected,count=parse_manifest(raw,coverage,windows)
+            manifests[coverage]={"sha256":pin,"source_count":count,"selected_sources":{k:[v[0] for v in s] for k,s in selected.items()}}
+            for key,win in windows.items():
+                a,unoccupied=native_subset(win,selected[key],lambda name:fetch(BASE+quote(name,safe="/"),MAX_TILE))
+                b=fetch(query("GetCoverage",coverage,bounds_for(win)),4*1024*1024)
+                evidence=raster_diagnostics(b)
+                with MemoryFile(b) as mem,mem.open() as ds:
+                    require(ds.crs is not None and CRS.from_wkt(ds.crs.to_wkt()).equals(PROJ,ignore_axis_order=True),"WCS CRS")
+                    require(ds.shape==a.shape and tuple(ds.bounds)==bounds_for(win) and ds.transform.b==ds.transform.d==0 and ds.transform.a==250 and ds.transform.e==-250,"WCS comparison grid")
+                    wcs=ds.read(1)
+                counts=compare(a,wcs)
+                records[key][coverage]={"counts":counts,"unoccupied_vrt_pixels":unoccupied,"wcs_evidence":evidence}
+                native_arrays[key][coverage]=a
+                persist([])
+        require(all(len(r)==8 for r in records.values()),"coverage inventory")
+        require(all(r["counts"]["wcs_valid_mismatch"]==0 and r["counts"]["native_nodata_wcs_other"]==0 for v in records.values() for r in v.values()),"WCS/native disagreement")
+        require(all(r["counts"]["native_valid"]>0 for v in records.values() for r in v.values()),"no native valid data")
+        require(all(r["counts"]["native_nodata"]>0 for r in records["coast"].values()),"coastal NoData not exercised")
+        audits={key:{d:audit({s:np.ma.masked_equal(arrays[f"phh2o_{d}_{s}"],NODATA) for s in STATS}) for d in DEPTHS} for key,arrays in native_arrays.items()}
+        require(all(a["common_valid_pixels"]>0 and a["quantile_order_violations"]==0 for v in audits.values() for a in v.values()),"native quantile audit")
+        comparison=persist([])
+        result={"format":"satac-soilgrids-native-ph-pilot-candidate-v1","comparison_sha256":hashlib.sha256(comparison).hexdigest(),
+                "attribution":ATTRIBUTION,"native_nodata":NODATA,"conversion_divisor":10,"pixel_size_m":250,
+                "windows":{k:{"bounds_native":bounds_for(windows[k]),"raw_values":{c:a.tolist() for c,a in v.items()}} for k,v in native_arrays.items()},
+                "depth_audits":audits,"h3_membership_computed":False,"quantile_aggregation_performed":False,"field_measurement_asserted":False,"publication_decision":None}
+        raw=(json.dumps(result,sort_keys=True,allow_nan=False)+"\n").encode();(output/"native-pilot.json").write_bytes(raw)
+        print(json.dumps({"native_pilot_sha256":hashlib.sha256(raw).hexdigest(),"depth_audits":audits,"publication_decision":None},sort_keys=True))
+    except Exception as exc:
+        persist([{"type":type(exc).__name__,"message":str(exc)[:500]}])
+        raise
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--output",type=Path,required=True);discover(p.parse_args().output)

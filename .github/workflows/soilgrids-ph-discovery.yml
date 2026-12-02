@@ -5,6 +5,8 @@ on:
     paths:
       - 'pipelines/discover_soilgrids_ph.py'
       - 'tests/check_soilgrids_ph_discovery.py'
+      - 'pipelines/compare_soilgrids_native.py'
+      - 'tests/check_soilgrids_native_comparison.py'
       - '.github/workflows/soilgrids-ph-discovery.yml'
   workflow_dispatch:
 permissions:
@@ -12,7 +14,7 @@ permissions:
 jobs:
   discover:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,18 +24,19 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install numpy==2.2.6 rasterio==1.4.3 pyproj==3.7.1
       - run: PYTHONPATH=. python tests/check_soilgrids_ph_discovery.py
-      - name: Acquire bounded native projection pH pilot
-        run: python -m pipelines.discover_soilgrids_ph --output "$RUNNER_TEMP/soilgrids-pilot"
+      - run: PYTHONPATH=. python tests/check_soilgrids_native_comparison.py
+      - name: Compare official native VRT subsets with WCS
+        run: python -m pipelines.compare_soilgrids_native --output "$RUNNER_TEMP/soilgrids-native"
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
-          name: soilgrids-ph-source-diagnostics
-          path: ${{ runner.temp }}/soilgrids-pilot/diagnostics.json
+          name: soilgrids-ph-native-comparison
+          path: ${{ runner.temp }}/soilgrids-native/comparison.json
           if-no-files-found: warn
           retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
-          name: soilgrids-ph-discovery-candidate
-          path: ${{ runner.temp }}/soilgrids-pilot/report.json
+          name: soilgrids-ph-native-pilot-candidate
+          path: ${{ runner.temp }}/soilgrids-native/native-pilot.json
           if-no-files-found: error
           retention-days: 30
