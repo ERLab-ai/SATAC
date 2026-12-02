@@ -7,11 +7,11 @@ function MonthlyPlot({values,kind}:{values:(number|null)[];kind:'temperature'|'p
  const temp=kind==='temperature',data=values.slice(0,12),valid=data.filter((v):v is number=>v!==null);
  const low=temp?Math.min(0,...valid):0,high=Math.max(low+1,...valid),y=(v:number)=>92-72*(v-low)/(high-low),x=(i:number)=>38+i*21;
  const label=temp?'متوسط الحرارة الشهري (°C)':'معدل الهطول اليومي لكل شهر (mm/day)';
- return <figure><figcaption>{label}</figcaption><svg data-testid={'climate-'+kind+'-chart'} viewBox="0 0 292 117" width="100%" role="img" aria-label={label} direction="ltr">
+ return <figure><figcaption>{label}{data.some(v=>v===null)&&<small> · × قيمة غير متاحة</small>}</figcaption><svg data-testid={'climate-'+kind+'-chart'} viewBox="0 0 292 117" width="100%" role="img" aria-label={label} direction="ltr">
  <line x1="28" x2="282" y1={y(0)} y2={y(0)} stroke="currentColor" opacity=".4"/>
  <text x="25" y="20" fontSize="9" fill="currentColor" textAnchor="end">{num(high)}</text>
  <text x="25" y="94" fontSize="9" fill="currentColor" textAnchor="end">{num(low)}</text>
- {data.map((v,i)=><g key={i}>{v!==null&&(temp?<>{i>0&&data[i-1]!==null&&<line x1={x(i-1)} y1={y(data[i-1]!)} x2={x(i)} y2={y(v)} stroke="#b77939" strokeWidth="2"/>}<circle cx={x(i)} cy={y(v)} r="2.5" fill="#b77939"><title>{names[i]}: {show(v)}</title></circle></>:<rect x={x(i)-5} y={y(v)} width="10" height={Math.max(0,y(0)-y(v))} fill="#4a8eb8"><title>{names[i]}: {show(v)}</title></rect>)}<text x={x(i)} y="109" textAnchor="middle" fill="currentColor" fontSize="8">{i+1}</text></g>)}
+ {data.map((v,i)=><g key={i}>{v===null?<text data-missing-month={i+1} x={x(i)} y="12" textAnchor="middle" fill="currentColor" fontSize="10">×<title>{names[i]}: غير متاح</title></text>:(temp?<>{i>0&&data[i-1]!==null&&<line x1={x(i-1)} y1={y(data[i-1]!)} x2={x(i)} y2={y(v)} stroke="#b77939" strokeWidth="2"/>}<circle cx={x(i)} cy={y(v)} r="2.5" fill="#b77939"><title>{names[i]}: {show(v)}</title></circle></>:<rect x={x(i)-5} y={y(v)} width="10" height={Math.max(0,y(0)-y(v))} fill="#4a8eb8"><title>{names[i]}: {show(v)}</title></rect>)}<text x={x(i)} y="109" textAnchor="middle" fill="currentColor" fontSize="8">{i+1}</text></g>)}
  </svg></figure>;
 }
 export default function H3ClimateProfile({cell,resolution}:{cell:string;resolution:number}){
