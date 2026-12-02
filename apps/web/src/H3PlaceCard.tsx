@@ -6,6 +6,7 @@ import H3PhysicalProfile from './H3PhysicalProfile';
 import H3WaterProfile from './H3WaterProfile';
 import H3GradientProfile from './H3GradientProfile';
 import H3HydroBASINSProfile from './H3HydroBASINSProfile';
+import H3GeologyProfile from './H3GeologyProfile';
 function NaturalPoints({cell,release}:{cell:string;release:string}){
  const [points,setPoints]=useState<H3NaturalPoint[]>([]),[cursor,setCursor]=useState<string|null>(null);
  const [complete,setComplete]=useState(false),[started,setStarted]=useState(false),[loading,setLoading]=useState(false),[error,setError]=useState('');
@@ -67,6 +68,7 @@ export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens
  <H3GradientProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3WaterProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3HydroBASINSProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
+ <H3GeologyProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  {row.truncated&&<p role="status">نتيجة جزئية: فُحصت أول 500 مادة مطابقة للحقبة فقط.</p>}
  <p data-testid="h3-topic-count">{rows.length} موضوعًا مرجعيًا</p>
  {!rows.length&&<p>لا توجد نتائج مرجعية ضمن المواد المفحوصة. لا يعني ذلك غياب المعرفة أو الظواهر.</p>}
