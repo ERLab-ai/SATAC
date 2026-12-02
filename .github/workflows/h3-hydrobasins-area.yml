@@ -6,6 +6,8 @@ on:
       - 'pipelines/h3_hydrobasins_area.py'
       - 'pipelines/package_h3_hydrobasins_assets.py'
       - 'tests/check_h3_hydrobasins_assets.py'
+      - 'tests/check_h3_hydrobasins_topology.py'
+      - 'pipelines/reproduce_h3_hydrobasins.py'
       - 'apps/web/src/H3HydroBASINSProfile.tsx'
       - 'apps/web/src/H3PlaceCard.tsx'
       - 'tests/check_h3_hydrobasins_area.py'
@@ -14,6 +16,12 @@ on:
       - '.github/workflows/h3-hydrobasins-area.yml'
       - 'data/discovery/hydrobasins-level5-v1c.sha256'
   workflow_dispatch:
+    inputs:
+      allow_candidate_artifact:
+        description: 'I have verified redistribution rights and authorize candidate artifact sharing (not deployment)'
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -59,17 +67,21 @@ jobs:
           python -m pipelines.h3_hydrobasins_area --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json"
       - name: Validate actual report against source archives
         run: PYTHONPATH=. python tests/check_h3_hydrobasins_report.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins"
+      - name: Audit raw basin attributes and bounded downstream references
+        run: PYTHONPATH=. python tests/check_h3_hydrobasins_topology.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/topology-audit.json"
       - name: Package pinned report for reference card
         run: python -m pipelines.package_h3_hydrobasins_assets --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --output "$RUNNER_TEMP/hydrobasins-candidate"
       - name: Compare every shard with source report
         run: PYTHONPATH=. python tests/check_h3_hydrobasins_assets.py "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" "$RUNNER_TEMP/hydrobasins-candidate"
       - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.allow_candidate_artifact == true
         with:
           name: h3-hydrobasins-reference-candidate-v1
           path: ${{ runner.temp }}/hydrobasins-candidate/
           if-no-files-found: error
           retention-days: 30
       - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.allow_candidate_artifact == true
         with:
           name: h3-hydrobasins-candidate
           path: ${{ runner.temp }}/watershed-report/
