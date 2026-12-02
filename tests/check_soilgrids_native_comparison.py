@@ -3,8 +3,9 @@ import numpy as np
 from rasterio.io import MemoryFile
 from rasterio.transform import from_origin
 from xml.etree import ElementTree as ET
+from xml.sax.saxutils import escape
 from pipelines.discover_soilgrids_ph import PROJ
-from pipelines.compare_soilgrids_native import (ORIGIN,NODATA,intersection,source_path,native_subset,compare,pilot_windows,bounds_for)
+from pipelines.compare_soilgrids_native import (ORIGIN,SIZE,NODATA,intersection,source_path,native_subset,compare,pilot_windows,bounds_for,parse_manifest)
 
 
 def reject(fn):
@@ -21,6 +22,22 @@ def main():
     assert source_path(ET.fromstring(f'<SourceFilename relativeToVRT="1">{coverage}/tile.tif</SourceFilename>'),coverage)==coverage+"/tile.tif"
     reject(lambda:source_path(ET.fromstring(f'<SourceFilename relativeToVRT="1">{coverage}/../tile.tif</SourceFilename>'),coverage))
     reject(lambda:source_path(ET.fromstring('<SourceFilename relativeToVRT="1">https://foreign.test/tile.tif</SourceFilename>'),coverage))
+    # Exercise the actual VRT parser with selected and non-intersecting sources.
+    def source(name,x,y):
+        return f'''<ComplexSource><SourceFilename relativeToVRT="1">{coverage}/{name}.tif</SourceFilename><SourceBand>1</SourceBand><SrcRect xOff="0" yOff="0" xSize="2" ySize="2"/><DstRect xOff="{x}" yOff="{y}" xSize="2" ySize="2"/><NODATA>-32768</NODATA></ComplexSource>'''
+    def manifest(elements):
+        return (f'<VRTDataset rasterXSize="{SIZE[0]}" rasterYSize="{SIZE[1]}"><SRS>{escape(PROJ.to_wkt())}</SRS><GeoTransform>{ORIGIN[0]},250,0,{ORIGIN[1]},0,-250</GeoTransform><VRTRasterBand band="1" dataType="Int16"><NoDataValue>-32768</NoDataValue>'+elements+'</VRTRasterBand></VRTDataset>').encode()
+    windows={"test":(1,1,3,3)}
+    raw_manifest=manifest(source("near",0,0)+source("far",10,10))
+    chosen,n=parse_manifest(raw_manifest,coverage,windows)
+    assert n==2 and chosen=={"test":[(coverage+"/near.tif",(0,0,2,2),(0,0,2,2),(1,1,1,1))]}
+    for bad in (raw_manifest.replace(b"<NoDataValue>-32768",b"<NoDataValue>0"),
+                raw_manifest.replace(b"<NODATA>-32768",b"<NODATA>0"),
+                raw_manifest.replace(b'<DstRect xOff="0" yOff="0" xSize="2"',b'<DstRect xOff="0" yOff="0" xSize="3"'),
+                raw_manifest.replace(b"<NODATA>-32768</NODATA>",b"<NODATA>-32768</NODATA><ScaleRatio>2</ScaleRatio>"),
+                raw_manifest.replace(b"near.tif",b"../near.tif")):
+        reject(lambda:parse_manifest(bad,coverage,windows))
+    assert bounds_for(pilot_windows()["coast"])==(4274250,2383250,4294250,2403250)
     values=np.array([[0,80],[NODATA,81]],dtype=np.int16)
     with MemoryFile() as mem:
         with mem.open(driver="GTiff",width=2,height=2,count=1,dtype="int16",crs=PROJ.to_wkt(),transform=from_origin(*ORIGIN,250,250),nodata=NODATA) as ds:ds.write(values,1)
