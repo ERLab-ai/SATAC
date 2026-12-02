@@ -25,6 +25,13 @@ jobs:
       - name: Acquire bounded native projection pH pilot
         run: python -m pipelines.discover_soilgrids_ph --output "$RUNNER_TEMP/soilgrids-pilot"
       - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: soilgrids-ph-source-diagnostics
+          path: ${{ runner.temp }}/soilgrids-pilot/diagnostics.json
+          if-no-files-found: warn
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
         with:
           name: soilgrids-ph-discovery-candidate
           path: ${{ runner.temp }}/soilgrids-pilot/report.json

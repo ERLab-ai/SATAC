@@ -59,6 +59,41 @@ def describe(raw,coverage):
             "nil_values":[e.text.strip() for e in local(root,"nilValue") if e.text]}
 
 
+def raster_diagnostics(raw):
+    """Uninterpreted histogram and mask evidence; no accepted soil values."""
+    require(0<len(raw)<=LIMIT and raw[:4] in (b"II*\x00",b"MM\x00*"),"not TIFF")
+    with MemoryFile(raw) as mem, mem.open() as ds:
+        require(ds.driver=="GTiff" and ds.count==1 and ds.dtypes==("int16",),"diagnostic raster contract")
+        require(79<=ds.width<=82 and 79<=ds.height<=82,"diagnostic dimensions")
+        a=ds.read(1);mask=ds.read_masks(1)
+        v,n=np.unique(a,return_counts=True);mv,mn=np.unique(mask,return_counts=True)
+        return {"width":ds.width,"height":ds.height,"dtype":ds.dtypes[0],
+                "nodata":None if ds.nodata is None else str(ds.nodata),
+                "mask_flags":[flag.name for flag in ds.mask_flag_enums[0]],
+                "mask_histogram":{str(int(k)):int(c) for k,c in zip(mv,mn)},
+                "raw_histogram":{str(int(k)):int(c) for k,c in zip(v,n)},
+                "mask_zero_raw_histogram":{str(int(k)):int(c) for k,c in zip(*np.unique(a[mask==0],return_counts=True))},
+                "transform":list(ds.transform)[:6],"bounds":list(ds.bounds),
+                "crs_wkt":ds.crs.to_wkt() if ds.crs else None,
+                "scale":ds.scales[0],"offset":ds.offsets[0],
+                "band_tags":ds.tags(1),"dataset_tags":ds.tags()}
+
+
+def vrt_diagnostics(raw):
+    """Inspect only the official XML manifest, never execute embedded VRT sources."""
+    root=xml(raw)
+    require(root.tag=="VRTDataset","not a VRT manifest")
+    bands=root.findall("VRTRasterBand")
+    require(len(bands)==1,"unexpected VRT band count")
+    band=bands[0]
+    return {"dataset_attributes":dict(root.attrib),"band_attributes":dict(band.attrib),
+            "dataset_nodata":[e.text.strip() for e in band.findall("NoDataValue") if e.text],
+            "source_nodata_values":sorted({e.text.strip() for e in local(band,"NODATA") if e.text}),
+            "geotransform":root.findtext("GeoTransform"),"srs":root.findtext("SRS"),
+            "source_count":len(local(band,"SourceFilename")),
+            "source_mask_elements":len(local(band,"UseMaskBand"))}
+
+
 def inspect_raster(raw,bounds):
     require(0<len(raw)<=LIMIT and raw[:4] in (b"II*\x00",b"MM\x00*"),"not TIFF")
     with MemoryFile(raw) as mem, mem.open() as ds:
@@ -107,12 +142,45 @@ def discover(output):
     x,y=round(x/250)*250,round(y/250)*250
     bounds=(x-10000,y-10000,x+10000,y+10000)
     raster_meta={};arrays={};grid=None
+    evidence={};errors={};vrt={}
+    def persist_diagnostics():
+        d={"format":"satac-soilgrids-ph-source-diagnostics-v1","attribution":ATTRIBUTION,
+           "requested_bounds_native":bounds,"descriptions":descriptions,"responses":responses,
+           "raster_evidence":evidence,"strict_validation_errors":errors,"webdav_manifest_evidence":vrt,
+           "source_values_admitted":False,"nodata_policy_changed":False,
+           "h3_membership_computed":False,"publication_decision":None}
+        b=(json.dumps(d,sort_keys=True,allow_nan=False)+"\n").encode()
+        (output/"diagnostics.json").write_bytes(b)
+        print(json.dumps({"diagnostics_sha256":hashlib.sha256(b).hexdigest(),
+                          "diagnosed_coverages":len(evidence),"strict_validation_errors":errors,
+                          "raster_nodata":{k:v.get("nodata") for k,v in evidence.items()},
+                          "source_declared_nil":{k:v["nil_values"] for k,v in descriptions.items()},
+                          "webdav_manifest_evidence":{k:{a:b for a,b in v.items() if a not in ("srs",)} for k,v in vrt.items()}},sort_keys=True))
     for k in COVERAGES:
-        m,v=inspect_raster(fetch(k+".tif",query("GetCoverage",k,bounds)),bounds)
-        signature=(m["width"],m["height"],m["transform"],m["crs_wkt"])
-        if grid is None:grid=signature
-        require(grid==signature,"coverage grids differ")
-        raster_meta[k]=m;arrays[k]=v
+        raw=fetch(k+".tif",query("GetCoverage",k,bounds))
+        try:
+            evidence[k]=raster_diagnostics(raw)
+            m,v=inspect_raster(raw,bounds)
+            signature=(m["width"],m["height"],m["transform"],m["crs_wkt"])
+            if grid is None:grid=signature
+            require(grid==signature,"coverage grids differ")
+            raster_meta[k]=m;arrays[k]=v
+        except ValueError as exc:
+            errors[k]=str(exc)
+        finally:
+            persist_diagnostics()
+    if errors:
+        # Cross-check two official mean-layer manifests; bounded XML only.
+        # A manifest declaration is evidence, not permission to repair a TIFF.
+        for depth in DEPTHS:
+            k=f"phh2o_{depth}_mean"
+            url=f"https://files.isric.org/soilgrids/latest/data/phh2o/{k}.vrt"
+            try:
+                vrt[k]=vrt_diagnostics(fetch(k+".vrt",url))
+            except Exception as exc:
+                vrt[k]={"error_type":type(exc).__name__,"error":str(exc)[:500]}
+        persist_diagnostics()
+        raise ValueError("strict raster validation failed; see diagnostics.json")
     audits={d:audit({s:arrays[f"phh2o_{d}_{s}"] for s in STATS}) for d in DEPTHS}
     require(all(a["common_valid_pixels"]>0 for a in audits.values()),"no common valid pilot pixels")
     report={"format":"satac-soilgrids-ph-pilot-v1","attribution":ATTRIBUTION,"endpoint":ENDPOINT,"coverage_ids":ids,
