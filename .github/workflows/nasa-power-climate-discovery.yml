@@ -1,0 +1,99 @@
+name: NASA POWER climate source discovery
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/discover_nasa_power_climate.py'
+      - 'tests/check_nasa_power_climate_discovery.py'
+      - 'pipelines/nasa_power_native_climate.py'
+      - 'pipelines/h3_native_climate_links.py'
+      - 'tests/check_nasa_power_native_climate.py'
+      - 'tests/check_h3_native_climate_links.py'
+      - 'pipelines/h3_climate_profiles.py'
+      - 'tests/check_h3_climate_profiles.py'
+      - 'tests/check_h3_climate_profiles_synthetic.py'
+      - 'pipelines/package_h3_climate.py'
+      - 'tests/check_h3_climate_assets.py'
+      - 'tests/check_h3_climate_ui.mjs'
+      - 'apps/web/tests/climate-browser-check.mjs'
+      - 'apps/web/tests/fixtures/geology-card.html'
+      - 'apps/web/tests/fixtures/geology-card.tsx'
+      - 'apps/web/src/h3ClimateValidation.ts'
+      - 'apps/web/src/H3ClimateProfile.tsx'
+      - 'apps/web/src/H3PlaceCard.tsx'
+      - '.github/workflows/nasa-power-climate-discovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: PYTHONPATH=. python tests/check_nasa_power_climate_discovery.py
+      - run: PYTHONPATH=. python tests/check_nasa_power_native_climate.py
+      - run: PYTHONPATH=. python tests/check_h3_climate_profiles_synthetic.py
+      - run: python -m pip install -r pipelines/requirements-h3.txt
+      - name: Acquire and verify complete native climate grid
+        run: python -m pipelines.nasa_power_native_climate --output "$RUNNER_TEMP/climate-discovery"
+      - name: Build H3 source-center area associations
+        run: |
+          mkdir -p "$RUNNER_TEMP/climate-candidate"
+          python -m pipelines.h3_native_climate_links --source "$RUNNER_TEMP/climate-discovery/report.json" --output "$RUNNER_TEMP/climate-candidate/links.json"
+      - name: Verify raw source inventory and independent H3 midpoint assignment
+        run: PYTHONPATH=. python tests/check_h3_native_climate_links.py --source-dir "$RUNNER_TEMP/climate-discovery" --links "$RUNNER_TEMP/climate-candidate/links.json" --output "$RUNNER_TEMP/climate-candidate/verification.json"
+      - name: Build area-weighted profiles from pinned source and links
+        run: |
+          mkdir -p "$RUNNER_TEMP/climate-profiles"
+          python -m pipelines.h3_climate_profiles --source "$RUNNER_TEMP/climate-discovery/report.json" --links "$RUNNER_TEMP/climate-candidate/links.json" --output "$RUNNER_TEMP/climate-profiles/profiles.json"
+      - name: Independently verify all weighted climatology slots
+        run: PYTHONPATH=. python tests/check_h3_climate_profiles.py --source "$RUNNER_TEMP/climate-discovery/report.json" --links "$RUNNER_TEMP/climate-candidate/links.json" --report "$RUNNER_TEMP/climate-profiles/profiles.json" --output "$RUNNER_TEMP/climate-profiles/profile-verification.json"
+      - name: Package pinned climate profiles and native records
+        run: python -m pipelines.package_h3_climate --report "$RUNNER_TEMP/climate-profiles/profiles.json" --source "$RUNNER_TEMP/climate-discovery/report.json" --output "$RUNNER_TEMP/climate-reference"
+      - name: Verify every climate shard and native record
+        run: PYTHONPATH=. python tests/check_h3_climate_assets.py --report "$RUNNER_TEMP/climate-profiles/profiles.json" --source "$RUNNER_TEMP/climate-discovery/report.json" --output "$RUNNER_TEMP/climate-reference"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify frontend parser on all climate profiles
+        run: node --experimental-strip-types tests/check_h3_climate_ui.mjs "$RUNNER_TEMP/climate-reference"
+      - name: Install locked web dependencies and Chromium
+        working-directory: apps/web
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Exercise actual climate card with verified shards
+        working-directory: apps/web
+        env:
+          CLIMATE_REFERENCE_DIR: ${{ runner.temp }}/climate-reference
+        run: node tests/climate-browser-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-climate-reference-candidate-v1
+          path: ${{ runner.temp }}/climate-reference/
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-climate-profiles-candidate-v1
+          path: ${{ runner.temp }}/climate-profiles/
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-native-climate-links-candidate
+          path: ${{ runner.temp }}/climate-candidate/
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nasa-power-native-climate-candidate
+          path: ${{ runner.temp }}/climate-discovery/report.json
+          if-no-files-found: error
+          retention-days: 30
