@@ -1,31 +1,12 @@
 import {useEffect,useState} from 'react';
 
-type Membership={basin_id:string;sample_count:number;sampled_area_km2:number;sampled_fraction:number};
-type Profile={cell_id:string;sample_count:number;sampled_area_km2:number;assigned_samples:number;unassigned_samples:number;ambiguous_samples:number;unassigned_area_km2:number;ambiguous_area_km2:number;basin_memberships:Membership[]};
-type Basin={basin_id:string;source_region:string;pfaf_id:string;next_down:string;endo_code:number;source_sub_area_km2:number};
-type Loaded={profile:Profile;basins:Record<string,Basin>};
-const PIN='3252345db85fcb23eca26cad2f0848b613966fc6e23dccbaef74196b6af43e39';
+import {parseHydroBASINSShard,supportedHydroBASINS,type Loaded} from './h3HydroBASINSValidation';
+
 const num=(n:number,d=2)=>n.toLocaleString('ar',{maximumFractionDigits:d});
-const area=(n:number)=>Number.isFinite(n)&&n>=0;
-const count=(n:number)=>Number.isSafeInteger(n)&&n>=0;
-const id=(s:unknown)=>typeof s==='string'&&/^[0-9]{10}$/.test(s);
-function valid(p:Profile,basins:Record<string,Basin>,cell:string){
- if(!p||p.cell_id!==cell||!basins||typeof basins!=='object'||!Array.isArray(p.basin_memberships)||!count(p.sample_count)||p.sample_count===0||!area(p.sampled_area_km2)||p.sampled_area_km2===0)return false;
- if(![p.assigned_samples,p.unassigned_samples,p.ambiguous_samples].every(count)||p.assigned_samples+p.unassigned_samples+p.ambiguous_samples!==p.sample_count||![p.unassigned_area_km2,p.ambiguous_area_km2].every(area)||(p.unassigned_samples===0)!==(p.unassigned_area_km2===0)||(p.ambiguous_samples===0)!==(p.ambiguous_area_km2===0))return false;
- let assigned=0,total=p.unassigned_area_km2+p.ambiguous_area_km2;
- const seen=new Set<string>();
- for(const m of p.basin_memberships){
-   if(!m||!id(m.basin_id)||seen.has(m.basin_id)||!count(m.sample_count)||m.sample_count===0||!area(m.sampled_area_km2)||m.sampled_area_km2===0||!area(m.sampled_fraction)||m.sampled_fraction===0||m.sampled_fraction>1||Math.abs(m.sampled_fraction-m.sampled_area_km2/p.sampled_area_km2)>2e-8+1e-6/p.sampled_area_km2)return false;
-   const b=basins[m.basin_id];
-   if(!b||b.basin_id!==m.basin_id||!['af','as','eu'].includes(b.source_region)||typeof b.pfaf_id!=='string'||!/^\d+$/.test(b.pfaf_id)||(b.next_down!=='0'&&!id(b.next_down))||!count(b.endo_code)||!area(b.source_sub_area_km2))return false;
-   seen.add(m.basin_id);assigned+=m.sample_count;total+=m.sampled_area_km2;
- }
- return assigned===p.assigned_samples&&Math.abs(total-p.sampled_area_km2)<=(seen.size+3)*1e-6;
-}
 export default function H3HydroBASINSProfile({cell,resolution}:{cell:string;resolution:number}){
  const [attempt,setAttempt]=useState(0);
  const [state,setState]=useState<{key:string;status:'loading'|'missing'|'error'|'ready';data?:Loaded}|null>(null);
- const supported=(resolution===4||resolution===5)&&/^[0-9a-f]{15}$/.test(cell);
+ const supported=supportedHydroBASINS(cell,resolution);
  const key=resolution+':'+cell+':'+attempt;
  const current=state?.key===key?state:null;
  useEffect(()=>{
@@ -38,11 +19,8 @@ export default function H3HydroBASINSProfile({cell,resolution}:{cell:string;reso
      if(!r.ok)throw Error('unavailable');
      const d=await r.json();
      if(c.signal.aborted)return;
-     if(d.format!=='satac-h3-hydrobasins-shard-v1'||d.dataset_id!=='satac-hydrobasins-reference-v1'||d.source_report_sha256!==PIN||d.prefix!==prefix||d.resolution!==resolution||d.reference_asset_only!==true||d.complete_cell_coverage_asserted!==false||d.water_presence_asserted!==false||d.historical_extent_asserted!==false||!d.profiles||typeof d.profiles!=='object')throw Error('invalid shard');
-     const p=d.profiles[cell];
-     if(p===undefined){setState({key,status:'missing'});return;}
-     if(!valid(p,d.basins,cell))throw Error('invalid profile');
-     setState({key,status:'ready',data:{profile:p,basins:d.basins}});
+     const data=parseHydroBASINSShard(d,cell,resolution);
+     setState(data?{key,status:'ready',data}:{key,status:'missing'});
    }).catch(()=>{if(!c.signal.aborted)setState({key,status:'error'});});
    return ()=>c.abort();
  },[attempt,cell,resolution,supported,key]);
