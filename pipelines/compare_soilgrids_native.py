@@ -17,6 +17,7 @@ from rasterio.io import MemoryFile
 from rasterio.windows import Window
 from pyproj import CRS, Transformer
 
+from pipelines.soilgrids_vrt_rect import rect, rectangle_evidence
 from pipelines.discover_soilgrids_ph import (
     COVERAGES, DEPTHS, STATS, PROJ, ATTRIBUTION, query, xml, raster_diagnostics, audit
 )
@@ -66,15 +67,6 @@ def native_crs(wkt):
         p=project.transform(lon,lat,errcheck=True);q=reference.transform(lon,lat,errcheck=True)
         require(all(math.isfinite(v) for v in (*p,*q)) and math.dist(p,q)<=1e-6,"native coordinate operation differs")
     return actual
-
-
-def rect(e):
-    require(e is not None,"missing source rectangle")
-    try:
-        v=tuple(int(e.attrib[k]) for k in ("xOff","yOff","xSize","ySize"))
-    except (ValueError,KeyError): raise ValueError("noninteger source rectangle") from None
-    require(v[0]>=0 and v[1]>=0 and min(v[2:])>0,"invalid rectangle")
-    return v
 
 
 def intersection(a,b):
@@ -226,8 +218,16 @@ def discover(output):
             if coverage in MEAN_PINS:require(pin==MEAN_PINS[coverage],"mean manifest changed")
             root=xml(raw)
             manifests[coverage]={"sha256":pin,"source_srs_wkt":root.findtext("SRS"),"manifest_validated":False,
-                                 "source_path_evidence":path_evidence(root,coverage)}
-            selected,count=parse_manifest(raw,coverage,windows)
+                                 "source_path_evidence":path_evidence(root,coverage),
+                                 "rectangle_evidence":rectangle_evidence(root,windows)}
+            try:
+                selected,count=parse_manifest(raw,coverage,windows)
+            except Exception:
+                # Preserve the exact bounded public source manifest as inert XML
+                # for diagnosis, never open as an executable GDAL VRT.
+                (output/"failed-manifest.vrt.xml").write_bytes(raw)
+                manifests[coverage]["failed_manifest_file"]="failed-manifest.vrt.xml"
+                raise
             manifests[coverage].update({"manifest_validated":True,"source_count":count,"selected_sources":{k:[v[0] for v in s] for k,s in selected.items()}})
             for key,win in windows.items():
                 a,unoccupied=native_subset(win,selected[key],lambda name:fetch(BASE+quote(name,safe="/"),MAX_TILE))
