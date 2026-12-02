@@ -26,6 +26,16 @@ SIZE=(159246,58034)
 NODATA=-32768
 MEAN_PINS={"phh2o_0-5cm_mean":"28bf9ceef0ee29a2d29926929b1760eddb6749b4f31ed212e8d536a226892f0d",
            "phh2o_5-15cm_mean":"13d606847b751b974d3bc86dee7bb81f3fc773d8d099f07d392a139e3c22db99"}
+INTERIOR_WCS_PINS={
+    "phh2o_0-5cm_mean":"ed86d353d0268b15a8e0f19c93dea1bb1d87addf26b3e3063befa41912cd310f",
+    "phh2o_0-5cm_Q0.05":"c7bcb8fd3e38055982bf36bcd29057144a8d6018c6e5d7b351e2db3abc09e28f",
+    "phh2o_0-5cm_Q0.5":"9a34624b4f85440fa3c67dcb6ccacdd6757fa628d564a1b7f0011e8a46ca12f6",
+    "phh2o_0-5cm_Q0.95":"94449d51dac4037e4639b2dea658c86229dff8f14b6ea994b249e2a495cfbfb1",
+    "phh2o_5-15cm_mean":"d66b61c13042e12812f75fd1f00792ff8016050307f8035956d5eb6ffa7d7cbe",
+    "phh2o_5-15cm_Q0.05":"e3920af5f2671f1dac343f75ad34b551ade8691902e9657d115e44f0b8904529",
+    "phh2o_5-15cm_Q0.5":"01a81c44d508fc1372dbbe95a364ac00e8d0bf78dbda2669bd8a97fe322789cf",
+    "phh2o_5-15cm_Q0.95":"6ef4cb7ae8c8e93a59c20d37d70104b0ad421dd2b19893ae2a50342eead43a6d",
+}
 MAX_MANIFEST=4*1024*1024
 MAX_TILE=16*1024*1024
 MAX_TOTAL=160*1024*1024
@@ -178,10 +188,12 @@ def discover(output):
                     require(ds.shape==a.shape and tuple(ds.bounds)==bounds_for(win) and ds.transform.b==ds.transform.d==0 and ds.transform.a==250 and ds.transform.e==-250,"WCS comparison grid")
                     wcs=ds.read(1)
                 counts=compare(a,wcs)
-                records[key][coverage]={"counts":counts,"unoccupied_vrt_pixels":unoccupied,"wcs_evidence":evidence}
+                records[key][coverage]={"counts":counts,"unoccupied_vrt_pixels":unoccupied,"wcs_evidence":evidence,
+                                        "previous_wcs_bytes_match":hashlib.sha256(b).hexdigest()==INTERIOR_WCS_PINS[coverage] if key=="interior" else None}
                 native_arrays[key][coverage]=a
                 persist([])
         require(all(len(r)==8 for r in records.values()),"coverage inventory")
+        require(all(r["previous_wcs_bytes_match"] is True for r in records["interior"].values()),"interior WCS response changed; review source bytes")
         require(all(r["counts"]["wcs_valid_mismatch"]==0 and r["counts"]["native_nodata_wcs_other"]==0 for v in records.values() for r in v.values()),"WCS/native disagreement")
         require(all(r["counts"]["native_valid"]>0 for v in records.values() for r in v.values()),"no native valid data")
         require(all(r["counts"]["native_nodata"]>0 for r in records["coast"].values()),"coastal NoData not exercised")
