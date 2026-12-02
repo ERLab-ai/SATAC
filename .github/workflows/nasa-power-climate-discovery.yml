@@ -9,6 +9,9 @@ on:
       - 'pipelines/h3_native_climate_links.py'
       - 'tests/check_nasa_power_native_climate.py'
       - 'tests/check_h3_native_climate_links.py'
+      - 'pipelines/h3_climate_profiles.py'
+      - 'tests/check_h3_climate_profiles.py'
+      - 'tests/check_h3_climate_profiles_synthetic.py'
       - '.github/workflows/nasa-power-climate-discovery.yml'
   workflow_dispatch:
 permissions:
@@ -26,6 +29,7 @@ jobs:
           python-version: '3.12'
       - run: PYTHONPATH=. python tests/check_nasa_power_climate_discovery.py
       - run: PYTHONPATH=. python tests/check_nasa_power_native_climate.py
+      - run: PYTHONPATH=. python tests/check_h3_climate_profiles_synthetic.py
       - run: python -m pip install -r pipelines/requirements-h3.txt
       - name: Acquire and verify complete native climate grid
         run: python -m pipelines.nasa_power_native_climate --output "$RUNNER_TEMP/climate-discovery"
@@ -35,6 +39,18 @@ jobs:
           python -m pipelines.h3_native_climate_links --source "$RUNNER_TEMP/climate-discovery/report.json" --output "$RUNNER_TEMP/climate-candidate/links.json"
       - name: Verify raw source inventory and independent H3 midpoint assignment
         run: PYTHONPATH=. python tests/check_h3_native_climate_links.py --source-dir "$RUNNER_TEMP/climate-discovery" --links "$RUNNER_TEMP/climate-candidate/links.json" --output "$RUNNER_TEMP/climate-candidate/verification.json"
+      - name: Build area-weighted profiles from pinned source and links
+        run: |
+          mkdir -p "$RUNNER_TEMP/climate-profiles"
+          python -m pipelines.h3_climate_profiles --source "$RUNNER_TEMP/climate-discovery/report.json" --links "$RUNNER_TEMP/climate-candidate/links.json" --output "$RUNNER_TEMP/climate-profiles/profiles.json"
+      - name: Independently verify all weighted climatology slots
+        run: PYTHONPATH=. python tests/check_h3_climate_profiles.py --source "$RUNNER_TEMP/climate-discovery/report.json" --links "$RUNNER_TEMP/climate-candidate/links.json" --report "$RUNNER_TEMP/climate-profiles/profiles.json" --output "$RUNNER_TEMP/climate-profiles/profile-verification.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h3-climate-profiles-candidate-v1
+          path: ${{ runner.temp }}/climate-profiles/
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: h3-native-climate-links-candidate
