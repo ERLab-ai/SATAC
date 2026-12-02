@@ -40,7 +40,7 @@ def fixture():
             responses[url]=tiff(np.where(a==m.NODATA,0,a).astype(np.int16),bounds,None)
             expected[key,coverage]=a
             elements.append(f'<ComplexSource><SourceFilename relativeToVRT="1">{path}</SourceFilename><SourceBand>1</SourceBand><SrcRect xOff="0" yOff="0" xSize="{w}" ySize="{h}"/><DstRect xOff="{x}" yOff="{y}" xSize="{w}" ySize="{h}"/><NODATA>-32768</NODATA></ComplexSource>')
-        raw=(f'<VRTDataset rasterXSize="{m.SIZE[0]}" rasterYSize="{m.SIZE[1]}"><SRS>{escape(m.PROJ.to_wkt())}</SRS><GeoTransform>{m.ORIGIN[0]},250,0,{m.ORIGIN[1]},0,-250</GeoTransform><VRTRasterBand band="1" dataType="Int16"><NoDataValue>-32768</NoDataValue>'+''.join(elements)+'</VRTRasterBand></VRTDataset>').encode()
+        raw=(f'<VRTDataset rasterXSize="{m.SIZE[0]}" rasterYSize="{m.SIZE[1]}"><SRS>{escape(m.VRT_WKT)}</SRS><GeoTransform>{m.ORIGIN[0]},250,0,{m.ORIGIN[1]},0,-250</GeoTransform><VRTRasterBand band="1" dataType="Int16"><NoDataValue>-32768</NoDataValue>'+''.join(elements)+'</VRTRasterBand></VRTDataset>').encode()
         responses[m.BASE+coverage+".vrt"]=raw
         if coverage in m.MEAN_PINS:pins[coverage]=hashlib.sha256(raw).hexdigest()
     return responses,pins,expected
@@ -83,6 +83,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         root=Path(tmp);report=run(root/"pass",responses,pins)
         assert len(report["responses"])==40
+        assert all(v["manifest_validated"] and v["source_srs_wkt"]==m.VRT_WKT for v in report["manifest_inventory"].values())
         candidate=json.loads((root/"pass/native-pilot.json").read_bytes())
         assert candidate["comparison_sha256"]==hashlib.sha256((root/"pass/comparison.json").read_bytes()).hexdigest()
         for (key,coverage),a in expected.items():

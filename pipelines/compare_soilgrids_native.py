@@ -6,6 +6,7 @@ arbitrary VRT XML. No resampling, publication, H3 aggregation or WCS repair.
 import argparse
 import hashlib
 import json
+import math
 from pathlib import Path, PurePosixPath
 import re
 from urllib.request import Request, urlopen
@@ -36,6 +37,10 @@ INTERIOR_WCS_PINS={
     "phh2o_5-15cm_Q0.5":"01a81c44d508fc1372dbbe95a364ac00e8d0bf78dbda2669bd8a97fe322789cf",
     "phh2o_5-15cm_Q0.95":"6ef4cb7ae8c8e93a59c20d37d70104b0ad421dd2b19893ae2a50342eead43a6d",
 }
+# Exact WKT observed in both pinned ISRIC mean-layer VRT manifests.
+VRT_WKT='PROJCS["Interrupted_Goode_Homolosine",GEOGCS["GCS_WGS_1984 ellipse",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137,298.257223563]],PRIMEM["Greenwich",0],UNIT["Degree",0.017453292519943295]],PROJECTION["Interrupted_Goode_Homolosine"],UNIT["Meter",1]]'
+VRT_CRS=CRS.from_wkt(VRT_WKT)
+CRS_POINTS=((34,12),(60,12),(34,34),(60,34),(45,24),(39.12,21.5),(0,0),(90,30),(-90,-30))
 MAX_MANIFEST=4*1024*1024
 MAX_TILE=16*1024*1024
 MAX_TOTAL=160*1024*1024
@@ -43,6 +48,24 @@ MAX_TOTAL=160*1024*1024
 
 def require(ok,msg):
     if not ok: raise ValueError(msg)
+
+
+def native_crs(wkt):
+    """Allow only the established WCS or pinned VRT CRS representation.
+
+    Legacy WKT omits three zero-valued conversion parameters. CRS.equals can
+    reject that representation although its coordinate operation is identical.
+    Do not use lossy PROJ-string comparison or change any raster transform.
+    """
+    require(isinstance(wkt,str) and bool(wkt),"missing native CRS")
+    actual=CRS.from_wkt(wkt)
+    require(actual.equals(PROJ,ignore_axis_order=True) or actual.equals(VRT_CRS,ignore_axis_order=True),"unexpected native CRS")
+    project=Transformer.from_crs("EPSG:4326",actual,always_xy=True)
+    reference=Transformer.from_crs("EPSG:4326",PROJ,always_xy=True)
+    for lon,lat in CRS_POINTS:
+        p=project.transform(lon,lat,errcheck=True);q=reference.transform(lon,lat,errcheck=True)
+        require(all(math.isfinite(v) for v in (*p,*q)) and math.dist(p,q)<=1e-6,"native coordinate operation differs")
+    return actual
 
 
 def rect(e):
@@ -72,7 +95,7 @@ def parse_manifest(raw,coverage,windows):
     root=xml(raw)
     require(root.tag=="VRTDataset" and root.get("subClass") is None,"VRT contract")
     require((int(root.get("rasterXSize","0")),int(root.get("rasterYSize","0")))==SIZE,"global dimensions")
-    require(CRS.from_wkt(root.findtext("SRS")).equals(PROJ,ignore_axis_order=True),"manifest CRS")
+    native_crs(root.findtext("SRS"))
     require(tuple(float(x) for x in root.findtext("GeoTransform").split(","))==(ORIGIN[0],250,0,ORIGIN[1],0,-250),"global transform")
     bands=root.findall("VRTRasterBand")
     require(len(bands)==1,"band count");band=bands[0]
@@ -119,7 +142,8 @@ def native_subset(window,selected,fetch):
         raw=fetch(name)
         with MemoryFile(raw) as mem,mem.open() as ds:
             require(ds.driver=="GTiff" and ds.count==1 and ds.dtypes==("int16",) and ds.nodata==NODATA,"native tile contract")
-            require(ds.width<=4096 and ds.height<=4096 and ds.crs is not None and CRS.from_wkt(ds.crs.to_wkt()).equals(PROJ,ignore_axis_order=True),"native tile geometry")
+            require(ds.width<=4096 and ds.height<=4096 and ds.crs is not None,"native tile geometry")
+            native_crs(ds.crs.to_wkt())
             require(ds.scales==(1.0,) and ds.offsets==(0.0,),"native scaling")
             t=ds.transform
             require((t.a,t.b,t.d,t.e)==(250,0,0,-250),"native pixel grid")
@@ -177,14 +201,16 @@ def discover(output):
             raw=fetch(BASE+coverage+".vrt",MAX_MANIFEST)
             pin=hashlib.sha256(raw).hexdigest()
             if coverage in MEAN_PINS:require(pin==MEAN_PINS[coverage],"mean manifest changed")
+            manifests[coverage]={"sha256":pin,"source_srs_wkt":xml(raw).findtext("SRS"),"manifest_validated":False}
             selected,count=parse_manifest(raw,coverage,windows)
-            manifests[coverage]={"sha256":pin,"source_count":count,"selected_sources":{k:[v[0] for v in s] for k,s in selected.items()}}
+            manifests[coverage].update({"manifest_validated":True,"source_count":count,"selected_sources":{k:[v[0] for v in s] for k,s in selected.items()}})
             for key,win in windows.items():
                 a,unoccupied=native_subset(win,selected[key],lambda name:fetch(BASE+quote(name,safe="/"),MAX_TILE))
                 b=fetch(query("GetCoverage",coverage,bounds_for(win)),4*1024*1024)
                 evidence=raster_diagnostics(b)
                 with MemoryFile(b) as mem,mem.open() as ds:
-                    require(ds.crs is not None and CRS.from_wkt(ds.crs.to_wkt()).equals(PROJ,ignore_axis_order=True),"WCS CRS")
+                    require(ds.crs is not None,"WCS CRS")
+                    native_crs(ds.crs.to_wkt())
                     require(ds.shape==a.shape and tuple(ds.bounds)==bounds_for(win) and ds.transform.b==ds.transform.d==0 and ds.transform.a==250 and ds.transform.e==-250,"WCS comparison grid")
                     wcs=ds.read(1)
                 counts=compare(a,wcs)

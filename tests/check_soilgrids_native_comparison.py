@@ -4,8 +4,9 @@ from rasterio.io import MemoryFile
 from rasterio.transform import from_origin
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
+from pyproj import CRS
 from pipelines.discover_soilgrids_ph import PROJ
-from pipelines.compare_soilgrids_native import (ORIGIN,SIZE,NODATA,intersection,source_path,native_subset,compare,pilot_windows,bounds_for,parse_manifest)
+from pipelines.compare_soilgrids_native import (ORIGIN,SIZE,NODATA,intersection,source_path,native_subset,compare,pilot_windows,bounds_for,parse_manifest,native_crs,VRT_WKT)
 
 
 def reject(fn):
@@ -18,6 +19,10 @@ def main():
     assert intersection((0,0,2,2),(1,1,2,2))==(1,1,1,1)
     assert intersection((0,0,1,1),(1,1,1,1)) is None
     assert bounds_for(pilot_windows()["interior"])==(4855000,2661750,4875000,2681750)
+    native_crs(VRT_WKT)
+    native_crs(PROJ.to_wkt())
+    for proj in ("+proj=igh +datum=WGS84 +units=m +x_0=250", "+proj=igh +datum=WGS84 +units=m +lon_0=1", "+proj=igh +R=6371000 +units=m", "+proj=igh +datum=WGS84 +units=ft", "EPSG:3857"):
+        reject(lambda:native_crs(CRS.from_user_input(proj).to_wkt()))
     coverage="phh2o_0-5cm_mean"
     assert source_path(ET.fromstring(f'<SourceFilename relativeToVRT="1">{coverage}/tile.tif</SourceFilename>'),coverage)==coverage+"/tile.tif"
     reject(lambda:source_path(ET.fromstring(f'<SourceFilename relativeToVRT="1">{coverage}/../tile.tif</SourceFilename>'),coverage))
@@ -26,7 +31,7 @@ def main():
     def source(name,x,y):
         return f'''<ComplexSource><SourceFilename relativeToVRT="1">{coverage}/{name}.tif</SourceFilename><SourceBand>1</SourceBand><SrcRect xOff="0" yOff="0" xSize="2" ySize="2"/><DstRect xOff="{x}" yOff="{y}" xSize="2" ySize="2"/><NODATA>-32768</NODATA></ComplexSource>'''
     def manifest(elements):
-        return (f'<VRTDataset rasterXSize="{SIZE[0]}" rasterYSize="{SIZE[1]}"><SRS>{escape(PROJ.to_wkt())}</SRS><GeoTransform>{ORIGIN[0]},250,0,{ORIGIN[1]},0,-250</GeoTransform><VRTRasterBand band="1" dataType="Int16"><NoDataValue>-32768</NoDataValue>'+elements+'</VRTRasterBand></VRTDataset>').encode()
+        return (f'<VRTDataset rasterXSize="{SIZE[0]}" rasterYSize="{SIZE[1]}"><SRS>{escape(VRT_WKT)}</SRS><GeoTransform>{ORIGIN[0]},250,0,{ORIGIN[1]},0,-250</GeoTransform><VRTRasterBand band="1" dataType="Int16"><NoDataValue>-32768</NoDataValue>'+elements+'</VRTRasterBand></VRTDataset>').encode()
     windows={"test":(1,1,3,3)}
     raw_manifest=manifest(source("near",0,0)+source("far",10,10))
     chosen,n=parse_manifest(raw_manifest,coverage,windows)
