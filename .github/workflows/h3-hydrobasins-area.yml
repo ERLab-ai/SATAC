@@ -12,6 +12,9 @@ on:
       - 'apps/web/src/H3HydroBASINSProfile.tsx'
       - 'apps/web/src/h3HydroBASINSValidation.ts'
       - 'tests/check_h3_hydrobasins_ui.mjs'
+      - 'apps/web/tests/hydrobasins-browser-check.mjs'
+      - 'apps/web/tests/fixtures/geology-card.html'
+      - 'apps/web/tests/fixtures/geology-card.tsx'
       - 'apps/web/src/H3PlaceCard.tsx'
       - 'tests/check_h3_hydrobasins_area.py'
       - 'tests/check_h3_hydrobasins_report.py'
@@ -45,10 +48,28 @@ jobs:
         with:
           node-version: '22'
       - run: node --experimental-strip-types tests/check_h3_hydrobasins_ui.mjs
-  watershed:
-    needs: synthetic
+  browser-fixtures:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install locked web dependencies and Chromium
+        working-directory: apps/web
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Exercise actual place card with explicitly synthetic profiles
+        working-directory: apps/web
+        run: node --experimental-strip-types tests/hydrobasins-browser-check.mjs
+  watershed:
+    needs: [synthetic, browser-fixtures]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -87,6 +108,16 @@ jobs:
           node-version: '22'
       - name: Verify frontend parser against all actual shards
         run: node --experimental-strip-types tests/check_h3_hydrobasins_ui.mjs "$RUNNER_TEMP/hydrobasins-candidate"
+      - name: Install locked web dependencies and Chromium
+        working-directory: apps/web
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Exercise actual place card with verified source shards
+        working-directory: apps/web
+        env:
+          HYDROBASINS_REFERENCE_DIR: ${{ runner.temp }}/hydrobasins-candidate
+        run: node --experimental-strip-types tests/hydrobasins-browser-check.mjs
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'workflow_dispatch' && inputs.allow_candidate_artifact == true
         with:
