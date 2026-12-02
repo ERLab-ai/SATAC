@@ -34,12 +34,13 @@ def fixture():
             a[0,0]=0  # A valid synthetic zero, not evidence of real soil pH=0.
             a[0,1]=m.NODATA
             if key=="coast":a[:,40:]=m.NODATA
-            path=f"{coverage}/{key}.tif"
+            tile="tileSG-017-028" if key=="interior" else "tileSG-018-028"
+            path=f"{coverage}/{tile}/{tile}_1-2.tif"
             responses[m.BASE+path]=tiff(a,bounds,m.NODATA)
             url=m.query("GetCoverage",coverage,bounds)
             responses[url]=tiff(np.where(a==m.NODATA,0,a).astype(np.int16),bounds,None)
             expected[key,coverage]=a
-            elements.append(f'<ComplexSource><SourceFilename relativeToVRT="1">{path}</SourceFilename><SourceBand>1</SourceBand><SrcRect xOff="0" yOff="0" xSize="{w}" ySize="{h}"/><DstRect xOff="{x}" yOff="{y}" xSize="{w}" ySize="{h}"/><NODATA>-32768</NODATA></ComplexSource>')
+            elements.append(f'<ComplexSource><SourceFilename relativeToVRT="1">./{path}</SourceFilename><SourceBand>1</SourceBand><SrcRect xOff="0" yOff="0" xSize="{w}" ySize="{h}"/><DstRect xOff="{x}" yOff="{y}" xSize="{w}" ySize="{h}"/><NODATA>-32768</NODATA></ComplexSource>')
         raw=(f'<VRTDataset rasterXSize="{m.SIZE[0]}" rasterYSize="{m.SIZE[1]}"><SRS>{escape(m.VRT_WKT)}</SRS><GeoTransform>{m.ORIGIN[0]},250,0,{m.ORIGIN[1]},0,-250</GeoTransform><VRTRasterBand band="1" dataType="Int16"><NoDataValue>-32768</NoDataValue>'+''.join(elements)+'</VRTRasterBand></VRTDataset>').encode()
         responses[m.BASE+coverage+".vrt"]=raw
         if coverage in m.MEAN_PINS:pins[coverage]=hashlib.sha256(raw).hexdigest()
@@ -100,6 +101,14 @@ def main():
         badpins={**pins,coverage:"0"*64}
         bad=run(root/"changed-manifest",responses,badpins,"mean manifest changed")
         assert len(bad["responses"])==1
+        changed=dict(responses);url=m.BASE+coverage+".vrt"
+        changed[url]=changed[url].replace(b"./phh2o_",b"../phh2o_",1)
+        badpins={**pins,coverage:hashlib.sha256(changed[url]).hexdigest()}
+        bad=run(root/"unsafe-path",changed,badpins,"unsafe source path")
+        assert len(bad["responses"])==1
+        evidence=bad["manifest_inventory"][coverage]["source_path_evidence"]
+        assert evidence["rejected"]==1 and evidence["accepted"]==1
+        assert not bad["manifest_inventory"][coverage]["manifest_validated"]
         wcs_pins={c:hashlib.sha256(responses[m.query("GetCoverage",c,bounds)]).hexdigest() for c in m.COVERAGES}
         wcs_pins[coverage]="0"*64
         bad=run(root/"changed-wcs",responses,pins,"interior WCS response changed",wcs_pins)

@@ -7,7 +7,7 @@ import argparse
 import hashlib
 import json
 import math
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 import re
 from urllib.request import Request, urlopen
 from urllib.parse import quote
@@ -84,11 +84,30 @@ def intersection(a,b):
 
 
 def source_path(e,coverage):
+    require(coverage in COVERAGES,"unexpected coverage")
     require(e is not None and e.get("relativeToVRT")=="1" and e.text,"source path")
     name=e.text.strip()
-    require(re.fullmatch(r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*\.tif",name) is not None and all(x not in (".","..") for x in name.split("/")),"unsafe source path")
-    require(PurePosixPath(name).parts[0]==coverage,"source layer mismatch")
+    # A single leading ./ has identical relative-path semantics.
+    if name.startswith("./"):name=name[2:]
+    pattern=re.escape(coverage)+r"/(tileSG-[0-9]{3}-[0-9]{3})/\1_[12]-[12]\.tif"
+    require(re.fullmatch(pattern,name) is not None,"unsafe source path: "+ascii(e.text[:160]))
     return name
+
+
+def path_evidence(root,coverage):
+    """Bounded diagnostics of path syntax, including rejected names; no fetching."""
+    result={"total":0,"accepted":0,"rejected":0,"examples":[],"rejected_examples":[]}
+    for e in root.iter("SourceFilename"):
+        result["total"]+=1
+        item={"text":(e.text or "")[:160],"relativeToVRT":(e.get("relativeToVRT") or "")[:32]}
+        if len(result["examples"])<3:result["examples"].append(item)
+        try:
+            source_path(e,coverage)
+        except ValueError as exc:
+            result["rejected"]+=1
+            if len(result["rejected_examples"])<5:result["rejected_examples"].append({**item,"error":str(exc)[:500]})
+        else:result["accepted"]+=1
+    return result
 
 
 def parse_manifest(raw,coverage,windows):
@@ -201,7 +220,9 @@ def discover(output):
             raw=fetch(BASE+coverage+".vrt",MAX_MANIFEST)
             pin=hashlib.sha256(raw).hexdigest()
             if coverage in MEAN_PINS:require(pin==MEAN_PINS[coverage],"mean manifest changed")
-            manifests[coverage]={"sha256":pin,"source_srs_wkt":xml(raw).findtext("SRS"),"manifest_validated":False}
+            root=xml(raw)
+            manifests[coverage]={"sha256":pin,"source_srs_wkt":root.findtext("SRS"),"manifest_validated":False,
+                                 "source_path_evidence":path_evidence(root,coverage)}
             selected,count=parse_manifest(raw,coverage,windows)
             manifests[coverage].update({"manifest_validated":True,"source_count":count,"selected_sources":{k:[v[0] for v in s] for k,s in selected.items()}})
             for key,win in windows.items():

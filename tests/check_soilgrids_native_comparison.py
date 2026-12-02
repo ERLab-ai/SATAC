@@ -6,7 +6,7 @@ from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
 from pyproj import CRS
 from pipelines.discover_soilgrids_ph import PROJ
-from pipelines.compare_soilgrids_native import (ORIGIN,SIZE,NODATA,intersection,source_path,native_subset,compare,pilot_windows,bounds_for,parse_manifest,native_crs,VRT_WKT)
+from pipelines.compare_soilgrids_native import (ORIGIN,SIZE,NODATA,intersection,source_path,native_subset,compare,pilot_windows,bounds_for,parse_manifest,native_crs,VRT_WKT,path_evidence)
 
 
 def reject(fn):
@@ -24,23 +24,34 @@ def main():
     for proj in ("+proj=igh +datum=WGS84 +units=m +x_0=250", "+proj=igh +datum=WGS84 +units=m +lon_0=1", "+proj=igh +R=6371000 +units=m", "+proj=igh +datum=WGS84 +units=ft", "EPSG:3857"):
         reject(lambda:native_crs(CRS.from_user_input(proj).to_wkt()))
     coverage="phh2o_0-5cm_mean"
-    assert source_path(ET.fromstring(f'<SourceFilename relativeToVRT="1">{coverage}/tile.tif</SourceFilename>'),coverage)==coverage+"/tile.tif"
-    reject(lambda:source_path(ET.fromstring(f'<SourceFilename relativeToVRT="1">{coverage}/../tile.tif</SourceFilename>'),coverage))
-    reject(lambda:source_path(ET.fromstring('<SourceFilename relativeToVRT="1">https://foreign.test/tile.tif</SourceFilename>'),coverage))
+    good=coverage+"/tileSG-017-028/tileSG-017-028_1-2.tif"
+    def element(name,relative="1"):
+        e=ET.Element("SourceFilename",{"relativeToVRT":relative});e.text=name;return e
+    for name in (good,"./"+good):assert source_path(element(name),coverage)==good
+    for name in ("././"+good,"../"+good,"/"+good,"https://foreign.test/"+good,"//foreign.test/"+good,
+                 good.replace("tileSG-017-028/","tileSG-017-029/"),good.replace(coverage,"phh2o_0-5cm_Q0.05"),
+                 good.replace("/tileSG-017-028/","/../"),good+"?x=1",good+"#f",good.replace("/","\\"),
+                 good.replace("/tileSG-017-028/","/%2e%2e/"),good.replace("_1-2","_3-2"),good.replace(".tif",".vrt")):
+        reject(lambda:source_path(element(name),coverage))
+    reject(lambda:source_path(element(good,"0"),coverage))
+    root=ET.Element("VRTDataset");root.extend([element(good),element("./"+good),element("../"+good)])
+    evidence=path_evidence(root,coverage)
+    assert (evidence["total"],evidence["accepted"],evidence["rejected"])==(3,2,1)
+    assert evidence["rejected_examples"][0]["text"]=="../"+good
     # Exercise the actual VRT parser with selected and non-intersecting sources.
     def source(name,x,y):
-        return f'''<ComplexSource><SourceFilename relativeToVRT="1">{coverage}/{name}.tif</SourceFilename><SourceBand>1</SourceBand><SrcRect xOff="0" yOff="0" xSize="2" ySize="2"/><DstRect xOff="{x}" yOff="{y}" xSize="2" ySize="2"/><NODATA>-32768</NODATA></ComplexSource>'''
+        return f'''<ComplexSource><SourceFilename relativeToVRT="1">./{coverage}/{name}/{name}_1-2.tif</SourceFilename><SourceBand>1</SourceBand><SrcRect xOff="0" yOff="0" xSize="2" ySize="2"/><DstRect xOff="{x}" yOff="{y}" xSize="2" ySize="2"/><NODATA>-32768</NODATA></ComplexSource>'''
     def manifest(elements):
         return (f'<VRTDataset rasterXSize="{SIZE[0]}" rasterYSize="{SIZE[1]}"><SRS>{escape(VRT_WKT)}</SRS><GeoTransform>{ORIGIN[0]},250,0,{ORIGIN[1]},0,-250</GeoTransform><VRTRasterBand band="1" dataType="Int16"><NoDataValue>-32768</NoDataValue>'+elements+'</VRTRasterBand></VRTDataset>').encode()
     windows={"test":(1,1,3,3)}
-    raw_manifest=manifest(source("near",0,0)+source("far",10,10))
+    raw_manifest=manifest(source("tileSG-017-028",0,0)+source("tileSG-018-028",10,10))
     chosen,n=parse_manifest(raw_manifest,coverage,windows)
-    assert n==2 and chosen=={"test":[(coverage+"/near.tif",(0,0,2,2),(0,0,2,2),(1,1,1,1))]}
+    assert n==2 and chosen=={"test":[(good,(0,0,2,2),(0,0,2,2),(1,1,1,1))]}
     for bad in (raw_manifest.replace(b"<NoDataValue>-32768",b"<NoDataValue>0"),
                 raw_manifest.replace(b"<NODATA>-32768",b"<NODATA>0"),
                 raw_manifest.replace(b'<DstRect xOff="0" yOff="0" xSize="2"',b'<DstRect xOff="0" yOff="0" xSize="3"'),
                 raw_manifest.replace(b"<NODATA>-32768</NODATA>",b"<NODATA>-32768</NODATA><ScaleRatio>2</ScaleRatio>"),
-                raw_manifest.replace(b"near.tif",b"../near.tif")):
+                raw_manifest.replace(b"tileSG-017-028_1-2.tif",b"../tileSG-017-028_1-2.tif")):
         reject(lambda:parse_manifest(bad,coverage,windows))
     assert bounds_for(pilot_windows()["coast"])==(4274250,2383250,4294250,2403250)
     values=np.array([[0,80],[NODATA,81]],dtype=np.int16)
