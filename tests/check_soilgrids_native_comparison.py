@@ -27,17 +27,23 @@ def main():
     good=coverage+"/tileSG-017-028/tileSG-017-028_1-2.tif"
     def element(name,relative="1"):
         e=ET.Element("SourceFilename",{"relativeToVRT":relative});e.text=name;return e
-    for name in (good,"./"+good):assert source_path(element(name),coverage)==good
+    for i in range(1,4):
+        for j in range(1,4):
+            tile=good.replace("_1-2",f"_{i}-{j}")
+            for name in (tile,"./"+tile):assert source_path(element(name),coverage)==tile
+    observed="./phh2o_0-5cm_mean/tileSG-018-027/tileSG-018-027_3-3.tif"
+    assert source_path(element(observed),coverage)==observed[2:]
     for name in ("././"+good,"../"+good,"/"+good,"https://foreign.test/"+good,"//foreign.test/"+good,
                  good.replace("tileSG-017-028/","tileSG-017-029/"),good.replace(coverage,"phh2o_0-5cm_Q0.05"),
                  good.replace("/tileSG-017-028/","/../"),good+"?x=1",good+"#f",good.replace("/","\\"),
-                 good.replace("/tileSG-017-028/","/%2e%2e/"),good.replace("_1-2","_3-2"),good.replace(".tif",".vrt")):
+                 good.replace("/tileSG-017-028/","/%2e%2e/"),good.replace("_1-2","_4-2"),good.replace(".tif",".vrt")):
         reject(lambda:source_path(element(name),coverage))
     reject(lambda:source_path(element(good,"0"),coverage))
     root=ET.Element("VRTDataset");root.extend([element(good),element("./"+good),element("../"+good)])
     evidence=path_evidence(root,coverage)
     assert (evidence["total"],evidence["accepted"],evidence["rejected"])==(3,2,1)
     assert evidence["rejected_examples"][0]["text"]=="../"+good
+    assert evidence["accepted_subtile_counts"]=={"1-2":2}
     # Exercise the actual VRT parser with selected and non-intersecting sources.
     def source(name,x,y):
         return f'''<ComplexSource><SourceFilename relativeToVRT="1">./{coverage}/{name}/{name}_1-2.tif</SourceFilename><SourceBand>1</SourceBand><SrcRect xOff="0" yOff="0" xSize="2" ySize="2"/><DstRect xOff="{x}" yOff="{y}" xSize="2" ySize="2"/><NODATA>-32768</NODATA></ComplexSource>'''

@@ -89,14 +89,14 @@ def source_path(e,coverage):
     name=e.text.strip()
     # A single leading ./ has identical relative-path semantics.
     if name.startswith("./"):name=name[2:]
-    pattern=re.escape(coverage)+r"/(tileSG-[0-9]{3}-[0-9]{3})/\1_[12]-[12]\.tif"
+    pattern=re.escape(coverage)+r"/(tileSG-[0-9]{3}-[0-9]{3})/\1_[1-3]-[1-3]\.tif"
     require(re.fullmatch(pattern,name) is not None,"unsafe source path: "+ascii(e.text[:160]))
     return name
 
 
 def path_evidence(root,coverage):
     """Bounded diagnostics of path syntax, including rejected names; no fetching."""
-    result={"total":0,"accepted":0,"rejected":0,"examples":[],"rejected_examples":[]}
+    result={"total":0,"accepted":0,"rejected":0,"examples":[],"rejected_examples":[],"accepted_subtile_counts":{}}
     for e in root.iter("SourceFilename"):
         result["total"]+=1
         item={"text":(e.text or "")[:160],"relativeToVRT":(e.get("relativeToVRT") or "")[:32]}
@@ -106,7 +106,11 @@ def path_evidence(root,coverage):
         except ValueError as exc:
             result["rejected"]+=1
             if len(result["rejected_examples"])<5:result["rejected_examples"].append({**item,"error":str(exc)[:500]})
-        else:result["accepted"]+=1
+        else:
+            result["accepted"]+=1
+            suffix=e.text.strip().rsplit("_",1)[1][:-4]
+            counts=result["accepted_subtile_counts"]
+            counts[suffix]=counts.get(suffix,0)+1
     return result
 
 

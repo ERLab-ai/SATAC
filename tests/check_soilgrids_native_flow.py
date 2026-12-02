@@ -35,7 +35,8 @@ def fixture():
             a[0,1]=m.NODATA
             if key=="coast":a[:,40:]=m.NODATA
             tile="tileSG-017-028" if key=="interior" else "tileSG-018-028"
-            path=f"{coverage}/{tile}/{tile}_1-2.tif"
+            suffix="3-3" if key=="interior" else "1-2"
+            path=f"{coverage}/{tile}/{tile}_{suffix}.tif"
             responses[m.BASE+path]=tiff(a,bounds,m.NODATA)
             url=m.query("GetCoverage",coverage,bounds)
             responses[url]=tiff(np.where(a==m.NODATA,0,a).astype(np.int16),bounds,None)
@@ -84,6 +85,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         root=Path(tmp);report=run(root/"pass",responses,pins)
         assert len(report["responses"])==40
+        assert all(v["source_path_evidence"]["accepted_subtile_counts"]=={"1-2":1,"3-3":1} for v in report["manifest_inventory"].values())
         assert all(v["manifest_validated"] and v["source_srs_wkt"]==m.VRT_WKT for v in report["manifest_inventory"].values())
         candidate=json.loads((root/"pass/native-pilot.json").read_bytes())
         assert candidate["comparison_sha256"]==hashlib.sha256((root/"pass/comparison.json").read_bytes()).hexdigest()
