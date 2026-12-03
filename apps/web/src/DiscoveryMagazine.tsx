@@ -1,0 +1,72 @@
+import {useEffect,useMemo,useState} from 'react';
+import {get,type ArticleSummary} from './api';
+import {eraLabels} from './legacyVisuals';
+
+// Editorial entry points only: no embedded article facts or historical geometry.
+// All displayed titles, summaries and IDs come from the selected public release.
+const questions:Record<string,string>={
+ badr_local:'كيف تتصل جغرافية الواحة بذاكرة المكان؟',
+ mustatils_landscape:'لماذا شيّد الإنسان منشآت حجرية قبل المدن؟',
+ lakhmid_hira:'كيف التقت ثقافات البادية والمدن؟',
+ himyar_aksum:'كيف ارتبطت ضفتا البحر الأحمر؟',
+ early_arabic_writing:'كيف تطورت وسائل حفظ المعرفة بالكتابة؟',
+};
+const preferred=Object.keys(questions);
+export type DiscoveryScene='all'|'deep'|'ancient'|'islamic'|'states'|'modern';
+const scenes:DiscoveryScene[]=['all','deep','ancient','islamic','states','modern'];
+const PAGE=12;
+
+// Interleave categories after the editorial selection; not a claim of importance.
+function ordered(rows:ArticleSummary[]){
+ const byId=new Map(rows.map(row=>[row.id,row]));
+ const selected=preferred.flatMap(id=>byId.has(id)?[byId.get(id)!]:[]);
+ const buckets=new Map<string,ArticleSummary[]>();
+ for(const row of rows)if(!preferred.includes(row.id)){
+   const bucket=buckets.get(row.category)??[];bucket.push(row);buckets.set(row.category,bucket);
+ }
+ const queues=[...buckets.values()];
+ const rest:ArticleSummary[]=[];
+ for(let i=0;queues.some(q=>i<q.length);i++)for(const q of queues)if(q[i])rest.push(q[i]);
+ return [...selected,...rest];
+}
+type State={status:'loading'|'error'|'ready';rows:ArticleSummary[]};
+export default function DiscoveryMagazine({release,scene,onScene,onArticle,onAtlas,onClose}:{release:string;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
+ const [state,setState]=useState<State>({status:'loading',rows:[]});
+ const [retry,setRetry]=useState(0),[limit,setLimit]=useState(PAGE);
+ useEffect(()=>{
+   setState({status:'loading',rows:[]});
+   if(!release)return;
+   const c=new AbortController();
+   get<{release_id:string;articles:ArticleSummary[]}>('/api/v1/articles',{release,era:'all'},c.signal).then(result=>{
+     if(result.release_id!==release||!Array.isArray(result.articles))throw new Error('unexpected release');
+     if(!c.signal.aborted)setState({status:'ready',rows:result.articles});
+   }).catch(()=>{if(!c.signal.aborted)setState({status:'error',rows:[]});});
+   return ()=>c.abort();
+ },[release,retry]);
+ useEffect(()=>{setLimit(PAGE);},[scene]);
+ const rows=useMemo(()=>ordered(state.rows.filter(row=>scene==='all'||row.eras.includes(scene))),[state.rows,scene]);
+ return <aside className="discovery-magazine floating-panel" aria-label="مجلة الاكتشاف">
+  <button className="panel-close" aria-label="إغلاق المجلة" onClick={onClose}>×</button>
+  <h2>مجلة الاكتشاف</h2>
+  <p className="eyebrow">السعودية عبر الزمن، عبر القارات</p>
+  <h3 className="discovery-lead">كم من المعرفة ينتظر أن تكتشفه؟</h3>
+  <p>ابدأ بقصة أو موضوع، أو اختر مشهدًا من مشاهد المعرفة. لا تحتاج إلى البحث عن اسم.</p>
+  <nav aria-label="مشاهد المجلة" className="discovery-scenes">{scenes.map(value=><button key={value} aria-pressed={scene===value} onClick={()=>onScene(value)}>{eraLabels[value]}</button>)}</nav>
+  <p className="muted">المشاهد تصنيفات تحريرية، وليست فترات وقوع تاريخية دقيقة.</p>
+  <button className="secondary" onClick={onAtlas}>اكتشف المكان على الأطلس</button>
+  {state.status==='loading'&&<p role="status">جارٍ استرجاع المعرفة المتاحة في الإصدار…</p>}
+  {state.status==='error'&&<div role="alert"><p>تعذر تحميل مواد المجلة.</p><button onClick={()=>setRetry(v=>v+1)}>إعادة المحاولة</button></div>}
+  {state.status==='ready'&&<>
+    <p role="status">{rows.length?'مواد مختارة من المعرفة المتاحة':'لا توجد مواد متاحة في هذا المشهد.'}</p>
+    <div className="discovery-grid">{rows.slice(0,limit).map(row=><article key={row.id} data-testid={'discovery-'+row.id}>
+      <p className="eyebrow">{row.category}</p>
+      {questions[row.id]&&<h3>{questions[row.id]}</h3>}
+      <h3 className="discovery-title">{row.title}</h3>
+      <p>{row.summary}</p>
+      <button onClick={()=>onArticle(row.id)}>اكتشف المزيد<span className="discovery-sr">: {row.title}</span></button>
+    </article>)}</div>
+    {rows.length>limit&&<button onClick={()=>setLimit(v=>v+PAGE)}>اكتشف مواد أخرى</button>}
+    {state.rows.length>=500&&<p className="muted">يعرض هذا المدخل حتى 500 مادة من الإصدار؛ ليس جردًا كاملًا.</p>}
+  </>}
+ </aside>;
+}
