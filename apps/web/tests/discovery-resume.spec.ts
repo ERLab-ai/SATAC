@@ -1,0 +1,68 @@
+import {test,expect} from '@playwright/test';
+import {parseDiscoveryContext,discoveryContextQuery} from '../src/discoveryContext';
+import {timeWindows} from '../src/DiscoveryChronology';
+import {placeDefinitions} from '../src/placeDefinitions';
+import {thematicEras} from '../src/legacyVisuals';
+const rich='a2700000-0000-4000-8000-000000000001',early='a1400000-0000-4000-8000-000000000001';
+const allowed={scenes:thematicEras,windows:timeWindows.map(w=>w.id),lenses:placeDefinitions.domains.map(d=>d.id)};
+const parse=(q:string)=>parseDiscoveryContext(new URLSearchParams(q),allowed);
+test('context round-trips distinct calendar years, deep windows, and unknown time',()=>{
+ for(const q of ['view=discovery&window=deep_human','view=h3&cell=8443a89ffffffff&as_of=0&certainty=certain&lens=water','view=discovery&as_of=-1000000000000000000000000000000','view=discovery&scene=ancient&article=badr_local']){
+  const value=parse(q)!;
+  expect(parse(discoveryContextQuery(rich,value))).toEqual(value);
+ }
+ expect(parse('view=discovery')!.as_of).toBe('');
+ expect(parse('view=discovery&as_of=0')!.as_of).toBe('0');
+ expect(parse('article=badr_local')).toBeNull();
+ for(const q of ['view=h3&cell=invalid','view=discovery&as_of=1.5','view=discovery&as_of=01','view=discovery&as_of=1000000000000000000000000000001','view=discovery&theme=deep&as_of=624','view=discovery&window=unknown','view=discovery&article=../draft','view=discovery&release=a&release=b','view=discovery&view=h3']){
+  expect(()=>parse(q)).toThrow();
+ }
+});
+test('chronology reader link restores its release and window after reload',async({page})=>{
+ await page.goto('/?view=discovery&release='+rich+'&window=ce_seventh');
+ const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+ await expect(magazine.getByLabel('نافذة الاكتشاف الزمنية')).toHaveValue('ce_seventh');
+ await magazine.locator('[data-article=badr_local]').first().getByRole('button',{name:/اقرأ سياق/}).click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await reader.getByRole('button',{name:'مشاركة المقال'}).click();
+ const link=await reader.getByLabel('رابط المقال').inputValue();
+ expect(new URL(link).searchParams.get('window')).toBe('ce_seventh');
+ expect(new URL(link).searchParams.get('article')).toBe('badr_local');
+ await page.goto(link);
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await reader.getByRole('button',{name:'العودة إلى المجلة'}).click();
+ await expect(magazine.getByLabel('نافذة الاكتشاف الزمنية')).toHaveValue('ce_seventh');
+ await page.reload();
+ await expect(magazine.getByLabel('نافذة الاكتشاف الزمنية')).toHaveValue('ce_seventh');
+});
+test('H3 cell and lens survive reload without asserting historical local presence',async({page})=>{
+ await page.goto('/?view=discovery&release='+rich);
+ await page.getByRole('button',{name:'اكتشف المكان على الأطلس'}).click();
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ await page.getByRole('button',{name:'خلية مركز الخريطة H3',exact:true}).click();
+ const card=page.getByTestId('h3-place-card');
+ await expect(card.getByTestId('h3-discovery-topics')).toBeVisible();
+ const cell=await card.getByTestId('h3-cell-id').innerText();
+ await card.getByLabel('عدسة معرفة H3').selectOption('water');
+ await card.getByLabel('مشهد المكان الموضوعي').selectOption('deep');
+ await expect.poll(()=>new URL(page.url()).searchParams.get('lens')).toBe('water');
+ await page.reload();
+ await expect(card.getByTestId('h3-cell-id')).toHaveText(cell);
+ await expect(card.getByLabel('عدسة معرفة H3')).toHaveValue('water');
+ await expect(card.getByLabel('مشهد المكان الموضوعي')).toHaveValue('deep');
+ await expect(card.getByTestId('h3-discovery-topics')).toContainText('لا تعني وجود جميع موضوعاتها');
+});
+test('restored reader must respect old release and current API denial',async({page})=>{
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await page.goto('/?view=discovery&release='+early+'&window=ce_seventh&article=badr_local');
+ await expect(reader.getByRole('alert')).toContainText('المقال غير متاح');
+ await expect(reader.locator('.article-reader')).toHaveCount(0);
+ await page.route('**/api/v1/articles/badr_local?**',r=>r.fulfill({status:403,body:'forbidden'}));
+ await page.goto('/?view=discovery&release='+rich+'&window=ce_seventh&article=badr_local');
+ await expect(reader.getByRole('alert')).toContainText('المقال غير متاح');
+ await expect(reader.locator('.article-reader')).toHaveCount(0);
+ await page.goto('/?view=h3&release='+rich+'&cell=invalid');
+ await expect(page.getByTestId('h3-place-card')).toHaveCount(0);
+ await expect(page.getByRole('alert')).toContainText('رابط سياق الاكتشاف غير صالح');
+});
