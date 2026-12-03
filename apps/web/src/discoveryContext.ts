@@ -2,7 +2,8 @@
 export type MapCamera=[number,number,number,number,number]; // lon, lat, zoom, bearing, pitch
 export type MapBounds=[number,number,number,number]; // normalized west,south,east,north; east can cross 180
 export type MapViewport={camera:MapCamera;bbox:MapBounds|null};
-export type DiscoveryContext = {view:'discovery'|'atlas'|'h3';scene:string;window:string;cell:string; lens:string;theme:string;as_of:string;from:string;to:string;certainty:string;article:string;camera:MapCamera|null;bbox:MapBounds|null};
+export type ComparisonTarget={compare_cell?:string;compare_as_of?:string;compare_from?:string;compare_to?:string};
+export type DiscoveryContext = {view:'discovery'|'atlas'|'h3';scene:string;window:string;cell:string; lens:string;theme:string;as_of:string;from:string;to:string;certainty:string;comparison?:ComparisonTarget;article:string;camera:MapCamera|null;bbox:MapBounds|null};
 function numbers(value:string,count:number):number[]{
  const parts=value.split(',');
  if(parts.length!==count||parts.some(s=>! /^-?(?:0|[1-9][0-9]{0,2})(?:\.[0-9]{1,6})?$/.test(s)))throw Error('invalid viewport numbers');
@@ -34,16 +35,31 @@ export function parseDiscoveryContext(p:Pick<URLSearchParams,'getAll'>,allowed:A
  if([as_of,from,to].some(v=>v&&!validYear(v)))throw Error('invalid year');
  if(!!from!==!!to||as_of&&(from||to)||from&&BigInt(from)>BigInt(to))throw Error('invalid time interval');
  if((as_of||from)&&theme!=='all'||!as_of&&!from&&certainty!=='any')throw Error('ambiguous time');
+ const compare_cell=get('compare_cell'),compare_as_of=get('compare_as_of'),compare_from=get('compare_from'),compare_to=get('compare_to');
+ let comparison:ComparisonTarget|undefined;
+ if(compare_cell||compare_as_of||compare_from||compare_to){
+  if(view!=='h3'||!as_of&&!from)throw Error('comparison requires dated cell');
+  if(compare_cell){
+   if(compare_as_of||compare_from||compare_to||compare_cell===cell||!/^8[0-9a-f]{14}$/.test(compare_cell))throw Error('invalid spatial comparison');
+   comparison={compare_cell};
+  }else{
+   if([compare_as_of,compare_from,compare_to].some(v=>v&&!validYear(v))||!!compare_from!==!!compare_to||compare_as_of&&(compare_from||compare_to)||compare_from&&BigInt(compare_from)>BigInt(compare_to))throw Error('invalid temporal comparison');
+   const a=as_of||from,b=as_of||to,x=compare_as_of||compare_from,y=compare_as_of||compare_to;
+   if(a===x&&b===y)throw Error('identical time');
+   comparison=compare_as_of?{compare_as_of}:{compare_from,compare_to};
+  }
+ }
  const cameraText=get('camera'),bboxText=get('bbox');
  const camera=cameraText?numbers(cameraText,5):null,bbox=bboxText?numbers(bboxText,4):null;
  if(camera&&!validCamera(camera)||bbox&&(!camera||!validBounds(bbox)))throw Error('invalid viewport');
- return {view,scene,window,cell,lens,theme,as_of,from,to,certainty,article,camera:camera as MapCamera|null,bbox:bbox as MapBounds|null};
+ return {view,scene,window,cell,lens,theme,as_of,from,to,certainty,comparison,article,camera:camera as MapCamera|null,bbox:bbox as MapBounds|null};
 }
 export function discoveryContextQuery(release:string,c:DiscoveryContext):string {
  const p=new URLSearchParams({release,view:c.view});
  for(const key of ['scene','window','cell','lens','theme','as_of','from','to','certainty','article'] as const){
   const value=c[key];if(value&&!(value==='all'&&['scene','lens','theme'].includes(key))&&!(key==='certainty'&&value==='any'))p.set(key,value);
  }
+ if(c.comparison)for(const key of ['compare_cell','compare_as_of','compare_from','compare_to'] as const){const v=c.comparison[key];if(v)p.set(key,v);}
  if(c.camera)p.set('camera',c.camera.join(','));
  if(c.camera&&c.bbox)p.set('bbox',c.bbox.join(','));
  return p.toString();

@@ -4,6 +4,8 @@ import {placeDefinitions} from './placeDefinitions';
 import {eraLabels,thematicEras} from './legacyVisuals';
 import H3DatedPoints from './H3DatedPoints';
 import H3DatedExtents from './H3DatedExtents';
+import H3DatedComparison from './H3DatedComparison';
+import type {ComparisonTarget} from './discoveryContext';
 import H3Neighborhood from './H3Neighborhood';
 import type {H3Neighbor} from './H3Display';
 import H3PhysicalProfile from './H3PhysicalProfile';
@@ -40,7 +42,7 @@ function NaturalPoints({cell,release}:{cell:string;release:string}){
  {!complete&&<button className="secondary" disabled={loading} onClick={next}>{loading?'جارٍ الفحص…':error?'إعادة المحاولة':started?'متابعة فحص المعالم':'استكشف المعالم الطبيعية'}</button>}
  </section>;
 }
-export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,timeLabel,asOf,from,to,certainty,lens,onLens,onArticle,onClose,onNavigate}:{cell:string;release:string;active:boolean;theme:string;onTheme?:(s:string)=>void;dated:boolean;timeLabel?:string;asOf?:string;from?:string;to?:string;certainty:string;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void;onNavigate?:(target:H3Neighbor,fromResolution:number)=>void}){
+export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,timeLabel,asOf,from,to,certainty,lens,onLens,onArticle,onClose,onNavigate,comparisonTarget,onComparison}:{cell:string;release:string;active:boolean;theme:string;onTheme?:(s:string)=>void;dated:boolean;timeLabel?:string;asOf?:string;from?:string;to?:string;certainty:string;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void;onNavigate?:(target:H3Neighbor,fromResolution:number)=>void;comparisonTarget?:ComparisonTarget;onComparison?:(target:ComparisonTarget|undefined)=>void}){
  const [data,setData]=useState<{key:string;value:H3Place}|null>(null),[error,setError]=useState('');
  const [context,setContext]=useState(false);
  const contextual=dated&&context;
@@ -71,6 +73,7 @@ export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,tim
  {dated&&active&&release&&(asOf!==undefined||from!==undefined&&to!==undefined)&&<>
  <H3DatedPoints key={[cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>
  <H3DatedExtents key={['extent',cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>
+ {onComparison&&<H3DatedComparison key={['comparison',cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty} target={comparisonTarget} onTarget={onComparison}/>}
  </>}
  {dated&&<><button className="secondary" aria-pressed={contextual} onClick={()=>setContext(v=>!v)}>{contextual?'إخفاء السياق المرجعي':from?'استكشف السياق المرجعي دون تغيير الفترة':'استكشف السياق المرجعي دون تغيير السنة'}</button>{contextual&&<p className="muted" data-testid="h3-context-note">المقالات التالية من جميع الحقب الموضوعية، للقراءة السياقية فقط. لا تثبت مطابقة الزمن المختار ولا تضيف معالم إلى الخريطة التاريخية.</p>}</>}
  {dated&&!contextual?<p>يمكن قراءة السياق المرجعي مع بقاء الزمن التاريخي المختار.</p>:!release?<p>لا يوجد إصدار متاح.</p>:error?<p role="alert">{error}</p>:!row?<p role="status">جارٍ تحميل القصص…</p>:<>

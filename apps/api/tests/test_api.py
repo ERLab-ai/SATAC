@@ -110,6 +110,39 @@ class ApiIntegration(unittest.TestCase):
         self.get(path,{"release":"40000000-0000-0000-0000-000000000099"},404)
         self.get("/api/v1/h3/cells/invalid/neighborhood",{"release":R1},422)
 
+    def test_h3_dated_comparison(self):
+        from pipelines.h3_foundation import point_cell
+        cell=point_cell([39,21],7)
+        path="/api/v1/h3/cells/"+cell+"/dated-comparison"
+        def compare(**kw):
+            return self.get(path,{"release":R1,"as_of":"550","certainty":"certain",**kw})
+        r=compare(compare_as_of="700")
+        self.assertEqual(r["mode"],"time")
+        self.assertEqual(r["left"]["cell_id"],cell)
+        self.assertEqual(r["right"]["cell_id"],cell)
+        self.assertEqual([x["claim_id"] for x in r["left"]["records"]],[C1])
+        self.assertEqual(r["right"]["records"],[])
+        self.assertEqual(r["shared_observed_version_ids"],[])
+        self.assertTrue(r["complete"])
+        self.assertFalse(r["historical_change_asserted"])
+        self.assertFalse(r["local_presence_asserted"])
+        r=compare(compare_as_of="560")
+        self.assertEqual(r["shared_observed_version_ids"],[r["left"]["records"][0]["version_id"]])
+        self.assertEqual(r["right"]["records"],r["left"]["records"])
+        r=compare(compare_cell=point_cell([40,22],7)) # restricted point
+        self.assertEqual(r["mode"],"place")
+        self.assertEqual(r["right"]["records"],[])
+        self.assertEqual(r["right"]["as_of"],"550")
+        r=compare(compare_from="601",compare_to="650")
+        self.assertEqual(r["right"]["from"],"601")
+        for kw in ({},{"compare_as_of":"550"},{"compare_from":"601"},
+                   {"compare_cell":cell},{"compare_cell":point_cell([39,21],6)},
+                   {"compare_cell":point_cell([40,22],7),"compare_as_of":"700"},
+                   {"compare_as_of":"700","compare_from":"601","compare_to":"650"}):
+            self.get(path,{"release":R1,"as_of":"550",**kw},422)
+        self.get(path,{"release":R1,"compare_as_of":"700"},422)
+        self.get(path,{"release":"40000000-0000-0000-0000-000000000099","as_of":"550","compare_as_of":"700"},404)
+
     def test_h3_dated_points(self):
         from pipelines.h3_foundation import point_cell
         def page(point,**kw):

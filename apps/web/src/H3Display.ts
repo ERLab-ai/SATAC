@@ -42,3 +42,8 @@ export type H3Neighborhood={release_id:string;grid_version:'satac-h3-v1';cell_id
 export function loadH3Neighborhood(cell:string,release:string,era:string,includeReference:boolean,signal:AbortSignal){
  return get<H3Neighborhood>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/neighborhood',{release,era,include_reference:String(includeReference)},signal);
 }
+
+export type H3Comparison={release_id:string;mode:'place'|'time';left:H3DatedPage;right:H3DatedPage;shared_observed_version_ids:string[];candidate_limit_per_side:number;complete:boolean;comparison_semantics:'observed_point_claim_versions_only';historical_change_asserted:false;local_presence_asserted:false};
+export function loadH3Comparison(cell:string,release:string,time:import('./api').TimeFilter,target:import('./discoveryContext').ComparisonTarget,signal:AbortSignal){
+ return get<H3Comparison>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/dated-comparison',{release,...time,...target},signal);
+}

@@ -224,3 +224,37 @@ test('neighbor counts match independent reference queries and navigation retains
  expect(new URL(page.url()).searchParams.get('certainty')).toBe('possible');
  await expect(page.getByTestId('h3-discovery-topics')).toHaveCount(0);
 });
+
+test('comparison URL rejects mixed dimensions, unknown time and equal periods',()=>{
+ const base='view=h3&cell=8443a89ffffffff&as_of=550';
+ for(const q of [base+'&compare_as_of=700',base+'&compare_from=601&compare_to=700',base+'&compare_cell=8443a8bffffffff']){
+  const value=parse(q)!;expect(parse(discoveryContextQuery(rich,value))).toEqual(value);
+ }
+ for(const q of [base+'&compare_as_of=550',base+'&compare_from=550&compare_to=550',base+'&compare_to=700',base+'&compare_from=700&compare_to=600',base+'&compare_cell=8443a89ffffffff',base+'&compare_cell=8443a8bffffffff&compare_as_of=700',base+'&compare_as_of=700&compare_as_of=701','view=h3&cell=8443a89ffffffff&compare_as_of=700','view=discovery&as_of=550&compare_as_of=700']){
+  expect(()=>parse(q)).toThrow();
+ }
+});
+test('dated comparison uses one release, restores second time and distinguishes observed evidence',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const p=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');expect(p.ok()).toBeTruthy();
+ const {cell_id}=await p.json();const base='/?view=h3&release='+release+'&cell='+cell_id+'&as_of=550&certainty=certain';
+ await page.goto(base);
+ const area=page.getByTestId('h3-dated-comparison');
+ await area.getByRole('button',{name:'استكشف المقارنة المؤرخة'}).click();
+ await area.getByLabel('سنة المقارنة').fill('700');
+ await area.getByRole('button',{name:'قارن الشواهد المؤرخة'}).click();
+ const left=area.getByTestId('h3-comparison-left'),right=area.getByTestId('h3-comparison-right');
+ await expect(left.locator('[data-claim="10000000-0000-0000-0000-000000000001"]')).toBeVisible();
+ await expect(right).toContainText('لا توجد شواهد مطابقة');
+ await expect.poll(()=>new URL(page.url()).searchParams.get('compare_as_of')).toBe('700');
+ await page.reload();await expect(right).toContainText('700 م');
+ await expect(area.getByTestId('h3-comparison-status')).toContainText('0 نسخة سجل مشتركة');
+ await area.getByRole('button',{name:'غيّر المقارنة'}).click();
+ await area.getByLabel('سنة المقارنة').fill('560');
+ await area.getByRole('button',{name:'قارن الشواهد المؤرخة'}).click();
+ await expect(area.getByTestId('h3-comparison-status')).toContainText('1 نسخة سجل مشتركة');
+ await expect(right.locator('[data-shared="true"]')).toHaveCount(1);
+ await area.getByRole('button',{name:'إغلاق المقارنة'}).click();
+ await expect.poll(()=>new URL(page.url()).searchParams.has('compare_as_of')).toBe(false);
+ await expect(page.getByTestId('h3-discovery-topics')).toHaveCount(0);
+});

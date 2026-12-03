@@ -621,6 +621,37 @@ def h3_neighborhood(cell: str, release: UUID=Query(...),
         H3_SLOTS.release()
 
 
+def _dated_point_page(conn, cell, info, release, after, limit, bounds, certainty, as_of, start, end):
+    from pipelines.h3_foundation import point_cell,point_prefilter_bounds
+    bbox=",".join(map(str,point_prefilter_bounds(info)))
+    rid,rows,cursor=query_claims(conn,release,after,limit,bounds,certainty,bbox=bbox,lens="location")
+    records=[]
+    for row in rows:
+        points=[]
+        for g in row["matched"]:
+            if g["geometry"]["type"]!="Point":
+                continue
+            point=g["geometry"]["coordinates"]
+            try:
+                match=point_cell(point,info["resolution"])==cell
+            except ValueError:
+                match=False
+            if match:
+                points.append({k:g[k] for k in ("geometry","role","precision","uncertainty_m") if k in g})
+        if not points:
+            continue
+        p=decode_payload(row["raw"])
+        record={k:p[k] for k in ("claim_id","version_id","subject_id","predicate","object_id",
+            "object_text","scientific_note","temporal","references") if k in p}
+        record["points"]=points
+        records.append(record)
+    return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
+            "as_of":as_of,"from":start,"to":end,"certainty":certainty,
+            "role":"dated_claim_location_point","records":records,
+            "scanned_candidates":len(rows),"next_after":cursor,"complete":cursor is None,
+            "local_presence_asserted":False,"coverage":"location_points_only"}
+
+
 @app.get("/api/v1/h3/cells/{cell}/dated-points")
 def h3_dated_points(cell: str, release: UUID=Query(...), after: UUID | None=None,
                     limit: int=Query(50,ge=1,le=100),
@@ -636,10 +667,9 @@ def h3_dated_points(cell: str, release: UUID=Query(...), after: UUID | None=None
     if bounds is None:
         raise HTTPException(422,"time_required")
     try:
-        from pipelines.h3_foundation import valid_cell,cell_info,point_cell,load_spec,point_prefilter_bounds
+        from pipelines.h3_foundation import valid_cell,cell_info,load_spec
         load_spec()
         info=cell_info(valid_cell(cell),0)
-        bbox=",".join(map(str,point_prefilter_bounds(info)))
     except (ImportError,OSError):
         raise HTTPException(503,"grid_unavailable") from None
     except ValueError:
@@ -648,32 +678,70 @@ def h3_dated_points(cell: str, release: UUID=Query(...), after: UUID | None=None
         raise HTTPException(503,"grid_busy")
     try:
         with reader() as conn:
-            rid,rows,cursor=query_claims(conn,release,after,limit,bounds,certainty,bbox=bbox,lens="location")
-        records=[]
-        for row in rows:
-            points=[]
-            for g in row["matched"]:
-                if g["geometry"]["type"]!="Point":
-                    continue
-                point=g["geometry"]["coordinates"]
-                try:
-                    match=point_cell(point,info["resolution"])==cell
-                except ValueError:
-                    match=False
-                if match:
-                    points.append({k:g[k] for k in ("geometry","role","precision","uncertainty_m") if k in g})
-            if not points:
-                continue
-            p=decode_payload(row["raw"])
-            record={k:p[k] for k in ("claim_id","version_id","subject_id","predicate","object_id",
-                "object_text","scientific_note","temporal","references") if k in p}
-            record["points"]=points
-            records.append(record)
-        return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
-                "as_of":as_of,"from":start,"to":end,"certainty":certainty,
-                "role":"dated_claim_location_point","records":records,
-                "scanned_candidates":len(rows),"next_after":cursor,"complete":cursor is None,
-                "local_presence_asserted":False,"coverage":"location_points_only"}
+            return _dated_point_page(conn,cell,info,release,after,limit,bounds,certainty,as_of,start,end)
+    finally:
+        H3_SLOTS.release()
+
+
+@app.get("/api/v1/h3/cells/{cell}/dated-comparison")
+def h3_dated_comparison(cell: str, release: UUID=Query(...),
+                         compare_cell: str | None=Query(None,max_length=15),
+                         compare_as_of: str | None=Query(None,max_length=32),
+                         compare_from: str | None=Query(None,max_length=32),
+                         compare_to: str | None=Query(None,max_length=32),
+                         as_of: str | None=Query(None,max_length=32),
+                         start: str | None=Query(None,alias="from",max_length=32),
+                         end: str | None=Query(None,alias="to",max_length=32),
+                         certainty: Literal["any","possible","certain"]="any",
+                         limit: int=Query(25,ge=1,le=50)):
+    """Compare bounded point-evidence pages, not historical presence or change.
+    Both sides are read under the same repeatable-read public transaction.
+    Exactly one comparison dimension changes.
+    """
+    bounds=time_range(as_of,start,end,certainty)
+    if bounds is None:
+        raise HTTPException(422,"time_required")
+    alternate_time=any(v is not None for v in (compare_as_of,compare_from,compare_to))
+    if (compare_cell is not None)==alternate_time:
+        raise HTTPException(422,"one_comparison_dimension_required")
+    if alternate_time:
+        other=time_range(compare_as_of,compare_from,compare_to,certainty)
+        if other is None or other==bounds:
+            raise HTTPException(422,"distinct_time_required")
+        target=cell
+        second=(compare_as_of,compare_from,compare_to)
+        mode="time"
+    else:
+        target=compare_cell
+        if target==cell:
+            raise HTTPException(422,"distinct_cell_required")
+        other=bounds
+        second=(as_of,start,end)
+        mode="place"
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,load_spec
+        load_spec()
+        left_info=cell_info(valid_cell(cell),0)
+        right_info=cell_info(valid_cell(target),0)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    if left_info["resolution"]!=right_info["resolution"]:
+        raise HTTPException(422,"same_resolution_required")
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        with reader() as conn:
+            rid=resolve_release(conn,release)
+            left=_dated_point_page(conn,cell,left_info,rid,None,limit,bounds,certainty,as_of,start,end)
+            right=_dated_point_page(conn,target,right_info,rid,None,limit,other,certainty,*second)
+        shared=sorted({r["version_id"] for r in left["records"]}&{r["version_id"] for r in right["records"]})
+        return {"release_id":str(rid),"mode":mode,"left":left,"right":right,
+                "shared_observed_version_ids":shared,"candidate_limit_per_side":limit,
+                "complete":left["complete"] and right["complete"],
+                "comparison_semantics":"observed_point_claim_versions_only",
+                "historical_change_asserted":False,"local_presence_asserted":False}
     finally:
         H3_SLOTS.release()
 
