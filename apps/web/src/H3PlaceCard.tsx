@@ -1,7 +1,7 @@
 import {useEffect,useState} from 'react';
 import {loadH3Place,loadH3Natural,type H3NaturalPoint,type H3Place} from './H3Display';
 import {placeDefinitions} from './placeDefinitions';
-import {eraLabels} from './legacyVisuals';
+import {eraLabels,thematicEras} from './legacyVisuals';
 import H3PhysicalProfile from './H3PhysicalProfile';
 import H3WaterProfile from './H3WaterProfile';
 import H3GradientProfile from './H3GradientProfile';
@@ -36,7 +36,7 @@ function NaturalPoints({cell,release}:{cell:string;release:string}){
  {!complete&&<button className="secondary" disabled={loading} onClick={next}>{loading?'جارٍ الفحص…':error?'إعادة المحاولة':started?'متابعة فحص المعالم':'استكشف المعالم الطبيعية'}</button>}
  </section>;
 }
-export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens,onArticle,onClose}:{cell:string;release:string;active:boolean;theme:string;dated:boolean;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void}){
+export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,timeLabel,lens,onLens,onArticle,onClose}:{cell:string;release:string;active:boolean;theme:string;onTheme?:(s:string)=>void;dated:boolean;timeLabel?:string;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void}){
  const [data,setData]=useState<{key:string;value:H3Place}|null>(null),[error,setError]=useState('');
  const [context,setContext]=useState(false);
  const contextual=dated&&context;
@@ -59,22 +59,29 @@ export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens
  return <aside className="encyclopedia floating-panel" aria-label="بطاقة خلية H3" data-testid="h3-place-card">
  <button className="panel-close" aria-label="إغلاق بطاقة H3" onClick={onClose}>×</button>
  <h2>استكشف المكان</h2><p dir="ltr" data-testid="h3-cell-id">{cell}</p>
- <p>{dated?'سنة محددة · لا تُسند المقالات الموضوعية إلى سنة بعينها':eraLabels[theme]??theme}</p>
+ <p>{dated?(timeLabel||'سنة محددة')+' · لا تُسند المقالات الموضوعية إلى سنة بعينها':eraLabels[theme]??theme}</p>
+ {!dated&&onTheme&&<label>مشاهد المكان عبر العصور<select aria-label="مشهد المكان الموضوعي" value={theme} onChange={e=>onTheme(e.target.value)}>{thematicEras.map(v=><option key={v} value={v}>{eraLabels[v]}</option>)}</select></label>}
  <label>عدسة المعرفة<select aria-label="عدسة معرفة H3" value={lens} onChange={e=>onLens(e.target.value)}><option value="all">جميع المجالات</option>{placeDefinitions.domains.map(d=><option key={d.id} value={d.id}>{d.label}</option>)}</select></label>
  <p>معالم مرجعية داخل الخلية، لا إثبات للحضور التاريخي أو تصنيف اليابسة والبحر.</p>
  {dated&&<><button className="secondary" aria-pressed={contextual} onClick={()=>setContext(v=>!v)}>{contextual?'إخفاء السياق المرجعي':'استكشف السياق المرجعي دون تغيير السنة'}</button>{contextual&&<p className="muted" data-testid="h3-context-note">المقالات التالية من جميع الحقب الموضوعية، للقراءة السياقية فقط. لا تثبت مطابقة السنة المختارة ولا تضيف معالم إلى الخريطة التاريخية.</p>}</>}
  {dated&&!contextual?<p>يمكن قراءة السياق المرجعي مع بقاء السنة التاريخية المختارة.</p>:!release?<p>لا يوجد إصدار متاح.</p>:error?<p role="alert">{error}</p>:!row?<p role="status">جارٍ تحميل القصص…</p>:<>
  <p>المستوى {row.resolution} · {row.area_km2.toLocaleString('ar',{maximumSignificantDigits:5})} كم² (مساحة H3 المرجعية)</p>
+ <section aria-label="قصص المكان" data-testid="h3-discovery-topics">
+ <h3>ماذا يمكنك أن تكتشف هنا؟</h3>
+ <p className="muted">مواد تشير معالمها المرجعية إلى هذه الخلية؛ لا تعني وجود جميع موضوعاتها داخلها أو في سنة محددة.</p>
+ {row.truncated&&<p role="status">نتيجة جزئية: فُحصت أول 500 مادة مطابقة للحقبة فقط.</p>}
+ <p data-testid="h3-topic-count">{rows.length} موضوعًا مرجعيًا</p>
+ {!rows.length&&<p>لا توجد نتائج مرجعية ضمن المواد المفحوصة. لا يعني ذلك غياب المعرفة أو الظواهر.</p>}
+ <ul className="items">{rows.map(a=><li key={a.id}><button onClick={()=>onArticle(a.id)}>{a.title}<small>{a.category}</small></button><p className="discovery-place-summary">{a.summary}</p></li>)}</ul>
+ </section>
+ <h3>الأرض والبيئة · خصائص مرجعية</h3>
  <H3PhysicalProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3GradientProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3WaterProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3GeologyProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3MappedGeologyProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3ClimateProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
- {row.truncated&&<p role="status">نتيجة جزئية: فُحصت أول 500 مادة مطابقة للحقبة فقط.</p>}
- <p data-testid="h3-topic-count">{rows.length} موضوعًا مرجعيًا</p>
- {!rows.length&&<p>لا توجد نتائج مرجعية ضمن المواد المفحوصة. لا يعني ذلك غياب المعرفة أو الظواهر.</p>}
- <ul className="items">{rows.map(a=><li key={a.id}><button onClick={()=>onArticle(a.id)}>{a.title}<small>{a.category}</small></button></li>)}</ul>
+
  <section aria-label="المعالم الجغرافية المرجعية" data-testid="h3-reference-points">
  <h3>معالم الخريطة الأخرى</h3>
  <p className="muted">سياق مكاني مستقل عن عدسة المقالات والحقبة؛ لا يثبت وجود المعلم في التاريخ المختار.</p>

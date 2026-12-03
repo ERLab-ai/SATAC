@@ -1,0 +1,31 @@
+name: Discovery-first S1 prototype
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/prototypes/discovery-first-s1.html'
+      - 'apps/web/tests/discovery-s1-check.mjs'
+      - 'data/migration_samples/heritage_connections.v1.json'
+      - 'data/migration_samples/landscape_prehistory.v1.json'
+      - 'data/migration_samples/late_antiquity_early_islam.v1.json'
+      - '.github/workflows/discovery-s1-prototype.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prototype:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/discovery-s1-check.mjs
