@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 import {parseDiscoveryContext,discoveryContextQuery,captureViewport} from '../src/discoveryContext';
-import {timeWindows} from '../src/DiscoveryChronology';
+import {timeWindows,calendarWindowBounds} from '../src/DiscoveryChronology';
 import {placeDefinitions} from '../src/placeDefinitions';
 import {thematicEras} from '../src/legacyVisuals';
 const rich='a2700000-0000-4000-8000-000000000001',early='a1400000-0000-4000-8000-000000000001';
@@ -133,4 +133,43 @@ test('dated H3 point claims are distinct from reference articles, including poss
  await page.getByRole('button',{name:'استكشف السياق المرجعي دون تغيير السنة'}).click();
  await expect(page.getByTestId('h3-discovery-topics')).toBeVisible();
  await expect(claim).toBeVisible();
+});
+
+test('calendar window bounds and URL keep BCE, CE and deep scales distinct',()=>{
+ expect(calendarWindowBounds('bce_neolithic')).toEqual({from:'-6999',to:'-5000'});
+ expect(calendarWindowBounds('bce_later')).toEqual({from:'-4999',to:'0'});
+ expect(calendarWindowBounds('ce_sixth')).toEqual({from:'501',to:'600'});
+ expect(calendarWindowBounds('deep_earth')).toBeNull();
+ expect(calendarWindowBounds('deep_human')).toBeNull();
+ const c=parse('view=h3&cell=8443a89ffffffff&from=-1&to=1&certainty=possible')!;
+ expect(parse(discoveryContextQuery(rich,c))).toEqual(c);
+ for(const q of ['from=1','to=1','from=2&to=1','from=0&to=1&as_of=0','from=01&to=2','from=0&to=1&theme=deep','from=0&to=1&from=2','certainty=certain']){
+  expect(()=>parse('view=discovery&'+q)).toThrow();
+ }
+});
+test('calendar period travels from magazine to atlas and H3 without undated anchors',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const point=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');
+ expect(point.ok()).toBeTruthy();const {cell_id}=await point.json();
+ await page.goto('/?view=discovery&release='+release+'&window=ce_sixth');
+ const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+ await magazine.getByRole('button',{name:'استكشف الفترة المختارة على الأطلس'}).click();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('from')).toBe('501');
+ expect(new URL(page.url()).searchParams.get('to')).toBe('600');
+ await expect(page.getByRole('region',{name:'حالة الخريطة'})).toContainText('501 م – 600 م');
+ const url=new URL(page.url());url.searchParams.set('view','h3');url.searchParams.set('cell',cell_id);
+ await page.goto(url.href);
+ const card=page.getByTestId('h3-dated-points');
+ const claim=card.locator('[data-claim="10000000-0000-0000-0000-000000000001"]');
+ await expect(claim).toBeVisible();
+ await expect(page.getByTestId('h3-discovery-topics')).toHaveCount(0);
+ await page.reload();
+ await expect(claim).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('to')).toBe('600');
+ await page.getByLabel('التطابق',{exact:true}).selectOption('certain');
+ await page.getByRole('button',{name:'تطبيق التطابق على الفترة'}).click();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('certainty')).toBe('certain');
+ await expect(claim).toBeVisible();
+ await page.goto('/?view=discovery&release='+release+'&window=deep_human');
+ await expect(magazine.getByRole('button',{name:'استكشف الفترة المختارة على الأطلس'})).toHaveCount(0);
 });

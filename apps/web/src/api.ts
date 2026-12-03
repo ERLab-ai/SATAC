@@ -9,7 +9,7 @@ export type ConflictGroup={group_id:string;alternative_count:number;alternatives
 export type ConflictPage={release_id:string;conflicts:ConflictGroup[];next_after:string|null};
 export type Props={claim_id:string;version_id:string;subject_id:string;name?:string;role:string;precision:string};
 export type Features=FeatureCollection<Geometry,Props>;
-export type TimeFilter={as_of?:string;certainty?:string};
+export type TimeFilter={as_of?:string;from?:string;to?:string;certainty?:string};
 export const emptyFeatures=():Features=>({type:'FeatureCollection',features:[]});
 export async function get<T>(path:string,params:Record<string,string|undefined>={},signal?:AbortSignal):Promise<T>{
  const query=new URLSearchParams();

@@ -37,7 +37,7 @@ function NaturalPoints({cell,release}:{cell:string;release:string}){
  {!complete&&<button className="secondary" disabled={loading} onClick={next}>{loading?'جارٍ الفحص…':error?'إعادة المحاولة':started?'متابعة فحص المعالم':'استكشف المعالم الطبيعية'}</button>}
  </section>;
 }
-export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,timeLabel,asOf,certainty,lens,onLens,onArticle,onClose}:{cell:string;release:string;active:boolean;theme:string;onTheme?:(s:string)=>void;dated:boolean;timeLabel?:string;asOf?:string;certainty:string;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void}){
+export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,timeLabel,asOf,from,to,certainty,lens,onLens,onArticle,onClose}:{cell:string;release:string;active:boolean;theme:string;onTheme?:(s:string)=>void;dated:boolean;timeLabel?:string;asOf?:string;from?:string;to?:string;certainty:string;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void}){
  const [data,setData]=useState<{key:string;value:H3Place}|null>(null),[error,setError]=useState('');
  const [context,setContext]=useState(false);
  const contextual=dated&&context;
@@ -60,13 +60,13 @@ export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,tim
  return <aside className="encyclopedia floating-panel" aria-label="بطاقة خلية H3" data-testid="h3-place-card">
  <button className="panel-close" aria-label="إغلاق بطاقة H3" onClick={onClose}>×</button>
  <h2>استكشف المكان</h2><p dir="ltr" data-testid="h3-cell-id">{cell}</p>
- <p>{dated?(timeLabel||'سنة محددة')+' · لا تُسند المقالات الموضوعية إلى سنة بعينها':eraLabels[theme]??theme}</p>
+ <p>{dated?(timeLabel||'زمن محدد')+' · لا تُسند المقالات الموضوعية تلقائيًا إلى الزمن المختار':eraLabels[theme]??theme}</p>
  {!dated&&onTheme&&<label>مشاهد المكان عبر العصور<select aria-label="مشهد المكان الموضوعي" value={theme} onChange={e=>onTheme(e.target.value)}>{thematicEras.map(v=><option key={v} value={v}>{eraLabels[v]}</option>)}</select></label>}
  <label>عدسة المعرفة<select aria-label="عدسة معرفة H3" value={lens} onChange={e=>onLens(e.target.value)}><option value="all">جميع المجالات</option>{placeDefinitions.domains.map(d=><option key={d.id} value={d.id}>{d.label}</option>)}</select></label>
  <p>معالم مرجعية داخل الخلية، لا إثبات للحضور التاريخي أو تصنيف اليابسة والبحر.</p>
- {dated&&active&&release&&asOf!==undefined&&<H3DatedPoints key={[cell,release,asOf,certainty].join(':')} cell={cell} release={release} asOf={asOf} certainty={certainty}/>}
- {dated&&<><button className="secondary" aria-pressed={contextual} onClick={()=>setContext(v=>!v)}>{contextual?'إخفاء السياق المرجعي':'استكشف السياق المرجعي دون تغيير السنة'}</button>{contextual&&<p className="muted" data-testid="h3-context-note">المقالات التالية من جميع الحقب الموضوعية، للقراءة السياقية فقط. لا تثبت مطابقة السنة المختارة ولا تضيف معالم إلى الخريطة التاريخية.</p>}</>}
- {dated&&!contextual?<p>يمكن قراءة السياق المرجعي مع بقاء السنة التاريخية المختارة.</p>:!release?<p>لا يوجد إصدار متاح.</p>:error?<p role="alert">{error}</p>:!row?<p role="status">جارٍ تحميل القصص…</p>:<>
+ {dated&&active&&release&&(asOf!==undefined||from!==undefined&&to!==undefined)&&<H3DatedPoints key={[cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>}
+ {dated&&<><button className="secondary" aria-pressed={contextual} onClick={()=>setContext(v=>!v)}>{contextual?'إخفاء السياق المرجعي':from?'استكشف السياق المرجعي دون تغيير الفترة':'استكشف السياق المرجعي دون تغيير السنة'}</button>{contextual&&<p className="muted" data-testid="h3-context-note">المقالات التالية من جميع الحقب الموضوعية، للقراءة السياقية فقط. لا تثبت مطابقة الزمن المختار ولا تضيف معالم إلى الخريطة التاريخية.</p>}</>}
+ {dated&&!contextual?<p>يمكن قراءة السياق المرجعي مع بقاء الزمن التاريخي المختار.</p>:!release?<p>لا يوجد إصدار متاح.</p>:error?<p role="alert">{error}</p>:!row?<p role="status">جارٍ تحميل القصص…</p>:<>
  <p>المستوى {row.resolution} · {row.area_km2.toLocaleString('ar',{maximumSignificantDigits:5})} كم² (مساحة H3 المرجعية)</p>
  <section aria-label="قصص المكان" data-testid="h3-discovery-topics">
  <h3>ماذا يمكنك أن تكتشف هنا؟</h3>

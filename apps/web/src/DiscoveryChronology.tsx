@@ -16,6 +16,13 @@ export const timeWindows=[
  {id:'ce_modern',label:'1932–2100م',scale:'ce',first:1932,last:2100},
 ] as const;
 export type DiscoveryWindow=typeof timeWindows[number]['id']|'';
+// Historical BCE numbering has no year zero. Only calendar windows are converted.
+export function calendarWindowBounds(window:DiscoveryWindow):{from:string;to:string}|null {
+ const w=timeWindows.find(x=>x.id===window);
+ if(!w||w.scale==='deep')return null;
+ const astronomical=(n:number)=>String(n<0?n+1:n);
+ return {from:astronomical(w.first),to:astronomical(w.last)};
+}
 export type Chronology={release_id:string;articles:ArticleSummary[];timeline:Milestone[];periods:PeriodEntry[]};
 export function selectDating(data:Chronology,window:DiscoveryWindow){
  const w=timeWindows.find(x=>x.id===window);

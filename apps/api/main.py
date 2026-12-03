@@ -833,9 +833,12 @@ def extended_topics(release: UUID | None=None):
 @app.get("/api/v1/explore")
 def explore(q: str=Query(...,min_length=1,max_length=120),release: UUID | None=None,
             after: UUID | None=None,limit: int=Query(25,ge=1,le=100),
-            as_of: str | None=Query(None,max_length=32),certainty: Literal["any","possible","certain"]="any"):
+            as_of: str | None=Query(None,max_length=32),
+            start: str | None=Query(None,alias="from",max_length=32),
+            end: str | None=Query(None,alias="to",max_length=32),
+            certainty: Literal["any","possible","certain"]="any"):
     """One release-consistent search. Reference hits are not temporal assertions."""
-    bounds=time_range(as_of,None,None,certainty)
+    bounds=time_range(as_of,start,end,certainty)
     if after is not None and release is None:
         raise HTTPException(422,"pagination_requires_release")
     with reader() as conn:

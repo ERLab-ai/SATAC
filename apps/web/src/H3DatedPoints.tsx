@@ -20,22 +20,22 @@ function NamedClaim({record,release}:{record:H3DatedPointRecord;release:string})
  {!!record.references?.length&&<p>المراجع المتاحة: {record.references.map(r=>r.title+(r.locator?' · '+r.locator:'')).join('؛ ')}</p>}
  </li>;
 }
-export default function H3DatedPoints({cell,release,asOf,certainty}:{cell:string;release:string;asOf:string;certainty:string}){
+export default function H3DatedPoints({cell,release,asOf,from,to,certainty}:{cell:string;release:string;asOf?:string;from?:string;to?:string;certainty:string}){
  const [records,setRecords]=useState<H3DatedPointRecord[]>([]),[cursor,setCursor]=useState<string|null>(null);
  const [request,setRequest]=useState<{after:string|null;attempt:number}>({after:null,attempt:0});
  const [loading,setLoading]=useState(true),[error,setError]=useState(''),[complete,setComplete]=useState(false),[started,setStarted]=useState(false);
  useEffect(()=>{
   const c=new AbortController();setLoading(true);setError('');
-  loadH3DatedPoints(cell,release,asOf,certainty,request.after,c.signal).then(r=>{
+  loadH3DatedPoints(cell,release,{as_of:asOf,from,to,certainty},request.after,c.signal).then(r=>{
    if(c.signal.aborted)return;
-   if(r.release_id!==release||r.cell_id!==cell||r.as_of!==asOf||r.certainty!==certainty||r.role!=='dated_claim_location_point'||r.coverage!=='location_points_only'||r.local_presence_asserted!==false||r.complete!==(r.next_after===null)||(!r.complete&&r.next_after===request.after))throw Error('context mismatch');
+   if(r.release_id!==release||r.cell_id!==cell||r.as_of!==(asOf??null)||r.from!==(from??null)||r.to!==(to??null)||r.certainty!==certainty||r.role!=='dated_claim_location_point'||r.coverage!=='location_points_only'||r.local_presence_asserted!==false||r.complete!==(r.next_after===null)||(!r.complete&&r.next_after===request.after))throw Error('context mismatch');
    setRecords(prev=>[...prev,...r.records]);setCursor(r.next_after);setComplete(r.complete);setStarted(true);
   }).catch(()=>{if(!c.signal.aborted)setError('تعذر تحميل الشواهد المؤرخة.');}).finally(()=>{if(!c.signal.aborted)setLoading(false);});
   return ()=>c.abort();
- },[cell,release,asOf,certainty,request]);
+ },[cell,release,asOf,from,to,certainty,request]);
  return <section aria-label="شواهد المكان في الزمن المختار" data-testid="h3-dated-points">
  <h3>ماذا نعرف عن المكان في هذا الزمن؟</h3>
- <p className="muted">سجلات معرفية مؤرخة لها نقطة موضع داخل الخلية؛ المطابقة تخص السجل ونقطته فقط، ولا تثبت استمرار الكيان أو امتداده. تشمل جميع المجالات، مستقلة عن عدسة المقالات. لا تشمل المساحات أو المسارات.</p>
+ <p className="muted">سجلات معرفية مؤرخة لها نقطة موضع داخل الخلية؛ المطابقة تخص السجل ونقطته فقط، ولا تثبت استمرار الكيان أو امتداده. تشمل جميع المجالات، مستقلة عن عدسة المقالات. لا تشمل المساحات أو المسارات. {from&&to?'مطابقة الفترة لا تعني استمرار الظاهرة طوالها.':''}</p>
  <p>المطابقة الزمنية: {certainty==='certain'?'مؤكدة ضمن الحدود المسجلة':certainty==='possible'?'محتملة ضمن الحدود المسجلة':'مؤكدة أو محتملة ضمن الحدود المسجلة'}</p>
  {started&&<p role="status">{records.length} سجلًا مطابقًا · {complete?'اكتمل فحص هذه الفئة':'نتيجة جزئية'}</p>}
  {complete&&!records.length&&<p>لا توجد سجلات مطابقة ضمن هذه الفئة والإصدار؛ لا يعني ذلك غياب الظواهر أو المعرفة الأخرى.</p>}
