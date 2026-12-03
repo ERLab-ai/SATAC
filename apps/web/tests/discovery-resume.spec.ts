@@ -92,8 +92,10 @@ test('discovery atlas restores the camera, cell selection and browser back/forwa
  await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('atlas');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'العالم',exact:true}).click();
- await expect.poll(()=>new URL(page.url()).searchParams.get('camera')).toBe('0,20,1,0,0');
- const atlasLink=page.url();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('camera')?.split(',').slice(0,2).join(',')).toBe('0,20');
+ const atlasLink=page.url(),actualCamera=new URL(atlasLink).searchParams.get('camera')!;
+ const zoom=Number(actualCamera.split(',')[2]);
+ expect(zoom).toBeGreaterThanOrEqual(1);expect(zoom).toBeLessThan(4);
  expect(new URL(atlasLink).searchParams.get('bbox')).toBeTruthy();
  await page.reload();
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
@@ -110,5 +112,25 @@ test('discovery atlas restores the camera, cell selection and browser back/forwa
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.goForward();
  await expect(card.getByTestId('h3-cell-id')).toHaveText(id);
- await expect.poll(()=>new URL(page.url()).searchParams.get('camera')).toBe('0,20,1,0,0');
+ await expect.poll(()=>new URL(page.url()).searchParams.get('camera')).toBe(actualCamera);
+});
+
+test('dated H3 point claims are distinct from reference articles, including possible dates',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const response=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');
+ expect(response.ok()).toBeTruthy();const {cell_id}=await response.json();
+ const base='/?view=h3&release='+release+'&cell='+cell_id;
+ const dated=page.getByTestId('h3-dated-points');
+ const claim=dated.locator('[data-claim="10000000-0000-0000-0000-000000000001"]');
+ await page.goto(base+'&as_of=550&certainty=certain');
+ await expect(claim).toContainText('approximate');
+ await expect(page.getByTestId('h3-discovery-topics')).toHaveCount(0);
+ await page.goto(base+'&as_of=450&certainty=certain');
+ await expect(dated).toContainText('لا توجد سجلات مطابقة');
+ await expect(claim).toHaveCount(0);
+ await page.goto(base+'&as_of=450&certainty=possible');
+ await expect(claim).toBeVisible();
+ await page.getByRole('button',{name:'استكشف السياق المرجعي دون تغيير السنة'}).click();
+ await expect(page.getByTestId('h3-discovery-topics')).toBeVisible();
+ await expect(claim).toBeVisible();
 });

@@ -1,0 +1,47 @@
+import {useEffect,useState} from 'react';
+import {loadH3DatedPoints,type H3DatedPointRecord} from './H3Display';
+import {get,type Entity} from './api';
+const predicates:Record<string,string>={BORN_IN:'موضع الميلاد',LIVED_IN:'موضع الإقامة',NAME:'اسم موضع أو كيان'};
+function NamedClaim({record,release}:{record:H3DatedPointRecord;release:string}){
+ const [name,setName]=useState(''),[object,setObject]=useState('');
+ useEffect(()=>{
+  const c=new AbortController();
+  const resolve=(id:string,assign:(s:string)=>void)=>get<Entity>('/api/v1/entities/'+id,{release},c.signal).then(e=>{
+   if(!c.signal.aborted&&e.release_id===release&&e.entity_id===id)assign(e.names.find(n=>n.lang==='ar')?.name??e.names[0]?.name??'');
+  }).catch(()=>{});
+  void resolve(record.subject_id,setName);if(record.object_id)void resolve(record.object_id,setObject);
+  return ()=>c.abort();
+ },[record,release]);
+ return <li data-testid="h3-dated-record" data-claim={record.claim_id}>
+ <strong>{name||'كيان معرفي'} · {predicates[record.predicate]??record.predicate}{object||record.object_text?' · '+(object||record.object_text):''}</strong>
+ {record.temporal?.original_text&&<p>{record.temporal.original_text} · {record.temporal.precision_label}</p>}
+ {record.scientific_note&&<p>{record.scientific_note}</p>}
+ <ul>{record.points.map((p,i)=><li key={i}>نقطة موضع مرتبطة بالسجل · {p.precision}{p.uncertainty_m!==undefined?' · '+p.uncertainty_m+' م':''}<small dir="ltr">{p.geometry.coordinates.join(', ')}</small></li>)}</ul>
+ {!!record.references?.length&&<p>المراجع المتاحة: {record.references.map(r=>r.title+(r.locator?' · '+r.locator:'')).join('؛ ')}</p>}
+ </li>;
+}
+export default function H3DatedPoints({cell,release,asOf,certainty}:{cell:string;release:string;asOf:string;certainty:string}){
+ const [records,setRecords]=useState<H3DatedPointRecord[]>([]),[cursor,setCursor]=useState<string|null>(null);
+ const [request,setRequest]=useState<{after:string|null;attempt:number}>({after:null,attempt:0});
+ const [loading,setLoading]=useState(true),[error,setError]=useState(''),[complete,setComplete]=useState(false),[started,setStarted]=useState(false);
+ useEffect(()=>{
+  const c=new AbortController();setLoading(true);setError('');
+  loadH3DatedPoints(cell,release,asOf,certainty,request.after,c.signal).then(r=>{
+   if(c.signal.aborted)return;
+   if(r.release_id!==release||r.cell_id!==cell||r.as_of!==asOf||r.certainty!==certainty||r.role!=='dated_claim_location_point'||r.coverage!=='location_points_only'||r.local_presence_asserted!==false||r.complete!==(r.next_after===null)||(!r.complete&&r.next_after===request.after))throw Error('context mismatch');
+   setRecords(prev=>[...prev,...r.records]);setCursor(r.next_after);setComplete(r.complete);setStarted(true);
+  }).catch(()=>{if(!c.signal.aborted)setError('تعذر تحميل الشواهد المؤرخة.');}).finally(()=>{if(!c.signal.aborted)setLoading(false);});
+  return ()=>c.abort();
+ },[cell,release,asOf,certainty,request]);
+ return <section aria-label="شواهد المكان في الزمن المختار" data-testid="h3-dated-points">
+ <h3>ماذا نعرف عن المكان في هذا الزمن؟</h3>
+ <p className="muted">سجلات معرفية مؤرخة لها نقطة موضع داخل الخلية؛ المطابقة تخص السجل ونقطته فقط، ولا تثبت استمرار الكيان أو امتداده. تشمل جميع المجالات، مستقلة عن عدسة المقالات. لا تشمل المساحات أو المسارات.</p>
+ <p>المطابقة الزمنية: {certainty==='certain'?'مؤكدة ضمن الحدود المسجلة':certainty==='possible'?'محتملة ضمن الحدود المسجلة':'مؤكدة أو محتملة ضمن الحدود المسجلة'}</p>
+ {started&&<p role="status">{records.length} سجلًا مطابقًا · {complete?'اكتمل فحص هذه الفئة':'نتيجة جزئية'}</p>}
+ {complete&&!records.length&&<p>لا توجد سجلات مطابقة ضمن هذه الفئة والإصدار؛ لا يعني ذلك غياب الظواهر أو المعرفة الأخرى.</p>}
+ {error&&<p role="alert">{error}</p>}
+ <ul className="items">{records.map(r=><NamedClaim key={r.version_id} record={r} release={release}/>)}</ul>
+ {loading&&<p role="status">جارٍ تحميل الشواهد المؤرخة…</p>}
+ {!complete&&!loading&&<button className="secondary" onClick={()=>setRequest(prev=>({after:cursor,attempt:prev.attempt+1}))}>{error?'إعادة المحاولة':'متابعة فحص الشواهد'}</button>}
+ </section>;
+}

@@ -86,6 +86,38 @@ class ApiIntegration(unittest.TestCase):
         self.assertEqual(r["features"][0]["geometry"]["coordinates"],[39,21])
         self.assertEqual(self.get("/api/v1/map/features",{"bbox":"38,20,41,23","lens":"trade"})["features"],[])
 
+    def test_h3_dated_points(self):
+        from pipelines.h3_foundation import point_cell
+        def page(point,**kw):
+            cell=point_cell(point,7)
+            return self.get("/api/v1/h3/cells/"+cell+"/dated-points",{"release":R1,**kw})
+        r=page([39,21],as_of="550",certainty="certain")
+        self.assertEqual(r["role"],"dated_claim_location_point")
+        self.assertEqual(r["release_id"],R1)
+        self.assertFalse(r["local_presence_asserted"])
+        self.assertEqual([x["claim_id"] for x in r["records"]],[C1])
+        self.assertEqual([p["geometry"]["coordinates"] for p in r["records"][0]["points"]],[[39,21]])
+        self.assertEqual(r["records"][0]["points"][0]["precision"],"approximate")
+        self.assertTrue(r["complete"])
+        self.assertEqual(page([39,21],as_of="450",certainty="certain")["records"],[])
+        self.assertEqual([x["claim_id"] for x in page([39,21],as_of="450",certainty="possible")["records"]],[C1])
+        self.assertEqual(page([39,21],as_of="700")["records"],[])
+        self.assertEqual(page([40,22],as_of="550")["records"],[]) # restricted point
+        self.assertEqual(page([39.5,21],as_of="550")["records"],[]) # different cell
+        self.assertEqual([x["claim_id"] for x in page([39,21],**{"from":"600","to":"650"})["records"]],[C1])
+        deep="-999999999999999999999999999999"
+        for lon in (179,-179):
+            r=page([lon,0],as_of=deep)
+            self.assertEqual([x["claim_id"] for x in r["records"]],[C2])
+            self.assertEqual([p["geometry"]["coordinates"] for p in r["records"][0]["points"]],[[lon,0]])
+            self.assertEqual(r["records"][0]["temporal"]["start_low"],deep)
+            self.assertEqual(len(r["records"][0]["references"]),1)
+        path="/api/v1/h3/cells/"+point_cell([39,21],7)+"/dated-points"
+        for q in ({},{"as_of":"1.5"},{"as_of":"550","from":"500","to":"600"},{"from":"600","to":"500"}):
+            self.get(path,{"release":R1,**q},422)
+        self.get(path,{"release":"40000000-0000-0000-0000-000000000099","as_of":"550"},404)
+        self.get("/api/v1/h3/cells/invalid/dated-points",{"release":R1,"as_of":"550"},422)
+
     def test_cross_antimeridian(self):
         r=self.get("/api/v1/map/features",{"bbox":"170,-10,-170,10"})
         self.assertEqual(sorted(f["geometry"]["coordinates"][0] for f in r["features"]),[-179,179])

@@ -562,6 +562,63 @@ def h3_cell_articles(cell: str,release: UUID=Query(...),
             "temporal_extent_asserted":False,"spatial_domain":"unclassified"}
 
 
+@app.get("/api/v1/h3/cells/{cell}/dated-points")
+def h3_dated_points(cell: str, release: UUID=Query(...), after: UUID | None=None,
+                    limit: int=Query(50,ge=1,le=100),
+                    as_of: str | None=Query(None,max_length=32),
+                    start: str | None=Query(None,alias="from",max_length=32),
+                    end: str | None=Query(None,alias="to",max_length=32),
+                    certainty: Literal["any","possible","certain"]="any"):
+    """Dated public claim versions with a location point assigned directly to H3.
+    No inference from article anchors, entity name, logical hierarchy or nearby cells.
+    The cursor pages spatial candidates; an empty page can have a continuation.
+    """
+    bounds=time_range(as_of,start,end,certainty)
+    if bounds is None:
+        raise HTTPException(422,"time_required")
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,point_cell,load_spec,point_prefilter_bounds
+        load_spec()
+        info=cell_info(valid_cell(cell),0)
+        bbox=",".join(map(str,point_prefilter_bounds(info)))
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        with reader() as conn:
+            rid,rows,cursor=query_claims(conn,release,after,limit,bounds,certainty,bbox=bbox,lens="location")
+        records=[]
+        for row in rows:
+            points=[]
+            for g in row["matched"]:
+                if g["geometry"]["type"]!="Point":
+                    continue
+                point=g["geometry"]["coordinates"]
+                try:
+                    match=point_cell(point,info["resolution"])==cell
+                except ValueError:
+                    match=False
+                if match:
+                    points.append({k:g[k] for k in ("geometry","role","precision","uncertainty_m") if k in g})
+            if not points:
+                continue
+            p=decode_payload(row["raw"])
+            record={k:p[k] for k in ("claim_id","version_id","subject_id","predicate","object_id",
+                "object_text","scientific_note","temporal","references") if k in p}
+            record["points"]=points
+            records.append(record)
+        return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
+                "as_of":as_of,"from":start,"to":end,"certainty":certainty,
+                "role":"dated_claim_location_point","records":records,
+                "scanned_candidates":len(rows),"next_after":cursor,"complete":cursor is None,
+                "local_presence_asserted":False,"coverage":"location_points_only"}
+    finally:
+        H3_SLOTS.release()
+
+
 @app.get("/api/v1/h3/cells/{cell}/natural-features")
 def h3_natural_features(cell: str, release: UUID=Query(...),
                         limit: int=Query(100,ge=1,le=200),

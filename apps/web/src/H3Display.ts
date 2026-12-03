@@ -24,3 +24,9 @@ export function loadH3Natural(cell:string,release:string,after:string|null,signa
  if(after)params.after=after;
  return get<H3NaturalPage>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/natural-features',params,signal);
 }
+
+export type H3DatedPointRecord={claim_id:string;version_id:string;subject_id:string;predicate:string;object_id?:string;object_text?:string;scientific_note?:string;temporal?:{original_text?:string;precision_label?:string;start_low?:string;start_high?:string;end_low?:string;end_high?:string};references?:import('./api').Claim['references'];points:{geometry:{type:'Point';coordinates:[number,number]};role:'location';precision:string;uncertainty_m?:number}[]};
+export type H3DatedPage={release_id:string;cell_id:string;resolution:number;as_of:string;certainty:string;role:'dated_claim_location_point';records:H3DatedPointRecord[];scanned_candidates:number;next_after:string|null;complete:boolean;local_presence_asserted:false;coverage:'location_points_only'};
+export function loadH3DatedPoints(cell:string,release:string,as_of:string,certainty:string,after:string|null,signal:AbortSignal){
+ return get<H3DatedPage>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/dated-points',{release,as_of,certainty,after:after??undefined},signal);
+}
