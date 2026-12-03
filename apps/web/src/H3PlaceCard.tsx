@@ -3,6 +3,7 @@ import {loadH3Place,loadH3Natural,type H3NaturalPoint,type H3Place} from './H3Di
 import {placeDefinitions} from './placeDefinitions';
 import {eraLabels,thematicEras} from './legacyVisuals';
 import H3DatedPoints from './H3DatedPoints';
+import H3DatedExtents from './H3DatedExtents';
 import H3PhysicalProfile from './H3PhysicalProfile';
 import H3WaterProfile from './H3WaterProfile';
 import H3GradientProfile from './H3GradientProfile';
@@ -64,7 +65,10 @@ export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,tim
  {!dated&&onTheme&&<label>مشاهد المكان عبر العصور<select aria-label="مشهد المكان الموضوعي" value={theme} onChange={e=>onTheme(e.target.value)}>{thematicEras.map(v=><option key={v} value={v}>{eraLabels[v]}</option>)}</select></label>}
  <label>عدسة المعرفة<select aria-label="عدسة معرفة H3" value={lens} onChange={e=>onLens(e.target.value)}><option value="all">جميع المجالات</option>{placeDefinitions.domains.map(d=><option key={d.id} value={d.id}>{d.label}</option>)}</select></label>
  <p>معالم مرجعية داخل الخلية، لا إثبات للحضور التاريخي أو تصنيف اليابسة والبحر.</p>
- {dated&&active&&release&&(asOf!==undefined||from!==undefined&&to!==undefined)&&<H3DatedPoints key={[cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>}
+ {dated&&active&&release&&(asOf!==undefined||from!==undefined&&to!==undefined)&&<>
+ <H3DatedPoints key={[cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>
+ <H3DatedExtents key={['extent',cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>
+ </>}
  {dated&&<><button className="secondary" aria-pressed={contextual} onClick={()=>setContext(v=>!v)}>{contextual?'إخفاء السياق المرجعي':from?'استكشف السياق المرجعي دون تغيير الفترة':'استكشف السياق المرجعي دون تغيير السنة'}</button>{contextual&&<p className="muted" data-testid="h3-context-note">المقالات التالية من جميع الحقب الموضوعية، للقراءة السياقية فقط. لا تثبت مطابقة الزمن المختار ولا تضيف معالم إلى الخريطة التاريخية.</p>}</>}
  {dated&&!contextual?<p>يمكن قراءة السياق المرجعي مع بقاء الزمن التاريخي المختار.</p>:!release?<p>لا يوجد إصدار متاح.</p>:error?<p role="alert">{error}</p>:!row?<p role="status">جارٍ تحميل القصص…</p>:<>
  <p>المستوى {row.resolution} · {row.area_km2.toLocaleString('ar',{maximumSignificantDigits:5})} كم² (مساحة H3 المرجعية)</p>

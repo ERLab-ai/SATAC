@@ -173,3 +173,23 @@ test('calendar period travels from magazine to atlas and H3 without undated anch
  await page.goto('/?view=discovery&release='+release+'&window=deep_human');
  await expect(magazine.getByRole('button',{name:'استكشف الفترة المختارة على الأطلس'})).toHaveCount(0);
 });
+
+test('regional dated extents are opt-in and separate from point evidence',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const point=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');
+ expect(point.ok()).toBeTruthy();const {cell_id}=await point.json();
+ const base='/?view=h3&release='+release+'&cell='+cell_id;
+ let calls=0;page.on('request',r=>{if(new URL(r.url()).pathname.endsWith('/dated-extents'))calls++;});
+ await page.goto(base+'&as_of=550&certainty=certain');
+ const section=page.getByTestId('h3-dated-extents');
+ await expect(page.getByTestId('h3-dated-record')).toBeVisible();
+ expect(calls).toBe(0);
+ await section.getByRole('button',{name:'استكشف النطاقات والمسارات المؤرخة'}).click();
+ await expect(section).toContainText('لا توجد تقاطعات ضمن الهندسات المدعومة');
+ expect(calls).toBe(1);
+ await expect(page.getByTestId('h3-dated-record')).toBeVisible();
+ await expect(page.getByTestId('h3-discovery-topics')).toHaveCount(0);
+ await page.goto(base+'&from=501&to=600');
+ await expect(section.getByRole('button',{name:'استكشف النطاقات والمسارات المؤرخة'})).toBeVisible();
+ await expect(section).not.toContainText('انتهى فحص المرشحين');
+});

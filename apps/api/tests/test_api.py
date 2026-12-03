@@ -118,6 +118,65 @@ class ApiIntegration(unittest.TestCase):
         self.get(path,{"release":"40000000-0000-0000-0000-000000000099","as_of":"550"},404)
         self.get("/api/v1/h3/cells/invalid/dated-points",{"release":R1,"as_of":"550"},422)
 
+    def test_h3_regional_extent_geometry(self):
+        # Real PostGIS/H3 geometry, with explicitly synthetic shapes; no writes.
+        from apps.api.main import reader
+        from apps.api.h3_extents import regional_cell_polygon,match_extents
+        from pipelines.h3_foundation import point_cell,cell_info
+        cell=point_cell([39,21],7)
+        polygon=regional_cell_polygon(cell_info(cell,0))
+        self.assertIsNotNone(polygon)
+        def g(kind,coords):
+            return {"geometry":{"type":kind,"coordinates":coords}}
+        def box(x,y,d):
+            return [[x-d,y-d],[x+d,y-d],[x+d,y+d],[x-d,y+d],[x-d,y-d]]
+        shapes=[g("LineString",[[38.9,21],[39.1,21]]),
+                g("Polygon",[box(39,21,.1)]),
+                g("LineString",[[40,22],[40.1,22]]),
+                g("Polygon",[box(39,21,.2),box(39,21,.05)[::-1]]),
+                g("LineString",[[-179,0],[179,0]]),
+                g("Point",[39,21]),
+                g("MultiLineString",[[[38.9,21],[39.1,21]],[[40,22],[40.1,22]]])]
+        with reader() as conn:
+            matched,skipped=match_extents(conn,polygon,shapes)
+        self.assertEqual(matched,[0,1,6])
+        self.assertEqual(skipped,1)
+        self.assertIsNone(regional_cell_polygon(cell_info(point_cell([39,21],2),0)))
+        self.assertIsNone(regional_cell_polygon(cell_info(point_cell([179.99,0],7),0)))
+        self.assertIsNone(regional_cell_polygon(cell_info(point_cell([0,85],7),0)))
+
+    def test_h3_dated_extents_contract(self):
+        import json
+        from uuid import UUID
+        from pipelines.h3_foundation import point_cell
+        path="/api/v1/h3/cells/"+point_cell([39,21],7)+"/dated-extents"
+        r=self.get(path,{"release":R1,"as_of":"550"})
+        self.assertEqual(r["records"],[]) # existing fixture contains points, not extents
+        self.assertEqual(r["geometry_model"],"regional_spherical_intersection_v1")
+        self.assertTrue(r["complete"])
+        self.assertFalse(r["local_presence_asserted"])
+        self.get(path,{"release":R1},422)
+        self.get(path,{"release":R1,"from":"600","to":"500"},422)
+        self.get(path,{"release":"40000000-0000-0000-0000-000000000099","as_of":"550"},404)
+        coarse="/api/v1/h3/cells/"+point_cell([39,21],2)+"/dated-extents"
+        self.get(coarse,{"release":R1,"as_of":"550"},422)
+        # A synthetic already-masked projection tests response and pagination
+        # with the actual geometry operator, not the publication pipeline.
+        fixture={"claim_id":C1,"version_id":"20000000-0000-0000-0000-000000000001",
+                 "subject_id":P,"predicate":"LIVED_IN","object_text":"fixture",
+                 "geometries":[{"role":"trade","precision":"approximate","geometry":{"type":"LineString","coordinates":[[38.9,21],[39.1,21]]}},
+                               {"role":"sovereignty","precision":"approximate","geometry":{"type":"LineString","coordinates":[[40,22],[40.1,22]]}}],
+                 "internal_test_field":"never emitted"}
+        cursor=fixture["version_id"]
+        with patch("apps.api.main.query_claims",return_value=(UUID(R1),[{"raw":json.dumps(fixture)}],cursor)) as query:
+            r=self.get(path,{"release":R1,"from":"501","to":"600","certainty":"possible"})
+            self.assertEqual(query.call_args.args[5],"possible")
+        self.assertEqual(r["next_after"],cursor)
+        self.assertFalse(r["complete"])
+        self.assertEqual(r["records"][0]["extents"],[{"role":"trade","precision":"approximate","geometry_type":"LineString","spatial_match":"intersects_including_boundary"}])
+        self.assertNotIn("geometries",r["records"][0])
+        self.assertNotIn("internal_test_field",r["records"][0])
+
     def test_cross_antimeridian(self):
         r=self.get("/api/v1/map/features",{"bbox":"170,-10,-170,10"})
         self.assertEqual(sorted(f["geometry"]["coordinates"][0] for f in r["features"]),[-179,179])

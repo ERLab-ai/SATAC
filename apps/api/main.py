@@ -619,6 +619,67 @@ def h3_dated_points(cell: str, release: UUID=Query(...), after: UUID | None=None
         H3_SLOTS.release()
 
 
+@app.get("/api/v1/h3/cells/{cell}/dated-extents")
+def h3_dated_extents(cell: str, release: UUID=Query(...), after: UUID | None=None,
+                     limit: int=Query(25,ge=1,le=50),
+                     as_of: str | None=Query(None,max_length=32),
+                     start: str | None=Query(None,alias="from",max_length=32),
+                     end: str | None=Query(None,alias="to",max_length=32),
+                     certainty: Literal["any","possible","certain"]="any"):
+    """Optional regional spherical interpretation of dated public lines/areas."""
+    from apps.api.h3_extents import MODEL,regional_cell_polygon,match_extents
+    bounds=time_range(as_of,start,end,certainty)
+    if bounds is None:
+        raise HTTPException(422,"time_required")
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,load_spec
+        load_spec()
+        info=cell_info(valid_cell(cell),0)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    polygon=regional_cell_polygon(info)
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        with reader() as conn:
+            rid=resolve_release(conn,release)
+            if polygon is None:
+                raise HTTPException(422,"extent_model_unsupported_cell")
+            # No planar bbox prefilter: it could miss a great-circle edge.
+            # Page dated public claim versions (not just matches) with bounded work.
+            rid,rows,cursor=query_claims(conn,rid,after,limit,bounds,certainty)
+            payloads=[decode_payload(row["raw"]) for row in rows]
+            owners=[];geometries=[]
+            for i,p in enumerate(payloads):
+                for g in p.get("geometries",[]) or []:
+                    owners.append(i);geometries.append(g)
+            try:
+                indices,skipped=match_extents(conn,polygon,geometries)
+            except ValueError:
+                raise HTTPException(503,"extent_page_budget_exceeded") from None
+        records={}
+        for i in indices:
+            owner=owners[i];p=payloads[owner];g=geometries[i]
+            if owner not in records:
+                records[owner]={k:p[k] for k in ("claim_id","version_id","subject_id","predicate",
+                    "object_id","object_text","scientific_note","temporal","references") if k in p}
+                records[owner]["extents"]=[]
+            extent={k:g[k] for k in ("role","precision","uncertainty_m") if k in g}
+            extent["geometry_type"]=g["geometry"]["type"]
+            extent["spatial_match"]="intersects_including_boundary"
+            records[owner]["extents"].append(extent)
+        return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
+                "as_of":as_of,"from":start,"to":end,"certainty":certainty,
+                "role":"dated_claim_reference_extent","geometry_model":MODEL,
+                "records":list(records.values()),"scanned_candidates":len(rows),
+                "unsupported_extents":skipped,"next_after":cursor,"complete":cursor is None,
+                "local_presence_asserted":False,"coverage":"supported_regional_lines_and_areas_only"}
+    finally:
+        H3_SLOTS.release()
+
+
 @app.get("/api/v1/h3/cells/{cell}/natural-features")
 def h3_natural_features(cell: str, release: UUID=Query(...),
                         limit: int=Query(100,ge=1,le=200),

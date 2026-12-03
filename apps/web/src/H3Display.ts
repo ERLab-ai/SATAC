@@ -30,3 +30,9 @@ export type H3DatedPage={release_id:string;cell_id:string;resolution:number;as_o
 export function loadH3DatedPoints(cell:string,release:string,time:import('./api').TimeFilter,after:string|null,signal:AbortSignal){
  return get<H3DatedPage>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/dated-points',{release,...time,after:after??undefined},signal);
 }
+
+export type H3DatedExtentRecord=Omit<H3DatedPointRecord,'points'>&{extents:{geometry_type:string;role:string;precision:string;uncertainty_m?:number;spatial_match:'intersects_including_boundary'}[]};
+export type H3ExtentPage=Omit<H3DatedPage,'records'|'role'|'coverage'>&{records:H3DatedExtentRecord[];role:'dated_claim_reference_extent';geometry_model:'regional_spherical_intersection_v1';coverage:'supported_regional_lines_and_areas_only';unsupported_extents:number};
+export function loadH3DatedExtents(cell:string,release:string,time:import('./api').TimeFilter,after:string|null,signal:AbortSignal){
+ return get<H3ExtentPage>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/dated-extents',{release,...time,after:after??undefined},signal);
+}

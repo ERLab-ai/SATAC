@@ -1,8 +1,9 @@
 import {useEffect,useState} from 'react';
-import {loadH3DatedPoints,type H3DatedPointRecord} from './H3Display';
+import {loadH3DatedPoints,type H3DatedPointRecord,type H3DatedExtentRecord} from './H3Display';
 import {get,type Entity} from './api';
 const predicates:Record<string,string>={BORN_IN:'موضع الميلاد',LIVED_IN:'موضع الإقامة',NAME:'اسم موضع أو كيان'};
-function NamedClaim({record,release}:{record:H3DatedPointRecord;release:string}){
+const roles:Record<string,string>={location:'موضع',sovereignty:'سيادة',administration:'إدارة',influence:'نفوذ',claim:'مطالبة',trade:'تجارة',distribution:'توزع'};
+export function NamedClaim({record,release}:{record:H3DatedPointRecord|H3DatedExtentRecord;release:string}){
  const [name,setName]=useState(''),[object,setObject]=useState('');
  useEffect(()=>{
   const c=new AbortController();
@@ -12,11 +13,11 @@ function NamedClaim({record,release}:{record:H3DatedPointRecord;release:string})
   void resolve(record.subject_id,setName);if(record.object_id)void resolve(record.object_id,setObject);
   return ()=>c.abort();
  },[record,release]);
- return <li data-testid="h3-dated-record" data-claim={record.claim_id}>
+ return <li data-testid={'points' in record?'h3-dated-record':'h3-dated-extent'} data-claim={record.claim_id}>
  <strong>{name||'كيان معرفي'} · {predicates[record.predicate]??record.predicate}{object||record.object_text?' · '+(object||record.object_text):''}</strong>
  {record.temporal?.original_text&&<p>{record.temporal.original_text} · {record.temporal.precision_label}</p>}
  {record.scientific_note&&<p>{record.scientific_note}</p>}
- <ul>{record.points.map((p,i)=><li key={i}>نقطة موضع مرتبطة بالسجل · {p.precision}{p.uncertainty_m!==undefined?' · '+p.uncertainty_m+' م':''}<small dir="ltr">{p.geometry.coordinates.join(', ')}</small></li>)}</ul>
+ {'points' in record?<ul>{record.points.map((p,i)=><li key={i}>نقطة موضع مرتبطة بالسجل · {p.precision}{p.uncertainty_m!==undefined?' · '+p.uncertainty_m+' م':''}<small dir="ltr">{p.geometry.coordinates.join(', ')}</small></li>)}</ul>:<ul>{record.extents.map((g,i)=><li key={i}>{g.geometry_type.includes('Polygon')?'نطاق مساحي':'مسار خطي'} · {roles[g.role]??g.role} · {g.precision}{g.uncertainty_m!==undefined?' · '+g.uncertainty_m+' م':''}<small>تقاطع مرجعي قد يقتصر على الحد.</small></li>)}</ul>}
  {!!record.references?.length&&<p>المراجع المتاحة: {record.references.map(r=>r.title+(r.locator?' · '+r.locator:'')).join('؛ ')}</p>}
  </li>;
 }
