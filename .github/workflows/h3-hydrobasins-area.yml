@@ -1,0 +1,134 @@
+name: H3 HydroBASINS sampled watershed inventory
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/h3_hydrobasins_area.py'
+      - 'pipelines/package_h3_hydrobasins_assets.py'
+      - 'tests/check_h3_hydrobasins_assets.py'
+      - 'tests/check_h3_hydrobasins_topology.py'
+      - 'tests/check_h3_hydrobasins_geometry.py'
+      - 'pipelines/reproduce_h3_hydrobasins.py'
+      - 'apps/web/src/H3HydroBASINSProfile.tsx'
+      - 'apps/web/src/h3HydroBASINSValidation.ts'
+      - 'tests/check_h3_hydrobasins_ui.mjs'
+      - 'apps/web/tests/hydrobasins-browser-check.mjs'
+      - 'apps/web/tests/fixtures/geology-card.html'
+      - 'apps/web/tests/fixtures/geology-card.tsx'
+      - 'apps/web/src/H3PlaceCard.tsx'
+      - 'tests/check_h3_hydrobasins_area.py'
+      - 'tests/check_h3_hydrobasins_report.py'
+      - 'tests/check_h3_hydrobasins_archives.py'
+      - '.github/workflows/h3-hydrobasins-area.yml'
+      - 'data/discovery/hydrobasins-level5-v1c.sha256'
+  workflow_dispatch:
+    inputs:
+      allow_candidate_artifact:
+        description: 'I have verified redistribution rights and authorize candidate artifact sharing (not deployment)'
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt numpy==2.2.6 shapely==2.1.2 pyshp==2.3.1
+      - run: PYTHONPATH=. python tests/check_h3_hydrobasins_area.py
+      - run: PYTHONPATH=. python tests/check_h3_hydrobasins_archives.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --experimental-strip-types tests/check_h3_hydrobasins_ui.mjs
+  browser-fixtures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install locked web dependencies and Chromium
+        working-directory: apps/web
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Exercise actual place card with explicitly synthetic profiles
+        working-directory: apps/web
+        run: node --experimental-strip-types tests/hydrobasins-browser-check.mjs
+  watershed:
+    needs: [synthetic, browser-fixtures]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r pipelines/requirements-h3.txt numpy==2.2.6 shapely==2.1.2 pyshp==2.3.1
+      - run: PYTHONPATH=. python tests/check_h3_hydrobasins_area.py
+      - name: Acquire standard level-5 source archives
+        run: |
+          mkdir -p "$RUNNER_TEMP/hydrobasins" "$RUNNER_TEMP/watershed-report"
+          for region in af as eu; do
+            file="hybas_${region}_lev05_v1c.zip"
+            curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 180 --max-filesize 100663296 "https://data.hydrosheds.org/file/HydroBASINS/standard/$file" -o "$RUNNER_TEMP/hydrobasins/$file"
+          done
+      - name: Verify pinned source archives
+        run: |
+          cd "$RUNNER_TEMP/hydrobasins"
+          sha256sum --check "$GITHUB_WORKSPACE/data/discovery/hydrobasins-level5-v1c.sha256"
+      - name: Sample basin memberships at H3-4 and H3-5
+        run: |
+          python -m pipelines.h3_hydrobasins_area --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json"
+      - name: Validate actual report against source archives
+        run: PYTHONPATH=. python tests/check_h3_hydrobasins_report.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins"
+      - name: Independently verify every sampled basin membership
+        run: PYTHONPATH=. python tests/check_h3_hydrobasins_geometry.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/geometry-audit.json"
+      - name: Audit raw basin attributes and bounded downstream references
+        run: PYTHONPATH=. python tests/check_h3_hydrobasins_topology.py --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --archive-dir "$RUNNER_TEMP/hydrobasins" --output "$RUNNER_TEMP/watershed-report/topology-audit.json"
+      - name: Package pinned report for reference card
+        run: python -m pipelines.package_h3_hydrobasins_assets --report "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" --output "$RUNNER_TEMP/hydrobasins-candidate"
+      - name: Compare every shard with source report
+        run: PYTHONPATH=. python tests/check_h3_hydrobasins_assets.py "$RUNNER_TEMP/watershed-report/h3-hydrobasins.json" "$RUNNER_TEMP/hydrobasins-candidate"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify frontend parser against all actual shards
+        run: node --experimental-strip-types tests/check_h3_hydrobasins_ui.mjs "$RUNNER_TEMP/hydrobasins-candidate"
+      - name: Install locked web dependencies and Chromium
+        working-directory: apps/web
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Exercise actual place card with verified source shards
+        working-directory: apps/web
+        env:
+          HYDROBASINS_REFERENCE_DIR: ${{ runner.temp }}/hydrobasins-candidate
+        run: node --experimental-strip-types tests/hydrobasins-browser-check.mjs
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.allow_candidate_artifact == true
+        with:
+          name: h3-hydrobasins-reference-candidate-v1
+          path: ${{ runner.temp }}/hydrobasins-candidate/
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.allow_candidate_artifact == true
+        with:
+          name: h3-hydrobasins-candidate
+          path: ${{ runner.temp }}/watershed-report/
+          if-no-files-found: error
+          retention-days: 30

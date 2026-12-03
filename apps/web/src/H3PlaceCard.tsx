@@ -5,6 +5,7 @@ import {eraLabels} from './legacyVisuals';
 import H3PhysicalProfile from './H3PhysicalProfile';
 import H3WaterProfile from './H3WaterProfile';
 import H3GradientProfile from './H3GradientProfile';
+import H3HydroBASINSProfile from './H3HydroBASINSProfile';
 import H3GeologyProfile from './H3GeologyProfile';
 import H3MappedGeologyProfile from './H3MappedGeologyProfile';
 import H3ClimateProfile from './H3ClimateProfile';
@@ -68,6 +69,7 @@ export default function H3PlaceCard({cell,release,active,theme,dated,lens,onLens
  <H3PhysicalProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3GradientProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3WaterProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
+ <H3HydroBASINSProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3GeologyProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3MappedGeologyProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
  <H3ClimateProfile key={release+':'+cell} cell={cell} resolution={row.resolution}/>
