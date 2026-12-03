@@ -562,6 +562,65 @@ def h3_cell_articles(cell: str,release: UUID=Query(...),
             "temporal_extent_asserted":False,"spatial_domain":"unclassified"}
 
 
+@app.get("/api/v1/h3/cells/{cell}/neighborhood")
+def h3_neighborhood(cell: str, release: UUID=Query(...),
+                    era: Literal["all","deep","ancient","islamic","states","modern"]="all",
+                    include_reference: bool=False):
+    """Bounded one-ring plus direct center re-indexing at adjacent scales.
+    Counts, when requested, describe only released article anchors, not coverage.
+    """
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,point_cell,load_spec
+        load_spec()
+        info=cell_info(valid_cell(cell),1)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        resolution=info["resolution"]
+        def summary(ident,kind):
+            row=info if ident==cell else cell_info(ident,0)
+            return {"cell_id":ident,"resolution":row["resolution"],"center_lonlat":row["center_lonlat"],
+                    "area_km2":row["area_km2"],"pentagon":row["pentagon"],"relation":kind}
+        cells=[summary(cell,"selected")]+[summary(n,"neighbor") for n in info["neighbor_ids"]]
+        scales=[summary(point_cell(info["center_lonlat"],r),kind)
+                for r,kind in ((resolution-1,"coarser_center"),(resolution+1,"finer_center")) if 0<=r<=15]
+        with reader() as conn:
+            rid=resolve_release(conn,release)
+            rows=[]
+            if include_reference:
+                conditions=["release_id=%s"];args=[rid]
+                if era!="all":
+                    conditions.append("article->'eras' ? %s");args.append(era)
+                rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(conditions)
+                    +" ORDER BY article->>'id' LIMIT 501",args).fetchall()
+        if include_reference:
+            by_cell={r["cell_id"]:{} for r in cells}
+            for row in rows[:500]:
+                article=row["article"]
+                try:
+                    ident=point_cell(article.get("location"),resolution)
+                except ValueError:
+                    continue
+                if ident in by_cell:
+                    category=article["category"]
+                    counts=by_cell[ident]
+                    counts[category]=counts.get(category,0)+1
+            for row in cells:
+                row["anchor_counts_by_category"]=by_cell[row["cell_id"]]
+        return {"release_id":str(rid),"grid_version":"satac-h3-v1","cell_id":cell,
+                "resolution":resolution,"era":era,"cells":cells,"scale_options":scales,
+                "reference_included":include_reference,"scanned_articles":min(len(rows),500) if include_reference else None,
+                "reference_truncated":len(rows)>500 if include_reference else None,
+                "reference_role":"reference_anchor_only","scale_semantics":"direct_center_reindex_not_containment",
+                "knowledge_coverage":"not_assessed","local_presence_asserted":False,"temporal_extent_asserted":False}
+    finally:
+        H3_SLOTS.release()
+
+
 @app.get("/api/v1/h3/cells/{cell}/dated-points")
 def h3_dated_points(cell: str, release: UUID=Query(...), after: UUID | None=None,
                     limit: int=Query(50,ge=1,le=100),

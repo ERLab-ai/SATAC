@@ -36,3 +36,9 @@ export type H3ExtentPage=Omit<H3DatedPage,'records'|'role'|'coverage'>&{records:
 export function loadH3DatedExtents(cell:string,release:string,time:import('./api').TimeFilter,after:string|null,signal:AbortSignal){
  return get<H3ExtentPage>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/dated-extents',{release,...time,after:after??undefined},signal);
 }
+
+export type H3Neighbor={cell_id:string;resolution:number;center_lonlat:[number,number];area_km2:number;pentagon:boolean;relation:'selected'|'neighbor'|'coarser_center'|'finer_center';anchor_counts_by_category?:Record<string,number>};
+export type H3Neighborhood={release_id:string;grid_version:'satac-h3-v1';cell_id:string;resolution:number;era:string;cells:H3Neighbor[];scale_options:H3Neighbor[];reference_included:boolean;scanned_articles:number|null;reference_truncated:boolean|null;reference_role:'reference_anchor_only';scale_semantics:'direct_center_reindex_not_containment';knowledge_coverage:'not_assessed';local_presence_asserted:false;temporal_extent_asserted:false};
+export function loadH3Neighborhood(cell:string,release:string,era:string,includeReference:boolean,signal:AbortSignal){
+ return get<H3Neighborhood>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/neighborhood',{release,era,include_reference:String(includeReference)},signal);
+}

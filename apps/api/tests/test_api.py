@@ -86,6 +86,30 @@ class ApiIntegration(unittest.TestCase):
         self.assertEqual(r["features"][0]["geometry"]["coordinates"],[39,21])
         self.assertEqual(self.get("/api/v1/map/features",{"bbox":"38,20,41,23","lens":"trade"})["features"],[])
 
+    def test_h3_neighborhood_navigation(self):
+        from pipelines.h3_foundation import point_cell,cell_info
+        for point,res in (([39,21],7),([179.99,0],5),([0,90],0),([39,21],15)):
+            cell=point_cell(point,res)
+            info=cell_info(cell,1)
+            r=self.get("/api/v1/h3/cells/"+cell+"/neighborhood",{"release":R1})
+            self.assertEqual(r["release_id"],R1)
+            self.assertEqual(r["cells"][0]["cell_id"],cell)
+            self.assertEqual(r["cells"][0]["relation"],"selected")
+            self.assertEqual({x["cell_id"] for x in r["cells"][1:]},set(info["neighbor_ids"]))
+            self.assertTrue(all(x["resolution"]==res for x in r["cells"]))
+            self.assertEqual(r["knowledge_coverage"],"not_assessed")
+            self.assertFalse(r["local_presence_asserted"])
+            self.assertFalse(r["reference_included"])
+            self.assertIsNone(r["scanned_articles"])
+            self.assertTrue(all("anchor_counts_by_category" not in x for x in r["cells"]))
+            self.assertEqual([x["resolution"] for x in r["scale_options"]],[n for n in (res-1,res+1) if 0<=n<=15])
+            for x in r["scale_options"]:
+                self.assertEqual(x["cell_id"],point_cell(info["center_lonlat"],x["resolution"]))
+                self.assertNotIn("anchor_counts_by_category",x)
+        path="/api/v1/h3/cells/"+point_cell([39,21],7)+"/neighborhood"
+        self.get(path,{"release":"40000000-0000-0000-0000-000000000099"},404)
+        self.get("/api/v1/h3/cells/invalid/neighborhood",{"release":R1},422)
+
     def test_h3_dated_points(self):
         from pipelines.h3_foundation import point_cell
         def page(point,**kw):

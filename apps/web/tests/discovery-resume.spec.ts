@@ -193,3 +193,34 @@ test('regional dated extents are opt-in and separate from point evidence',async(
  await expect(section.getByRole('button',{name:'استكشف النطاقات والمسارات المؤرخة'})).toBeVisible();
  await expect(section).not.toContainText('انتهى فحص المرشحين');
 });
+
+test('neighbor counts match independent reference queries and navigation retains context',async({page,request})=>{
+ const p=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=5');
+ expect(p.ok()).toBeTruthy();const {cell_id}=await p.json();
+ const r=await request.get('/api/v1/h3/cells/'+cell_id+'/neighborhood',{params:{release:rich,era:'all',include_reference:'true'}});
+ expect(r.ok()).toBeTruthy();const data=await r.json();
+ expect(data.cells.length).toBeGreaterThan(1);expect(data.reference_role).toBe('reference_anchor_only');
+ const target=data.cells[1];
+ const separate=await request.get('/api/v1/h3/cells/'+target.cell_id+'/articles',{params:{release:rich,era:'all'}});
+ expect(separate.ok()).toBeTruthy();const result=await separate.json();
+ expect(Object.values(target.anchor_counts_by_category).reduce((a:number,b)=>a+Number(b),0)).toBe(result.articles.length);
+ await page.goto('/?view=h3&release='+rich+'&cell='+cell_id+'&lens=water');
+ const area=page.getByTestId('h3-neighborhood');
+ await area.getByRole('button',{name:'استكشف الجوار والمقاييس'}).click();
+ await expect(area.getByTestId('h3-neighbor-row')).toHaveCount(data.cells.length);
+ await area.getByTestId('h3-neighbor-open').first().click();
+ await expect(page.getByTestId('h3-cell-id')).toHaveText(target.cell_id);
+ await expect.poll(()=>new URL(page.url()).searchParams.get('cell')).toBe(target.cell_id);
+ expect(new URL(page.url()).searchParams.get('lens')).toBe('water');
+ await page.goBack();
+ await expect(page.getByTestId('h3-cell-id')).toHaveText(cell_id);
+ await page.goto('/?view=h3&release='+rich+'&cell='+cell_id+'&from=501&to=600&certainty=possible&lens=water');
+ await area.getByRole('button',{name:'استكشف الجوار والمقاييس'}).click();
+ await expect(area.getByTestId('h3-neighbor-row')).toHaveCount(data.cells.length);
+ await expect(area.getByTestId('h3-neighbor-anchor-count')).toHaveCount(0);
+ await area.getByTestId('finer_center').click();
+ await expect(page.getByTestId('h3-cell-id')).toHaveText(data.scale_options.find((x:{relation:string})=>x.relation==='finer_center').cell_id);
+ await expect.poll(()=>new URL(page.url()).searchParams.get('from')).toBe('501');
+ expect(new URL(page.url()).searchParams.get('certainty')).toBe('possible');
+ await expect(page.getByTestId('h3-discovery-topics')).toHaveCount(0);
+});
