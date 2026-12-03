@@ -7,7 +7,7 @@ import Encyclopedia from './Encyclopedia';
 import DiscoveryMagazine,{type DiscoveryScene} from './DiscoveryMagazine';
 import {timeWindows,type DiscoveryWindow} from './DiscoveryChronology';
 import {placeDefinitions} from './placeDefinitions';
-import {parseDiscoveryContext,discoveryContextQuery,type DiscoveryContext} from './discoveryContext';
+import {parseDiscoveryContext,discoveryContextQuery,type DiscoveryContext,type MapCamera,type MapViewport} from './discoveryContext';
 import ExtendedTopics from './ExtendedTopics';
 import Network from './Network';
 import Routes from './Routes';
@@ -42,8 +42,14 @@ function App(){
  const [discoveryScene,setDiscoveryScene]=useState<DiscoveryScene>('all');
  const [discoveryWindow,setDiscoveryWindow]=useState<DiscoveryWindow>('');
  const [discoveryReading,setDiscoveryReading]=useState<string|null>(null);
- const pendingContext=useRef<DiscoveryContext|null>(null),contextUrlActive=useRef(false);
- const [contextReady,setContextReady]=useState(false);
+ const pendingContext=useRef<DiscoveryContext|null>(null),contextUrlActive=useRef(false),lastContextKey=useRef(''),historyManaged=useRef(false);
+ const [contextReadyRelease,setContextReadyRelease]=useState('');
+ const [viewport,setViewport]=useState<MapViewport|null>(null),[restoreCamera,setRestoreCamera]=useState<MapCamera|null>(null);
+ // Re-read the public release and content on browser history traversal, not a cached reader.
+ useEffect(()=>{
+  const restore=(e:PopStateEvent)=>{if(historyManaged.current||e.state?.satacDiscovery===true)location.reload();};
+  window.addEventListener('popstate',restore);return ()=>window.removeEventListener('popstate',restore);
+ },[]);
  useEffect(()=>{setDiscoveryReading(null);setDiscoveryScene('all');setDiscoveryWindow('');},[release]);
  useEffect(()=>{if(panel!=='encyclopedia'&&panel!=='discovery')setDiscoveryReading(null);},[panel]);
  const previousPanel=useRef<string|null>(null),returnFocus=useRef<HTMLElement|null>(null);
@@ -127,29 +133,39 @@ function App(){
   const c=pendingContext.current;pendingContext.current=null;
   if(c){
    setDiscoveryScene(c.scene as DiscoveryScene);setDiscoveryWindow(c.window as DiscoveryWindow);
+   if(c.camera){setRestoreCamera(c.camera);setViewport({camera:c.camera,bbox:c.bbox});}
+   setH3Lens(c.lens);if(c.view==='atlas')setH3Enabled(true);
    setTheme(c.theme);setCertainty(c.certainty);
    if(c.as_of){const d=displayYear(BigInt(c.as_of));setYear(d.year);setEra(d.era);setTime({as_of:c.as_of,certainty:c.certainty});setTimeLabel(d.year+(d.era==='BCE'?' ق.م':' م'));}
    if(c.view==='h3'){setH3Enabled(true);setH3Cell(c.cell);setH3Lens(c.lens);if(c.article)setH3Reading({release,cell:c.cell});}
    else if(c.article)setDiscoveryReading(release);
    if(c.article){setArticleSelected(c.article);setArticleLayer(c.view==='discovery');setPanel('encyclopedia');}
-   else setPanel(c.view);
+   else setPanel(c.view==='atlas'?null:c.view);
   }
-  setContextReady(true);
+  setContextReadyRelease(release);
  },[release]);
- const contextView=panel==='discovery'||(panel==='encyclopedia'&&discoveryReading===release)?'discovery':panel==='h3'||(panel==='encyclopedia'&&h3Reading?.release===release)?'h3':null;
- const contextQuery=contextReady&&release&&contextView&&(contextView!=='h3'||h3Cell)?discoveryContextQuery(release,{view:contextView,scene:discoveryScene,window:discoveryWindow,cell:contextView==='h3'?h3Cell??'':'',lens:contextView==='h3'?h3Lens:'all',theme,as_of:time.as_of??'',certainty:time.certainty??'any',article:panel==='encyclopedia'?articleSelected??'':''}):'';
+ const contextView=panel==='discovery'||(panel==='encyclopedia'&&discoveryReading===release)?'discovery':panel==='h3'||(panel==='encyclopedia'&&h3Reading?.release===release)?'h3':panel===null&&h3Enabled?'atlas':null;
+ const contextReady=!!release&&contextReadyRelease===release;
+ const context:DiscoveryContext|null=contextReady&&contextView&&(contextView!=='h3'||h3Cell)?{view:contextView,scene:discoveryScene,window:discoveryWindow,cell:contextView==='h3'?h3Cell??'':'',lens:h3Lens,theme,as_of:time.as_of??'',certainty:time.certainty??'any',article:panel==='encyclopedia'?articleSelected??'':'',camera:viewport?.camera??null,bbox:viewport?.bbox??null}:null;
+ const contextQuery=context?discoveryContextQuery(release,context):'';
+ const contextKey=context?discoveryContextQuery(release,{...context,camera:null,bbox:null}):'';
  useEffect(()=>{
-  if(!contextReady||!release)return;
+  if(!contextReady)return;
+  const state={...history.state,satacDiscovery:true};
   if(contextQuery){
-   contextUrlActive.current=true;
-   if(location.search!=='?'+contextQuery)history.replaceState(history.state,'',location.pathname+'?'+contextQuery+location.hash);
+   const initialLink=!historyManaged.current&&['discovery','atlas','h3'].includes(new URLSearchParams(location.search).get('view')??'');
+   const changed=contextKey!==lastContextKey.current;
+   const url=location.pathname+'?'+contextQuery+location.hash;
+   if(changed&&!initialLink)history.pushState(state,'',url);
+   else if(location.search!=='?'+contextQuery||history.state?.satacDiscovery!==true)history.replaceState(state,'',url);
+   historyManaged.current=true;contextUrlActive.current=true;lastContextKey.current=contextKey;
   }else if(contextUrlActive.current){
-   contextUrlActive.current=false;
+   contextUrlActive.current=false;lastContextKey.current='';
    const p=new URLSearchParams({release});
    if(panel==='encyclopedia'&&articleSelected)p.set('article',articleSelected);
-   history.replaceState(history.state,'',location.pathname+'?'+p.toString()+location.hash);
+   history.pushState(state,'',location.pathname+'?'+p.toString()+location.hash);
   }
- },[contextReady,release,contextQuery,panel,articleSelected]);
+ },[contextReady,release,contextQuery,contextKey,panel,articleSelected]);
  useEffect(()=>{
  if(!release)return;const c=new AbortController();
  setMapLoading(true);setData(emptyFeatures());setMapError('');setTruncated(false);
@@ -263,7 +279,7 @@ function App(){
  <label className="layer-toggle"><input type="checkbox" checked={geoLabels} onChange={e=>setGeoLabels(e.target.checked)}/> التسميات الجغرافية</label>
  <label className="layer-toggle"><input type="checkbox" checked={showLocations} onChange={e=>setShowLocations(e.target.checked)}/> المواضع</label>
  {releaseError&&<p role="alert">{releaseError}</p>}{fullError&&<p role="status">{fullError}</p>}</section>
- <section className="main-map" inert={panel==='discovery'}><AtlasMap h3Enabled={h3Enabled&&!cellLayer} onH3Select={chooseH3} data={visibleData} selected={selected} onSelect={choose} physical={physical} geoLabels={geoLabels} dated={!!time.as_of} modernReference={modernAllowed} reference={reference} onReference={setReference} articles={visibleArticles} selectedArticle={h3Reading?.release===release?null:articleSelected} onArticleSelect={chooseArticle} network={!time.as_of?thematicNetwork:null} connectionPath={connectionPath} showLinks={showLinks} journey={journey} focus={panel==='network'?focus:undefined} directory={visibleDirectory} directorySelected={panel==='directory'?directorySelected:null} onDirectorySelect={chooseDirectory} routes={routeLayer&&!time.as_of&&sourceEraAllows('historical',theme)?routes:null} routePath={routePath?.release_id===release?routePath:null} snapshots={primary} comparison={comparison} territorySelected={territorySelected} onTerritorySelect={chooseTerritory} geology={geoRows} geoLabelsEnabled={geoFilter.labels} geoSelected={panel==='geology'?geoSelected:null} onGeoSelect={chooseGeology} cells={cellLayer?cellData:null} cellLens={cellLens} cellStats={cellStats} cellSelected={panel==='cells'?cellSelected:null} onCellSelect={chooseCell} topics={visibleTopics} topicSelected={panel==='extended'?topicSelected:null} onTopicSelect={chooseTopic}/></section>
+ <section className="main-map" inert={panel==='discovery'}><AtlasMap restoreCamera={restoreCamera} onViewport={setViewport} h3Enabled={h3Enabled&&!cellLayer} onH3Select={chooseH3} data={visibleData} selected={selected} onSelect={choose} physical={physical} geoLabels={geoLabels} dated={!!time.as_of} modernReference={modernAllowed} reference={reference} onReference={setReference} articles={visibleArticles} selectedArticle={h3Reading?.release===release||discoveryReading===release?null:articleSelected} onArticleSelect={chooseArticle} network={!time.as_of?thematicNetwork:null} connectionPath={connectionPath} showLinks={showLinks} journey={journey} focus={panel==='network'?focus:undefined} directory={visibleDirectory} directorySelected={panel==='directory'?directorySelected:null} onDirectorySelect={chooseDirectory} routes={routeLayer&&!time.as_of&&sourceEraAllows('historical',theme)?routes:null} routePath={routePath?.release_id===release?routePath:null} snapshots={primary} comparison={comparison} territorySelected={territorySelected} onTerritorySelect={chooseTerritory} geology={geoRows} geoLabelsEnabled={geoFilter.labels} geoSelected={panel==='geology'?geoSelected:null} onGeoSelect={chooseGeology} cells={cellLayer?cellData:null} cellLens={cellLens} cellStats={cellStats} cellSelected={panel==='cells'?cellSelected:null} onCellSelect={chooseCell} topics={visibleTopics} topicSelected={panel==='extended'?topicSelected:null} onTopicSelect={chooseTopic}/></section>
  <section className="map-status" inert={panel==='discovery'} aria-label="حالة الخريطة"><p role="status" data-testid="feature-count">{mapLoading?'جارٍ تحميل المعالم…':places.length+' مواضع'}</p>
  {mapError&&<p role="alert">{mapError}</p>}{truncated&&<p>عُرضت أول 2000 سجل؛ نتائج إضافية غير معروضة.</p>}{time.as_of&&<p>التأريخ: {timeLabel} · لا تظهر السجلات غير المؤرخة.</p>}
  {!mapLoading&&!mapError&&!places.length&&<p>لا توجد مواضع مطابقة.</p>}</section>

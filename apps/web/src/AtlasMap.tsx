@@ -12,11 +12,21 @@ import {symbols} from './Encyclopedia';
 import {categoryIcon,gazetteerIcon} from './legacyVisuals';
 import type {ReferenceSettings} from './LayerPanel';
 import MiniMap,{type Extent} from './MiniMap';
-import {loadH3Viewport,locateH3Point,type H3Display} from './H3Display';
+import {loadH3Viewport,locateH3Point,normalizeDisplayBounds,type H3Display} from './H3Display';
+import {captureViewport,type MapCamera,type MapViewport} from './discoveryContext';
 type GeoLabel=[string,number,number,'water'|'land'|'city',number];
-export default function AtlasMap({data,selected,onSelect,physical,geoLabels,dated,modernReference,reference,onReference,articles,selectedArticle,onArticleSelect,network,connectionPath,showLinks,journey,focus,directory,directorySelected,onDirectorySelect,routes,routePath,snapshots,comparison,territorySelected,onTerritorySelect,geology,geoLabelsEnabled,geoSelected,onGeoSelect,cells,cellLens,cellStats,cellSelected,onCellSelect,topics,topicSelected,onTopicSelect,h3Enabled,onH3Select}:{data:Features;selected:string|null;onSelect:(id:string)=>void;physical:'relief'|'etopo'|'flat'|'hex';geoLabels:boolean;dated:boolean;modernReference:boolean;reference:ReferenceSettings;onReference:(v:ReferenceSettings|((r:ReferenceSettings)=>ReferenceSettings))=>void;articles:ArticleSummary[];selectedArticle:string|null;onArticleSelect:(id:string)=>void;network:EditorialNetwork|null;connectionPath:string[];showLinks:boolean;journey:number|null;focus:[number,number]|undefined;directory:DirectoryEntry[];directorySelected:string|null;onDirectorySelect:(id:string)=>void;routes:RouteNetwork|null;routePath:RoutePath|null;snapshots:Snapshot[];comparison:Snapshot[];territorySelected:string|null;onTerritorySelect:(id:string)=>void;geology:GeologyRecord[];geoLabelsEnabled:boolean;geoSelected:string|null;onGeoSelect:(id:string)=>void;cells:CellData|null;cellLens:Lens;cellStats:CellStats;cellSelected:string|null;onCellSelect:(id:string)=>void;topics:ExtendedTopic[];topicSelected:string|null;onTopicSelect:(id:string)=>void;h3Enabled:boolean;onH3Select:(id:string)=>void}){
+export default function AtlasMap({data,selected,onSelect,physical,geoLabels,dated,modernReference,reference,onReference,articles,selectedArticle,onArticleSelect,network,connectionPath,showLinks,journey,focus,directory,directorySelected,onDirectorySelect,routes,routePath,snapshots,comparison,territorySelected,onTerritorySelect,geology,geoLabelsEnabled,geoSelected,onGeoSelect,cells,cellLens,cellStats,cellSelected,onCellSelect,topics,topicSelected,onTopicSelect,h3Enabled,onH3Select,restoreCamera,onViewport}:{restoreCamera:MapCamera|null;onViewport:(v:MapViewport)=>void;data:Features;selected:string|null;onSelect:(id:string)=>void;physical:'relief'|'etopo'|'flat'|'hex';geoLabels:boolean;dated:boolean;modernReference:boolean;reference:ReferenceSettings;onReference:(v:ReferenceSettings|((r:ReferenceSettings)=>ReferenceSettings))=>void;articles:ArticleSummary[];selectedArticle:string|null;onArticleSelect:(id:string)=>void;network:EditorialNetwork|null;connectionPath:string[];showLinks:boolean;journey:number|null;focus:[number,number]|undefined;directory:DirectoryEntry[];directorySelected:string|null;onDirectorySelect:(id:string)=>void;routes:RouteNetwork|null;routePath:RoutePath|null;snapshots:Snapshot[];comparison:Snapshot[];territorySelected:string|null;onTerritorySelect:(id:string)=>void;geology:GeologyRecord[];geoLabelsEnabled:boolean;geoSelected:string|null;onGeoSelect:(id:string)=>void;cells:CellData|null;cellLens:Lens;cellStats:CellStats;cellSelected:string|null;onCellSelect:(id:string)=>void;topics:ExtendedTopic[];topicSelected:string|null;onTopicSelect:(id:string)=>void;h3Enabled:boolean;onH3Select:(id:string)=>void}){
  const node=useRef<HTMLDivElement>(null),map=useRef<maplibregl.Map|null>(null),select=useRef(onSelect);
  select.current=onSelect;
+ const cameraTarget=useRef(restoreCamera),appliedCamera=useRef<MapCamera|null>(null),report=useRef(onViewport);
+ cameraTarget.current=restoreCamera;report.current=onViewport;
+ function reportViewport(m:maplibregl.Map){
+  if(cameraTarget.current&&appliedCamera.current!==cameraTarget.current)return;
+  const c=m.getCenter(),b=m.getBounds();
+  const normalize=(x:number)=>((x+180)%360+360)%360-180;
+  const v=captureViewport([normalize(c.lng),c.lat,m.getZoom(),normalize(m.getBearing()),m.getPitch()],normalizeDisplayBounds([b.getWest(),b.getSouth(),b.getEast(),b.getNorth()]));
+  if(v)report.current(v);
+ }
  const topicSelect=useRef(onTopicSelect);topicSelect.current=onTopicSelect;
  const cellSelect=useRef(onCellSelect);cellSelect.current=onCellSelect;
  const [cellMessage,setCellMessage]=useState('');
@@ -83,7 +93,7 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  const observer=new ResizeObserver(()=>m.resize());observer.observe(node.current);
  m.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-left');
  m.addControl(new maplibregl.ScaleControl({unit:'metric'}),'bottom-left');
- const updateExtent=()=>{const b=m.getBounds();setExtent({west:b.getWest(),east:b.getEast(),south:b.getSouth(),north:b.getNorth()});};
+ const updateExtent=()=>{const b=m.getBounds();setExtent({west:b.getWest(),east:b.getEast(),south:b.getSouth(),north:b.getNorth()});reportViewport(m);};
  m.on('moveend',updateExtent);m.on('resize',updateExtent);
  m.on('load',()=>{setReady(true);updateExtent();});m.on('error',e=>{console.error('Map error:',e.error);setFailed(true);});
  for(const layer of ['points','selected','areas','lines']){
@@ -100,6 +110,14 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  m.on('click','cell-fill',e=>{const id=e.features?.[0]?.properties?.id;if(typeof id==='string')cellSelect.current(id);});
  return ()=>{observer.disconnect();m.remove();map.current=null;};
  },[]);
+ useEffect(()=>{
+  const m=map.current;
+  if(!ready||!m||!restoreCamera||appliedCamera.current===restoreCamera)return;
+  appliedCamera.current=restoreCamera;
+  const [lon,lat,zoom,bearing,pitch]=restoreCamera;
+  m.jumpTo({center:[lon,lat],zoom,bearing,pitch});
+  reportViewport(m);
+ },[ready,restoreCamera]);
  useEffect(()=>{
  if(!ready||!map.current)return;
  const m=map.current;

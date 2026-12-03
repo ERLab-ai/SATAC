@@ -1,24 +1,48 @@
 // URL state only. Availability and rights are always decided by the public API.
-export type DiscoveryContext = {view:'discovery'|'h3';scene:string;window:string;cell:string; lens:string;theme:string;as_of:string;certainty:string;article:string};
+export type MapCamera=[number,number,number,number,number]; // lon, lat, zoom, bearing, pitch
+export type MapBounds=[number,number,number,number]; // normalized west,south,east,north; east can cross 180
+export type MapViewport={camera:MapCamera;bbox:MapBounds|null};
+export type DiscoveryContext = {view:'discovery'|'atlas'|'h3';scene:string;window:string;cell:string; lens:string;theme:string;as_of:string;certainty:string;article:string;camera:MapCamera|null;bbox:MapBounds|null};
+function numbers(value:string,count:number):number[]{
+ const parts=value.split(',');
+ if(parts.length!==count||parts.some(s=>! /^-?(?:0|[1-9][0-9]{0,2})(?:\.[0-9]{1,6})?$/.test(s)))throw Error('invalid viewport numbers');
+ return parts.map(Number);
+}
+export function validCamera(c:number[]):c is MapCamera {
+ return c.length===5&&c.every(Number.isFinite)&&Math.abs(c[0])<=180&&Math.abs(c[1])<=90&&c[2]>=1&&c[2]<=14&&Math.abs(c[3])<=180&&c[4]>=0&&c[4]<=85;
+}
+export function validBounds(b:number[]):b is MapBounds {
+ return b.length===4&&b.every(Number.isFinite)&&b[0]>=-180&&b[0]<=180&&b[2]>b[0]&&b[2]-b[0]<=360.000001&&b[1]>=-90&&b[3]<=90&&b[3]>b[1];
+}
+export function captureViewport(camera:number[],bounds:number[]):MapViewport|null {
+ const round=(x:number)=>Math.round(x*1e6)/1e6;
+ const c=camera.map(round),b=bounds.map(round);
+ return validCamera(c)?{camera:c,bbox:validBounds(b)?b:null}:null;
+}
 type Allowed = {scenes:readonly string[];windows:readonly string[];lenses:readonly string[]};
 export function parseDiscoveryContext(p:Pick<URLSearchParams,'getAll'>,allowed:Allowed):DiscoveryContext|null {
  const get=(key:string)=>{const values=p.getAll(key);if(values.length>1)throw Error('duplicate '+key);return values[0]??'';};
  const view=get('view');
- if(view!=='discovery'&&view!=='h3')return null;
+ if(view!=='discovery'&&view!=='h3'&&view!=='atlas')return null;
  get('release'); // ambiguous release is not allowed
  const scene=get('scene')||'all',window=get('window'),cell=get('cell'),lens=get('lens')||'all',theme=get('theme')||'all',as_of=get('as_of'),certainty=get('certainty')||'any',article=get('article');
  if(!allowed.scenes.includes(scene)||!allowed.scenes.includes(theme)||window&&!allowed.windows.includes(window)||!['all',...allowed.lenses].includes(lens))throw Error('invalid selection');
  if(view==='h3'?!/^8[0-9a-f]{14}$/.test(cell):!!cell)throw Error('invalid cell');
- if(article&&!/^[a-z0-9_]{1,80}$/.test(article))throw Error('invalid article');
+ if(article&&(view==='atlas'||! /^[a-z0-9_]{1,80}$/.test(article)))throw Error('invalid article');
  if(!['any','certain','possible'].includes(certainty))throw Error('invalid certainty');
  if(as_of&&(!/^(0|-?[1-9][0-9]{0,30})$/.test(as_of)||BigInt(as_of)>10n**30n||BigInt(as_of)<-(10n**30n)))throw Error('invalid year');
  if(as_of&&theme!=='all')throw Error('ambiguous time');
- return {view,scene,window,cell,lens,theme,as_of,certainty,article};
+ const cameraText=get('camera'),bboxText=get('bbox');
+ const camera=cameraText?numbers(cameraText,5):null,bbox=bboxText?numbers(bboxText,4):null;
+ if(camera&&!validCamera(camera)||bbox&&(!camera||!validBounds(bbox)))throw Error('invalid viewport');
+ return {view,scene,window,cell,lens,theme,as_of,certainty,article,camera:camera as MapCamera|null,bbox:bbox as MapBounds|null};
 }
 export function discoveryContextQuery(release:string,c:DiscoveryContext):string {
  const p=new URLSearchParams({release,view:c.view});
  for(const key of ['scene','window','cell','lens','theme','as_of','certainty','article'] as const){
   const value=c[key];if(value&&!(value==='all'&&['scene','lens','theme'].includes(key))&&!(key==='certainty'&&value==='any'))p.set(key,value);
  }
+ if(c.camera)p.set('camera',c.camera.join(','));
+ if(c.camera&&c.bbox)p.set('bbox',c.bbox.join(','));
  return p.toString();
 }

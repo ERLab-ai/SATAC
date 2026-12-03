@@ -1,5 +1,5 @@
 import {test,expect} from '@playwright/test';
-import {parseDiscoveryContext,discoveryContextQuery} from '../src/discoveryContext';
+import {parseDiscoveryContext,discoveryContextQuery,captureViewport} from '../src/discoveryContext';
 import {timeWindows} from '../src/DiscoveryChronology';
 import {placeDefinitions} from '../src/placeDefinitions';
 import {thematicEras} from '../src/legacyVisuals';
@@ -72,4 +72,43 @@ test('restored reader must respect old release and current API denial',async({pa
  await page.goto('/?view=h3&release='+rich+'&cell=invalid');
  await expect(page.getByTestId('h3-place-card')).toHaveCount(0);
  await expect(page.getByRole('alert')).toContainText('رابط سياق الاكتشاف غير صالح');
+});
+
+test('viewport bounds and camera validation preserve dateline and reject unsafe values',()=>{
+ const q='view=atlas&camera=179,20,5.5,0,0&bbox=170,10,190,30';
+ const c=parse(q)!;
+ expect(c.camera).toEqual([179,20,5.5,0,0]);
+ expect(c.bbox).toEqual([170,10,190,30]);
+ expect(parse(discoveryContextQuery(rich,c))).toEqual(c);
+ expect(captureViewport([42.12345678,24,4,0,0],[30,10,55,40])).toEqual({camera:[42.123457,24,4,0,0],bbox:[30,10,55,40]});
+ for(const q of ['view=atlas&camera=0,0,15,0,0','view=atlas&camera=NaN,0,4,0,0','view=atlas&camera=0,91,4,0,0','view=atlas&camera=0,0,4,0,86','view=atlas&camera=0,0,4,0,0&bbox=0,20,10,10','view=atlas&bbox=0,0,1,1','view=atlas&article=badr_local','view=atlas&camera=0,0,4,0,0&camera=1,0,4,0,0']){
+  expect(()=>parse(q)).toThrow();
+ }
+});
+test('discovery atlas restores the camera, cell selection and browser back/forward',async({page})=>{
+ await page.goto('/?view=discovery&release='+rich+'&window=ce_seventh');
+ const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+ await magazine.getByRole('button',{name:'اكتشف المكان على الأطلس'}).click();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('atlas');
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ await page.getByRole('button',{name:'العالم',exact:true}).click();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('camera')).toBe('0,20,1,0,0');
+ const atlasLink=page.url();
+ expect(new URL(atlasLink).searchParams.get('bbox')).toBeTruthy();
+ await page.reload();
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ const point=page.waitForResponse(r=>new URL(r.url()).pathname==='/api/v1/h3/point'&&r.ok());
+ await page.getByRole('button',{name:'خلية مركز الخريطة H3',exact:true}).click();
+ const response=await point,params=new URL(response.url()).searchParams;
+ expect(Number(params.get('lon'))).toBeCloseTo(0,5);expect(Number(params.get('lat'))).toBeCloseTo(20,5);
+ const card=page.getByTestId('h3-place-card');
+ const id=await card.getByTestId('h3-cell-id').innerText();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('h3');
+ await page.goBack();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('atlas');
+ await expect(card).toHaveCount(0);
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ await page.goForward();
+ await expect(card.getByTestId('h3-cell-id')).toHaveText(id);
+ await expect.poll(()=>new URL(page.url()).searchParams.get('camera')).toBe('0,20,1,0,0');
 });
