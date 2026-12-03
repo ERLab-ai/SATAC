@@ -143,6 +143,47 @@ class ApiIntegration(unittest.TestCase):
         self.get(path,{"release":R1,"compare_as_of":"700"},422)
         self.get(path,{"release":"40000000-0000-0000-0000-000000000099","as_of":"550","compare_as_of":"700"},404)
 
+    def test_h3_extent_comparison(self):
+        import json
+        from uuid import UUID
+        from pipelines.h3_foundation import point_cell
+        cell=point_cell([39,21],7)
+        path="/api/v1/h3/cells/"+cell+"/dated-comparison"
+        params={"release":R1,"as_of":"550","compare_as_of":"560","compare_kind":"extents"}
+        r=self.get(path,params)
+        self.assertEqual(r["evidence_kind"],"extents")
+        self.assertEqual(r["comparison_semantics"],"observed_extent_claim_versions_only")
+        self.assertEqual(r["left"]["records"],[])
+        self.assertEqual(r["right"]["records"],[])
+        self.assertEqual(r["left"]["geometry_model"],"regional_spherical_intersection_v1")
+        self.assertFalse(r["historical_change_asserted"])
+        self.assertFalse(r["local_presence_asserted"])
+        self.assertEqual(r["left"]["unsupported_extents"],0)
+        self.get(path,{**params,"compare_kind":"all"},422)
+        coarse="/api/v1/h3/cells/"+point_cell([39,21],2)+"/dated-comparison"
+        self.get(coarse,params,422)
+        # Public projection fixture only: actual spherical intersection, same
+        # transaction for both pages, deliberate cursor and skipped geometry.
+        fixture={"claim_id":C1,"version_id":"20000000-0000-0000-0000-000000000001",
+                 "subject_id":P,"predicate":"LIVED_IN","object_text":"fixture",
+                 "geometries":[{"role":"trade","precision":"approximate","geometry":{"type":"LineString","coordinates":[[38.9,21],[39.1,21]]}},
+                               {"role":"distribution","precision":"approximate","geometry":{"type":"LineString","coordinates":[[-179,0],[179,0]]}}],
+                 "internal_test_field":"never emitted"}
+        row={"raw":json.dumps(fixture)}
+        cursor=fixture["version_id"]
+        with patch("apps.api.main.query_claims",side_effect=[(UUID(R1),[row],cursor),(UUID(R1),[row],None)]) as query:
+            r=self.get(path,params)
+            self.assertIs(query.call_args_list[0].args[0],query.call_args_list[1].args[0])
+        self.assertFalse(r["complete"])
+        self.assertFalse(r["left"]["complete"])
+        self.assertTrue(r["right"]["complete"])
+        self.assertEqual(r["shared_observed_version_ids"],[cursor])
+        for side in ("left","right"):
+            self.assertEqual(r[side]["unsupported_extents"],1)
+            self.assertEqual(r[side]["records"][0]["extents"],[{"role":"trade","precision":"approximate","geometry_type":"LineString","spatial_match":"intersects_including_boundary"}])
+            self.assertNotIn("internal_test_field",r[side]["records"][0])
+            self.assertNotIn("geometries",r[side]["records"][0])
+
     def test_h3_dated_points(self):
         from pipelines.h3_foundation import point_cell
         def page(point,**kw):

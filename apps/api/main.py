@@ -693,8 +693,9 @@ def h3_dated_comparison(cell: str, release: UUID=Query(...),
                          start: str | None=Query(None,alias="from",max_length=32),
                          end: str | None=Query(None,alias="to",max_length=32),
                          certainty: Literal["any","possible","certain"]="any",
-                         limit: int=Query(25,ge=1,le=50)):
-    """Compare bounded point-evidence pages, not historical presence or change.
+                         limit: int=Query(25,ge=1,le=50),
+                         compare_kind: Literal["points","extents"]="points"):
+    """Compare bounded evidence pages, not historical presence or change.
     Both sides are read under the same repeatable-read public transaction.
     Exactly one comparison dimension changes.
     """
@@ -734,16 +735,59 @@ def h3_dated_comparison(cell: str, release: UUID=Query(...),
     try:
         with reader() as conn:
             rid=resolve_release(conn,release)
-            left=_dated_point_page(conn,cell,left_info,rid,None,limit,bounds,certainty,as_of,start,end)
-            right=_dated_point_page(conn,target,right_info,rid,None,limit,other,certainty,*second)
+            if compare_kind=="extents":
+                from apps.api.h3_extents import regional_cell_polygon
+                if regional_cell_polygon(left_info) is None or regional_cell_polygon(right_info) is None:
+                    raise HTTPException(422,"extent_model_unsupported_cell")
+            page=_dated_extent_page if compare_kind=="extents" else _dated_point_page
+            left=page(conn,cell,left_info,rid,None,limit,bounds,certainty,as_of,start,end)
+            right=page(conn,target,right_info,rid,None,limit,other,certainty,*second)
         shared=sorted({r["version_id"] for r in left["records"]}&{r["version_id"] for r in right["records"]})
         return {"release_id":str(rid),"mode":mode,"left":left,"right":right,
                 "shared_observed_version_ids":shared,"candidate_limit_per_side":limit,
                 "complete":left["complete"] and right["complete"],
-                "comparison_semantics":"observed_point_claim_versions_only",
+                "comparison_semantics":"observed_extent_claim_versions_only" if compare_kind=="extents" else "observed_point_claim_versions_only",
+                "evidence_kind":compare_kind,
                 "historical_change_asserted":False,"local_presence_asserted":False}
     finally:
         H3_SLOTS.release()
+
+
+def _dated_extent_page(conn, cell, info, release, after, limit, bounds, certainty, as_of, start, end):
+    from apps.api.h3_extents import MODEL,regional_cell_polygon,match_extents
+    polygon=regional_cell_polygon(info)
+    rid=resolve_release(conn,release)
+    if polygon is None:
+        raise HTTPException(422,"extent_model_unsupported_cell")
+    # No planar bbox prefilter: it could miss a great-circle edge.
+    # Page dated public claim versions (not just matches) with bounded work.
+    rid,rows,cursor=query_claims(conn,rid,after,limit,bounds,certainty)
+    payloads=[decode_payload(row["raw"]) for row in rows]
+    owners=[];geometries=[]
+    for i,p in enumerate(payloads):
+        for g in p.get("geometries",[]) or []:
+            owners.append(i);geometries.append(g)
+    try:
+        indices,skipped=match_extents(conn,polygon,geometries)
+    except ValueError:
+        raise HTTPException(503,"extent_page_budget_exceeded") from None
+    records={}
+    for i in indices:
+        owner=owners[i];p=payloads[owner];g=geometries[i]
+        if owner not in records:
+            records[owner]={k:p[k] for k in ("claim_id","version_id","subject_id","predicate",
+                "object_id","object_text","scientific_note","temporal","references") if k in p}
+            records[owner]["extents"]=[]
+        extent={k:g[k] for k in ("role","precision","uncertainty_m") if k in g}
+        extent["geometry_type"]=g["geometry"]["type"]
+        extent["spatial_match"]="intersects_including_boundary"
+        records[owner]["extents"].append(extent)
+    return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
+            "as_of":as_of,"from":start,"to":end,"certainty":certainty,
+            "role":"dated_claim_reference_extent","geometry_model":MODEL,
+            "records":list(records.values()),"scanned_candidates":len(rows),
+            "unsupported_extents":skipped,"next_after":cursor,"complete":cursor is None,
+            "local_presence_asserted":False,"coverage":"supported_regional_lines_and_areas_only"}
 
 
 @app.get("/api/v1/h3/cells/{cell}/dated-extents")
@@ -754,7 +798,6 @@ def h3_dated_extents(cell: str, release: UUID=Query(...), after: UUID | None=Non
                      end: str | None=Query(None,alias="to",max_length=32),
                      certainty: Literal["any","possible","certain"]="any"):
     """Optional regional spherical interpretation of dated public lines/areas."""
-    from apps.api.h3_extents import MODEL,regional_cell_polygon,match_extents
     bounds=time_range(as_of,start,end,certainty)
     if bounds is None:
         raise HTTPException(422,"time_required")
@@ -766,43 +809,11 @@ def h3_dated_extents(cell: str, release: UUID=Query(...), after: UUID | None=Non
         raise HTTPException(503,"grid_unavailable") from None
     except ValueError:
         raise HTTPException(422,"invalid_h3_cell") from None
-    polygon=regional_cell_polygon(info)
     if not H3_SLOTS.acquire(blocking=False):
         raise HTTPException(503,"grid_busy")
     try:
         with reader() as conn:
-            rid=resolve_release(conn,release)
-            if polygon is None:
-                raise HTTPException(422,"extent_model_unsupported_cell")
-            # No planar bbox prefilter: it could miss a great-circle edge.
-            # Page dated public claim versions (not just matches) with bounded work.
-            rid,rows,cursor=query_claims(conn,rid,after,limit,bounds,certainty)
-            payloads=[decode_payload(row["raw"]) for row in rows]
-            owners=[];geometries=[]
-            for i,p in enumerate(payloads):
-                for g in p.get("geometries",[]) or []:
-                    owners.append(i);geometries.append(g)
-            try:
-                indices,skipped=match_extents(conn,polygon,geometries)
-            except ValueError:
-                raise HTTPException(503,"extent_page_budget_exceeded") from None
-        records={}
-        for i in indices:
-            owner=owners[i];p=payloads[owner];g=geometries[i]
-            if owner not in records:
-                records[owner]={k:p[k] for k in ("claim_id","version_id","subject_id","predicate",
-                    "object_id","object_text","scientific_note","temporal","references") if k in p}
-                records[owner]["extents"]=[]
-            extent={k:g[k] for k in ("role","precision","uncertainty_m") if k in g}
-            extent["geometry_type"]=g["geometry"]["type"]
-            extent["spatial_match"]="intersects_including_boundary"
-            records[owner]["extents"].append(extent)
-        return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
-                "as_of":as_of,"from":start,"to":end,"certainty":certainty,
-                "role":"dated_claim_reference_extent","geometry_model":MODEL,
-                "records":list(records.values()),"scanned_candidates":len(rows),
-                "unsupported_extents":skipped,"next_after":cursor,"complete":cursor is None,
-                "local_presence_asserted":False,"coverage":"supported_regional_lines_and_areas_only"}
+            return _dated_extent_page(conn,cell,info,release,after,limit,bounds,certainty,as_of,start,end)
     finally:
         H3_SLOTS.release()
 

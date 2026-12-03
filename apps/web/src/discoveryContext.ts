@@ -2,7 +2,7 @@
 export type MapCamera=[number,number,number,number,number]; // lon, lat, zoom, bearing, pitch
 export type MapBounds=[number,number,number,number]; // normalized west,south,east,north; east can cross 180
 export type MapViewport={camera:MapCamera;bbox:MapBounds|null};
-export type ComparisonTarget={compare_cell?:string;compare_as_of?:string;compare_from?:string;compare_to?:string};
+export type ComparisonTarget={compare_kind?:'extents';compare_cell?:string;compare_as_of?:string;compare_from?:string;compare_to?:string};
 export type DiscoveryContext = {view:'discovery'|'atlas'|'h3';scene:string;window:string;cell:string; lens:string;theme:string;as_of:string;from:string;to:string;certainty:string;comparison?:ComparisonTarget;article:string;camera:MapCamera|null;bbox:MapBounds|null};
 function numbers(value:string,count:number):number[]{
  const parts=value.split(',');
@@ -35,7 +35,9 @@ export function parseDiscoveryContext(p:Pick<URLSearchParams,'getAll'>,allowed:A
  if([as_of,from,to].some(v=>v&&!validYear(v)))throw Error('invalid year');
  if(!!from!==!!to||as_of&&(from||to)||from&&BigInt(from)>BigInt(to))throw Error('invalid time interval');
  if((as_of||from)&&theme!=='all'||!as_of&&!from&&certainty!=='any')throw Error('ambiguous time');
- const compare_cell=get('compare_cell'),compare_as_of=get('compare_as_of'),compare_from=get('compare_from'),compare_to=get('compare_to');
+ const compare_kind=get('compare_kind'),compare_cell=get('compare_cell'),compare_as_of=get('compare_as_of'),compare_from=get('compare_from'),compare_to=get('compare_to');
+ if(compare_kind&&compare_kind!=='points'&&compare_kind!=='extents')throw Error('invalid comparison kind');
+ if(compare_kind&&!compare_cell&&!compare_as_of&&!compare_from&&!compare_to)throw Error('comparison target required');
  let comparison:ComparisonTarget|undefined;
  if(compare_cell||compare_as_of||compare_from||compare_to){
   if(view!=='h3'||!as_of&&!from)throw Error('comparison requires dated cell');
@@ -49,6 +51,7 @@ export function parseDiscoveryContext(p:Pick<URLSearchParams,'getAll'>,allowed:A
    comparison=compare_as_of?{compare_as_of}:{compare_from,compare_to};
   }
  }
+ if(comparison&&compare_kind==='extents')comparison.compare_kind='extents';
  const cameraText=get('camera'),bboxText=get('bbox');
  const camera=cameraText?numbers(cameraText,5):null,bbox=bboxText?numbers(bboxText,4):null;
  if(camera&&!validCamera(camera)||bbox&&(!camera||!validBounds(bbox)))throw Error('invalid viewport');
@@ -59,7 +62,7 @@ export function discoveryContextQuery(release:string,c:DiscoveryContext):string 
  for(const key of ['scene','window','cell','lens','theme','as_of','from','to','certainty','article'] as const){
   const value=c[key];if(value&&!(value==='all'&&['scene','lens','theme'].includes(key))&&!(key==='certainty'&&value==='any'))p.set(key,value);
  }
- if(c.comparison)for(const key of ['compare_cell','compare_as_of','compare_from','compare_to'] as const){const v=c.comparison[key];if(v)p.set(key,v);}
+ if(c.comparison)for(const key of ['compare_cell','compare_as_of','compare_from','compare_to','compare_kind'] as const){const v=c.comparison[key];if(v)p.set(key,v);}
  if(c.camera)p.set('camera',c.camera.join(','));
  if(c.camera&&c.bbox)p.set('bbox',c.bbox.join(','));
  return p.toString();

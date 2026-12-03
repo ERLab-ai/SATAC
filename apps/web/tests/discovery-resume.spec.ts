@@ -258,3 +258,35 @@ test('dated comparison uses one release, restores second time and distinguishes 
  await expect.poll(()=>new URL(page.url()).searchParams.has('compare_as_of')).toBe(false);
  await expect(page.getByTestId('h3-discovery-topics')).toHaveCount(0);
 });
+
+test('extent comparison URL preserves evidence class and rejects orphan or unknown class',()=>{
+ const base='view=h3&cell=8443a89ffffffff&as_of=550';
+ const value=parse(base+'&compare_as_of=560&compare_kind=extents')!;
+ expect(value.comparison?.compare_kind).toBe('extents');
+ expect(parse(discoveryContextQuery(rich,value))).toEqual(value);
+ expect(parse(base+'&compare_as_of=560&compare_kind=points')!.comparison?.compare_kind).toBeUndefined();
+ for(const q of [base+'&compare_kind=extents',base+'&compare_as_of=560&compare_kind=all',base+'&compare_as_of=560&compare_kind=extents&compare_kind=points']){
+  expect(()=>parse(q)).toThrow();
+ }
+});
+test('extent comparison separates geometry coverage from point evidence and survives reload',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const p=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');expect(p.ok()).toBeTruthy();
+ const {cell_id}=await p.json();
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&as_of=550&certainty=certain');
+ const area=page.getByTestId('h3-dated-comparison');
+ await area.getByRole('button',{name:'استكشف المقارنة المؤرخة'}).click();
+ await area.getByLabel('نوع شواهد المقارنة').selectOption('extents');
+ await area.getByLabel('سنة المقارنة').fill('560');
+ await area.getByRole('button',{name:'قارن الشواهد المؤرخة'}).click();
+ await expect(area.getByTestId('h3-comparison-kind')).toContainText('النطاقات والمسارات');
+ await expect(area.getByTestId('h3-comparison-unsupported')).toHaveCount(2);
+ await expect(area.getByTestId('h3-comparison-left')).toContainText('لا توجد شواهد مطابقة');
+ await expect(area.getByTestId('h3-comparison-right')).toContainText('لا توجد شواهد مطابقة');
+ await expect(page.getByTestId('h3-dated-points').locator('[data-claim="10000000-0000-0000-0000-000000000001"]')).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('compare_kind')).toBe('extents');
+ await page.reload();
+ await expect(area.getByTestId('h3-comparison-kind')).toContainText('النطاقات والمسارات');
+ await area.getByRole('button',{name:'إغلاق المقارنة'}).click();
+ await expect.poll(()=>new URL(page.url()).searchParams.has('compare_kind')).toBe(false);
+});
