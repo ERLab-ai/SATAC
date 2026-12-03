@@ -11,6 +11,8 @@ test('discovery begins without a query and reads the selected release',async({pa
  await page.goto('/?view=discovery&release='+rich);
  const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
  await expect(magazine).toBeVisible();
+ await expect(page.locator('#atlas-search')).toHaveAttribute('inert','');
+ await expect(magazine.getByLabel('إصدار المجلة')).toHaveValue(rich);
  for(const id of featured){
    const row=data.articles.find((a:{id:string})=>a.id===id);
    expect(row).toBeTruthy();
@@ -29,7 +31,8 @@ test('discovery begins without a query and reads the selected release',async({pa
  await expect(card).toBeVisible();
  expect(queries).toEqual([]);
  // Older release: do not display article titles or questions from a newer one.
- await page.goto('/?view=discovery&release='+early);
+ await magazine.getByLabel('إصدار المجلة').selectOption(early);
+ await expect(magazine.getByLabel('إصدار المجلة')).toHaveValue(early);
  await expect(magazine.locator('.discovery-grid article').first()).toBeVisible();
  for(const id of featured)await expect(magazine.getByTestId('discovery-'+id)).toHaveCount(0);
 });
@@ -56,4 +59,5 @@ test('magazine handles failed reads without showing stale content and fits mobil
  await magazine.getByRole('button',{name:'اكتشف المكان على الأطلس',exact:true}).click();
  await expect(magazine).toHaveCount(0);
  await expect(page.getByTestId('map')).toBeVisible();
+ await expect(page.locator('#atlas-search')).not.toHaveAttribute('inert','');
 });

@@ -1,5 +1,5 @@
 import {useEffect,useMemo,useState} from 'react';
-import {get,type ArticleSummary} from './api';
+import {get,type ArticleSummary,type Release} from './api';
 import {eraLabels} from './legacyVisuals';
 
 // Editorial entry points only: no embedded article facts or historical geometry.
@@ -30,7 +30,7 @@ function ordered(rows:ArticleSummary[]){
  return [...selected,...rest];
 }
 type State={status:'loading'|'error'|'ready';rows:ArticleSummary[]};
-export default function DiscoveryMagazine({release,scene,onScene,onArticle,onAtlas,onClose}:{release:string;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
+export default function DiscoveryMagazine({release,releases,onRelease,scene,onScene,onArticle,onAtlas,onClose}:{release:string;releases:Release[];onRelease:(id:string)=>void;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
  const [state,setState]=useState<State>({status:'loading',rows:[]});
  const [retry,setRetry]=useState(0),[limit,setLimit]=useState(PAGE);
  useEffect(()=>{
@@ -47,7 +47,8 @@ export default function DiscoveryMagazine({release,scene,onScene,onArticle,onAtl
  const rows=useMemo(()=>ordered(state.rows.filter(row=>scene==='all'||row.eras.includes(scene))),[state.rows,scene]);
  return <aside className="discovery-magazine floating-panel" aria-label="مجلة الاكتشاف">
   <button className="panel-close" aria-label="إغلاق المجلة" onClick={onClose}>×</button>
-  <h2>مجلة الاكتشاف</h2>
+  <h2 id="discovery-heading" tabIndex={-1}>مجلة الاكتشاف</h2>
+  <label>إصدار المجلة <select value={release} onChange={e=>onRelease(e.target.value)}>{releases.map(row=><option key={row.release_id} value={row.release_id}>{row.is_current?'الإصدار الحالي':row.created_at.slice(0,10)} · {row.release_id.slice(0,8)}</option>)}</select></label>
   <p className="eyebrow">السعودية عبر الزمن، عبر القارات</p>
   <h3 className="discovery-lead">كم من المعرفة ينتظر أن تكتشفه؟</h3>
   <p>ابدأ بقصة أو موضوع، أو اختر مشهدًا من مشاهد المعرفة. لا تحتاج إلى البحث عن اسم.</p>
