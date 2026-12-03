@@ -52,6 +52,13 @@ test('H3 cell and lens survive reload without asserting historical local presenc
  await expect(card.getByLabel('عدسة معرفة H3')).toHaveValue('water');
  await expect(card.getByLabel('مشهد المكان الموضوعي')).toHaveValue('deep');
  await expect(card.getByTestId('h3-discovery-topics')).toContainText('لا تعني وجود جميع موضوعاتها');
+ const dated=new URL(page.url());dated.searchParams.delete('theme');dated.searchParams.set('as_of','0');dated.searchParams.set('certainty','certain');
+ await page.goto(dated.href);
+ await expect(card.getByTestId('h3-cell-id')).toHaveText(cell);
+ await expect(page.getByLabel('السنة التاريخية')).toHaveValue('1');
+ await expect(page.getByLabel('التقويم')).toHaveValue('BCE');
+ await expect(card.getByTestId('h3-discovery-topics')).toHaveCount(0);
+ await expect(card.getByRole('button',{name:'استكشف السياق المرجعي دون تغيير السنة'})).toBeVisible();
 });
 test('restored reader must respect old release and current API denial',async({page})=>{
  const reader=page.getByRole('complementary',{name:'الموسوعة'});
