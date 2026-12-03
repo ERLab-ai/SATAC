@@ -290,3 +290,45 @@ test('extent comparison separates geometry coverage from point evidence and surv
  await area.getByRole('button',{name:'إغلاق المقارنة'}).click();
  await expect.poll(()=>new URL(page.url()).searchParams.has('compare_kind')).toBe(false);
 });
+
+test('journey URL restores ordinal zero and validates station syntax',()=>{
+ const value=parse('view=network&journey=0&story_step=1&article=badr_local&from=501&to=600')!;
+ expect(value.journey).toBe(0);expect(value.story_step).toBe(1);
+ expect(parse(discoveryContextQuery(rich,value))).toEqual(value);
+ for(const q of ['view=network&journey=0','view=network&story_step=0','view=network&journey=-1&story_step=0','view=network&journey=0&story_step=01','view=network&journey=0&story_step=1&story_step=2','view=discovery&journey=0&story_step=0']){
+  expect(()=>parse(q)).toThrow();
+ }
+});
+test('journey reader restores station, time and release without historical map focus',async({page,request})=>{
+ const response=await request.get('/api/v1/editorial-network',{params:{release:rich}});
+ expect(response.ok()).toBeTruthy();const data=await response.json();
+ const j=data.journeys.find((x:{record:{ids:string[]}})=>x.record.ids.length>1);
+ expect(j).toBeTruthy();
+ await page.goto('/?view=discovery&release='+rich+'&from=501&to=600&certainty=possible');
+ await page.getByRole('button',{name:'استكشف الرحلات الموضوعية'}).click();
+ const network=page.getByRole('complementary',{name:'العلاقات والرحلات'});
+ await network.getByLabel('اختيار الرحلة').selectOption(String(j.ordinal));
+ await network.getByRole('button',{name:'المحطة التالية'}).click();
+ await expect(network.getByTestId('journey-progress')).toContainText('المحطة 2 من');
+ await expect.poll(()=>new URL(page.url()).searchParams.get('story_step')).toBe('1');
+ await network.getByRole('button',{name:'قراءة مقال المحطة'}).click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await expect(reader.getByTestId('journey-reader-context')).toContainText('المحطة 2 من');
+ await reader.getByRole('button',{name:'مشاركة المقال'}).click();
+ const url=new URL(await reader.getByLabel('رابط المقال').inputValue());
+ expect(url.searchParams.get('release')).toBe(rich);
+ expect(url.searchParams.get('view')).toBe('network');
+ expect(url.searchParams.get('article')).toBe(j.record.ids[1]);
+ expect(url.searchParams.get('journey')).toBe(String(j.ordinal));
+ expect(url.searchParams.get('story_step')).toBe('1');
+ expect(url.searchParams.get('from')).toBe('501');
+ await page.goto(url.href);
+ await expect(reader.getByTestId('journey-reader-context')).toContainText('المحطة 2 من');
+ await reader.getByRole('button',{name:'العودة إلى الرحلة والعلاقات'}).click();
+ await expect(network.getByTestId('journey-progress')).toContainText('المحطة 2 من');
+ expect(new URL(page.url()).searchParams.get('certainty')).toBe('possible');
+ await page.goto('/?view=network&release='+rich+'&journey='+j.ordinal+'&story_step=999999');
+ await expect(network.getByRole('alert')).toContainText('الرحلة أو المحطة غير متاحة');
+ await expect(network.getByTestId('journey-progress')).toHaveCount(0);
+});

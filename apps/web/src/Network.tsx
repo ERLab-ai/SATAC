@@ -27,7 +27,7 @@ export default function Network({data,journey,step,onJourney,onStep,onArticle,li
  </section>
  <h3>الرحلات الموضوعية</h3><p data-testid="journey-count">{data?.journeys.length??0} رحلات</p>
  <label>اختيار الرحلة<select aria-label="اختيار الرحلة" value={journey??''} onChange={e=>onJourney(e.target.value===''?null:Number(e.target.value))}><option value="">اختر رحلة</option>{data?.journeys.map(j=><option key={j.ordinal} value={j.ordinal}>{j.record.title}</option>)}</select></label>
- {active&&<section><h3>{active.record.title}</h3><p>{active.record.subtitle}</p><p data-testid="journey-progress">المحطة {step+1} من {active.record.ids.length}</p>
+ {active&&step>=0&&step<active.record.ids.length&&<section><h3>{active.record.title}</h3><p>{active.record.subtitle}</p><p className="muted">ترتيب تحريري للاستكشاف؛ لا يفيد تسلسلًا تاريخيًا أو علاقة سببية. {dated?'يظل الزمن المختار محفوظًا، ولا تعرض معالم المحطات عليه.':''}</p><p data-testid="journey-progress">المحطة {step+1} من {active.record.ids.length}</p>
  <div className="network-endpoints"><button disabled={step===0} onClick={()=>onStep(step-1)}>المحطة السابقة</button><button disabled={step===active.record.ids.length-1} onClick={()=>onStep(step+1)}>المحطة التالية</button></div>
  <ol>{active.record.ids.map((id,i)=><li key={i}><button aria-pressed={step===i} onClick={()=>onStep(i)}>{titles.get(id)??id}</button></li>)}</ol>
  <button onClick={()=>onArticle(active.record.ids[step])}>قراءة مقال المحطة</button></section>}

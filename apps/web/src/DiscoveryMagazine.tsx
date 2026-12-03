@@ -31,7 +31,7 @@ function ordered(rows:ArticleSummary[]){
  return [...selected,...rest];
 }
 type State={status:'loading'|'error'|'ready';rows:ArticleSummary[]};
-export default function DiscoveryMagazine({release,releases,onRelease,scene,onScene,window,onWindow,onYear,onPeriod,onArticle,onAtlas,onClose}:{release:string;releases:Release[];onRelease:(id:string)=>void;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;window:DiscoveryWindow;onWindow:(window:DiscoveryWindow)=>void;onYear:(year:number)=>void;onPeriod:(window:DiscoveryWindow)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
+export default function DiscoveryMagazine({release,releases,onRelease,scene,onScene,window,onWindow,onYear,onPeriod,onJourneys,onArticle,onAtlas,onClose}:{release:string;onJourneys?:()=>void;releases:Release[];onRelease:(id:string)=>void;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;window:DiscoveryWindow;onWindow:(window:DiscoveryWindow)=>void;onYear:(year:number)=>void;onPeriod:(window:DiscoveryWindow)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
  const [state,setState]=useState<State>({status:'loading',rows:[]});
  const [retry,setRetry]=useState(0),[limit,setLimit]=useState(PAGE);
  useEffect(()=>{
@@ -57,6 +57,7 @@ export default function DiscoveryMagazine({release,releases,onRelease,scene,onSc
   <p className="muted">المشاهد تصنيفات تحريرية، وليست فترات وقوع تاريخية دقيقة.</p>
   <label className="discovery-time-control">استكشف الشواهد عبر الزمن<select aria-label="نافذة الاكتشاف الزمنية" value={window} onChange={e=>onWindow(e.target.value as DiscoveryWindow)}><option value="">المشاهد الموضوعية</option>{timeWindows.map(w=><option key={w.id} value={w.id}>{w.label}</option>)}</select></label>
   <button className="secondary" onClick={onAtlas}>اكتشف المكان على الأطلس</button>
+  {onJourneys&&<button className="secondary" disabled={!release} onClick={onJourneys}>استكشف الرحلات الموضوعية</button>}
   {calendarWindowBounds(window)&&<button className="secondary" disabled={!release} onClick={()=>onPeriod(window)}>استكشف الفترة المختارة على الأطلس</button>}
   {window&&timeWindows.find(w=>w.id===window)?.scale==='deep'&&<p className="muted">الأعمار العميقة تبقى على مقياسها البحثي؛ لا تُحوّل هنا إلى سنوات تقويمية.</p>}
   {window?<DiscoveryChronology key={release} release={release} window={window} onArticle={onArticle} onYear={onYear}/>:<>
