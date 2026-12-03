@@ -3,7 +3,8 @@ export type MapCamera=[number,number,number,number,number]; // lon, lat, zoom, b
 export type MapBounds=[number,number,number,number]; // normalized west,south,east,north; east can cross 180
 export type MapViewport={camera:MapCamera;bbox:MapBounds|null};
 export type ComparisonTarget={compare_kind?:'extents';compare_cell?:string;compare_as_of?:string;compare_from?:string;compare_to?:string};
-export type DiscoveryContext = {view:'discovery'|'atlas'|'h3'|'network';scene:string;window:string;cell:string; lens:string;theme:string;as_of:string;from:string;to:string;certainty:string;comparison?:ComparisonTarget;journey?:number;story_step?:number;article:string;camera:MapCamera|null;bbox:MapBounds|null};
+export type EditorialPathSelection={start:string;end:string;depth:number};
+export type DiscoveryContext = {view:'discovery'|'atlas'|'h3'|'network';scene:string;window:string;cell:string; lens:string;theme:string;as_of:string;from:string;to:string;certainty:string;comparison?:ComparisonTarget;journey?:number;story_step?:number;editorialPath?:EditorialPathSelection;reader_section?:string;article:string;camera:MapCamera|null;bbox:MapBounds|null};
 function numbers(value:string,count:number):number[]{
  const parts=value.split(',');
  if(parts.length!==count||parts.some(s=>! /^-?(?:0|[1-9][0-9]{0,2})(?:\.[0-9]{1,6})?$/.test(s)))throw Error('invalid viewport numbers');
@@ -58,10 +59,17 @@ export function parseDiscoveryContext(p:Pick<URLSearchParams,'getAll'>,allowed:A
   if(view!=='network'||! /^(0|[1-9][0-9]{0,8})$/.test(journeyText)||! /^(0|[1-9][0-9]{0,8})$/.test(stepText))throw Error('invalid journey selection');
   journey=Number(journeyText);story_step=Number(stepText);
  }
+ const path_start=get('path_start'),path_end=get('path_end'),path_depth=get('path_depth'),reader_section=get('reader_section');
+ let editorialPath:EditorialPathSelection|undefined;
+ if(path_start||path_end||path_depth){
+  if(view!=='network'||! /^[a-z0-9_]{1,80}$/.test(path_start)||! /^[a-z0-9_]{1,80}$/.test(path_end)||path_start===path_end||! /^[1-5]$/.test(path_depth))throw Error('invalid editorial path');
+  editorialPath={start:path_start,end:path_end,depth:Number(path_depth)};
+ }
+ if(reader_section&&(!article||! /^(?:references|section-(?:0|[1-9][0-9]{0,3}))$/.test(reader_section)))throw Error('invalid reader section');
  const cameraText=get('camera'),bboxText=get('bbox');
  const camera=cameraText?numbers(cameraText,5):null,bbox=bboxText?numbers(bboxText,4):null;
  if(camera&&!validCamera(camera)||bbox&&(!camera||!validBounds(bbox)))throw Error('invalid viewport');
- return {view,scene,window,cell,lens,theme,as_of,from,to,certainty,comparison,journey,story_step,article,camera:camera as MapCamera|null,bbox:bbox as MapBounds|null};
+ return {view,scene,window,cell,lens,theme,as_of,from,to,certainty,comparison,journey,story_step,editorialPath,reader_section:reader_section||undefined,article,camera:camera as MapCamera|null,bbox:bbox as MapBounds|null};
 }
 export function discoveryContextQuery(release:string,c:DiscoveryContext):string {
  const p=new URLSearchParams({release,view:c.view});
@@ -70,6 +78,8 @@ export function discoveryContextQuery(release:string,c:DiscoveryContext):string 
  }
  if(c.comparison)for(const key of ['compare_cell','compare_as_of','compare_from','compare_to','compare_kind'] as const){const v=c.comparison[key];if(v)p.set(key,v);}
  if(c.view==='network'&&c.journey!==undefined&&c.story_step!==undefined){p.set('journey',String(c.journey));p.set('story_step',String(c.story_step));}
+ if(c.view==='network'&&c.editorialPath){p.set('path_start',c.editorialPath.start);p.set('path_end',c.editorialPath.end);p.set('path_depth',String(c.editorialPath.depth));}
+ if(c.article&&c.reader_section)p.set('reader_section',c.reader_section);
  if(c.camera)p.set('camera',c.camera.join(','));
  if(c.camera&&c.bbox)p.set('bbox',c.bbox.join(','));
  return p.toString();

@@ -1,13 +1,14 @@
-import {useEffect,useMemo,useState} from 'react';
+import {useMemo} from 'react';
+import type {EditorialPathSelection} from './discoveryContext';
 import {editorialPath} from './editorialPath';
 import type {EditorialNetwork} from './api';
-export default function Network({data,journey,step,onJourney,onStep,onArticle,links,onLinks,dated,onClose,error,onPath}:{data:EditorialNetwork|null;journey:number|null;step:number;onJourney:(id:number|null)=>void;onStep:(i:number)=>void;onArticle:(id:string)=>void;links:boolean;onLinks:(v:boolean)=>void;dated:boolean;onClose:()=>void;error:string;onPath:(ids:string[])=>void}){
+export default function Network({data,journey,step,onJourney,onStep,onArticle,links,onLinks,dated,onClose,error,onPath,selection,onSelection}:{selection:EditorialPathSelection;onSelection:(s:EditorialPathSelection)=>void;data:EditorialNetwork|null;journey:number|null;step:number;onJourney:(id:number|null)=>void;onStep:(i:number)=>void;onArticle:(id:string)=>void;links:boolean;onLinks:(v:boolean)=>void;dated:boolean;onClose:()=>void;error:string;onPath:(ids:string[])=>void}){
  const active=data?.journeys.find(j=>j.ordinal===journey);
  const titles=new Map(data?.articles.map(a=>[a.id,a.title]));
- const [start,setStart]=useState(''),[end,setEnd]=useState(''),[depth,setDepth]=useState(3);
+ const {start,end,depth}=selection;
  const options=useMemo(()=>[...(data?.articles??[])].sort((a,b)=>a.title.localeCompare(b.title,'ar')),[data]);
  const path=useMemo(()=>data&&start&&end?editorialPath(data,start,end,depth):null,[data,start,end,depth]);
- useEffect(()=>{setStart('');setEnd('');},[data?.release_id]);
+
 
  return <aside className="encyclopedia floating-panel" aria-label="العلاقات والرحلات"><button className="panel-close" aria-label="إغلاق العلاقات" onClick={onClose}>×</button><h2>العلاقات والرحلات</h2>
  <p className="muted">خطوط ترابط موضوعية ومحطات استكشاف، وليست مسارات سفر تاريخية أو قياسًا للمسافات.</p>
@@ -18,9 +19,9 @@ export default function Network({data,journey,step,onJourney,onStep,onArticle,li
  <section aria-label="استكشاف شبكة الموضوعات">
  <h3>استكشف الاتصال عبر الموضوعات</h3>
  <p className="muted">ابحث عن سلسلة إحالات تحريرية منشورة بين موضوعين. ليست سلسلة سببية أو مسارًا تاريخيًا موثقًا؛ تُقرأ أدلة كل موضوع على حدة.</p>
- <label>من موضوع<select aria-label="من موضوع" value={start} onChange={e=>{setStart(e.target.value);onPath([]);}}><option value="">اختر موضوعًا</option>{options.map(a=><option key={a.id} value={a.id}>{a.title}</option>)}</select></label>
- <label>إلى موضوع<select aria-label="إلى موضوع" value={end} onChange={e=>{setEnd(e.target.value);onPath([]);}}><option value="">اختر موضوعًا</option>{options.map(a=><option key={a.id} value={a.id}>{a.title}</option>)}</select></label>
- <label>عدد الروابط الأقصى<select aria-label="عدد الروابط الأقصى" value={depth} onChange={e=>{setDepth(Number(e.target.value));onPath([]);}}>{[1,2,3,4,5].map(n=><option key={n} value={n}>{n}</option>)}</select></label>
+ <label>من موضوع<select aria-label="من موضوع" value={start} onChange={e=>{onSelection({...selection,start:e.target.value});}}><option value="">اختر موضوعًا</option>{options.map(a=><option key={a.id} value={a.id}>{a.title}</option>)}</select></label>
+ <label>إلى موضوع<select aria-label="إلى موضوع" value={end} onChange={e=>{onSelection({...selection,end:e.target.value});}}><option value="">اختر موضوعًا</option>{options.map(a=><option key={a.id} value={a.id}>{a.title}</option>)}</select></label>
+ <label>عدد الروابط الأقصى<select aria-label="عدد الروابط الأقصى" value={depth} onChange={e=>{onSelection({...selection,depth:Number(e.target.value)});}}>{[1,2,3,4,5].map(n=><option key={n} value={n}>{n}</option>)}</select></label>
  {start&&end&&(start===end?<p>اختر موضوعين مختلفين.</p>:path?<><p data-testid="editorial-path-count">{path.length} روابط تحريرية</p>
  <ol className="items"><li><button onClick={()=>onArticle(start)}>{titles.get(start)}</button></li>{path.map((s,i)=><li key={i}><small>{s.label} · {titles.get(s.recordFrom)} إلى {titles.get(s.recordTo)} (الإحالة الأصلية)</small><button onClick={()=>onArticle(s.to)}>{titles.get(s.to)}</button></li>)}</ol>
  <button disabled={dated} onClick={()=>onPath([start,...path.map(s=>s.to)])}>عرض سلسلة الموضوعات على الأطلس</button><button className="secondary" onClick={()=>onPath([])}>إخفاء السلسلة</button></>:<p>لا توجد سلسلة ضمن الحد المختار والموضوعات المتاحة. لا يعني ذلك غياب العلاقة التاريخية.</p>)}

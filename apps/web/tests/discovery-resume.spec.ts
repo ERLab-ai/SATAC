@@ -332,3 +332,44 @@ test('journey reader restores station, time and release without historical map f
  await expect(network.getByRole('alert')).toContainText('الرحلة أو المحطة غير متاحة');
  await expect(network.getByTestId('journey-progress')).toHaveCount(0);
 });
+
+test('reader section and editorial path URL validation',()=>{
+ const q='view=network&article=badr_local&path_start=badr_local&path_end=early_arabic_writing&path_depth=3&reader_section=section-0';
+ const value=parse(q)!;expect(value.reader_section).toBe('section-0');
+ expect(parse(discoveryContextQuery(rich,value))).toEqual(value);
+ for(const s of ['view=network&path_start=badr_local','view=network&path_start=a&path_end=a&path_depth=3','view=network&path_start=a&path_end=b&path_depth=6','view=discovery&path_start=a&path_end=b&path_depth=3','view=discovery&reader_section=references','view=network&article=badr_local&reader_section=section-01','view=network&article=badr_local&reader_section=references&reader_section=section-0']){
+  expect(()=>parse(s)).toThrow();
+ }
+});
+test('section bookmark shares and restores the selected article section',async({page})=>{
+ await page.goto('/?view=discovery&release='+rich+'&article=badr_local');
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ const toc=reader.getByRole('navigation',{name:'فهرس المقال'});
+ const first=toc.getByRole('button').first();await expect(first).toBeVisible();
+ const title=await first.innerText();await first.click();
+ await expect(reader.getByTestId('reader-section-bookmark')).toContainText(title);
+ await expect.poll(()=>new URL(page.url()).searchParams.get('reader_section')).toBe('section-0');
+ await page.reload();
+ await expect(reader.getByTestId('reader-section-bookmark')).toContainText(title);
+ await reader.getByRole('button',{name:'إلغاء موضع القراءة'}).click();
+ await expect.poll(()=>new URL(page.url()).searchParams.has('reader_section')).toBe(false);
+});
+test('editorial path reconstructs from public release after reading and reload',async({page,request})=>{
+ const response=await request.get('/api/v1/editorial-network',{params:{release:rich}});
+ expect(response.ok()).toBeTruthy();const data=await response.json();
+ const [start,end]=data.links[0].record;
+ await page.goto('/?view=network&release='+rich+'&as_of=550&path_start='+start+'&path_end='+end+'&path_depth=2');
+ const network=page.getByRole('complementary',{name:'العلاقات والرحلات'});
+ await expect(network.getByLabel('من موضوع')).toHaveValue(start);
+ await expect(network.getByLabel('إلى موضوع')).toHaveValue(end);
+ await expect(network.getByTestId('editorial-path-count')).toHaveText('1 روابط تحريرية');
+ await expect(network.getByRole('button',{name:'عرض سلسلة الموضوعات على الأطلس'})).toBeDisabled();
+ await network.getByRole('region',{name:'استكشاف شبكة الموضوعات'}).locator('ol button').first().click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await page.reload();await expect(reader.locator('.article-title')).toBeVisible();
+ await reader.getByRole('button',{name:'العودة إلى الرحلة والعلاقات'}).click();
+ await expect(network.getByTestId('editorial-path-count')).toHaveText('1 روابط تحريرية');
+ expect(new URL(page.url()).searchParams.get('path_depth')).toBe('2');
+ expect(new URL(page.url()).searchParams.get('as_of')).toBe('550');
+});
