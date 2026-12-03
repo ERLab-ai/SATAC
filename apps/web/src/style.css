@@ -123,3 +123,7 @@ main>div:not([hidden])>.wide-reader{left:8px;right:8px;width:min(850px,calc(100%
 .discovery-grid article>p:not(.eyebrow){flex:1}
 .discovery-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:760px){.discovery-magazine{inset:7px;width:auto;padding:12px}.discovery-grid{grid-template-columns:1fr}}
+
+.discovery-time-control{display:flex;flex-direction:column;gap:5px;max-width:440px;margin:12px 0}
+.discovery-grid article>button+button{margin-top:8px}
+.discovery-place-summary{font-size:13px;line-height:1.7;margin:5px 4px 12px}

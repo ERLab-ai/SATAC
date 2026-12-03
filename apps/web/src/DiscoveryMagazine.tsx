@@ -1,6 +1,7 @@
 import {useEffect,useMemo,useState} from 'react';
 import {get,type ArticleSummary,type Release} from './api';
 import {eraLabels} from './legacyVisuals';
+import DiscoveryChronology,{timeWindows,type DiscoveryWindow} from './DiscoveryChronology';
 
 // Editorial entry points only: no embedded article facts or historical geometry.
 // All displayed titles, summaries and IDs come from the selected public release.
@@ -30,19 +31,19 @@ function ordered(rows:ArticleSummary[]){
  return [...selected,...rest];
 }
 type State={status:'loading'|'error'|'ready';rows:ArticleSummary[]};
-export default function DiscoveryMagazine({release,releases,onRelease,scene,onScene,onArticle,onAtlas,onClose}:{release:string;releases:Release[];onRelease:(id:string)=>void;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
+export default function DiscoveryMagazine({release,releases,onRelease,scene,onScene,window,onWindow,onYear,onArticle,onAtlas,onClose}:{release:string;releases:Release[];onRelease:(id:string)=>void;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;window:DiscoveryWindow;onWindow:(window:DiscoveryWindow)=>void;onYear:(year:number)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
  const [state,setState]=useState<State>({status:'loading',rows:[]});
  const [retry,setRetry]=useState(0),[limit,setLimit]=useState(PAGE);
  useEffect(()=>{
    setState({status:'loading',rows:[]});
-   if(!release)return;
+   if(!release||window)return;
    const c=new AbortController();
    get<{release_id:string;articles:ArticleSummary[]}>('/api/v1/articles',{release,era:'all'},c.signal).then(result=>{
      if(result.release_id!==release||!Array.isArray(result.articles))throw new Error('unexpected release');
      if(!c.signal.aborted)setState({status:'ready',rows:result.articles});
    }).catch(()=>{if(!c.signal.aborted)setState({status:'error',rows:[]});});
    return ()=>c.abort();
- },[release,retry]);
+ },[release,retry,window]);
  useEffect(()=>{setLimit(PAGE);},[scene]);
  const rows=useMemo(()=>ordered(state.rows.filter(row=>scene==='all'||row.eras.includes(scene))),[state.rows,scene]);
  return <aside className="discovery-magazine floating-panel" aria-label="مجلة الاكتشاف">
@@ -52,9 +53,11 @@ export default function DiscoveryMagazine({release,releases,onRelease,scene,onSc
   <p className="eyebrow">السعودية عبر الزمن، عبر القارات</p>
   <h3 className="discovery-lead">كم من المعرفة ينتظر أن تكتشفه؟</h3>
   <p>ابدأ بقصة أو موضوع، أو اختر مشهدًا من مشاهد المعرفة. لا تحتاج إلى البحث عن اسم.</p>
-  <nav aria-label="مشاهد المجلة" className="discovery-scenes">{scenes.map(value=><button key={value} aria-pressed={scene===value} onClick={()=>onScene(value)}>{eraLabels[value]}</button>)}</nav>
+  <nav aria-label="مشاهد المجلة" className="discovery-scenes">{scenes.map(value=><button key={value} aria-pressed={!window&&scene===value} onClick={()=>onScene(value)}>{eraLabels[value]}</button>)}</nav>
   <p className="muted">المشاهد تصنيفات تحريرية، وليست فترات وقوع تاريخية دقيقة.</p>
+  <label className="discovery-time-control">استكشف الشواهد عبر الزمن<select aria-label="نافذة الاكتشاف الزمنية" value={window} onChange={e=>onWindow(e.target.value as DiscoveryWindow)}><option value="">المشاهد الموضوعية</option>{timeWindows.map(w=><option key={w.id} value={w.id}>{w.label}</option>)}</select></label>
   <button className="secondary" onClick={onAtlas}>اكتشف المكان على الأطلس</button>
+  {window?<DiscoveryChronology key={release} release={release} window={window} onArticle={onArticle} onYear={onYear}/>:<>
   {state.status==='loading'&&<p role="status">جارٍ استرجاع المعرفة المتاحة في الإصدار…</p>}
   {state.status==='error'&&<div role="alert"><p>تعذر تحميل مواد المجلة.</p><button onClick={()=>setRetry(v=>v+1)}>إعادة المحاولة</button></div>}
   {state.status==='ready'&&<>
@@ -69,5 +72,6 @@ export default function DiscoveryMagazine({release,releases,onRelease,scene,onSc
     {rows.length>limit&&<button onClick={()=>setLimit(v=>v+PAGE)}>اكتشف مواد أخرى</button>}
     {state.rows.length>=500&&<p className="muted">يعرض هذا المدخل حتى 500 مادة من الإصدار؛ ليس جردًا كاملًا.</p>}
   </>}
+ </>}
  </aside>;
 }
