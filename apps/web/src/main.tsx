@@ -5,7 +5,9 @@ import H3PlaceCard from './H3PlaceCard';
 import LayerPanel,{type ReferenceSettings,type LayerItem} from './LayerPanel';
 import Encyclopedia from './Encyclopedia';
 import DiscoveryMagazine,{type DiscoveryScene} from './DiscoveryMagazine';
-import type {DiscoveryWindow} from './DiscoveryChronology';
+import {timeWindows,type DiscoveryWindow} from './DiscoveryChronology';
+import {placeDefinitions} from './placeDefinitions';
+import {parseDiscoveryContext,discoveryContextQuery,type DiscoveryContext} from './discoveryContext';
 import ExtendedTopics from './ExtendedTopics';
 import Network from './Network';
 import Routes from './Routes';
@@ -40,6 +42,8 @@ function App(){
  const [discoveryScene,setDiscoveryScene]=useState<DiscoveryScene>('all');
  const [discoveryWindow,setDiscoveryWindow]=useState<DiscoveryWindow>('');
  const [discoveryReading,setDiscoveryReading]=useState<string|null>(null);
+ const pendingContext=useRef<DiscoveryContext|null>(null),contextUrlActive=useRef(false);
+ const [contextReady,setContextReady]=useState(false);
  useEffect(()=>{setDiscoveryReading(null);setDiscoveryScene('all');setDiscoveryWindow('');},[release]);
  useEffect(()=>{if(panel!=='encyclopedia'&&panel!=='discovery')setDiscoveryReading(null);},[panel]);
  const previousPanel=useRef<string|null>(null),returnFocus=useRef<HTMLElement|null>(null);
@@ -109,11 +113,43 @@ function App(){
  }
  setRelease(requestedRelease??defaultRelease);
  if(!rows.length){setReleaseError('لا توجد إصدارات معرفية متاحة.');return;}
+ try{
+  const context=parseDiscoveryContext(params,{scenes:thematicEras,windows:timeWindows.map(w=>w.id),lenses:placeDefinitions.domains.map(d=>d.id)});
+  if(context){pendingContext.current=context;return;}
+ }catch{setReleaseError('رابط سياق الاكتشاف غير صالح.');return;}
  if(article&&/^[a-z0-9_]{1,80}$/.test(article)){setArticleSelected(article);setArticleLayer(true);setPanel('encyclopedia');}
- else if(article)setReleaseError('رابط المقال غير صالح.');
- else if(params.get('view')==='discovery')setPanel('discovery');}).catch(()=>{if(!c.signal.aborted)setReleaseError('تعذر الاتصال بقاعدة المعرفة.');});
+ else if(article)setReleaseError('رابط المقال غير صالح.');}).catch(()=>{if(!c.signal.aborted)setReleaseError('تعذر الاتصال بقاعدة المعرفة.');});
  return ()=>c.abort();
  },[]);
+ // Restore after release-reset effects, never from a missing or rejected release.
+ useEffect(()=>{
+  if(!release)return;
+  const c=pendingContext.current;pendingContext.current=null;
+  if(c){
+   setDiscoveryScene(c.scene as DiscoveryScene);setDiscoveryWindow(c.window as DiscoveryWindow);
+   setTheme(c.theme);setCertainty(c.certainty);
+   if(c.as_of){const d=displayYear(BigInt(c.as_of));setYear(d.year);setEra(d.era);setTime({as_of:c.as_of,certainty:c.certainty});setTimeLabel(d.year+(d.era==='BCE'?' ق.م':' م'));}
+   if(c.view==='h3'){setH3Enabled(true);setH3Cell(c.cell);setH3Lens(c.lens);if(c.article)setH3Reading({release,cell:c.cell});}
+   else if(c.article)setDiscoveryReading(release);
+   if(c.article){setArticleSelected(c.article);setArticleLayer(c.view==='discovery');setPanel('encyclopedia');}
+   else setPanel(c.view);
+  }
+  setContextReady(true);
+ },[release]);
+ const contextView=panel==='discovery'||(panel==='encyclopedia'&&discoveryReading===release)?'discovery':panel==='h3'||(panel==='encyclopedia'&&h3Reading?.release===release)?'h3':null;
+ const contextQuery=contextReady&&release&&contextView&&(contextView!=='h3'||h3Cell)?discoveryContextQuery(release,{view:contextView,scene:discoveryScene,window:discoveryWindow,cell:contextView==='h3'?h3Cell??'':'',lens:contextView==='h3'?h3Lens:'all',theme,as_of:time.as_of??'',certainty:time.certainty??'any',article:panel==='encyclopedia'?articleSelected??'':''}):'';
+ useEffect(()=>{
+  if(!contextReady||!release)return;
+  if(contextQuery){
+   contextUrlActive.current=true;
+   if(location.search!=='?'+contextQuery)history.replaceState(history.state,'',location.pathname+'?'+contextQuery+location.hash);
+  }else if(contextUrlActive.current){
+   contextUrlActive.current=false;
+   const p=new URLSearchParams({release});
+   if(panel==='encyclopedia'&&articleSelected)p.set('article',articleSelected);
+   history.replaceState(history.state,'',location.pathname+'?'+p.toString()+location.hash);
+  }
+ },[contextReady,release,contextQuery,panel,articleSelected]);
  useEffect(()=>{
  if(!release)return;const c=new AbortController();
  setMapLoading(true);setData(emptyFeatures());setMapError('');setTruncated(false);
@@ -252,6 +288,6 @@ function App(){
  {detailLoading&&<p role="status">جارٍ تحميل التفاصيل…</p>}{detailError&&<p role="alert">{detailError}</p>}
  {entity&&<article><p className="eyebrow">أسماء منشورة في الإصدار</p><h3>{currentName}</h3><ul className="names">{entity.names.map(n=><li key={n.version_id} lang={n.lang} dir="auto">{n.name}</li>)}</ul>
  {claim?.scientific_note&&<p className="note">{claim.scientific_note}</p>}
- {!!claim?.references?.length&&<section><h3>المراجع المتاحة</h3><ul>{claim.references.map((r,i)=><li key={r.source_version_id+i}>{r.title}{r.locator&&<small>{r.locator}</small>}</li>)}</ul></section>}</article>}{selected&&release&&<ScientificConflicts key={release+':'+selected} release={release} entity={selected}/>}</aside><div hidden={panel!=='encyclopedia'}><Encyclopedia onReturnToDiscovery={discoveryReading===release&&!!release?returnToDiscovery:undefined} onReturnToCell={h3Reading?.release===release?returnToH3:cellReading?.release===release&&cellLayer&&cellData?.cells.some(c=>c.id===cellReading.cellId)?returnToCell:undefined} era={theme} onEra={chooseTheme} extendedCount={topics.length} onExtended={()=>chooseTopic(null)} release={release} selected={articleSelected} onSelect={setArticleSelected} onClose={()=>setPanel(null)} onAnchors={setArticleRows} dated={!!time.as_of} showAnchors={articleLayer} setShowAnchors={setArticleLayer}/></div><div hidden={panel!=='network'}><Network onPath={ids=>{setJourney(null);setConnectionPath(ids);}} data={thematicNetwork} journey={journey} step={journeyStep} onJourney={selectJourney} onStep={setJourneyStep} onArticle={chooseArticle} links={showLinks} onLinks={setShowLinks} dated={!!time.as_of} onClose={()=>setPanel(null)} error={networkError}/></div><div hidden={panel!=='directory'}><Directory thematicEligible={sourceEraAllows(directoryCollection,theme)} topics={topics} onTopic={chooseTopic} entries={directory} collection={directoryCollection} onCollection={setDirectoryCollection} region={directoryRegion} onRegion={setDirectoryRegion} q={directoryQuery} onQ={setDirectoryQuery} selected={directorySelected} onSelect={chooseDirectory} dated={!!time.as_of} error={directoryError} onClose={()=>{setPanel(null);setDirectoryLayer(false);}}/></div><div hidden={panel!=='routes'}><Routes thematicEligible={sourceEraAllows('historical',theme)} errorMessage={routeError} network={routes} release={release} show={routeLayer} onShow={setRouteLayer} path={routePath} onPath={setRoutePath} dated={!!time.as_of} onClose={()=>{setPanel(null);setRouteLayer(false);}}/></div><div hidden={panel!=='territories'}><Territories records={snapshots} year={snapshotYear} compare={compare} onYear={chooseSnapshot} onCompare={setCompare} selected={territorySelected} onSelect={chooseTerritory} error={snapshotError} onClose={()=>{setPanel(null);setTerritoryLayer(false);setCompare(null);}}/></div><div hidden={panel!=='geology'}><Geology data={geology} filter={geoFilter} onFilter={setGeoFilter} selected={geoSelected} onSelect={chooseGeology} error={geoError} onClose={()=>{setPanel(null);setGeoLayer(false);}}/></div><div hidden={panel!=='cells'}><Cells release={release} theme={theme} active={panel==='cells'} knowledgeLens={knowledgeLens} onKnowledgeLens={setKnowledgeLens} data={cellData} lens={cellLens} onLens={setCellLens} selected={cellSelected} onSelect={chooseCell} stats={cellStats} dated={!!time.as_of} error={cellError} onClose={()=>{setPanel(null);setCellLayer(false);}} onArticle={readFromCell} onDirectory={chooseDirectory} onProvince={cellProvince} onTopic={chooseTopic}/></div><div hidden={panel!=='extended'}><ExtendedTopics topics={topics} selected={topicSelected} onSelect={setTopicSelected} show={topicLayer} onShow={setTopicLayer} dated={!!time.as_of} onClose={()=>{setTopicLayer(false);setPanel(null);}} onBack={()=>setPanel('encyclopedia')} error={topicError}/></div><div hidden={panel!=='h3'}>{h3Cell&&<H3PlaceCard cell={h3Cell} release={release} active={panel==='h3'} theme={theme} onTheme={chooseTheme} dated={!!time.as_of} timeLabel={timeLabel} lens={h3Lens} onLens={setH3Lens} onArticle={readFromH3} onClose={()=>setPanel(null)}/>}</div>{panel==='discovery'&&<DiscoveryMagazine key={release} release={release} releases={allReleases} onRelease={v=>{setRelease(v);setGeoSelected(null);resetSelection();}} scene={discoveryScene} onScene={v=>{setDiscoveryScene(v);setDiscoveryWindow('');}} window={discoveryWindow} onWindow={setDiscoveryWindow} onYear={y=>{chooseSnapshot(y);toggleH3(true);setCellLayer(false);setPanel(null);}} onArticle={readFromDiscovery} onAtlas={()=>{toggleH3(true);setCellLayer(false);setPanel(null);}} onClose={()=>setPanel(null)}/>}<div hidden={panel!=='layers'}><LayerPanel items={layerItems} onClose={()=>setPanel(null)} onReset={resetLayers} collection={directoryCollection} onCollection={v=>{setDirectoryCollection(v);setDirectoryRegion('');setDirectoryQuery('');setDirectorySelected(null);}}/></div></main></div>;
+ {!!claim?.references?.length&&<section><h3>المراجع المتاحة</h3><ul>{claim.references.map((r,i)=><li key={r.source_version_id+i}>{r.title}{r.locator&&<small>{r.locator}</small>}</li>)}</ul></section>}</article>}{selected&&release&&<ScientificConflicts key={release+':'+selected} release={release} entity={selected}/>}</aside><div hidden={panel!=='encyclopedia'}><Encyclopedia key={release} contextQuery={contextQuery} onReturnToDiscovery={discoveryReading===release&&!!release?returnToDiscovery:undefined} onReturnToCell={h3Reading?.release===release?returnToH3:cellReading?.release===release&&cellLayer&&cellData?.cells.some(c=>c.id===cellReading.cellId)?returnToCell:undefined} era={theme} onEra={chooseTheme} extendedCount={topics.length} onExtended={()=>chooseTopic(null)} release={release} selected={articleSelected} onSelect={setArticleSelected} onClose={()=>setPanel(null)} onAnchors={setArticleRows} dated={!!time.as_of} showAnchors={articleLayer} setShowAnchors={setArticleLayer}/></div><div hidden={panel!=='network'}><Network onPath={ids=>{setJourney(null);setConnectionPath(ids);}} data={thematicNetwork} journey={journey} step={journeyStep} onJourney={selectJourney} onStep={setJourneyStep} onArticle={chooseArticle} links={showLinks} onLinks={setShowLinks} dated={!!time.as_of} onClose={()=>setPanel(null)} error={networkError}/></div><div hidden={panel!=='directory'}><Directory thematicEligible={sourceEraAllows(directoryCollection,theme)} topics={topics} onTopic={chooseTopic} entries={directory} collection={directoryCollection} onCollection={setDirectoryCollection} region={directoryRegion} onRegion={setDirectoryRegion} q={directoryQuery} onQ={setDirectoryQuery} selected={directorySelected} onSelect={chooseDirectory} dated={!!time.as_of} error={directoryError} onClose={()=>{setPanel(null);setDirectoryLayer(false);}}/></div><div hidden={panel!=='routes'}><Routes thematicEligible={sourceEraAllows('historical',theme)} errorMessage={routeError} network={routes} release={release} show={routeLayer} onShow={setRouteLayer} path={routePath} onPath={setRoutePath} dated={!!time.as_of} onClose={()=>{setPanel(null);setRouteLayer(false);}}/></div><div hidden={panel!=='territories'}><Territories records={snapshots} year={snapshotYear} compare={compare} onYear={chooseSnapshot} onCompare={setCompare} selected={territorySelected} onSelect={chooseTerritory} error={snapshotError} onClose={()=>{setPanel(null);setTerritoryLayer(false);setCompare(null);}}/></div><div hidden={panel!=='geology'}><Geology data={geology} filter={geoFilter} onFilter={setGeoFilter} selected={geoSelected} onSelect={chooseGeology} error={geoError} onClose={()=>{setPanel(null);setGeoLayer(false);}}/></div><div hidden={panel!=='cells'}><Cells release={release} theme={theme} active={panel==='cells'} knowledgeLens={knowledgeLens} onKnowledgeLens={setKnowledgeLens} data={cellData} lens={cellLens} onLens={setCellLens} selected={cellSelected} onSelect={chooseCell} stats={cellStats} dated={!!time.as_of} error={cellError} onClose={()=>{setPanel(null);setCellLayer(false);}} onArticle={readFromCell} onDirectory={chooseDirectory} onProvince={cellProvince} onTopic={chooseTopic}/></div><div hidden={panel!=='extended'}><ExtendedTopics topics={topics} selected={topicSelected} onSelect={setTopicSelected} show={topicLayer} onShow={setTopicLayer} dated={!!time.as_of} onClose={()=>{setTopicLayer(false);setPanel(null);}} onBack={()=>setPanel('encyclopedia')} error={topicError}/></div><div hidden={panel!=='h3'}>{h3Cell&&<H3PlaceCard cell={h3Cell} release={release} active={panel==='h3'} theme={theme} onTheme={chooseTheme} dated={!!time.as_of} timeLabel={timeLabel} lens={h3Lens} onLens={setH3Lens} onArticle={readFromH3} onClose={()=>setPanel(null)}/>}</div>{panel==='discovery'&&<DiscoveryMagazine key={release} release={release} releases={allReleases} onRelease={v=>{setRelease(v);setGeoSelected(null);resetSelection();}} scene={discoveryScene} onScene={v=>{setDiscoveryScene(v);setDiscoveryWindow('');}} window={discoveryWindow} onWindow={setDiscoveryWindow} onYear={y=>{chooseSnapshot(y);toggleH3(true);setCellLayer(false);setPanel(null);}} onArticle={readFromDiscovery} onAtlas={()=>{toggleH3(true);setCellLayer(false);setPanel(null);}} onClose={()=>setPanel(null)}/>}<div hidden={panel!=='layers'}><LayerPanel items={layerItems} onClose={()=>setPanel(null)} onReset={resetLayers} collection={directoryCollection} onCollection={v=>{setDirectoryCollection(v);setDirectoryRegion('');setDirectoryQuery('');setDirectorySelected(null);}}/></div></main></div>;
 }
 createRoot(document.getElementById('root')!).render(<App/>);
