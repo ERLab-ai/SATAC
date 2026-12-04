@@ -114,6 +114,47 @@ class ApiIntegration(unittest.TestCase):
         self.get(path,{"as_of":"550"},422)
         self.get(path,{**params,"release":"40000000-0000-0000-0000-000000000099"},404)
 
+    def test_dated_entity_profile_comparison(self):
+        path="/api/v1/entities/"+P+"/dated-profile-comparison"
+        params={"release":R1,"as_of":"550","certainty":"certain"}
+        r=self.get(path,{**params,"compare_as_of":"560"})
+        self.assertEqual(r["release_id"],R1)
+        self.assertEqual(r["entity_id"],P)
+        self.assertEqual(r["comparison_semantics"],"observed_dated_claim_versions_only")
+        self.assertEqual(r["knowledge_coverage"],"not_assessed")
+        self.assertTrue(r["complete"])
+        for k in ("identity_classification_asserted","historical_change_asserted","continuity_asserted","causality_asserted"):
+            self.assertFalse(r[k])
+        self.assertEqual(r["left"]["records"],r["right"]["records"])
+        version=r["left"]["records"][0]["version_id"]
+        self.assertEqual(r["shared_observed_version_ids"],[version])
+        self.assertEqual(r["left_only_observed_version_ids"],[])
+        self.assertEqual(r["right_only_observed_version_ids"],[])
+        r=self.get(path,{**params,"compare_as_of":"700"})
+        self.assertEqual(r["right"]["records"],[])
+        self.assertEqual(r["left_only_observed_version_ids"],[version])
+        self.assertEqual(r["shared_observed_version_ids"],[])
+        deep="-999999999999999999999999999999"
+        r=self.get(path,{**params,"compare_as_of":deep})
+        self.assertEqual(r["right"]["records"][0]["claim_id"],C2)
+        self.assertEqual(r["right"]["records"][0]["temporal"]["start_low"],deep)
+        self.assertEqual([x["title"] for x in r["right"]["records"][0]["references"]],["Example source"])
+        self.assertEqual(r["right_only_observed_version_ids"],[r["right"]["records"][0]["version_id"]])
+        r=self.get(path,{"release":R1,"from":deep,"to":"650","compare_as_of":deep,"limit":1})
+        self.assertFalse(r["complete"])
+        self.assertFalse(r["left"]["complete"])
+        self.assertTrue(r["right"]["complete"])
+        self.assertEqual(r["shared_observed_version_ids"],[])
+        # A right-only observed version can still occur on the unshown left page.
+        self.assertEqual(r["right_only_observed_version_ids"],[r["right"]["records"][0]["version_id"]])
+        for extra in ({},{"compare_as_of":"550"},{"compare_from":"550","compare_to":"550"},
+                      {"compare_from":"601"},{"compare_from":"700","compare_to":"601"},
+                      {"compare_as_of":"560","compare_from":"501","compare_to":"600"},
+                      {"compare_as_of":"560","limit":51}):
+            self.get(path,{**params,**extra},422)
+        self.get(path,{"as_of":"550","compare_as_of":"560"},422)
+        self.get(path,{**params,"release":"40000000-0000-0000-0000-000000000099","compare_as_of":"560"},404)
+
     def test_keyset_and_direction(self):
         r=self.get("/api/v1/relations",{"entity_id":P,"direction":"out","limit":1,"max_depth":1})
         self.assertEqual([x["claim_id"] for x in r["claims"]],[C1])

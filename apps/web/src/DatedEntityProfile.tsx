@@ -1,4 +1,5 @@
-import {useEffect,useState} from 'react';
+import {useEffect,useState,type FormEvent} from 'react';
+import {calendarWindowBounds,timeWindows,type DiscoveryWindow} from './DiscoveryChronology';
 import {get,type TimeFilter} from './api';
 import type {H3DatedPointRecord} from './H3Display';
 
@@ -36,6 +37,13 @@ function validRow(r:RecordRow,entity:string){
   !!expectedDimension[r.predicate]&&r.dimension===expectedDimension[r.predicate]&&
   r.interpretation===(r.predicate==='NAME'?'explicit_name_claim':r.predicate==='INFLUENCED'?'explicit_influence_claim_not_causal_proof':'explicit_relation_claim')&&!!r.temporal;
 }
+function validPage(r:Page,release:string,entity:string,time:TimeFilter,after:string|null){
+ return r.release_id===release&&r.entity_id===entity&&r.as_of===(time.as_of??null)&&r.from===(time.from??null)&&r.to===(time.to??null)&&r.certainty===(time.certainty??'any')&&
+  r.profile_semantics==='explicit_dated_assertions_only'&&r.identity_classification_asserted===false&&r.historical_change_asserted===false&&r.causality_asserted===false&&
+  r.knowledge_coverage==='not_assessed'&&Array.isArray(r.records)&&r.records.length<=25&&r.records.every(v=>validRow(v,entity))&&
+  new Set(r.records.map(v=>v.version_id)).size===r.records.length&&r.complete===(r.next_after===null)&&
+  (r.complete||!!r.next_after&&uuid.test(r.next_after)&&r.next_after!==after);
+}
 function Evidence({row,entity}:{row:RecordRow;entity:string}){
  const t=row.temporal;
  return <li data-testid="dated-profile-record" data-claim={row.claim_id} data-direction={row.direction}>
@@ -63,11 +71,7 @@ function ProfileResults({release,entity,time}:Props){
   const c=new AbortController();setLoading(true);setError(false);
   get<Page>('/api/v1/entities/'+encodeURIComponent(entity)+'/dated-profile',{release,as_of,from,to,certainty,after:request.after??undefined},c.signal).then(r=>{
    if(c.signal.aborted)return;
-   if(r.release_id!==release||r.entity_id!==entity||r.as_of!==(as_of??null)||r.from!==(from??null)||r.to!==(to??null)||r.certainty!==certainty||
-    r.profile_semantics!=='explicit_dated_assertions_only'||r.identity_classification_asserted!==false||r.historical_change_asserted!==false||r.causality_asserted!==false||
-    r.knowledge_coverage!=='not_assessed'||!Array.isArray(r.records)||r.records.length>25||r.records.some(v=>!validRow(v,entity))||
-    new Set(r.records.map(v=>v.version_id)).size!==r.records.length||r.complete!==(r.next_after===null)||
-    (!r.complete&&(!r.next_after||!uuid.test(r.next_after)||r.next_after===request.after)))throw Error('profile context mismatch');
+   if(!validPage(r,release,entity,{as_of,from,to,certainty},request.after))throw Error('profile context mismatch');
    setRecords(prev=>[...prev,...r.records.filter(v=>!prev.some(p=>p.version_id===v.version_id))]);
    setCursor(r.next_after);setComplete(r.complete);setStarted(true);
   }).catch(()=>{if(!c.signal.aborted)setError(true)}).finally(()=>{if(!c.signal.aborted)setLoading(false)});
@@ -88,12 +92,89 @@ function ProfileResults({release,entity,time}:Props){
  {!complete&&!loading&&<button className="secondary" onClick={()=>setRequest(p=>({after:cursor,attempt:p.attempt+1}))}>{error?'إعادة تحميل شواهد الكيان':'المزيد من شواهد الكيان'}</button>}
  </>;
 }
+type Comparison={release_id:string;entity_id:string;left:Page;right:Page;shared_observed_version_ids:string[];
+ left_only_observed_version_ids:string[];right_only_observed_version_ids:string[];limit_per_side:number;complete:boolean;
+ comparison_semantics:'observed_dated_claim_versions_only';identity_classification_asserted:false;historical_change_asserted:false;
+ continuity_asserted:false;causality_asserted:false;knowledge_coverage:'not_assessed'};
+function timeLabel(time:TimeFilter){
+ const label=(s:string)=>{const n=BigInt(s);return n<=0n?(1n-n).toString()+' ق.م':n.toString()+' م';};
+ return time.as_of!==undefined?label(time.as_of):time.from!==undefined&&time.to!==undefined?label(time.from)+' – '+label(time.to):'';
+}
+function ComparisonResults({release,entity,time,other}:Props&{other:TimeFilter}){
+ const [data,setData]=useState<Comparison|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0);
+ const {as_of,from,to,certainty='any'}=time;
+ const {as_of:secondYear,from:secondFrom,to:secondTo}=other;
+ useEffect(()=>{
+  const c=new AbortController();setData(null);setError(false);
+  get<Comparison>('/api/v1/entities/'+encodeURIComponent(entity)+'/dated-profile-comparison',
+   {release,as_of,from,to,certainty,compare_as_of:secondYear,compare_from:secondFrom,compare_to:secondTo},c.signal).then(r=>{
+   if(c.signal.aborted)return;
+   if(r.release_id!==release||r.entity_id!==entity||r.comparison_semantics!=='observed_dated_claim_versions_only'||
+    r.identity_classification_asserted!==false||r.historical_change_asserted!==false||r.continuity_asserted!==false||
+    r.causality_asserted!==false||r.knowledge_coverage!=='not_assessed'||r.limit_per_side!==25||
+    !validPage(r.left,release,entity,{as_of,from,to,certainty},null)||
+    !validPage(r.right,release,entity,{as_of:secondYear,from:secondFrom,to:secondTo,certainty},null)||
+    r.complete!==(r.left.complete&&r.right.complete))throw Error('invalid profile comparison');
+   const a=new Set(r.left.records.map(v=>v.version_id)),b=new Set(r.right.records.map(v=>v.version_id));
+   const exact=(actual:string[],expected:string[])=>Array.isArray(actual)&&JSON.stringify([...actual].sort())===JSON.stringify(expected.sort());
+   if(!exact(r.shared_observed_version_ids,[...a].filter(v=>b.has(v)))||
+    !exact(r.left_only_observed_version_ids,[...a].filter(v=>!b.has(v)))||
+    !exact(r.right_only_observed_version_ids,[...b].filter(v=>!a.has(v))))throw Error('invalid observed sets');
+   setData(r);
+  }).catch(()=>{if(!c.signal.aborted)setError(true)});
+  return ()=>c.abort();
+ },[release,entity,as_of,from,to,certainty,secondYear,secondFrom,secondTo,retry]);
+ if(error)return <p role="alert">تعذر تحميل المقارنة المؤرخة. <button onClick={()=>setRetry(n=>n+1)}>إعادة المقارنة</button></p>;
+ if(!data)return <p role="status">جارٍ تحميل جانبي ملف الكيان…</p>;
+ return <>
+ <p data-testid="entity-comparison-status" role="status">{data.shared_observed_version_ids.length} نسخة سجل مشتركة · {data.complete?'انتهت الصفحتان المطابقتان':'مقارنة جزئية؛ توجد صفحات أخرى'}</p>
+ <p className="muted">اختلاف النسخ المعروضة ليس إثباتًا لتغير الهوية أو زوال العلاقة، والاشتراك لا يثبت الاستمرار بين الزمنين. الحد 25 شاهدًا لكل جانب؛ لا تعميم من الصفحات الأولى.</p>
+ <div className="discovery-grid">{([['أ',data.left,time],['ب',data.right,other]] as const).map(([label,p,t])=><section key={label} data-testid={label==='أ'?'entity-comparison-left':'entity-comparison-right'} aria-label={'ملف الكيان الجانب '+label}>
+ <h4>الجانب {label} · {timeLabel(t)}</h4><p>{p.records.length} شاهدًا معروضًا{p.complete?' · انتهت الصفحات المطابقة':' · صفحة أولى جزئية'}</p>
+ {!p.records.length&&<p>لا توجد شواهد مطابقة في الجانب المعروض؛ لا يعني ذلك غياب الكيان.</p>}
+ {Object.entries(dimensions).map(([id,title])=>{
+  const records=p.records.filter(v=>v.dimension===id);
+  return records.length>0&&<section key={id} data-dimension={id}><h5>{title}</h5><ul className="items">{records.map(row=><li key={row.version_id} data-shared={data.shared_observed_version_ids.includes(row.version_id)?'true':'false'}><small>{data.shared_observed_version_ids.includes(row.version_id)?'نسخة سجل مشتركة':'شوهد في هذا الجانب المعروض فقط'}</small><ul><Evidence row={row} entity={entity}/></ul></li>)}</ul></section>;
+ })}
+ </section>)}</div>
+ </>;
+}
+function EntityComparison(props:Props){
+ const [target,setTarget]=useState<TimeFilter|null>(null),[open,setOpen]=useState(false),[mode,setMode]=useState<'year'|'period'>('year');
+ const [year,setYear]=useState(''),[era,setEra]=useState('CE'),[window,setWindow]=useState<DiscoveryWindow>(''),[error,setError]=useState('');
+ function submit(e:FormEvent){
+  e.preventDefault();setError('');
+  try{
+   let t:TimeFilter;
+   if(mode==='period'){
+    const bounds=calendarWindowBounds(window);if(!bounds)throw Error('اختر فترة تقويمية.');
+    t=bounds;
+   }else{
+    const s=year.trim().replace(/[٠-٩]/g,c=>String(c.charCodeAt(0)-1632)).replace(/[۰-۹]/g,c=>String(c.charCodeAt(0)-1776));
+    if(!/^[0-9]{1,31}$/.test(s)||BigInt(s)===0n)throw Error('أدخل سنة تاريخية صحيحة.');
+    const n=era==='BCE'?1n-BigInt(s):BigInt(s);if(n>10n**30n||n<-(10n**30n))throw Error('السنة خارج نطاق التخزين.');
+    t={as_of:n.toString()};
+   }
+   if((props.time.as_of??props.time.from)===(t.as_of??t.from)&&(props.time.as_of??props.time.to)===(t.as_of??t.to))throw Error('اختر زمنًا مختلفًا.');
+   setTarget(t);
+  }catch(e){setError((e as Error).message);}
+ }
+ return <section aria-label="مقارنة ملف الكيان عبر الزمن" data-testid="entity-profile-comparison">
+ <h4>قارن شواهد الكيان في زمن آخر</h4>
+ <p>الزمن الأول: {timeLabel(props.time)} · الإصدار واليقين نفسيهما.</p>
+ {target?<><button className="secondary" onClick={()=>setTarget(null)}>غيّر زمن ملف الكيان</button><button className="secondary" onClick={()=>{setTarget(null);setOpen(false);}}>إغلاق مقارنة ملف الكيان</button><ComparisonResults key={JSON.stringify(target)} {...props} other={target}/></>:<>
+ <button className="secondary" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?'إخفاء خيارات ملف الكيان':'قارن ملف الكيان عبر الزمن'}</button>
+ {open&&<form onSubmit={submit}><label>نوع الزمن الثاني<select aria-label="نوع زمن ملف الكيان" value={mode} onChange={e=>{setMode(e.target.value as typeof mode);setError('');}}><option value="year">سنة</option><option value="period">فترة تقويمية</option></select></label>
+ {mode==='year'?<><label>سنة ملف الكيان<input aria-label="سنة ملف الكيان" inputMode="numeric" maxLength={31} value={year} onChange={e=>setYear(e.target.value)}/></label><label>تقويم ملف الكيان<select aria-label="تقويم ملف الكيان" value={era} onChange={e=>setEra(e.target.value)}><option value="CE">ميلادي</option><option value="BCE">قبل الميلاد</option></select></label></>:<label>فترة ملف الكيان<select aria-label="فترة ملف الكيان" value={window} onChange={e=>setWindow(e.target.value as DiscoveryWindow)}><option value="">اختر فترة</option>{timeWindows.filter(w=>w.scale!=='deep').map(w=><option key={w.id} value={w.id}>{w.label}</option>)}</select></label>}
+ {error&&<p role="alert">{error}</p>}<button>اعرض مقارنة ملف الكيان</button></form>}</>}
+ </section>;
+}
 export default function DatedEntityProfile(props:Props){
  const [open,setOpen]=useState(false);
  return <section aria-label="ملف شواهد الكيان المؤرخة" data-testid="dated-entity-profile">
  <h3>ملف الهوية عبر الشواهد المؤرخة</h3>
  <p className="muted">ادعاءات صريحة مرتبطة بالكيان، وليست جميعها عن موضع الخلية أو حضور الكيان فيها. لا تُنسب الأسماء غير المؤرخة إلى الزمن، ولا تدل مطابقة الفترة على الاستمرار طوالها. هذا العرض ليس حكمًا على الهوية ولا إثباتًا للسبب.</p>
  <button className="secondary" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?'إخفاء ملف الشواهد المؤرخة':'استكشف ملف الشواهد المؤرخة'}</button>
- {open&&<ProfileResults key={JSON.stringify([props.release,props.entity,props.time])} {...props}/>}
+ {open&&<><ProfileResults key={JSON.stringify([props.release,props.entity,props.time])} {...props}/><EntityComparison key={'compare:'+JSON.stringify([props.release,props.entity,props.time])} {...props}/></>}
  </section>;
 }

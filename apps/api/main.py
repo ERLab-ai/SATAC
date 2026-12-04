@@ -397,18 +397,22 @@ def dated_entity_profile(entity_id: UUID, release: UUID,
     bounds=time_range(as_of,start,end,certainty)
     if bounds is None:
         raise HTTPException(422,"time_required")
+    with reader() as conn:
+        rid=resolve_release(conn,release)
+        return _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,after,limit)
+
+
+def _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,after,limit):
     where=["release_id=%s",
            "payload->>'predicate'=ANY(%s::text[])",
            "(payload->>'subject_id'=%s OR (payload->>'predicate'<>'NAME' AND payload->>'object_id'=%s))",
            "public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"]
-    with reader() as conn:
-        rid=resolve_release(conn,release)
-        args=[rid,list(IDENTITY_DIMENSIONS),str(entity_id),str(entity_id),*bounds,
-              ["possible","certain"] if certainty=="any" else [certainty]]
-        if after is not None:
-            where.append("version_id>%s");args.append(after)
-        rows=conn.execute("SELECT version_id,payload::text AS raw FROM public_read.release_claims WHERE "+
-                          " AND ".join(where)+" ORDER BY version_id LIMIT %s",[*args,limit+1]).fetchall()
+    args=[rid,list(IDENTITY_DIMENSIONS),str(entity_id),str(entity_id),*bounds,
+          ["possible","certain"] if certainty=="any" else [certainty]]
+    if after is not None:
+        where.append("version_id>%s");args.append(after)
+    rows=conn.execute("SELECT version_id,payload::text AS raw FROM public_read.release_claims WHERE "+
+                      " AND ".join(where)+" ORDER BY version_id LIMIT %s",[*args,limit+1]).fetchall()
     records=[]
     for row in rows[:limit]:
         p=decode_payload(row["raw"])
@@ -428,6 +432,43 @@ def dated_entity_profile(entity_id: UUID, release: UUID,
             "profile_semantics":"explicit_dated_assertions_only",
             "identity_classification_asserted":False,"historical_change_asserted":False,
             "causality_asserted":False,"knowledge_coverage":"not_assessed"}
+
+
+@app.get("/api/v1/entities/{entity_id}/dated-profile-comparison")
+def dated_entity_profile_comparison(entity_id: UUID, release: UUID,
+                                    as_of: str | None=Query(None,max_length=32),
+                                    start: str | None=Query(None,alias="from",max_length=32),
+                                    end: str | None=Query(None,alias="to",max_length=32),
+                                    compare_as_of: str | None=Query(None,max_length=32),
+                                    compare_from: str | None=Query(None,max_length=32),
+                                    compare_to: str | None=Query(None,max_length=32),
+                                    certainty: Literal["any","possible","certain"]="any",
+                                    limit: int=Query(25,ge=1,le=50)):
+    """Compare the first bounded pages for one entity and one public snapshot.
+
+    Set differences describe displayed claim versions only, never historical
+    emergence, disappearance, continuity, conflict or causation.
+    """
+    bounds=time_range(as_of,start,end,certainty)
+    other=time_range(compare_as_of,compare_from,compare_to,certainty)
+    if bounds is None or other is None:
+        raise HTTPException(422,"two_times_required")
+    if bounds==other:
+        raise HTTPException(422,"distinct_time_required")
+    with reader() as conn:
+        rid=resolve_release(conn,release)
+        left=_dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,None,limit)
+        right=_dated_profile_page(conn,rid,entity_id,other,certainty,compare_as_of,compare_from,compare_to,None,limit)
+    a={r["version_id"] for r in left["records"]}
+    b={r["version_id"] for r in right["records"]}
+    return {"release_id":str(rid),"entity_id":str(entity_id),"left":left,"right":right,
+            "shared_observed_version_ids":sorted(a&b),
+            "left_only_observed_version_ids":sorted(a-b),
+            "right_only_observed_version_ids":sorted(b-a),
+            "limit_per_side":limit,"complete":left["complete"] and right["complete"],
+            "comparison_semantics":"observed_dated_claim_versions_only",
+            "identity_classification_asserted":False,"historical_change_asserted":False,
+            "continuity_asserted":False,"causality_asserted":False,"knowledge_coverage":"not_assessed"}
 
 
 @app.get("/api/v1/relations")

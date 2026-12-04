@@ -448,3 +448,33 @@ test('profile in each comparison side requests that side’s time',async({page,r
  expect(url.searchParams.get('release')).toBe(release);
  await expect(profile.getByTestId('dated-profile-record')).toHaveCount(1);
 });
+
+test('entity evidence comparison preserves the selected place and distinguishes observed versions',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const p=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');expect(p.ok()).toBeTruthy();
+ const {cell_id}=await p.json();
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&as_of=550&certainty=certain');
+ const witness=page.getByTestId('h3-dated-points').locator('[data-claim="10000000-0000-0000-0000-000000000001"]');
+ await witness.getByRole('button',{name:'ملف الطرف المرتبط'}).click();
+ const profile=witness.getByTestId('dated-entity-profile');
+ await profile.getByRole('button',{name:'استكشف ملف الشواهد المؤرخة'}).click();
+ const c=profile.getByTestId('entity-profile-comparison');
+ await c.getByRole('button',{name:'قارن ملف الكيان عبر الزمن'}).click();
+ await c.getByLabel('سنة ملف الكيان').fill('٥٥٠');
+ await c.getByRole('button',{name:'اعرض مقارنة ملف الكيان'}).click();
+ await expect(c.getByRole('alert')).toContainText('اختر زمنًا مختلفًا');
+ await c.getByLabel('سنة ملف الكيان').fill('٧٠٠');
+ await c.getByRole('button',{name:'اعرض مقارنة ملف الكيان'}).click();
+ await expect(c.getByTestId('entity-comparison-status')).toContainText('0 نسخة سجل مشتركة');
+ await expect(c.getByTestId('entity-comparison-left').getByTestId('dated-profile-record')).toHaveCount(1);
+ await expect(c.getByTestId('entity-comparison-right')).toContainText('لا توجد شواهد مطابقة');
+ await c.getByRole('button',{name:'غيّر زمن ملف الكيان'}).click();
+ await c.getByLabel('سنة ملف الكيان').fill('560');
+ await c.getByRole('button',{name:'اعرض مقارنة ملف الكيان'}).click();
+ await expect(c.getByTestId('entity-comparison-status')).toContainText('1 نسخة سجل مشتركة');
+ await expect(c.locator('[data-shared="true"]')).toHaveCount(2);
+ expect(new URL(page.url()).searchParams.get('as_of')).toBe('550');
+ expect(new URL(page.url()).searchParams.get('cell')).toBe(cell_id);
+ await c.getByRole('button',{name:'إغلاق مقارنة ملف الكيان'}).click();
+ await expect(c.getByTestId('entity-comparison-status')).toHaveCount(0);
+});
