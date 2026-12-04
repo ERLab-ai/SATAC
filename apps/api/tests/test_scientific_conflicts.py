@@ -84,6 +84,22 @@ class ScientificConflictIntegration(unittest.TestCase):
                 resp=client.get("/api/v1/conflicts",params={"release":str(release),"entity_id":str(subject),"group_id":str(group)})
                 self.assertEqual(resp.status_code,200,resp.text)
                 self.assertEqual(resp.json()["conflicts"][0]["alternative_count"],2)
+                from pipelines.transformation_candidate import FORMAT, review_public
+                candidate={"version":FORMAT,"release_id":str(release),"entity_id":str(subject),
+                    "before":{"window":{"from":"550","to":"550"},"version_ids":[str(versions["influence"])]},
+                    "after":{"window":{"from":"560","to":"560"},"version_ids":[str(versions["alternative"])]},
+                    "factors":[{"version_id":str(versions["connection"]),"role":"context_relation","window":{"from":"550","to":"550"}}],
+                    "statements":[{"kind":"change_description","text":"fixture proposal, not historical change","attribution":"fixture author",
+                        "basis_version_ids":[str(versions["influence"]),str(versions["alternative"])],"citations":[]},
+                        {"kind":"attributed_interpretation","text":"fixture interpretation","attribution":"fixture source",
+                         "basis_version_ids":[str(versions["influence"])],"citations":[{"version_id":str(versions["influence"]),
+                         "source_version_id":str(hidden),"locator":"p. 1","stance":"contradicts"}]}]}
+                checked=review_public(candidate)
+                self.assertFalse(checked["historical_change_asserted"])
+                self.assertFalse(checked["public_dispatch_allowed"])
+                self.assertEqual(checked["before"][0]["explicit_conflict_group"],str(group))
+                self.assertEqual(checked["after"][0]["explicit_conflict_group"],str(group))
+                self.assertEqual(checked["factors"][0]["role"],"context_relation")
                 conn.execute("SET LOCAL ROLE satac_curator")
                 conn.execute("SELECT knowledge.revoke_source(%s,'private revocation','fixture')",(hidden,))
                 conn.execute("SELECT knowledge.withhold_version(%s,'private withholding','fixture')",(versions["alternative"],))
@@ -92,6 +108,8 @@ class ScientificConflictIntegration(unittest.TestCase):
                 self.assertEqual(get("influence",as_of="560")["records"],[])
                 resp=client.get("/api/v1/conflicts",params={"release":str(release),"entity_id":str(subject),"group_id":str(group)})
                 self.assertEqual(resp.status_code,404)
+                with self.assertRaisesRegex(ValueError,"witness unavailable"):
+                    review_public(candidate)
             finally:
                 conn.rollback()
                 conn.execute("UPDATE knowledge.current_release SET release_id=%s",(prior,))
