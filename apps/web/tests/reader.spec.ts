@@ -37,3 +37,41 @@ test('mobile wide reader remains inside viewport',async({page})=>{
  await panel.getByRole('navigation',{name:'فهرس المقال'}).getByRole('button',{name:'المراجع',exact:true}).click();
  await expect(panel.locator('#reader-references')).toBeFocused();
 });
+
+test('editorial discovery reuses release-scoped article references and explains their direction',async({page,request})=>{
+ const release='a3700000-0000-4000-8000-000000000001',article='saudi_census_1974';
+ const response=await request.get('/api/v1/articles/'+article,{params:{release,include_inbound:'true',include_related_anchors:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const source=await response.json();
+ expect(source.release_id).toBe(release);
+ expect(source.related_topics.map((x:{id:string})=>x.id)).toEqual(['saudi_census','riyadh_urban','saudi_development_plans','women_education']);
+ await page.goto('/?view=discovery&release='+release+'&scene=modern&article='+article);
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ const discovery=panel.getByTestId('reader-editorial-discovery');
+ await expect(panel.locator('.article-title')).toHaveText(source.article.title);
+ const outgoing=discovery.getByRole('region',{name:'موضوعات مرتبطة'});
+ await expect(outgoing.getByRole('button')).toHaveCount(source.related_topics.length);
+ for(const topic of source.related_topics){
+  const button=outgoing.getByRole('button',{name:topic.title,exact:true});
+  await expect(button).toHaveAccessibleDescription('إحالة تحريرية من المقال الحالي إلى هذا الموضوع.');
+ }
+ if(source.related_from.length){
+  const incoming=discovery.getByRole('region',{name:'اقرأ أيضًا'});
+  await expect(incoming.getByRole('button')).toHaveCount(source.related_from.length);
+  for(const topic of source.related_from)await expect(incoming.getByRole('button',{name:topic.title,exact:true})).toHaveAccessibleDescription('هذا المقال يحيل إلى الموضوع الذي تقرؤه.');
+ }
+ const target=source.related_topics[0];
+ await outgoing.getByRole('button',{name:target.title,exact:true}).click();
+ await expect(panel.locator('.article-title')).toHaveText(target.title);
+ await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+ await expect.poll(()=>new URL(page.url()).searchParams.get('scene')).toBe('modern');
+ await panel.getByRole('button',{name:'العودة إلى المجلة'}).click();
+ await expect(page.getByRole('complementary',{name:'مجلة الاكتشاف'})).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('scene')).toBe('modern');
+ // Wrong release response is not a second authority for the requested context.
+ await page.route('**/api/v1/articles/'+article+'?**',route=>route.fulfill({json:{...source,release_id:'a3600000-0000-4000-8000-000000000001'}}));
+ await page.goto('/?view=discovery&release='+release+'&scene=modern&article='+article);
+ await expect(panel.getByRole('alert')).toContainText('المقال غير متاح في هذا الإصدار');
+ await expect(discovery).toHaveCount(0);
+ await expect(panel.locator('.article-reader')).toHaveCount(0);
+});
