@@ -4,11 +4,11 @@ const main=document.getElementById('main');
 const groups=['total','saudi','non_saudi'];
 const years=['1974','1992'];
 const views=['scene','observation','compare','evidence','reading'];
-let report,records;
+let report,records,lastRenderedHash=null,lastRenderedView=null;
 const fmt=v=>BigInt(v).toLocaleString('en-US');
 function el(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
 function append(parent,...nodes){parent.append(...nodes);return parent}
-function button(label,fn,pressed,primary=false){const n=el('button',label,primary?'primary':undefined);n.type='button';if(pressed!==undefined)n.setAttribute('aria-pressed',String(pressed));n.addEventListener('click',fn);return n}
+function button(label,fn,pressed,primary=false){const n=el('button',label,primary?'primary':undefined);n.type='button';n.dataset.focusKey=label;if(pressed!==undefined)n.setAttribute('aria-pressed',String(pressed));n.addEventListener('click',fn);return n}
 function parse(){
  const fallback={view:'scene',group:'total',year:'1974'};
  try{
@@ -20,7 +20,19 @@ function parse(){
   return views.includes(s.view)&&groups.includes(s.group)&&years.includes(s.year)?s:fallback;
  }catch{return fallback}
 }
-function go(s){const hash=new URLSearchParams(s).toString();if(location.hash.slice(1)===hash){render();return}location.hash=hash}
+function go(s){
+ const hash='#'+new URLSearchParams(s).toString();
+ if(location.hash===hash)return;
+ // Update URL and DOM in the same activation. An asynchronous hashchange
+ // must never replace the freshly focused next control after a year choice.
+ const focusKey=document.activeElement?.dataset.focusKey;
+ history.pushState(null,'',hash);
+ render(focusKey);
+}
+function restore(){
+ // Back/forward can dispatch both popstate and hashchange for one entry.
+ if(lastRenderedHash!==location.hash)render();
+}
 function validate(r){
  if(r?.version!=='satac-census-measurement-candidate-report-v1'||r.public_dispatch_allowed!==false||
     r.canonical_claim_versions!==null||r.transformation_candidate_created!==false||r.origin?.seed_id!=='census-population'||
@@ -61,9 +73,10 @@ function measure(o,max){
  return append(node,el('h2','تعداد '+o.time.from),value,el('small','شخص — '+o.stratum.description),track,
    el('p','سنة مرجعية للقياس؛ ليست مدة استمرار العدد.','muted'));
 }
-function render(){
+function render(focusKey){
  if(!report)return;
  const s=parse(),o=get(s),b=get(s,'1974'),a=get(s,'1992');
+ const sameView=lastRenderedView===s.view;
  const h=el('h1',({scene:'كيف نقرأ تغير السكان عبر الزمن؟',observation:'ماذا يسجل التعداد؟',
    compare:'ماذا تغير بين القياسين؟',evidence:'إلى أين يقودنا الشاهد؟',reading:'ما الذي نعرفه، وما الذي لا نعرفه؟'})[s.view]);
  main.replaceChildren(el('div','الإنسان · السكان والمجتمعات','kicker'),h,
@@ -94,7 +107,14 @@ function render(){
     el('p','سؤال متابعة: كيف نميز أثر قواعد العد من التحول الديموغرافي نفسه؟ سؤال تحريري مفتوح، لا فرضية مثبتة.')));
   }
  }
- main.focus();
+ lastRenderedHash=location.hash;
+ lastRenderedView=s.view;
+ // Keep the activated filter focused when changing a selection in one view.
+ // A new view or history restoration starts at the main landmark.
+ const replacement=sameView&&typeof focusKey==='string'
+  ? [...main.querySelectorAll('button[data-focus-key]')].find(n=>n.dataset.focusKey===focusKey)
+  : null;
+ (replacement||main).focus();
 }
 async function start(){
  try{
@@ -102,7 +122,8 @@ async function start(){
   if(!response.ok)throw Error('report unavailable');
   const r=await response.json();
   records=validate(r);report=r;
-  window.addEventListener('hashchange',render);
+  window.addEventListener('hashchange',restore);
+  window.addEventListener('popstate',restore);
   render();
  }catch{main.replaceChildren(el('h1','مادة المراجعة غير متاحة'),el('p','لا يمكن عرض القياسات دون ملف مراجعة صالح. لم تُعرض قيم بديلة.','notice'))}
 }
