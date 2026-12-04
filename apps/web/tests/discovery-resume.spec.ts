@@ -373,3 +373,40 @@ test('editorial path reconstructs from public release after reading and reload',
  expect(new URL(page.url()).searchParams.get('path_depth')).toBe('2');
  expect(new URL(page.url()).searchParams.get('as_of')).toBe('550');
 });
+
+test('network origin URL retains a dated cell and comparison independently of journey',()=>{
+ const q='view=network&cell=8443a89ffffffff&as_of=550&compare_as_of=700&compare_kind=extents&journey=0&story_step=1&origin_camera=39,21,5,0,0&camera=40,22,6,0,0';
+ const value=parse(q)!;expect(value.cell).toBe('8443a89ffffffff');
+ expect(value.origin_camera).toEqual([39,21,5,0,0]);expect(value.comparison?.compare_kind).toBe('extents');
+ expect(parse(discoveryContextQuery(rich,value))).toEqual(value);
+ for(const s of ['view=network&cell=invalid','view=network&origin_camera=39,21,5,0,0','view=network&as_of=550&compare_as_of=700','view=h3&cell=8443a89ffffffff&origin_camera=39,21,5,0,0','view=network&cell=8443a89ffffffff&origin_camera=39,21,99,0,0']){
+  expect(()=>parse(s)).toThrow();
+ }
+});
+test('place to journey and reader restores original dated comparison and lens',async({page,request})=>{
+ const p=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');expect(p.ok()).toBeTruthy();
+ const {cell_id}=await p.json();
+ await page.goto('/?view=h3&release='+rich+'&cell='+cell_id+'&as_of=550&certainty=possible&compare_as_of=700&lens=water&camera=39,21,5,0,0');
+ const card=page.getByTestId('h3-place-card');
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ await expect(card.getByTestId('h3-comparison-status')).toBeVisible();
+ await card.getByRole('button',{name:'استكشف الرحلات مع حفظ المكان'}).click();
+ const network=page.getByRole('complementary',{name:'العلاقات والرحلات'});
+ await expect(network.getByTestId('network-place-origin')).toContainText(cell_id);
+ await expect.poll(()=>new URL(page.url()).searchParams.get('compare_as_of')).toBe('700');
+ const choices=network.getByLabel('اختيار الرحلة').locator('option');
+ await expect.poll(()=>choices.count()).toBeGreaterThan(1);
+ await network.getByLabel('اختيار الرحلة').selectOption({index:1});
+ await network.getByRole('button',{name:'قراءة مقال المحطة'}).click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await page.reload();await expect(reader.locator('.article-title')).toBeVisible();
+ await reader.getByRole('button',{name:'العودة إلى الرحلة والعلاقات'}).click();
+ await expect(network.getByTestId('network-place-origin')).toContainText(cell_id);
+ await network.getByRole('button',{name:'العودة إلى مكان الانطلاق'}).click();
+ await expect(card.getByTestId('h3-cell-id')).toHaveText(cell_id);
+ await expect(card.getByLabel('عدسة معرفة H3')).toHaveValue('water');
+ await expect(card.getByTestId('h3-comparison-status')).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('h3');
+ const url=new URL(page.url());expect(url.searchParams.get('compare_as_of')).toBe('700');expect(url.searchParams.get('as_of')).toBe('550');expect(url.searchParams.get('certainty')).toBe('possible');expect(url.searchParams.has('origin_camera')).toBe(false);
+});

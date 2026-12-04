@@ -42,7 +42,7 @@ function NaturalPoints({cell,release}:{cell:string;release:string}){
  {!complete&&<button className="secondary" disabled={loading} onClick={next}>{loading?'جارٍ الفحص…':error?'إعادة المحاولة':started?'متابعة فحص المعالم':'استكشف المعالم الطبيعية'}</button>}
  </section>;
 }
-export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,timeLabel,asOf,from,to,certainty,lens,onLens,onArticle,onClose,onNavigate,comparisonTarget,onComparison}:{cell:string;release:string;active:boolean;theme:string;onTheme?:(s:string)=>void;dated:boolean;timeLabel?:string;asOf?:string;from?:string;to?:string;certainty:string;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void;onNavigate?:(target:H3Neighbor,fromResolution:number)=>void;comparisonTarget?:ComparisonTarget;onComparison?:(target:ComparisonTarget|undefined)=>void}){
+export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,timeLabel,asOf,from,to,certainty,lens,onLens,onArticle,onClose,onNavigate,comparisonTarget,onComparison,onJourneys}:{cell:string;onJourneys?:()=>void;release:string;active:boolean;theme:string;onTheme?:(s:string)=>void;dated:boolean;timeLabel?:string;asOf?:string;from?:string;to?:string;certainty:string;lens:string;onLens:(s:string)=>void;onArticle:(id:string)=>void;onClose:()=>void;onNavigate?:(target:H3Neighbor,fromResolution:number)=>void;comparisonTarget?:ComparisonTarget;onComparison?:(target:ComparisonTarget|undefined)=>void}){
  const [data,setData]=useState<{key:string;value:H3Place}|null>(null),[error,setError]=useState('');
  const [context,setContext]=useState(false);
  const contextual=dated&&context;
@@ -69,6 +69,7 @@ export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,tim
  {!dated&&onTheme&&<label>مشاهد المكان عبر العصور<select aria-label="مشهد المكان الموضوعي" value={theme} onChange={e=>onTheme(e.target.value)}>{thematicEras.map(v=><option key={v} value={v}>{eraLabels[v]}</option>)}</select></label>}
  <label>عدسة المعرفة<select aria-label="عدسة معرفة H3" value={lens} onChange={e=>onLens(e.target.value)}><option value="all">جميع المجالات</option>{placeDefinitions.domains.map(d=><option key={d.id} value={d.id}>{d.label}</option>)}</select></label>
  <p>معالم مرجعية داخل الخلية، لا إثبات للحضور التاريخي أو تصنيف اليابسة والبحر.</p>
+ {active&&release&&onJourneys&&<section aria-label="رحلات الاكتشاف من المكان"><p className="muted">تابع الرحلات والإحالات التحريرية العامة دون تغيير موضعك وزمنك. لا يعني فتح الرحلات أن جميع محطاتها تنتمي إلى هذه الخلية.</p><button className="secondary" onClick={onJourneys}>استكشف الرحلات مع حفظ المكان</button></section>}
  {active&&release&&onNavigate&&<H3Neighborhood key={[cell,release,theme,dated].join(':')} cell={cell} release={release} theme={theme} dated={dated} lens={lens} onNavigate={onNavigate}/>}
  {dated&&active&&release&&(asOf!==undefined||from!==undefined&&to!==undefined)&&<>
  <H3DatedPoints key={[cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>
