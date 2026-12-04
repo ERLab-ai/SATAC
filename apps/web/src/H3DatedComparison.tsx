@@ -36,7 +36,7 @@ function Results({cell,release,asOf,from,to,certainty,target}:Props&{target:Comp
  <p>{p.records.length} سجلًا مطابقًا من {p.scanned_candidates} مرشحًا{p.complete?' · انتهى الفحص':' · فحص جزئي'}</p>
  {p.role==='dated_claim_reference_extent'&&<p data-testid="h3-comparison-unsupported">هندسات مستبعدة خارج حدود النموذج: {p.unsupported_extents}</p>}
  {!p.records.length&&<p>لا توجد شواهد مطابقة في الجزء المفحوص من هذه الفئة.</p>}
- <ul className="items">{p.records.map(r=><li key={r.version_id} data-shared={data.shared_observed_version_ids.includes(r.version_id)?'true':'false'}>{data.shared_observed_version_ids.includes(r.version_id)&&<small>نسخة سجل مشتركة في الجانبين</small>}<ul><NamedClaim record={r} release={release}/></ul></li>)}</ul>
+ <ul className="items">{p.records.map(r=><li key={r.version_id} data-shared={data.shared_observed_version_ids.includes(r.version_id)?'true':'false'}>{data.shared_observed_version_ids.includes(r.version_id)&&<small>نسخة سجل مشتركة في الجانبين</small>}<ul><NamedClaim record={r} release={release} time={{as_of:p.as_of??undefined,from:p.from??undefined,to:p.to??undefined,certainty:p.certainty}}/></ul></li>)}</ul>
  </section>)}</div>
  </>;
 }

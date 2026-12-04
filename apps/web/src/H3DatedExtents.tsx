@@ -21,7 +21,7 @@ function ExtentResults({cell,release,asOf,from,to,certainty}:Props){
  {started&&<p role="status">{records.length} سجلًا مطابقًا · فُحص {scanned} سجلًا مؤرخًا · {complete?'انتهى فحص المرشحين':'نتيجة جزئية'}</p>}
  {skipped>0&&<p role="status">استُبعدت {skipped} هندسة خارج حدود النموذج؛ لا تغطي النتيجة جميع النطاقات.</p>}
  {complete&&!records.length&&<p>لا توجد تقاطعات ضمن الهندسات المدعومة التي فُحصت؛ لا يعني ذلك غياب الظواهر.</p>}
- <ul className="items">{records.map(r=><NamedClaim key={r.version_id} record={r} release={release}/>)}</ul>
+ <ul className="items">{records.map(r=><NamedClaim key={r.version_id} record={r} release={release} time={{as_of:asOf,from,to,certainty}}/>)}</ul>
  {error&&<p role="alert">{error}</p>}
  {loading&&<p role="status">جارٍ فحص الهندسات المؤرخة…</p>}
  {!complete&&!loading&&<button className="secondary" onClick={()=>setRequest(p=>({after:cursor,attempt:p.attempt+1}))}>{error?'إعادة فحص النطاقات':'متابعة فحص النطاقات'}</button>}

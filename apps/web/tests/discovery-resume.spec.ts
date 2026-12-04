@@ -410,3 +410,41 @@ test('place to journey and reader restores original dated comparison and lens',a
  await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('h3');
  const url=new URL(page.url());expect(url.searchParams.get('compare_as_of')).toBe('700');expect(url.searchParams.get('as_of')).toBe('550');expect(url.searchParams.get('certainty')).toBe('possible');expect(url.searchParams.has('origin_camera')).toBe(false);
 });
+
+test('dated profile follows the selected witness direction and stays within the chosen date',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const p=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');expect(p.ok()).toBeTruthy();
+ const {cell_id}=await p.json();const base='/?view=h3&release='+release+'&cell='+cell_id;
+ const witness=page.getByTestId('h3-dated-points').locator('[data-claim="10000000-0000-0000-0000-000000000001"]');
+ await page.goto(base+'&as_of=550&certainty=certain');
+ await witness.getByRole('button',{name:'ملف الطرف المرتبط'}).click();
+ const profile=witness.getByTestId('dated-entity-profile');
+ await profile.getByRole('button',{name:'استكشف ملف الشواهد المؤرخة'}).click();
+ const incoming=profile.getByTestId('dated-profile-record');
+ await expect(incoming).toHaveCount(1);
+ await expect(incoming).toHaveAttribute('data-direction','in');
+ await expect(incoming).toContainText('وُلد في');
+ await expect(profile.locator('[data-dimension="people_and_settlement"]')).toBeVisible();
+ await expect(incoming).toContainText('لا مراجع عامة معروضة');
+ await expect(profile).not.toContainText('Restricted fixture');
+ await witness.getByRole('button',{name:'ملف موضوع الشاهد'}).click();
+ await profile.getByRole('button',{name:'استكشف ملف الشواهد المؤرخة'}).click();
+ await expect(profile.getByTestId('dated-profile-record')).toHaveAttribute('data-direction','out');
+ await page.goto(base+'&as_of=450&certainty=certain');
+ await expect(page.getByTestId('h3-dated-points')).toContainText('لا توجد سجلات مطابقة');
+ await expect(page.getByTestId('dated-entity-profile')).toHaveCount(0);
+});
+test('profile in each comparison side requests that side’s time',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const p=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');expect(p.ok()).toBeTruthy();
+ const {cell_id}=await p.json();
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&as_of=550&compare_as_of=560&certainty=certain');
+ const right=page.getByTestId('h3-comparison-right');
+ await right.getByRole('button',{name:'ملف الطرف المرتبط'}).click();
+ const profile=right.getByTestId('dated-entity-profile');
+ const pending=page.waitForRequest(r=>new URL(r.url()).pathname.endsWith('/dated-profile'));
+ await profile.getByRole('button',{name:'استكشف ملف الشواهد المؤرخة'}).click();
+ const url=new URL((await pending).url());expect(url.searchParams.get('as_of')).toBe('560');
+ expect(url.searchParams.get('release')).toBe(release);
+ await expect(profile.getByTestId('dated-profile-record')).toHaveCount(1);
+});
