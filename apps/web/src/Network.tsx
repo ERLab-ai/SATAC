@@ -2,7 +2,7 @@ import {useMemo} from 'react';
 import type {EditorialPathSelection} from './discoveryContext';
 import {editorialPath} from './editorialPath';
 import type {EditorialNetwork} from './api';
-export default function Network({data,journey,step,onJourney,onStep,onArticle,links,onLinks,dated,onClose,error,onPath,selection,onSelection,originCell,onReturnToPlace}:{originCell?:string;onReturnToPlace?:()=>void;selection:EditorialPathSelection;onSelection:(s:EditorialPathSelection)=>void;data:EditorialNetwork|null;journey:number|null;step:number;onJourney:(id:number|null)=>void;onStep:(i:number)=>void;onArticle:(id:string)=>void;links:boolean;onLinks:(v:boolean)=>void;dated:boolean;onClose:()=>void;error:string;onPath:(ids:string[])=>void}){
+export default function Network({data,journey,step,onJourney,onStep,onArticle,links,onLinks,dated,onClose,error,onPath,selection,onSelection,originCell,onReturnToPlace,onReturnToMagazine}:{originCell?:string;onReturnToPlace?:()=>void;onReturnToMagazine?:()=>void;selection:EditorialPathSelection;onSelection:(s:EditorialPathSelection)=>void;data:EditorialNetwork|null;journey:number|null;step:number;onJourney:(id:number|null)=>void;onStep:(i:number)=>void;onArticle:(id:string)=>void;links:boolean;onLinks:(v:boolean)=>void;dated:boolean;onClose:()=>void;error:string;onPath:(ids:string[])=>void}){
  const active=data?.journeys.find(j=>j.ordinal===journey);
  const titles=new Map(data?.articles.map(a=>[a.id,a.title]));
  const {start,end,depth}=selection;
@@ -12,6 +12,7 @@ export default function Network({data,journey,step,onJourney,onStep,onArticle,li
 
  return <aside className="encyclopedia floating-panel" aria-label="العلاقات والرحلات"><button className="panel-close" aria-label="إغلاق العلاقات" onClick={onClose}>×</button><h2>العلاقات والرحلات</h2>
  {originCell&&onReturnToPlace&&<section aria-label="مكان الانطلاق" data-testid="network-place-origin"><p>مكان الانطلاق محفوظ · <small dir="ltr">{originCell}</small></p><p className="muted">الرحلات عامة للإصدار وليست تصنيفًا لشواهد الخلية؛ لا تتحرك الخريطة تلقائيًا عند تغيير المحطة.</p><button className="secondary" onClick={onReturnToPlace}>العودة إلى مكان الانطلاق</button></section>}
+ {onReturnToMagazine&&<section aria-label="مشهد الانطلاق" data-testid="network-magazine-origin"><p className="muted">مشهد المجلة وعدسة المعرفة محفوظان. الرحلات موضوعية من الإصدار، ولا تُصفّى تلقائيًا بمشهد المجلة أو عدستها؛ لا تتحرك الخريطة تلقائيًا عند تغيير المحطة.</p><button className="secondary" onClick={onReturnToMagazine}>العودة إلى مشهد المجلة</button></section>}
  <p className="muted">خطوط ترابط موضوعية ومحطات استكشاف، وليست مسارات سفر تاريخية أو قياسًا للمسافات.</p>
  {dated&&<p role="status">تُخفى الخطوط المرجعية عند تحديد سنة دقيقة.</p>}{error&&<p role="alert">{error}</p>}
  <label className="article-toggle"><input type="checkbox" checked={links} onChange={e=>onLinks(e.target.checked)}/> إظهار العلاقات</label>

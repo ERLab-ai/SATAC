@@ -497,3 +497,45 @@ test('dated evidence factor lens does not turn an explicit relation into influen
  await expect(profile.getByTestId('dated-profile-record')).toContainText('دون اعتبارها عاملًا سببيًا');
  expect(new URL(page.url()).searchParams.get('as_of')).toBe('550');
 });
+
+test('magazine journey origin round trips without overriding a place origin',()=>{
+ const value=parse('view=network&network_from=discovery&scene=deep&lens=water&window=ce_sixth&journey=0&story_step=1')!;
+ expect(value.network_from).toBe('discovery');
+ expect(parse(discoveryContextQuery(rich,value))).toEqual(value);
+ for(const q of ['view=discovery&network_from=discovery','view=network&network_from=unknown','view=network&network_from=discovery&cell=8443a89ffffffff','view=network&network_from=discovery&network_from=discovery']){
+  expect(()=>parse(q)).toThrow();
+ }
+});
+test('magazine journey reading returns to the original scene and lens after reload',async({page})=>{
+ await page.goto('/?view=discovery&release='+rich+'&scene=deep&lens=water&camera=39,21,5,0,0');
+ const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+ await expect(magazine.getByRole('button',{name:'ذاكرة الإنسان',exact:true})).toHaveAttribute('aria-pressed','true');
+ await expect(magazine.getByLabel('عدسة معرفة المجلة')).toHaveValue('water');
+ await magazine.getByRole('button',{name:'استكشف الرحلات الموضوعية'}).click();
+ const network=page.getByRole('complementary',{name:'العلاقات والرحلات'});
+ await expect(network.getByTestId('network-magazine-origin')).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('network_from')).toBe('discovery');
+ await expect.poll(()=>network.getByLabel('اختيار الرحلة').locator('option').count()).toBeGreaterThan(1);
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ await expect.poll(()=>new URL(page.url()).searchParams.get('camera')?.split(',').slice(0,2).join(',')).toBe('39,21');
+ const camera=new URL(page.url()).searchParams.get('camera');
+ await network.getByLabel('اختيار الرحلة').selectOption({index:1});
+ await network.getByRole('button',{name:'قراءة مقال المحطة'}).click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('network_from')).toBe('discovery');
+ await page.reload();await expect(reader.locator('.article-title')).toBeVisible();
+ await reader.getByRole('button',{name:'العودة إلى الرحلة والعلاقات'}).click();
+ await expect(network.getByTestId('network-magazine-origin')).toBeVisible();
+ await network.getByRole('button',{name:'العودة إلى مشهد المجلة'}).click();
+ await expect(magazine.getByRole('button',{name:'ذاكرة الإنسان',exact:true})).toHaveAttribute('aria-pressed','true');
+ await expect(magazine.getByLabel('عدسة معرفة المجلة')).toHaveValue('water');
+ await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('discovery');
+ const url=new URL(page.url());
+ expect(url.searchParams.get('release')).toBe(rich);
+ expect(url.searchParams.get('scene')).toBe('deep');
+ expect(url.searchParams.get('lens')).toBe('water');
+ expect(url.searchParams.has('network_from')).toBe(false);
+ // A journey must not automatically pan to its station when opened from a scene.
+ expect(url.searchParams.get('camera')?.split(',').slice(0,3)).toEqual(camera?.split(',').slice(0,3));
+});
