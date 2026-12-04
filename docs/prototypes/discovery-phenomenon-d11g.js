@@ -3,7 +3,9 @@
 const main=document.getElementById('main');
 const groups=['total','saudi','non_saudi'];
 const years=['1974','1992'];
-const views=['scene','observation','compare','evidence','reading'];
+const views=['scene','observation','compare','evidence','reading','related'];
+const destinations=['saudi_census','riyadh_urban','saudi_development_plans','women_education'];
+let editorial;
 let report,records,lastRenderedHash=null,lastRenderedView=null;
 const fmt=v=>BigInt(v).toLocaleString('en-US');
 function el(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
@@ -13,11 +15,17 @@ function parse(){
  const fallback={view:'scene',group:'total',year:'1974'};
  try{
   const raw=location.hash.slice(1);
-  if(!raw||raw.length>150)return fallback;
+  if(!raw||raw.length>240)return fallback;
   const p=new URLSearchParams(raw);
-  if([...p.keys()].length!==3||['view','group','year'].some(k=>p.getAll(k).length!==1))return fallback;
   const s={view:p.get('view'),group:p.get('group'),year:p.get('year')};
-  return views.includes(s.view)&&groups.includes(s.group)&&years.includes(s.year)?s:fallback;
+  const keys=s.view==='related'?['view','group','year','target','origin']:['view','group','year'];
+  if([...p.keys()].length!==keys.length||keys.some(k=>p.getAll(k).length!==1))return fallback;
+  if(!views.includes(s.view)||!groups.includes(s.group)||!years.includes(s.year))return fallback;
+  if(s.view==='related'){
+   s.target=p.get('target');s.origin=p.get('origin');
+   if(!destinations.includes(s.target)||!['scene','reading','compare'].includes(s.origin))return fallback;
+  }
+  return s;
  }catch{return fallback}
 }
 function go(s){
@@ -56,6 +64,47 @@ function validate(r){
  }
  return found;
 }
+function validateEditorial(r){
+ if(r?.version!=='satac-census-editorial-review-v1'||r.public_dispatch_allowed!==false||
+    r.release_id!==null||r.publication_decision!==null||r.anchor!=='saudi_census_1974'||
+    r.ranking_rule!=='curated_catalog_order_v1'||!Array.isArray(r.paths)||r.paths.length!==destinations.length)
+    throw Error('invalid editorial review');
+ for(let i=0;i<r.paths.length;i++){
+  const p=r.paths[i];
+  if(p.target!==destinations[i]||p.basis?.kind!=='catalog_related_reference'||p.basis.from!==r.anchor||
+     p.basis.to!==p.target||p.historical_relation_asserted!==false||p.causality_asserted!==false||
+     p.local_presence_asserted!==false||![p.question,p.reason,p.title,p.summary,p.excerpt?.title,p.excerpt?.text].every(v=>typeof v==='string'&&v.trim())||
+     !Array.isArray(p.references)||!p.references.length||!p.references.every(x=>typeof x.title==='string'&&typeof x.url==='string'&&x.url.startsWith('https://')))
+    throw Error('invalid editorial path');
+ }
+ return validate(r.measurement);
+}
+function relatedCards(s){
+ const section=append(el('section',undefined,'panel'),el('h2','إلى أين يقودنا هذا السؤال؟'),
+   el('p','إحالات تحريرية من المقال المرتبط بالتعداد؛ لا تثبت علاقة تاريخية أو سببية.','muted'));
+ for(const p of editorial.paths){
+  const b=button(p.question,()=>go({view:'related',group:s.group,year:s.year,target:p.target,origin:s.view}));
+  b.dataset.target=p.target;
+  const card=append(el('div',undefined,'measure'),b,el('p',p.reason,'muted'),el('small',p.title));
+  section.append(card);
+ }
+ return section;
+}
+function relatedReading(s){
+ const p=editorial.paths.find(x=>x.target===s.target);
+ const section=append(el('article',undefined,'panel'),
+   button('العودة إلى سياق الظاهرة',()=>go({view:s.origin,group:s.group,year:s.year})),
+   el('p','سبب الانتقال: '+p.reason,'notice'),el('h2',p.title),el('p',p.summary),
+   el('h2',p.excerpt.title),el('p',p.excerpt.text),
+   el('p','مقتطف من كتالوج مراجعة مثبت، لا إعادة تحقق من المصدر ولا ادعاء إتاحة ضمن إصدار عام.','muted'),
+   el('h2','المراجع المسجلة في المقال'));
+ for(const ref of p.references){
+  const link=el('a',ref.title);link.href=ref.url;link.target='_blank';link.rel='noopener noreferrer';
+  section.append(append(el('p'),link));
+ }
+ section.append(el('p','إحالة تحريرية، لا استنتاج لتزامن أو سببية أو انطباق القياس الوطني محليًا.','notice'));
+ return section;
+}
 const get=(s,year=s.year)=>records.get(s.group+':'+year);
 function groupActions(s){return append(el('div',undefined,'actions'),...groups.map(g=>button(get({...s,group:g}).stratum.description,()=>go({...s,group:g}),g===s.group)))}
 function yearActions(s){return append(el('div',undefined,'actions'),...years.map(y=>button(y,()=>go({...s,year:y}),y===s.year)))}
@@ -78,11 +127,14 @@ function render(focusKey){
  const s=parse(),o=get(s),b=get(s,'1974'),a=get(s,'1992');
  const sameView=lastRenderedView===s.view;
  const h=el('h1',({scene:'كيف نقرأ تغير السكان عبر الزمن؟',observation:'ماذا يسجل التعداد؟',
-   compare:'ماذا تغير بين القياسين؟',evidence:'إلى أين يقودنا الشاهد؟',reading:'ما الذي نعرفه، وما الذي لا نعرفه؟'})[s.view]);
+   compare:'ماذا تغير بين القياسين؟',evidence:'إلى أين يقودنا الشاهد؟',reading:'ما الذي نعرفه، وما الذي لا نعرفه؟',
+   related:editorial.paths.find(p=>p.target===s.target)?.question})[s.view]);
  main.replaceChildren(el('div','الإنسان · السكان والمجتمعات','kicker'),h,
   append(el('div',undefined,'context'),el('span','المملكة العربية السعودية — نطاق التعداد الوطني'),el('span','1974 / 1992'),el('span','السكان والمجتمعات · population@1')),
   el('p','مادة مراجعة داخلية من مصدر ثانوي منسوب للتعدادات الوطنية؛ لا تمثل ادعاءً منشورًا أو ربطًا بكيان معرفي معتمد.','notice'));
- if(s.view==='scene'){
+ if(s.view==='related'){
+  main.append(relatedReading(s));
+ }else if(s.view==='scene'){
   const card=append(el('section',undefined,'panel'),el('h2','التعداد باب لاكتشاف المجتمع'),
    el('p','نقارن ما سجله تعدادان، ثم نقرأ المصدر وقواعد الإسناد السكاني. لا نرسم توزيعًا داخل الخلايا ولا نملأ السنوات الواقعة بينهما.'),
    groupActions(s),yearActions(s),button('استكشف القياس',()=>go({...s,view:'observation'}),undefined,true));
@@ -107,6 +159,7 @@ function render(focusKey){
     el('p','سؤال متابعة: كيف نميز أثر قواعد العد من التحول الديموغرافي نفسه؟ سؤال تحريري مفتوح، لا فرضية مثبتة.')));
   }
  }
+ if(['scene','compare','reading'].includes(s.view))main.append(relatedCards(s));
  lastRenderedHash=location.hash;
  lastRenderedView=s.view;
  // Keep the activated filter focused when changing a selection in one view.
@@ -121,7 +174,7 @@ async function start(){
   const response=await fetch('/review-data.json',{cache:'no-store'});
   if(!response.ok)throw Error('report unavailable');
   const r=await response.json();
-  records=validate(r);report=r;
+  records=validateEditorial(r);editorial=r;report=r.measurement;
   window.addEventListener('hashchange',restore);
   window.addEventListener('popstate',restore);
   render();

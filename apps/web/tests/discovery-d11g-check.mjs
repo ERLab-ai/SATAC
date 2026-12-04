@@ -6,8 +6,11 @@ import { execFileSync } from 'node:child_process';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 const root=new URL('../../../',import.meta.url);
-const data=execFileSync('python',['-m','pipelines.census_measurement_candidate'],{cwd:fileURLToPath(root),encoding:'utf8'});
-const report=JSON.parse(data);
+const data=execFileSync('python',['-m','pipelines.census_editorial_review'],{cwd:fileURLToPath(root),encoding:'utf8'});
+const editorial=JSON.parse(data),report=editorial.measurement;
+assert.equal(editorial.public_dispatch_allowed,false);
+assert.equal(editorial.release_id,null);
+assert.equal(editorial.paths.length,4);
 assert.equal(report.public_dispatch_allowed,false);
 assert.equal(report.observations.length,6);
 const html=await readFile(new URL('docs/prototypes/discovery-phenomenon-d11g.html',root));
@@ -59,6 +62,19 @@ try{
    await expect(page.locator('.delta')).toContainText('لا يثبت صافي الهجرة');
   }
   const compareHash=await page.evaluate(()=>location.hash);
+  for(const p of editorial.paths){
+   await page.locator('button[data-target="'+p.target+'"]').click();
+   await expect(page.locator('article h2').first()).toHaveText(p.title);
+   await expect(page.locator('article')).toContainText(p.reason);
+   await expect(page.locator('article')).toContainText(p.excerpt.text);
+   await expect(page.locator('article a')).toHaveCount(p.references.length);
+   for(let i=0;i<p.references.length;i++)await expect(page.locator('article a').nth(i)).toHaveAttribute('href',p.references[i].url);
+   await page.reload();
+   await expect(page.locator('article h2').first()).toHaveText(p.title);
+   await page.getByRole('button',{name:'العودة إلى سياق الظاهرة'}).click();
+   await expect(page.locator('#difference')).toHaveText('3,847,230');
+   assert.equal(await page.evaluate(()=>location.hash),compareHash);
+  }
   await page.reload();
   await expect(page.locator('#difference')).toHaveText('3,847,230');
   assert.equal(await page.evaluate(()=>location.hash),compareHash);
@@ -84,8 +100,10 @@ try{
   await page.evaluate(()=>{location.hash='view=compare&group=total&year=1992&year=1974'});
   await expect(page.getByRole('heading',{name:'كيف نقرأ تغير السكان عبر الزمن؟'})).toBeVisible();
   await expect(page.getByRole('button',{name:'1974',exact:true})).toHaveAttribute('aria-pressed','true');
+  await page.evaluate(()=>{location.hash='view=related&group=total&year=1992&target=saudi_census&origin=evidence'});
+  await expect(page.getByRole('heading',{name:'كيف نقرأ تغير السكان عبر الزمن؟'})).toBeVisible();
   assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
-  console.log(JSON.stringify({viewport,observations:6,comparisons:3,source_and_limits:true,keyboard:true,context_restore:true,external_requests:0,page_errors:0,publication:false}));
+  console.log(JSON.stringify({viewport,observations:6,comparisons:3,source_and_limits:true,editorial_paths:4,keyboard:true,context_restore:true,external_requests:0,page_errors:0,publication:false}));
   await page.close();
  }
  malformed=true;
