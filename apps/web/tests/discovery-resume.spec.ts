@@ -478,3 +478,22 @@ test('entity evidence comparison preserves the selected place and distinguishes 
  await c.getByRole('button',{name:'إغلاق مقارنة ملف الكيان'}).click();
  await expect(c.getByTestId('entity-comparison-status')).toHaveCount(0);
 });
+
+test('dated evidence factor lens does not turn an explicit relation into influence',async({page,request})=>{
+ const release='40000000-0000-0000-0000-000000000001';
+ const p=await request.get('/api/v1/h3/point?lon=39&lat=21&resolution=7');expect(p.ok()).toBeTruthy();
+ const {cell_id}=await p.json();
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&as_of=550&certainty=certain');
+ const witness=page.getByTestId('h3-dated-points').locator('[data-claim="10000000-0000-0000-0000-000000000001"]');
+ await witness.getByRole('button',{name:'ملف الطرف المرتبط'}).click();
+ const profile=witness.getByTestId('dated-entity-profile');
+ await profile.getByRole('button',{name:'استكشف ملف الشواهد المؤرخة'}).click();
+ await expect(profile.getByTestId('dated-profile-record')).toHaveAttribute('data-evidence-role','explicit_noncausal_relation');
+ await profile.getByLabel('عدسة الشواهد والعوامل').selectOption('influence');
+ await expect(profile.getByTestId('dated-profile-status')).toContainText('0 شاهدًا');
+ await expect(profile.getByTestId('dated-profile-record')).toHaveCount(0);
+ await profile.getByLabel('عدسة الشواهد والعوامل').selectOption('relations');
+ await expect(profile.getByTestId('dated-profile-record')).toHaveAttribute('data-evidence-role','explicit_noncausal_relation');
+ await expect(profile.getByTestId('dated-profile-record')).toContainText('دون اعتبارها عاملًا سببيًا');
+ expect(new URL(page.url()).searchParams.get('as_of')).toBe('550');
+});

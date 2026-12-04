@@ -1,6 +1,6 @@
 import {useEffect,useState,type FormEvent} from 'react';
 import {calendarWindowBounds,timeWindows,type DiscoveryWindow} from './DiscoveryChronology';
-import {get,type TimeFilter} from './api';
+import {get,type TimeFilter,type ConflictPage,type ConflictAlternative} from './api';
 import type {H3DatedPointRecord} from './H3Display';
 
 const dimensions:Record<string,string>={
@@ -24,9 +24,11 @@ const expectedDimension:Record<string,string>={
  PARTICIPATED_IN:'events_and_participation',CONNECTED_TO:'explicit_connections',INFLUENCED:'attributed_influence',ATTESTED_BY:'attestations',
 };
 const stances:Record<string,string>={supports:'مؤيد',contradicts:'معارض',context:'سياق'};
-type RecordRow=Omit<H3DatedPointRecord,'points'>&{language?:string;dimension:string;direction:'in'|'out'|'self';interpretation:string};
+type Scope='all'|'names'|'relations'|'influence'|'attestations';
+const scopeLabels:Record<Scope,string>={all:'جميع الشواهد المؤرخة',names:'الأسماء المؤرخة',relations:'العلاقات والسياق غير السببي',influence:'ادعاءات التأثير المنسوبة',attestations:'روابط الشواهد الصريحة'};
+type RecordRow=Omit<H3DatedPointRecord,'points'>&{language?:string;dimension:string;direction:'in'|'out'|'self';interpretation:string;evidence_role:string;conflict_group_id?:string};
 type Page={release_id:string;entity_id:string;as_of:string|null;from:string|null;to:string|null;certainty:string;
- records:RecordRow[];next_after:string|null;complete:boolean;profile_semantics:'explicit_dated_assertions_only';
+ scope:Scope;records:RecordRow[];next_after:string|null;complete:boolean;profile_semantics:'explicit_dated_assertions_only';
  identity_classification_asserted:false;historical_change_asserted:false;causality_asserted:false;knowledge_coverage:'not_assessed'};
 type Props={release:string;entity:string;time:TimeFilter};
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
@@ -35,18 +37,44 @@ function validRow(r:RecordRow,entity:string){
  return uuid.test(r.version_id)&&uuid.test(r.claim_id)&&uuid.test(r.subject_id)&&
   (!r.object_id||uuid.test(r.object_id))&&(out||inside)&&r.direction===(out&&inside?'self':out?'out':'in')&&
   !!expectedDimension[r.predicate]&&r.dimension===expectedDimension[r.predicate]&&
-  r.interpretation===(r.predicate==='NAME'?'explicit_name_claim':r.predicate==='INFLUENCED'?'explicit_influence_claim_not_causal_proof':'explicit_relation_claim')&&!!r.temporal;
+  r.interpretation===(r.predicate==='NAME'?'explicit_name_claim':r.predicate==='INFLUENCED'?'explicit_influence_claim_not_causal_proof':'explicit_relation_claim')&&
+  r.evidence_role===(r.predicate==='NAME'?'dated_name':r.predicate==='INFLUENCED'?'attributed_influence':r.predicate==='ATTESTED_BY'?'explicit_attestation_link':'explicit_noncausal_relation')&&
+  (!r.conflict_group_id||uuid.test(r.conflict_group_id))&&!!r.temporal;
 }
-function validPage(r:Page,release:string,entity:string,time:TimeFilter,after:string|null){
+function validPage(r:Page,release:string,entity:string,time:TimeFilter,after:string|null,scope:Scope='all'){
  return r.release_id===release&&r.entity_id===entity&&r.as_of===(time.as_of??null)&&r.from===(time.from??null)&&r.to===(time.to??null)&&r.certainty===(time.certainty??'any')&&
   r.profile_semantics==='explicit_dated_assertions_only'&&r.identity_classification_asserted===false&&r.historical_change_asserted===false&&r.causality_asserted===false&&
-  r.knowledge_coverage==='not_assessed'&&Array.isArray(r.records)&&r.records.length<=25&&r.records.every(v=>validRow(v,entity))&&
+  r.knowledge_coverage==='not_assessed'&&r.scope===scope&&Array.isArray(r.records)&&r.records.length<=25&&r.records.every(v=>validRow(v,entity)&&
+   (scope==='all'||scope==='names'&&v.evidence_role==='dated_name'||scope==='relations'&&v.evidence_role==='explicit_noncausal_relation'||scope==='influence'&&v.evidence_role==='attributed_influence'||scope==='attestations'&&v.evidence_role==='explicit_attestation_link'))&&
   new Set(r.records.map(v=>v.version_id)).size===r.records.length&&r.complete===(r.next_after===null)&&
   (r.complete||!!r.next_after&&uuid.test(r.next_after)&&r.next_after!==after);
 }
-function Evidence({row,entity}:{row:RecordRow;entity:string}){
+function RegisteredAlternatives({release,row}:{release:string;row:RecordRow}){
+ const [open,setOpen]=useState(false),[records,setRecords]=useState<ConflictAlternative[]>([]),[count,setCount]=useState<number|null>(null),[error,setError]=useState('');
+ useEffect(()=>{
+  if(!open||!row.conflict_group_id)return;
+  const c=new AbortController();setRecords([]);setCount(null);setError('');
+  get<ConflictPage>('/api/v1/conflicts',{release,entity_id:row.subject_id,group_id:row.conflict_group_id},c.signal).then(r=>{
+   if(c.signal.aborted)return;
+   const g=r.conflicts[0];
+   if(r.release_id!==release||r.conflicts.length!==1||g.group_id!==row.conflict_group_id||g.alternative_count<2||
+    g.alternatives.some(a=>a.subject_id!==row.subject_id||a.predicate!==row.predicate))throw Error('invalid alternatives');
+   setCount(g.alternative_count);setRecords(g.alternatives);
+  }).catch(e=>{if(!c.signal.aborted)setError(e instanceof Error&&e.message==='HTTP 404'?'لا تتوفر حاليًا مجموعة روايات عامة متعددة.':'تعذر تحميل الروايات المسجلة.');});
+  return ()=>c.abort();
+ },[open,release,row.subject_id,row.predicate,row.conflict_group_id]);
+ return <div data-testid="profile-registered-alternatives">
+ <button className="secondary" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?'إخفاء الروايات المسجلة':'استكشف الروايات المسجلة'}</button>
+ {open&&<><p className="muted">مجموعة تعارض صريحة من الإصدار نفسه؛ قد تتضمن تواريخ خارج الزمن المختار. لا يعني اختلافها أن جميع الروايات متزامنة، ولا ترجيح آلي.</p>
+ {error?<p role="status">{error}</p>:count===null?<p role="status">جارٍ تحميل الروايات…</p>:<>
+ <p>{records.length} من {count} رواية عامة؛ {records.length<count?'الصفحة الأولى فقط':'جميع الروايات المتاحة في المجموعة'}</p>
+ <ul>{records.map(a=><li key={a.version_id}><p dir="auto">{a.object_text??a.object_id??'طرف معرفي'}</p><p>{a.temporal?.original_text??'لا تأريخ نصي معروض'}</p>{a.scientific_note&&<p>{a.scientific_note}</p>}{a.references?.map((r,i)=><p key={r.source_version_id+':'+i}>{r.title}{r.locator&&' · '+r.locator}{r.stance&&' · '+(stances[r.stance]??r.stance)}</p>)}</li>)}</ul></>}
+ </>}
+ </div>;
+}
+function Evidence({row,entity,release}:{row:RecordRow;entity:string;release:string}){
  const t=row.temporal;
- return <li data-testid="dated-profile-record" data-claim={row.claim_id} data-direction={row.direction}>
+ return <li data-testid="dated-profile-record" data-claim={row.claim_id} data-direction={row.direction} data-evidence-role={row.evidence_role}>
  <strong>{predicates[row.predicate]}</strong> · {row.direction==='self'?'علاقة ذاتية':row.direction==='out'?'الكيان موضوع الادعاء':'الكيان طرف العلاقة الواردة'}
  <p>موضوع الادعاء: <small dir="ltr">{row.subject_id}</small>{row.subject_id===entity?' (الكيان المختار)':''}</p>
  {row.object_id&&<p>الطرف الآخر في صياغة الادعاء: <small dir="ltr">{row.object_id}</small>{row.object_id===entity?' (الكيان المختار)':''}</p>}
@@ -57,26 +85,29 @@ function Evidence({row,entity}:{row:RecordRow;entity:string}){
  <p>النهاية: <span dir="ltr">{t.end_low??'—'} … {t.end_high??'—'}</span></p>
  <p className="muted">سنوات فلكية كما في السجل، لا تاريخ دقيق مستنتج.</p></details>}
  {row.scientific_note&&<p>{row.scientific_note}</p>}
- {row.predicate==='INFLUENCED'&&<p className="note">هذا ادعاء تأثير صريح؛ لا يثبت السببية بمجرد تسجيله أو مطابقته للزمن.</p>}
+ {row.evidence_role==='attributed_influence'&&<p className="note">هذا ادعاء تأثير صريح؛ لا يثبت السببية بمجرد تسجيله أو مطابقته للزمن.</p>}
+ {row.evidence_role==='explicit_noncausal_relation'&&<p className="muted">علاقة مسجلة صراحةً، تعرض في السياق دون اعتبارها عاملًا سببيًا.</p>}
+ {row.evidence_role==='explicit_attestation_link'&&<p className="muted">رابط إلى شاهد معرفي؛ لا يثبت وحده صحة التفسير.</p>}
  {!!row.references?.length&&<ul>{row.references.map((r,i)=><li key={r.source_version_id+':'+i}>{r.title}{r.locator&&<small>{r.locator}</small>}{r.stance&&<small>{stances[r.stance]??r.stance}</small>}</li>)}</ul>}
  {!row.references?.length&&<p className="muted">لا مراجع عامة معروضة لهذا السجل.</p>}
+ {row.conflict_group_id&&<RegisteredAlternatives key={row.conflict_group_id} row={row} release={release}/>}
  </li>;
 }
-function ProfileResults({release,entity,time}:Props){
+function ProfileResults({release,entity,time,scope}:Props&{scope:Scope}){
  const [records,setRecords]=useState<RecordRow[]>([]),[cursor,setCursor]=useState<string|null>(null);
  const [request,setRequest]=useState<{after:string|null;attempt:number}>({after:null,attempt:0});
  const [loading,setLoading]=useState(true),[error,setError]=useState(false),[started,setStarted]=useState(false),[complete,setComplete]=useState(false);
  const {as_of,from,to,certainty='any'}=time;
  useEffect(()=>{
   const c=new AbortController();setLoading(true);setError(false);
-  get<Page>('/api/v1/entities/'+encodeURIComponent(entity)+'/dated-profile',{release,as_of,from,to,certainty,after:request.after??undefined},c.signal).then(r=>{
+  get<Page>('/api/v1/entities/'+encodeURIComponent(entity)+'/dated-profile',{release,as_of,from,to,certainty,scope,after:request.after??undefined},c.signal).then(r=>{
    if(c.signal.aborted)return;
-   if(!validPage(r,release,entity,{as_of,from,to,certainty},request.after))throw Error('profile context mismatch');
+   if(!validPage(r,release,entity,{as_of,from,to,certainty},request.after,scope))throw Error('profile context mismatch');
    setRecords(prev=>[...prev,...r.records.filter(v=>!prev.some(p=>p.version_id===v.version_id))]);
    setCursor(r.next_after);setComplete(r.complete);setStarted(true);
   }).catch(()=>{if(!c.signal.aborted)setError(true)}).finally(()=>{if(!c.signal.aborted)setLoading(false)});
   return ()=>c.abort();
- },[release,entity,as_of,from,to,certainty,request]);
+ },[release,entity,as_of,from,to,certainty,scope,request]);
  return <>
  <p>الكيان: <small dir="ltr">{entity}</small></p>
  <p>المطابقة الزمنية: {certainty==='certain'?'مؤكدة ضمن الحدود المسجلة':certainty==='possible'?'محتملة ضمن الحدود المسجلة':'مؤكدة أو محتملة ضمن الحدود المسجلة'}</p>
@@ -84,7 +115,7 @@ function ProfileResults({release,entity,time}:Props){
  {complete&&!records.length&&<p>لا توجد شواهد مطابقة ضمن هذه الفئة والإصدار؛ لا يعني ذلك غياب الكيان أو الظاهرة.</p>}
  {Object.entries(dimensions).map(([key,label])=>{
   const group=records.filter(r=>r.dimension===key);
-  return group.length>0&&<section key={key} data-dimension={key}><h4>{label}</h4><ul className="items">{group.map(row=><Evidence key={row.version_id} row={row} entity={entity}/>)}</ul></section>;
+  return group.length>0&&<section key={key} data-dimension={key}><h4>{label}</h4><ul className="items">{group.map(row=><Evidence key={row.version_id} row={row} entity={entity} release={release}/>)}</ul></section>;
  })}
  {started&&<p className="muted">الأبعاد غير المعروضة لم تظهر فيها شواهد في الصفحات المحملة؛ لا تصنيف ثابت ولا درجة هوية أو استنتاج تحول.</p>}
  {error&&<p role="alert">تعذر تحميل ملف الشواهد المؤرخة أو مطابقة سياقه.</p>}
@@ -134,7 +165,7 @@ function ComparisonResults({release,entity,time,other}:Props&{other:TimeFilter})
  {!p.records.length&&<p>لا توجد شواهد مطابقة في الجانب المعروض؛ لا يعني ذلك غياب الكيان.</p>}
  {Object.entries(dimensions).map(([id,title])=>{
   const records=p.records.filter(v=>v.dimension===id);
-  return records.length>0&&<section key={id} data-dimension={id}><h5>{title}</h5><ul className="items">{records.map(row=><li key={row.version_id} data-shared={data.shared_observed_version_ids.includes(row.version_id)?'true':'false'}><small>{data.shared_observed_version_ids.includes(row.version_id)?'نسخة سجل مشتركة':'شوهد في هذا الجانب المعروض فقط'}</small><ul><Evidence row={row} entity={entity}/></ul></li>)}</ul></section>;
+  return records.length>0&&<section key={id} data-dimension={id}><h5>{title}</h5><ul className="items">{records.map(row=><li key={row.version_id} data-shared={data.shared_observed_version_ids.includes(row.version_id)?'true':'false'}><small>{data.shared_observed_version_ids.includes(row.version_id)?'نسخة سجل مشتركة':'شوهد في هذا الجانب المعروض فقط'}</small><ul><Evidence row={row} entity={entity} release={release}/></ul></li>)}</ul></section>;
  })}
  </section>)}</div>
  </>;
@@ -170,11 +201,11 @@ function EntityComparison(props:Props){
  </section>;
 }
 export default function DatedEntityProfile(props:Props){
- const [open,setOpen]=useState(false);
+ const [open,setOpen]=useState(false),[scope,setScope]=useState<Scope>('all');
  return <section aria-label="ملف شواهد الكيان المؤرخة" data-testid="dated-entity-profile">
  <h3>ملف الهوية عبر الشواهد المؤرخة</h3>
  <p className="muted">ادعاءات صريحة مرتبطة بالكيان، وليست جميعها عن موضع الخلية أو حضور الكيان فيها. لا تُنسب الأسماء غير المؤرخة إلى الزمن، ولا تدل مطابقة الفترة على الاستمرار طوالها. هذا العرض ليس حكمًا على الهوية ولا إثباتًا للسبب.</p>
  <button className="secondary" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?'إخفاء ملف الشواهد المؤرخة':'استكشف ملف الشواهد المؤرخة'}</button>
- {open&&<><ProfileResults key={JSON.stringify([props.release,props.entity,props.time])} {...props}/><EntityComparison key={'compare:'+JSON.stringify([props.release,props.entity,props.time])} {...props}/></>}
+ {open&&<><label>عدسة الشواهد والعوامل<select aria-label="عدسة الشواهد والعوامل" value={scope} onChange={e=>setScope(e.target.value as Scope)}>{Object.entries(scopeLabels).map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label><p className="muted">العدسة تستعمل نوع الادعاء المسجل، لا تستنتج تفسيرًا أو فرضية من النص أو من موقف المرجع. المقارنة الزمنية تشمل جميع أنواع الشواهد.</p><ProfileResults key={JSON.stringify([props.release,props.entity,props.time,scope])} {...props} scope={scope}/><EntityComparison key={'compare:'+JSON.stringify([props.release,props.entity,props.time])} {...props}/></>}
  </section>;
 }

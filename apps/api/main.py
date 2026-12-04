@@ -382,13 +382,23 @@ IDENTITY_DIMENSIONS = {
 }
 
 
+PROFILE_SCOPES = {
+    "all": tuple(IDENTITY_DIMENSIONS),
+    "names": ("NAME",),
+    "relations": tuple(p for p in IDENTITY_DIMENSIONS if p not in ("NAME","INFLUENCED","ATTESTED_BY")),
+    "influence": ("INFLUENCED",),
+    "attestations": ("ATTESTED_BY",),
+}
+
+
 @app.get("/api/v1/entities/{entity_id}/dated-profile")
 def dated_entity_profile(entity_id: UUID, release: UUID,
                          as_of: str | None=Query(None,max_length=32),
                          start: str | None=Query(None,alias="from",max_length=32),
                          end: str | None=Query(None,alias="to",max_length=32),
                          certainty: Literal["any","possible","certain"]="any",
-                         after: UUID | None=None, limit: int=Query(25,ge=1,le=50)):
+                         after: UUID | None=None, limit: int=Query(25,ge=1,le=50),
+                         scope: Literal["all","names","relations","influence","attestations"]="all"):
     """Bounded explicit dated assertions about an entity, not an identity verdict.
 
     No article anchors, inferred relations, undated names, private tables or
@@ -399,15 +409,15 @@ def dated_entity_profile(entity_id: UUID, release: UUID,
         raise HTTPException(422,"time_required")
     with reader() as conn:
         rid=resolve_release(conn,release)
-        return _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,after,limit)
+        return _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,after,limit,scope)
 
 
-def _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,after,limit):
+def _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,after,limit,scope="all"):
     where=["release_id=%s",
            "payload->>'predicate'=ANY(%s::text[])",
            "(payload->>'subject_id'=%s OR (payload->>'predicate'<>'NAME' AND payload->>'object_id'=%s))",
            "public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"]
-    args=[rid,list(IDENTITY_DIMENSIONS),str(entity_id),str(entity_id),*bounds,
+    args=[rid,list(PROFILE_SCOPES[scope]),str(entity_id),str(entity_id),*bounds,
           ["possible","certain"] if certainty=="any" else [certainty]]
     if after is not None:
         where.append("version_id>%s");args.append(after)
@@ -420,15 +430,19 @@ def _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,afte
         outgoing=p["subject_id"]==str(entity_id)
         incoming=p.get("object_id")==str(entity_id)
         r={k:p[k] for k in ("claim_id","version_id","subject_id","predicate","object_id",
-                            "object_text","language","scientific_note","temporal","references") if k in p}
+                            "object_text","language","scientific_note","temporal","references","conflict_group_id") if k in p}
+        # Preserve public evidence stances, not internal justification or review states.
         r.update(dimension=IDENTITY_DIMENSIONS[pred],
+                 evidence_role="dated_name" if pred=="NAME" else
+                 "attributed_influence" if pred=="INFLUENCED" else
+                 "explicit_attestation_link" if pred=="ATTESTED_BY" else "explicit_noncausal_relation",
                  direction="self" if outgoing and incoming else "out" if outgoing else "in",
                  interpretation="explicit_name_claim" if pred=="NAME" else
                  "explicit_influence_claim_not_causal_proof" if pred=="INFLUENCED" else "explicit_relation_claim")
         records.append(r)
     cursor=str(rows[limit-1]["version_id"]) if len(rows)>limit else None
     return {"release_id":str(rid),"entity_id":str(entity_id),"as_of":as_of,"from":start,"to":end,
-            "certainty":certainty,"records":records,"next_after":cursor,"complete":cursor is None,
+            "certainty":certainty,"scope":scope,"records":records,"next_after":cursor,"complete":cursor is None,
             "profile_semantics":"explicit_dated_assertions_only",
             "identity_classification_asserted":False,"historical_change_asserted":False,
             "causality_asserted":False,"knowledge_coverage":"not_assessed"}
