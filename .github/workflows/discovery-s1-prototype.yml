@@ -4,6 +4,16 @@ on:
     branches: [main]
     paths:
       - 'docs/prototypes/discovery-first-s1.html'
+      - 'docs/prototypes/discovery-phenomenon-d11g.*'
+      - 'apps/web/tests/discovery-d11g-check.mjs'
+      - 'pipelines/census_measurement_candidate.py'
+      - 'pipelines/measurement_candidate.py'
+      - 'pipelines/census_transformation_review.py'
+      - 'data/discovery/transformation-census-1974-1992.v1.json'
+      - 'data/discovery/h3-domestic-baljurashi-census-hejaz.v1.json'
+      - 'data/discovery/satac-scope-*.json'
+      - 'data/migration_samples/foundation_knowledge.v1.json'
+      - 'ontology/knowledge_definitions.v1.json'
       - 'apps/web/tests/discovery-s1-check.mjs'
       - 'data/migration_samples/heritage_connections.v1.json'
       - 'data/migration_samples/landscape_prehistory.v1.json'
@@ -26,6 +36,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: node tests/discovery-s1-check.mjs
+      - run: node tests/discovery-d11g-check.mjs
