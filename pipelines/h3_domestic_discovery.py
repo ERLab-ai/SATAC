@@ -28,7 +28,8 @@ MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.j
              MANIFEST.with_name("h3-domestic-qassim-falah-manuscripts.v1.json"),
              MANIFEST.with_name("h3-domestic-wolf-falconry-sadu.v1.json"),
              MANIFEST.with_name("h3-domestic-baljurashi-census-hejaz.v1.json"),
-             MANIFEST.with_name("h3-domestic-coffee-terraces-wajh.v1.json"))
+             MANIFEST.with_name("h3-domestic-coffee-terraces-wajh.v1.json"),
+             MANIFEST.with_name("h3-domestic-asha-abraha-jazm.v1.json"))
 
 
 EXTERNAL_MANIFEST = MANIFEST.with_name("h3-external-kufa-san-francisco.v1.json")
