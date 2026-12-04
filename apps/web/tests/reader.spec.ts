@@ -75,3 +75,52 @@ test('editorial discovery reuses release-scoped article references and explains 
  await expect(discovery).toHaveCount(0);
  await expect(panel.locator('.article-reader')).toHaveCount(0);
 });
+
+test('mustatil discovery uses the released architectural description and follows existing excavation and herding references',async({page,request})=>{
+ const release='a3700000-0000-4000-8000-000000000001';
+ const load=async(id:string)=>{
+  const r=await request.get('/api/v1/articles/'+id,{params:{release,include_inbound:'true',include_related_anchors:'true'}});
+  expect(r.ok()).toBeTruthy();return r.json();
+ };
+ const source=await load('mustatils_landscape'),excavation=await load('khaybar_mustatil_excavations'),herding=await load('neolithic_herding');
+ await page.goto('/?view=discovery&release='+release+'&scene=deep');
+ const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+ await magazine.getByTestId('discovery-mustatils_landscape').getByRole('button',{name:/اكتشف المزيد/}).click();
+ const panel=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(panel.locator('.article-title')).toHaveText(source.article.title);
+ const visual=panel.getByTestId('mustatil-reading-visual');
+ await expect(visual.getByRole('img')).toBeVisible();
+ await expect(visual).toContainText('ليس مسقطًا لمنشأة معينة');
+ await expect(visual).toContainText('ولا يكفي التشابه الهندسي');
+ const inbound=panel.getByRole('region',{name:'اقرأ أيضًا'});
+ await inbound.getByRole('button',{name:excavation.article.title,exact:true}).click();
+ await expect(panel.locator('.article-title')).toHaveText(excavation.article.title);
+ await panel.getByRole('region',{name:'موضوعات مرتبطة'}).getByRole('button',{name:herding.article.title,exact:true}).click();
+ await expect(panel.locator('.article-title')).toHaveText(herding.article.title);
+ await expect(panel.getByTestId('mustatil-reading-visual')).toHaveCount(0);
+ await panel.getByRole('button',{name:'العودة إلى المجلة'}).click();
+ await expect(magazine.getByRole('button',{name:'ذاكرة الإنسان',exact:true})).toHaveAttribute('aria-pressed','true');
+ // A changed passage in the read response must not leave the illustrative layout.
+ await page.route('**/api/v1/articles/mustatils_landscape?**',r=>r.fulfill({json:{...source,article:{...source.article,sections:source.article.sections.filter((s:{title:string})=>s.title!=='مخطط معماري')}}}));
+ await magazine.getByTestId('discovery-mustatils_landscape').getByRole('button',{name:/اكتشف المزيد/}).click();
+ await expect(panel.locator('.article-title')).toHaveText(source.article.title);
+ await expect(panel.getByTestId('mustatil-reading-visual')).toHaveCount(0);
+});
+test('early writing reader compares inscription date and material dating without fabricating glyphs',async({page,request})=>{
+ const release='a3700000-0000-4000-8000-000000000001';
+ const r=await request.get('/api/v1/articles/early_arabic_writing',{params:{release,include_inbound:'true',include_related_anchors:'true'}});
+ expect(r.ok()).toBeTruthy();const source=await r.json();
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?view=discovery&release='+release+'&article=early_arabic_writing');
+ const panel=page.getByRole('complementary',{name:'الموسوعة'}),visual=panel.getByTestId('writing-reading-visual');
+ await expect(panel.locator('.article-title')).toHaveText(source.article.title);
+ await expect(visual).toContainText(source.article.sections.find((s:{title:string})=>s.title==='نقش زهير').text);
+ await expect(visual).toContainText(source.article.sections.find((s:{title:string})=>s.title==='المخطوط ومادة الكتابة').text);
+ await expect(visual).toContainText('لا سلسلة انتقال خطي');
+ await expect(visual.locator('svg,img')).toHaveCount(0);
+ await expect(panel.getByRole('heading',{name:'مراجع المقال'})).toBeVisible();
+ await page.route('**/api/v1/articles/early_arabic_writing?**',r=>r.fulfill({json:{...source,article:{...source.article,sections:source.article.sections.filter((s:{title:string})=>s.title!=='المخطوط ومادة الكتابة')}}}));
+ await page.reload();
+ await expect(panel.locator('.article-title')).toHaveText(source.article.title);
+ await expect(visual).toHaveCount(0);
+});
