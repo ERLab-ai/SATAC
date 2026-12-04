@@ -169,7 +169,7 @@ def parse_bbox(value):
     return parts
 
 
-def query_claims(conn, release, after, limit, bounds, certainty, entity=None, direction="both", predicate=None, bbox=None, lens=None):
+def query_claims(conn, release, after, limit, bounds, certainty, entity=None, direction="both", predicate=None, bbox=None, lens=None, exclude_observations=False):
     if after is not None and release is None:
         raise HTTPException(422, "pagination_requires_release")
     rid = resolve_release(conn, release)
@@ -178,8 +178,11 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
     if after is not None:
         conditions.append("version_id>%s")
         args.append(after)
+    # A structured quantitative observation is neither a binary relation nor a map extent.
+    if bbox is not None or exclude_observations:
+        conditions.append("payload->>'predicate'<>'OBSERVATION'")
     if entity is not None:
-        conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC')")
+        conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC','OBSERVATION')")
         if direction == "out":
             conditions.append("payload->>'subject_id'=%s")
             args.append(str(entity))
@@ -883,7 +886,7 @@ def _dated_extent_page(conn, cell, info, release, after, limit, bounds, certaint
         raise HTTPException(422,"extent_model_unsupported_cell")
     # No planar bbox prefilter: it could miss a great-circle edge.
     # Page dated public claim versions (not just matches) with bounded work.
-    rid,rows,cursor=query_claims(conn,rid,after,limit,bounds,certainty)
+    rid,rows,cursor=query_claims(conn,rid,after,limit,bounds,certainty,exclude_observations=True)
     payloads=[decode_payload(row["raw"]) for row in rows]
     owners=[];geometries=[]
     for i,p in enumerate(payloads):
