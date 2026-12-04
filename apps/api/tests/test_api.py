@@ -69,6 +69,51 @@ class ApiIntegration(unittest.TestCase):
         self.assertEqual(ids(as_of="550",certainty="certain"),[C1])
         self.assertEqual(ids(**{"from":"600","to":"650"}),[C1])
 
+    def test_dated_entity_profile(self):
+        place="00000000-0000-0000-0000-000000000002"
+        path="/api/v1/entities/"+place+"/dated-profile"
+        params={"release":R1,"as_of":"550","certainty":"certain"}
+        r=self.get(path,params)
+        self.assertEqual(r["release_id"],R1)
+        self.assertEqual(r["entity_id"],place)
+        self.assertEqual(r["profile_semantics"],"explicit_dated_assertions_only")
+        self.assertEqual(r["knowledge_coverage"],"not_assessed")
+        for k in ("identity_classification_asserted","historical_change_asserted","causality_asserted"):
+            self.assertFalse(r[k])
+        self.assertEqual(len(r["records"]),1)
+        row=r["records"][0]
+        self.assertEqual((row["claim_id"],row["predicate"],row["direction"],row["dimension"]),
+                         (C1,"BORN_IN","in","people_and_settlement"))
+        self.assertEqual(row["subject_id"],P)
+        self.assertEqual(row["object_id"],place)
+        self.assertNotIn("geometries",row)
+        self.assertNotIn("publication_status",row)
+        self.assertTrue(r["complete"])
+        self.assertEqual(self.get(path,{**params,"as_of":"700"})["records"],[])
+        self.assertEqual(self.get(path,{**params,"as_of":"450"})["records"],[])
+        self.assertEqual(len(self.get(path,{**params,"as_of":"450","certainty":"possible"})["records"]),1)
+        other="/api/v1/entities/00000000-0000-0000-0000-000000000003/dated-profile"
+        deep="-999999999999999999999999999999"
+        record=self.get(other,{"release":R1,"as_of":deep})["records"][0]
+        self.assertEqual(record["claim_id"],C2)
+        self.assertEqual(record["temporal"]["start_low"],deep)
+        self.assertEqual([x["title"] for x in record["references"]],["Example source"])
+        self.assertEqual(record["references"][0]["stance"],"context")
+        self.assertEqual(self.get(other,params)["records"],[]) # withdrawn C3 cannot reappear
+        person="/api/v1/entities/"+P+"/dated-profile"
+        wide={"release":R1,"from":deep,"to":"650","limit":1}
+        page=self.get(person,wide)
+        self.assertFalse(page["complete"])
+        self.assertEqual(page["records"][0]["direction"],"out")
+        second=self.get(person,{**wide,"after":page["next_after"]})
+        self.assertTrue(second["complete"])
+        self.assertEqual({page["records"][0]["claim_id"],second["records"][0]["claim_id"]},{C1,C2})
+        self.get(path,{"release":R1},422)
+        self.get(path,{**params,"from":"501","to":"600"},422)
+        self.get(path,{**params,"limit":51},422)
+        self.get(path,{"as_of":"550"},422)
+        self.get(path,{**params,"release":"40000000-0000-0000-0000-000000000099"},404)
+
     def test_keyset_and_direction(self):
         r=self.get("/api/v1/relations",{"entity_id":P,"direction":"out","limit":1,"max_depth":1})
         self.assertEqual([x["claim_id"] for x in r["claims"]],[C1])

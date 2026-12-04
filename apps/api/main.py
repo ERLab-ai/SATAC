@@ -363,6 +363,73 @@ def scientific_conflicts(entity_id: UUID, release: UUID | None=None,
             "next_after":str(groups[limit-1]["group_id"]) if len(groups)>limit else None}
 
 
+# Candidate D10 projection: classify explicit public assertions, never infer identity.
+IDENTITY_DIMENSIONS = {
+    "NAME":"names",
+    "LOCATED_IN":"spatial_context",
+    "BORN_IN":"people_and_settlement",
+    "LIVED_IN":"people_and_settlement",
+    "TRAVELED_TO":"mobility_and_connections",
+    "TRADED_WITH":"economy_and_connections",
+    "GOVERNED_BY":"authority_and_institutions",
+    "FOUNDED":"founding_and_institutions",
+    "AUTHORED":"works_and_culture",
+    "STUDIED_UNDER":"knowledge_transmission",
+    "PARTICIPATED_IN":"events_and_participation",
+    "CONNECTED_TO":"explicit_connections",
+    "INFLUENCED":"attributed_influence",
+    "ATTESTED_BY":"attestations",
+}
+
+
+@app.get("/api/v1/entities/{entity_id}/dated-profile")
+def dated_entity_profile(entity_id: UUID, release: UUID,
+                         as_of: str | None=Query(None,max_length=32),
+                         start: str | None=Query(None,alias="from",max_length=32),
+                         end: str | None=Query(None,alias="to",max_length=32),
+                         certainty: Literal["any","possible","certain"]="any",
+                         after: UUID | None=None, limit: int=Query(25,ge=1,le=50)):
+    """Bounded explicit dated assertions about an entity, not an identity verdict.
+
+    No article anchors, inferred relations, undated names, private tables or
+    geometry-derived attribution. Empty results do not establish entity absence.
+    """
+    bounds=time_range(as_of,start,end,certainty)
+    if bounds is None:
+        raise HTTPException(422,"time_required")
+    where=["release_id=%s",
+           "payload->>'predicate'=ANY(%s::text[])",
+           "(payload->>'subject_id'=%s OR (payload->>'predicate'<>'NAME' AND payload->>'object_id'=%s))",
+           "public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"]
+    with reader() as conn:
+        rid=resolve_release(conn,release)
+        args=[rid,list(IDENTITY_DIMENSIONS),str(entity_id),str(entity_id),*bounds,
+              ["possible","certain"] if certainty=="any" else [certainty]]
+        if after is not None:
+            where.append("version_id>%s");args.append(after)
+        rows=conn.execute("SELECT version_id,payload::text AS raw FROM public_read.release_claims WHERE "+
+                          " AND ".join(where)+" ORDER BY version_id LIMIT %s",[*args,limit+1]).fetchall()
+    records=[]
+    for row in rows[:limit]:
+        p=decode_payload(row["raw"])
+        pred=p["predicate"]
+        outgoing=p["subject_id"]==str(entity_id)
+        incoming=p.get("object_id")==str(entity_id)
+        r={k:p[k] for k in ("claim_id","version_id","subject_id","predicate","object_id",
+                            "object_text","language","scientific_note","temporal","references") if k in p}
+        r.update(dimension=IDENTITY_DIMENSIONS[pred],
+                 direction="self" if outgoing and incoming else "out" if outgoing else "in",
+                 interpretation="explicit_name_claim" if pred=="NAME" else
+                 "explicit_influence_claim_not_causal_proof" if pred=="INFLUENCED" else "explicit_relation_claim")
+        records.append(r)
+    cursor=str(rows[limit-1]["version_id"]) if len(rows)>limit else None
+    return {"release_id":str(rid),"entity_id":str(entity_id),"as_of":as_of,"from":start,"to":end,
+            "certainty":certainty,"records":records,"next_after":cursor,"complete":cursor is None,
+            "profile_semantics":"explicit_dated_assertions_only",
+            "identity_classification_asserted":False,"historical_change_asserted":False,
+            "causality_asserted":False,"knowledge_coverage":"not_assessed"}
+
+
 @app.get("/api/v1/relations")
 def relations(entity_id: UUID, direction: Literal["in","out","both"]="both", predicate: str | None=Query(None,max_length=64),
               release: UUID | None=None, after: UUID | None=None, limit: int=Query(50,ge=1,le=200),
