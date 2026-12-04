@@ -66,7 +66,7 @@ class ScopeRevisionTests(unittest.TestCase):
     def test_dispatch_budget_never_discards_later_topics(self):
         # Synthetic additional plans exercise the >24 boundary; not research data.
         data=json.loads(active_policy_path().read_bytes())
-        for i in range(5):
+        for i in range(7):
             s=copy.deepcopy(data["domestic"][-1])
             s.update(id="fixture-budget-"+str(i),query="synthetic fixture "+str(i))
             data["domestic"].append(s)
@@ -77,9 +77,9 @@ class ScopeRevisionTests(unittest.TestCase):
                 r=next_cycle(limit=6)
             self.assertEqual(len(r["selected"]),6)
             self.assertEqual(len(r["budget_deferred"]),1)
-            self.assertEqual(len(r["recorded_topic_queries"]),39)
-            self.assertEqual([p["seed_id"] for p in (r["selected"]+r["budget_deferred"])[-2:]],
-                             ["kufa-pilgrimage","san-francisco-diplomacy"])
+            self.assertEqual(len(r["recorded_topic_queries"]),41)
+            self.assertEqual([p["seed_id"] for p in (r["selected"]+r["budget_deferred"])],
+                             ["fixture-budget-"+str(i) for i in range(7)])
 
     def test_mixed_registered_revisions_replay(self):
         # Temporary test-only copy: simulates a later batch under the new scope;

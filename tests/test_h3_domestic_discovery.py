@@ -34,13 +34,14 @@ class DomesticDiscoveryTests(unittest.TestCase):
     def test_active_cycle_does_not_repeat_recorded_seed_queries(self):
         r=next_cycle()
         self.assertEqual(r,active_report())
-        self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["kufa-pilgrimage","san-francisco-diplomacy"])
-        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade","asir-juniper-change","shamal-weather","shield-earth-history","wajid-palaeolandscape","habawnah-watercourses","jazan-tectonics","qassim-rock-units","falah-education","hejaz-manuscripts","wolf-fauna","falconry-living-heritage","sadu-crafts","baljurashi-settlement","census-population","hejaz-migration","khawlani-agriculture","tabuk-landforms","wajh-maritime"})
+        self.assertEqual(r["selected"],[])
+        self.assertEqual(r["recorded_external_runs"],2)
+        self.assertEqual(r["recorded_external_query_texts"],2)
+        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade","asir-juniper-change","shamal-weather","shield-earth-history","wajid-palaeolandscape","habawnah-watercourses","jazan-tectonics","qassim-rock-units","falah-education","hejaz-manuscripts","wolf-fauna","falconry-living-heritage","sadu-crafts","baljurashi-settlement","census-population","hejaz-migration","khawlani-agriculture","tabuk-landforms","wajh-maritime","kufa-pilgrimage","san-francisco-diplomacy"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
         self.assertEqual(r["recorded_domestic_runs"],39)
         self.assertEqual(len(r["budget_deferred"]),0)
-        self.assertEqual([p["seed_id"] for p in r["selected"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual([p["seed_id"] for p in r["recorded_topic_queries"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
         self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),41)
         self.assertEqual(r["new_searches_executed"],0)
         self.assertEqual(next_cycle(limit=2)["selected"],r["selected"][:2])
@@ -189,7 +190,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
         path=policy_for_blob("5b28dedaa8d6636fb75fe839556f92bb599e3a00")
         with patch("pipelines.h3_domestic_discovery.active_policy_path",return_value=path):
             queue=next_cycle()
-            self.assertEqual([x["scope"] for x in queue["selected"]],["regional","global"])
+            self.assertEqual(queue["selected"],[])
             self.assertEqual(queue["budget_deferred"],[])
             self.assertEqual(next_cycle(limit=1)["budget_deferred"],queue["selected"][1:])
 
@@ -346,5 +347,5 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(r["canonical_writes"],0)
         self.assertEqual(r["local_tasks_completed"],0)
         queue=next_cycle()
-        self.assertEqual([x["scope"] for x in queue["selected"]],["regional","global"])
+        self.assertEqual(queue["selected"],[])
         self.assertEqual(queue["budget_deferred"],[])
