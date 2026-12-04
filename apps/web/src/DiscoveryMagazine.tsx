@@ -1,6 +1,7 @@
 import {useEffect,useMemo,useState} from 'react';
 import {get,type ArticleSummary,type Release} from './api';
 import {eraLabels} from './legacyVisuals';
+import {placeDefinitions} from './placeDefinitions';
 import DiscoveryChronology,{timeWindows,calendarWindowBounds,type DiscoveryWindow} from './DiscoveryChronology';
 
 // Editorial entry points only: no embedded article facts or historical geometry.
@@ -31,7 +32,7 @@ function ordered(rows:ArticleSummary[]){
  return [...selected,...rest];
 }
 type State={status:'loading'|'error'|'ready';rows:ArticleSummary[]};
-export default function DiscoveryMagazine({release,releases,onRelease,scene,onScene,window,onWindow,onYear,onPeriod,onJourneys,onArticle,onAtlas,onClose}:{release:string;onJourneys?:()=>void;releases:Release[];onRelease:(id:string)=>void;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;window:DiscoveryWindow;onWindow:(window:DiscoveryWindow)=>void;onYear:(year:number)=>void;onPeriod:(window:DiscoveryWindow)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
+export default function DiscoveryMagazine({release,releases,onRelease,scene,onScene,lens,onLens,window,onWindow,onYear,onPeriod,onJourneys,onArticle,onAtlas,onClose}:{release:string;onJourneys?:()=>void;releases:Release[];onRelease:(id:string)=>void;scene:DiscoveryScene;onScene:(scene:DiscoveryScene)=>void;lens:string;onLens:(lens:string)=>void;window:DiscoveryWindow;onWindow:(window:DiscoveryWindow)=>void;onYear:(year:number)=>void;onPeriod:(window:DiscoveryWindow)=>void;onArticle:(id:string)=>void;onAtlas:()=>void;onClose:()=>void}){
  const [state,setState]=useState<State>({status:'loading',rows:[]});
  const [retry,setRetry]=useState(0),[limit,setLimit]=useState(PAGE);
  useEffect(()=>{
@@ -44,8 +45,11 @@ export default function DiscoveryMagazine({release,releases,onRelease,scene,onSc
    }).catch(()=>{if(!c.signal.aborted)setState({status:'error',rows:[]});});
    return ()=>c.abort();
  },[release,retry,window]);
- useEffect(()=>{setLimit(PAGE);},[scene]);
- const rows=useMemo(()=>ordered(state.rows.filter(row=>scene==='all'||row.eras.includes(scene))),[state.rows,scene]);
+ useEffect(()=>{setLimit(PAGE);},[scene,lens,window]);
+ // Same published category mapping as the H3 reference card; no extra read.
+ const sceneRows=useMemo(()=>state.rows.filter(row=>scene==='all'||row.eras.includes(scene)),[state.rows,scene]);
+ const rows=useMemo(()=>ordered(sceneRows.filter(row=>lens==='all'||(placeDefinitions.category_roots[row.category]??[]).includes(lens))),[sceneRows,lens]);
+ const lensLabel=placeDefinitions.domains.find(d=>d.id===lens)?.label;
  return <aside className="discovery-magazine floating-panel" aria-label="مجلة الاكتشاف">
   <button className="panel-close" aria-label="إغلاق المجلة" onClick={onClose}>×</button>
   <h2 id="discovery-heading" tabIndex={-1}>مجلة الاكتشاف</h2>
@@ -55,6 +59,8 @@ export default function DiscoveryMagazine({release,releases,onRelease,scene,onSc
   <p>ابدأ بقصة أو موضوع، أو اختر مشهدًا من مشاهد المعرفة. لا تحتاج إلى البحث عن اسم.</p>
   <nav aria-label="مشاهد المجلة" className="discovery-scenes">{scenes.map(value=><button key={value} aria-pressed={!window&&scene===value} onClick={()=>onScene(value)}>{eraLabels[value]}</button>)}</nav>
   <p className="muted">المشاهد تصنيفات تحريرية، وليست فترات وقوع تاريخية دقيقة.</p>
+  {!window&&<label>عدسة المعرفة في المشهد<select aria-label="عدسة معرفة المجلة" value={lens} onChange={e=>onLens(e.target.value)}><option value="all">جميع المجالات</option>{placeDefinitions.domains.map(d=><option key={d.id} value={d.id}>{d.label}</option>)}</select></label>}
+  {window&&lens!=='all'&&<p className="muted">تبقى عدسة {lensLabel} محفوظة للمشاهد الموضوعية وبطاقة المكان؛ لا تصفّي الشواهد الزمنية هنا.</p>}
   <label className="discovery-time-control">استكشف الشواهد عبر الزمن<select aria-label="نافذة الاكتشاف الزمنية" value={window} onChange={e=>onWindow(e.target.value as DiscoveryWindow)}><option value="">المشاهد الموضوعية</option>{timeWindows.map(w=><option key={w.id} value={w.id}>{w.label}</option>)}</select></label>
   <button className="secondary" onClick={onAtlas}>اكتشف المكان على الأطلس</button>
   {onJourneys&&<button className="secondary" disabled={!release} onClick={onJourneys}>استكشف الرحلات الموضوعية</button>}
@@ -64,12 +70,14 @@ export default function DiscoveryMagazine({release,releases,onRelease,scene,onSc
   {state.status==='loading'&&<p role="status">جارٍ استرجاع المعرفة المتاحة في الإصدار…</p>}
   {state.status==='error'&&<div role="alert"><p>تعذر تحميل مواد المجلة.</p><button onClick={()=>setRetry(v=>v+1)}>إعادة المحاولة</button></div>}
   {state.status==='ready'&&<>
-    <p role="status">{rows.length?'مواد مختارة من المعرفة المتاحة':'لا توجد مواد متاحة في هذا المشهد.'}</p>
+    <p role="status" data-testid="magazine-topic-count">{rows.length} موضوعًا من المواد المسترجعة</p>
+    {!rows.length&&<p>لا توجد مواد مطابقة في العينة المتاحة لهذا المشهد والعدسة؛ لا يعني ذلك غياب المعرفة.</p>}
     <div className="discovery-grid">{rows.slice(0,limit).map(row=><article key={row.id} data-testid={'discovery-'+row.id}>
       <p className="eyebrow">{row.category}</p>
       {questions[row.id]&&<h3>{questions[row.id]}</h3>}
       <h3 className="discovery-title">{row.title}</h3>
       <p>{row.summary}</p>
+      <p className="muted" data-testid="magazine-discovery-reason">{questions[row.id]?'مدخل تحريري مختار':lens==='all'?'تنويع موضوعات المشهد':'تصنيف مرتبط بعدسة '+lensLabel}{scene!=='all'?' · '+eraLabels[scene]:''}{lens!=='all'&&questions[row.id]?' · '+lensLabel:''}</p>
       <button onClick={()=>onArticle(row.id)}>اكتشف المزيد<span className="discovery-sr">: {row.title}</span></button>
     </article>)}</div>
     {rows.length>limit&&<button onClick={()=>setLimit(v=>v+PAGE)}>اكتشف مواد أخرى</button>}
