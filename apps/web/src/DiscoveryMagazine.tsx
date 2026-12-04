@@ -12,6 +12,7 @@ const questions:Record<string,string>={
  lakhmid_hira:'كيف التقت ثقافات البادية والمدن؟',
  himyar_aksum:'كيف ارتبطت ضفتا البحر الأحمر؟',
  early_arabic_writing:'كيف تطورت وسائل حفظ المعرفة بالكتابة؟',
+ hajr_yamama:'كيف نقرأ أسماء المواضع والأقاليم عبر الزمن؟',
 };
 const preferred=Object.keys(questions);
 export type DiscoveryScene='all'|'deep'|'ancient'|'islamic'|'states'|'modern';

@@ -110,3 +110,29 @@ test('magazine and atlas share the existing knowledge lens without additional li
  await expect(place.getByLabel('عدسة معرفة H3')).toHaveValue('water');
  await expect.poll(()=>new URL(page.url()).searchParams.get('lens')).toBe('water');
 });
+
+test('Yamama discovery opens a real geographical context, not an unavailable poem',async({page,request})=>{
+ const res=await request.get('/api/v1/articles/hajr_yamama',{params:{release:rich,include_inbound:'true',include_related_anchors:'true'}});
+ expect(res.ok()).toBeTruthy();const source=await res.json();
+ expect(source.article.related).toContain('wadi_hanifa');
+ await page.goto('/?view=discovery&release='+rich+'&scene=ancient&lens=human');
+ const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+ const card=magazine.getByTestId('discovery-hajr_yamama');
+ await expect(card).toContainText('كيف نقرأ أسماء المواضع والأقاليم عبر الزمن؟');
+ await expect(card).toContainText(source.article.summary);
+ await card.getByRole('button',{name:/اكتشف المزيد/}).click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(reader.locator('.article-title')).toHaveText(source.article.title);
+ await expect(reader).toContainText(source.article.sections.find((s:{title:string})=>s.title==='المدينة والإقليم').text);
+ const target=source.related_topics.find((r:{id:string})=>r.id==='wadi_hanifa');
+ expect(target).toBeTruthy();
+ await reader.getByRole('region',{name:'موضوعات مرتبطة'}).getByRole('button',{name:target.title,exact:true}).click();
+ await expect(reader.locator('.article-title')).toHaveText(target.title);
+ await reader.getByRole('button',{name:'العودة إلى المجلة'}).click();
+ await expect(magazine.getByLabel('عدسة معرفة المجلة')).toHaveValue('human');
+ await expect(card).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('scene')).toBe('ancient');
+ await magazine.getByLabel('إصدار المجلة').selectOption(early);
+ await expect(magazine.getByTestId('magazine-topic-count')).toBeVisible();
+ await expect(card).toHaveCount(0);
+});
