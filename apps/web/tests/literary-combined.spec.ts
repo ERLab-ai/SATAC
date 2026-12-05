@@ -237,7 +237,11 @@ for(const spec of [
    await expect(reader.getByTestId('journey-reader-context')).toContainText('المحطة '+(step+1)+' من');
    if(step===0){
     const links=reader.getByTestId('article-knowledge');
-    await links.getByRole('button',{name:spec.entity}).click();
+    // Match the entity name at the start, not the shared section label.
+    const entityName=spec.entity.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    const entityButton=links.getByRole('button',{name:new RegExp('^'+entityName+'\\s')});
+    await expect(entityButton).toHaveCount(1);
+    await entityButton.click();
     const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
     await expect(card.getByRole('heading',{name:spec.entity,exact:true})).toBeVisible();
     await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();

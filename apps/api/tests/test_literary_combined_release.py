@@ -123,6 +123,9 @@ class CombinedLiteraryRelease(unittest.TestCase):
             editorial_versions=stage_journeys(conn,members)
             self.assertEqual(editorial_versions,stage_journeys(conn,members))
             self.assertEqual(len(set(editorial_versions)),3)
+            # Existing ordinals must not be admitted a second time.
+            with self.assertRaisesRegex(ValueError,"journey ordinal already in proposed release"):
+                stage_journeys(conn,members+editorial_versions)
             self.assertFalse(set(editorial_versions)&set(members))
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)

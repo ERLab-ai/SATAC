@@ -5,7 +5,6 @@ from pathlib import Path
 from pipelines.article_catalog import iter_catalog, read_legacy
 from pipelines.h3_domestic_discovery import MANIFESTS
 from pipelines.h3_growth import digest
-from pipelines.import_genesis_places import uid
 from pipelines.multidomain_editorial import LIBRARY, LIBRARY_SECTION
 
 DATA=Path(__file__).resolve().parents[1]/"data/discovery/cultural-journeys.v1.json"
@@ -46,6 +45,8 @@ def stage(conn, proposed_members):
     Evidence is contextual reuse of the existing article evidence, not proof
     that the stations are historically connected.
     """
+    from pipelines.import_genesis_places import uid
+
     rows=report()["journeys"]
     slugs=sorted({b["article_id"] for row in rows for b in row["basis"]})
     claims=[uid("article-claim:"+slug) for slug in slugs]
