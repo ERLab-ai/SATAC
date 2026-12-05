@@ -25,5 +25,5 @@ COPY data/migration_samples data/migration_samples
 COPY data/discovery data/discovery
 COPY ontology/h3_grid.v1.json ontology/knowledge_definitions.v1.json ontology/
 USER 10001:10001
-RUN python -c "from pipelines.stage_h3_domestic_enrichment import batch_candidates; assert len(batch_candidates()) == 39 and len(batch_candidates(True)) == 2"
+RUN python -c "from pipelines.stage_h3_domestic_enrichment import batch_candidates; assert len(batch_candidates()) == 42 and len(batch_candidates(True)) == 2"
 ENTRYPOINT ["python","-m","ops.manage"]
