@@ -16,6 +16,7 @@ from pipelines.literary_text_reading import stage as stage_reading, report as re
 from pipelines.murayghan_witnesses import stage as stage_witnesses, report as witnesses_report
 from pipelines.multidomain_knowledge import stage as stage_multidomain, report as multidomain_report
 from pipelines.multidomain_editorial import stage as stage_context, GROUPS, association_specs
+from pipelines.cultural_journeys import stage as stage_journeys, report as journey_report
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -114,6 +115,19 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
             self.assertEqual(len(set(members)), len(base_members) + 28)
+            original_network=get("/api/v1/editorial-network",BASE)
+            self.assertEqual(len(original_network["journeys"]),8)
+            # Original archive lacks the new library and literary sections.
+            with self.assertRaisesRegex(ValueError,"journey station section differs"):
+                stage_journeys(conn,base_members)
+            editorial_versions=stage_journeys(conn,members)
+            self.assertEqual(editorial_versions,stage_journeys(conn,members))
+            self.assertEqual(len(set(editorial_versions)),3)
+            self.assertFalse(set(editorial_versions)&set(members))
+            self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
+                WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
+            members+=editorial_versions
+            self.assertEqual(len(set(members)),len(base_members)+31)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -122,6 +136,22 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("SELECT count(*) FROM knowledge.release_member WHERE release_id=%s",
                                          (RELEASE,)).fetchone()[0], len(members))
             conn.commit()
+            network=get("/api/v1/editorial-network")
+            self.assertEqual(network["geometry_semantics"],"editorial_connections_not_routes")
+            self.assertEqual(len(network["journeys"]),11)
+            self.assertEqual(network["journeys"][:8],original_network["journeys"])
+            for row,vid in zip(journey_report()["journeys"],editorial_versions):
+                expected_journey={"ordinal":row["ordinal"],"record":row["record"]}
+                self.assertEqual(next(j for j in network["journeys"] if j["ordinal"]==row["ordinal"]),expected_journey)
+                cid=conn.execute("SELECT claim_id FROM knowledge.claim_version WHERE id=%s",(vid,)).fetchone()[0]
+                claim=get("/api/v1/claims/"+str(cid))["claim"]
+                self.assertEqual(claim["editorial"],expected_journey)
+                self.assertNotIn("geometries",claim)
+                self.assertNotIn("temporal",claim)
+                self.assertTrue(claim["references"])
+                self.assertTrue(all(e["stance"]=="context" for e in claim["references"]))
+                get("/api/v1/claims/"+str(cid),BASE,status=404)
+            self.assertEqual(get("/api/v1/editorial-network",BASE),original_network)
             expected = {}
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
@@ -249,5 +279,6 @@ class CombinedLiteraryRelease(unittest.TestCase):
             print(json.dumps({"rehearsal_release": str(RELEASE), "base": str(BASE), "members": len(members),
                               "article_replacements": len(replacements), "reused_article_versions": len(reused),
                               "article_contexts":len(runs), "new_claims": len(versions),
+                              "new_editorial_journeys":len(editorial_versions),
                               "editorial_associations": sum(len(v) for v in expected.values()),
                               "manifest_sha256": digest, "scope": "disposable_ci_clone"}, ensure_ascii=False))

@@ -206,3 +206,56 @@ test('real scientific and institutional article links use existing entity cards'
   await expect(card).toHaveCount(0);
  }
 });
+
+
+// The existing journey player consumes real released EDITORIAL_JOURNEY rows.
+// Exercise each new itinerary from the magazine, including the entity layer.
+for(const spec of [
+ {ordinal:8,title:'من الشاهد إلى النص',ids:['region_najran','early_arabic_writing','hajr_yamama','hejaz_waqf_libraries'],entity:'أبرهة'},
+ {ordinal:9,title:'كيف تنتقل المعرفة بين الأجيال؟',ids:['hejaz_waqf_libraries','hejaz_manuscript_lending','al_falah_schools','falconry_heritage'],entity:'المكتبة المحمودية'},
+ {ordinal:10,title:'قراءة البحار القديمة في الصخور',ids:['qasim_formation_ordinal','hanadir_microfossils','jurassic_tuwaiq_fossils'],entity:'السحنة الأثرية سكوليثوس (Skolithos)'}
+]){
+ test('real curated journey '+spec.ordinal+' preserves station, knowledge and magazine origin',async({page,request})=>{
+  const response=await request.get('/api/v1/editorial-network',{params:{release}});
+  expect(response.ok()).toBeTruthy();const data=await response.json();
+  const record=data.journeys.find((j:{ordinal:number})=>j.ordinal===spec.ordinal).record;
+  expect(record.ids).toEqual(spec.ids);
+  expect(record.title).toBe(spec.title);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('/?view=discovery&release='+release+'&scene=all');
+  const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+  const network=page.getByRole('complementary',{name:'العلاقات والرحلات'});
+  const reader=page.getByRole('complementary',{name:'الموسوعة'});
+  await magazine.getByRole('button',{name:'استكشف الرحلات الموضوعية'}).click();
+  await expect(network.getByLabel('اختيار الرحلة').locator('option[value="'+spec.ordinal+'"]')).toHaveCount(1);
+  await network.getByLabel('اختيار الرحلة').selectOption(String(spec.ordinal));
+  for(let step=0;step<spec.ids.length;step++){
+   await expect(network.getByTestId('journey-progress')).toContainText('المحطة '+(step+1)+' من');
+   await network.getByRole('button',{name:'قراءة مقال المحطة'}).click();
+   await expect(reader.locator('.article-title')).toHaveText(data.articles.find((a:{id:string})=>a.id===spec.ids[step]).title);
+   await expect(reader.getByTestId('journey-reader-context')).toContainText(spec.title);
+   await expect(reader.getByTestId('journey-reader-context')).toContainText('المحطة '+(step+1)+' من');
+   if(step===0){
+    const links=reader.getByTestId('article-knowledge');
+    await links.getByRole('button',{name:spec.entity}).click();
+    const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+    await expect(card.getByRole('heading',{name:spec.entity,exact:true})).toBeVisible();
+    await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+    await expect(card).toHaveCount(0);
+   }
+   if(step===spec.ids.length-1){
+    await expect.poll(()=>new URL(page.url()).searchParams.get('story_step')).toBe(String(step));
+    await page.reload();
+    await expect(reader.getByTestId('journey-reader-context')).toContainText(spec.title);
+    await expect(reader.getByTestId('journey-reader-context')).toContainText('المحطة '+(step+1)+' من');
+   }
+   await reader.getByRole('button',{name:'العودة إلى الرحلة والعلاقات'}).click();
+   await expect(network.getByTestId('journey-progress')).toContainText('المحطة '+(step+1)+' من');
+   if(step<spec.ids.length-1)await network.getByRole('button',{name:'المحطة التالية'}).click();
+  }
+  await network.getByRole('button',{name:'العودة إلى مشهد المجلة'}).click();
+  await expect(magazine).toBeVisible();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('discovery');
+  expect(new URL(page.url()).searchParams.get('release')).toBe(release);
+ });
+}
