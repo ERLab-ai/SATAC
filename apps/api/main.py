@@ -1,4 +1,5 @@
 """SATAC public read API candidate. Never connects as database owner."""
+import hashlib
 import json
 import logging
 import os
@@ -8,7 +9,7 @@ from contextlib import contextmanager
 from decimal import Decimal
 from typing import Literal
 from threading import BoundedSemaphore
-from uuid import UUID
+from uuid import UUID, uuid5
 
 import psycopg
 from psycopg.rows import dict_row
@@ -1006,8 +1007,58 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
         H3_SLOTS.release()
 
 
+# Bounded editorial associations derived from the pinned D14-a NAME claims and v4 sections.
+# These are navigation references, not knowledge claims or a publication prerequisite.
+# The hashes are checked against the recorded research in the disposable D14 regression.
+_ARTICLE_ENTITY_CONTEXTS = {
+    "hajr_yamama": (
+        ("asha-maymun", "Person", "ed75996b20dad799ed75ef6b0c6d7c4312ec0c4b8078422b49745ac93e169551", "الأعشى ومعلقة ودّع هريرة", "6bbbb2be2dcdf5d1592caf6d4c4c3d4d2119c97df5893cbcb0e28801c07779f7"),
+        ("asha-waddi-hurayra", "Work", "b0efd88ade02e27047dd1c5eaa6525f77788b57478215cc4814f1c7c62a6b747", "الأعشى ومعلقة ودّع هريرة", "6bbbb2be2dcdf5d1592caf6d4c4c3d4d2119c97df5893cbcb0e28801c07779f7"),
+    ),
+    "region_najran": (
+        ("abraha", "Person", "6365d88fe6d45fc1dbdd8c6755b527ec2e8910affb1f1289c038e9c143878da8", "أبرهة وشاهد مريغان Ry 506", "db75364d3fd36ee0dad805d1f65015c4a3406c73300fc4a2d5f02f2462e5e5dc"),
+        ("murayghan-ry506", "Artifact", "9ea26d4ea7e7a8eb062c518172ff86dcc514d06a177de597e2f7eb9b53f49bb8", "تمييز الشواهد النقشية", "2d242d0f8c5f05cb4ce15ba38d424f953ab42f739819c825b7c526bf07174764"),
+    ),
+    "early_arabic_writing": (
+        ("jazm-script", "Concept", "c69ddd6fd003cd91b9ea332d0360d8a233754b738f4679a671e7cd68b436da0b", "خط الجزم والتصنيف النقشي", "3b3b799d974a6f1e8cbaa840cde8b473369a2ff219a21b430b78ae8b069f6fc0"),
+    ),
+}
+_LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
+
+
+def _article_knowledge_entities(conn, rid, article):
+    descriptors = _ARTICLE_ENTITY_CONTEXTS.get(article.get("id"), ())
+    if not descriptors:
+        return []
+    section_hashes = {s["title"]: hashlib.sha256(json.dumps(
+        {"title": s["title"], "text": s["text"]}, ensure_ascii=False, sort_keys=True,
+        separators=(",", ":")).encode("utf-8")).hexdigest()
+        for s in article.get("sections", [])}
+    candidates = []
+    for key, kind, claim_hash, section, section_hash in descriptors:
+        if section_hashes.get(section) != section_hash:
+            continue
+        entity = uuid5(_LITERARY_NS, "literary-entity:" + key)
+        claim = uuid5(_LITERARY_NS, "literary-claim:" + key + ":NAME:ar")
+        version = uuid5(_LITERARY_NS, "literary-version:" + str(claim) + ":" + claim_hash)
+        candidates.append((entity, kind, version, section))
+    if not candidates:
+        return []
+    rows = conn.execute("""SELECT entity_id,kind,version_id,name FROM public_read.entity_names
+        WHERE release_id=%s AND version_id=ANY(%s)""",
+        (rid, [c[2] for c in candidates])).fetchall()
+    visible = {str(r["version_id"]): r for r in rows}
+    result = []
+    for entity, kind, version, section in candidates:
+        row = visible.get(str(version))
+        if row and str(row["entity_id"]) == str(entity) and row["kind"] == kind:
+            result.append({"entity_id": str(entity), "kind": kind, "name": row["name"],
+                           "name_version_id": str(version), "section": section})
+    return result
+
+
 @app.get("/api/v1/articles/{slug}")
-def article(slug: str,release: UUID | None=None,include_inbound: bool=False,include_related_anchors: bool=False):
+def article(slug: str,release: UUID | None=None,include_inbound: bool=False,include_related_anchors: bool=False,include_knowledge_entities: bool=False):
     if not re.fullmatch(r"[a-z0-9_]{1,80}",slug): raise HTTPException(404,"article_not_found")
     with reader() as conn:
         rid=resolve_release(conn,release)
@@ -1020,9 +1071,12 @@ def article(slug: str,release: UUID | None=None,include_inbound: bool=False,incl
         anchors=conn.execute("""SELECT article FROM public_read.articles
             WHERE release_id=%s AND article->>'id'=ANY(%s::text[])""",
             (rid,row["article"]["related"])).fetchall() if include_related_anchors and row["article"]["related"] else []
+        knowledge_entities=_article_knowledge_entities(conn,rid,row["article"]) if include_knowledge_entities else []
     a=row["article"]
     a["related"]=[s for s in a["related"] if s in titles]
     result={"release_id":str(rid),"work_id":str(row["work_id"]),"article":a,"related_topics":[{"id":s,"title":titles[s]} for s in a["related"]]}
+    if include_knowledge_entities:
+        result["knowledge_entities"]=knowledge_entities
     if include_inbound:
         result["related_from"]=[r for r in inbound if r["id"]!=slug and r["id"] not in a["related"]]
     if include_related_anchors:

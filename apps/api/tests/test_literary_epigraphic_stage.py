@@ -3,7 +3,10 @@ import os
 import unittest
 from uuid import UUID, uuid4
 import psycopg
-from pipelines.literary_epigraphic_entities import stage
+from pipelines.literary_epigraphic_entities import stage, candidate_report, MANIFEST
+from apps.api.main import _article_knowledge_entities
+from psycopg.rows import dict_row
+import json
 
 
 class LiteraryStagingTests(unittest.TestCase):
@@ -17,6 +20,11 @@ class LiteraryStagingTests(unittest.TestCase):
                 versions = [UUID(v) for v in result["staged_versions"]]
                 ids = {k: UUID(v) for k,v in result["entities"].items()}
                 self.assertEqual(len(set(versions)), 7)
+                articles = {r["article_id"]: {"id": r["article_id"], "sections": r["sections"]}
+                            for r in json.loads(MANIFEST.read_bytes())["runs"]}
+                with conn.cursor(row_factory=dict_row) as reader:
+                    for a in articles.values():
+                        self.assertEqual(_article_knowledge_entities(reader, prior[0], a), [])
                 self.assertEqual(len(set(ids.values())), 5)
                 self.assertIsNone(result["publication_decision"])
                 self.assertEqual(conn.execute("SELECT count(*) FROM public_read.release_claims WHERE version_id=ANY(%s)", (versions,)).fetchone()[0], 0)
@@ -40,6 +48,18 @@ class LiteraryStagingTests(unittest.TestCase):
                     (str(ids["abraha"]),"ATTESTED_BY",str(ids["murayghan-ry506"]))})
                 self.assertTrue(all(p.get("references") and not p.get("temporal") and not p.get("geometries")
                     and "verification_status" not in p for p in payloads))
+                with conn.cursor(row_factory=dict_row) as reader:
+                    expected = {}
+                    for c in candidate_report()["claims"]:
+                        if c["predicate"] == "NAME":
+                            expected.setdefault(c["context_article"], set()).add(str(ids[c["subject"]]))
+                    for slug, a in articles.items():
+                        links = _article_knowledge_entities(reader, release, a)
+                        self.assertEqual({l["entity_id"] for l in links}, expected[slug])
+                        self.assertTrue(all(UUID(l["name_version_id"]) in versions for l in links))
+                        self.assertEqual(_article_knowledge_entities(reader, release, {**a, "sections": []}), [])
+                        changed = {**a, "sections": [{**s, "text": s["text"] + " تعديل"} for s in a["sections"]]}
+                        self.assertEqual(_article_knowledge_entities(reader, release, changed), [])
                 conn.execute("RESET ROLE")
             finally:
                 conn.rollback()

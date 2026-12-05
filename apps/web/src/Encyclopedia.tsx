@@ -2,10 +2,11 @@ import {useEffect,useMemo,useState} from 'react';
 import {get,type ArticleSummary,type ArticleDetail} from './api';
 import {eraLabels,artwork,categoryIcon} from './legacyVisuals';
 import ArticleVisuals from './ArticleVisuals';
+import ArticleKnowledge,{type KnowledgeLink} from './ArticleKnowledge';
 import ArticleTimeline,{type Milestone} from './ArticleTimeline';
 import ArticlePeriods,{type PeriodEntry} from './ArticlePeriods';
 type RelatedTopic={id:string;title:string};
-type ArticleResponse={release_id:string;article:ArticleDetail;related_topics:RelatedTopic[];related_from:RelatedTopic[];related_anchors?:ArticleSummary[]};
+type ArticleResponse={release_id:string;article:ArticleDetail;related_topics:RelatedTopic[];related_from:RelatedTopic[];related_anchors?:ArticleSummary[];knowledge_entities?:KnowledgeLink[]};
 const EMPTY_TOPICS:RelatedTopic[]=[];
 const EMPTY_ANCHORS:ArticleSummary[]=[];
 export const symbols:Record<string,string>={rock:'◆',oasis:'✿',tomb:'▣',route:'↝',port:'⚓',fort:'▰',globe:'◎',dam:'≋',terrace:'▤',dune:'△',industry:'⚙'};
@@ -60,7 +61,7 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  },[release,submitted,era]);
  useEffect(()=>{
  setLoaded(null);setError('');if(!selected||!release)return;const c=new AbortController();
- get<ArticleResponse>('/api/v1/articles/'+encodeURIComponent(selected),{release,include_inbound:'true',include_related_anchors:'true'},c.signal).then(r=>{
+ get<ArticleResponse>('/api/v1/articles/'+encodeURIComponent(selected),{release,include_inbound:'true',include_related_anchors:'true',include_knowledge_entities:'true'},c.signal).then(r=>{
    if(r.release_id!==release||r.article?.id!==selected||!Array.isArray(r.related_topics)||!Array.isArray(r.related_from))throw new Error('unexpected article context');
    if(!c.signal.aborted)setLoaded(r);
  }).catch(()=>{if(!c.signal.aborted)setError('المقال غير متاح في هذا الإصدار.');});
@@ -86,6 +87,7 @@ export default function Encyclopedia({release,selected,onSelect,onClose,onAnchor
  {!dated&&!!relatedAnchors.length&&<><button className="secondary" aria-pressed={networkOnly} onClick={()=>{setWide(false);setNetworkOnly(!networkOnly);setShowAnchors(true);}}>{networkOnly?'العودة إلى معالم التصنيف':'عرض شبكة المقال على الأطلس'}</button>{networkOnly&&<p className="muted" data-testid="article-network-count">{relatedAnchors.length+1} معالم للمقال وموضوعاته المرتبطة؛ ليست مسارات سفر.</p>}</>}<figure className="legacy-artwork"><img data-testid="article-artwork" src={artwork(detail.art)} alt="رسم توضيحي رمزي من الإصدار الأصلي"/><figcaption>رسم رمزي من v0.13، لا إعادة بناء أثرية</figcaption></figure>{detail.heritage_status&&<p className="note">{detail.heritage_status}</p>}<p>{detail.summary}</p>
  {sectionNotice&&<p role="status">{sectionNotice}</p>}{readerSection&&<p data-testid="reader-section-bookmark">موضع القراءة: {readerSection==='references'?'المراجع':detail.sections[Number(readerSection.slice(8))]?.title??'قسم غير متاح'} <button className="secondary" onClick={()=>onReaderSection?.(undefined)}>إلغاء موضع القراءة</button></p>}<nav className="article-contents" aria-label="فهرس المقال"><h3>في هذا المقال</h3><ol>{detail.sections.map((s,i)=><li key={i}><button onClick={()=>jump('reader-section-'+i)}>{s.title}</button></li>)}{!!detail.bibliography.length&&<li><button onClick={()=>jump('reader-references')}>المراجع</button></li>}</ol></nav>
  <ArticleVisuals id={detail.id} article={detail}/>
+ {!!current?.knowledge_entities?.length&&<ArticleKnowledge key={release+":"+detail.id} release={release} links={current.knowledge_entities} sections={detail.sections.map(s=>s.title)} dated={dated}/> }
  {detail.sections.map((s,i)=><section key={i}><h3 id={'reader-section-'+i} tabIndex={-1}>{s.title}</h3><p>{s.text}</p></section>)}
  {!!detail.bibliography.length&&<section><h3 id="reader-references" tabIndex={-1}>مراجع المقال</h3><ul>{detail.bibliography.map(s=><li key={s.id}>{s.url.startsWith('https://')?<a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>:s.title}</li>)}</ul></section>}
  {!!(related.length||relatedFrom.length)&&<div data-testid="reader-editorial-discovery"><p className="muted">مسارات اكتشاف من إحالات المقالات المتاحة في هذا الإصدار؛ لا تثبت بذاتها علاقة تاريخية أو سببية.{dated?' وهي قراءة سياقية لا تعني وقوع الموضوع في السنة أو الفترة المختارة.':''}</p>
