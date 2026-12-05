@@ -1067,6 +1067,16 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("firuzabadi-qamus", "Work", "e502b164d2078b688ed9b36cf64670b6ab284c4a0b8b0bbad71eac1b30e0df6b", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
         ("qamus-mahmudiyah-1016ah", "Manuscript", "c558ff1b1110719f6cf640a497d16f931ade7ce9f0eeba1b8c20bba4b455ecb6", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
     ),
+    "farasan_biosphere": (
+        ("seagrass-meadows", "Concept", "fd30f5277df9a4790a346296d1526bfa1327310c20fccfb0e9ac83d7b4225c43", "تكامل الموائل الساحلية والبرية", "0a7e4ab111d9647e7643bec0d8effaac25956a56048bcb5eee8313dcb5a03e8a"),
+        ("mangrove-habitats", "Concept", "1ad389622e5d62b59e84804ff07a8e5f25e004f452875422e4c472839488735c", "تكامل الموائل الساحلية والبرية", "0a7e4ab111d9647e7643bec0d8effaac25956a56048bcb5eee8313dcb5a03e8a"),
+        ("coral-reef-habitats", "Concept", "d2eb675380e46b28340d75fe41608f5705ad5f105552bd89d9ae42ff68eefdc5", "تكامل الموائل الساحلية والبرية", "0a7e4ab111d9647e7643bec0d8effaac25956a56048bcb5eee8313dcb5a03e8a"),
+        ("wetland-international-designation", "Concept", "5f00ca98d890d9bcee3feebe2b1337e24bb783660a2b5fecd520f5ec7a7482d9", "فرسان واتفاقية الأراضي الرطبة", "1e3bf5793a235951f3d8160a7d8ab9e238031a652593fd29399f384b023f8c02"),
+    ),
+    "arabian_wolf_genetics": (
+        ("mitochondrial-genetic-markers", "Concept", "4008f6d1ef559aa79fa015943c75ed06f8b48581c3c310ba15be5f532561fa99", "التنوع الوراثي وحدود الاستدلال", "8d7cc8644f0e791a690f62d90f0752a112974dbb5c324c370e799a3a404c9518"),
+        ("field-wildlife-monitoring", "Concept", "43b91c86105ac028dbd704016fd00662fc14d4f2f1e7067fbc9ab080cbb7340e", "الرصد الميداني وأولويات الحفظ", "67a43328fdc6a9240a97e51e9ac57ceb3d9d3b4f4cbe831fb226d51d08540abb"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

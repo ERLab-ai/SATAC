@@ -263,3 +263,34 @@ for(const spec of [
   expect(new URL(page.url()).searchParams.get('release')).toBe(release);
  });
 }
+
+
+test('real natural concepts keep the released source context and do not become map assertions',async({page,request})=>{
+ for(const spec of [
+  {slug:'farasan_biosphere',count:4,name:'مروج الأعشاب البحرية',note:'لا يحدد الوصف رقعة انتشار المروج أو مساحتها',source:'Juzur Farasan'},
+  {slug:'arabian_wolf_genetics',count:2,name:'الواسمات الوراثية المتقدرية',note:'لا تحسم التداخل الوراثي',source:'Genetic variation and subspecific status'}
+ ]){
+  const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(spec.count);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('/?release='+release+'&article='+spec.slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await expect(origin).toHaveCount(1);
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await expect(card).toContainText(spec.note);
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.source);
+  await expect(card.getByTestId('literary-relations')).toHaveCount(0);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await page.goto('/?release='+base+'&article='+spec.slug);
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
