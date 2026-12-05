@@ -406,6 +406,12 @@ jobs:
           ref: 'bdcc4c01990c54785783f9805739727881ef2a47'
           path: .benchmark-baseline
           persist-credentials: false
+      - name: Checkout exact preceding candidate for incremental A13 comparison
+        uses: actions/checkout@v4
+        with:
+          ref: '12d7d0f01e6a287b4a5bfba81ec59fab46befe02'
+          path: .benchmark-previous
+          persist-credentials: false
       - name: Reference API performance baseline
         env:
           SATAC_BENCHMARK_ONLY: '1'
@@ -425,8 +431,10 @@ jobs:
           trap 'docker exec "$DB" dropdb -U satac --force satac_benchmark' EXIT
           (printf "SET satac.benchmark_only='on';\n"; cat db/tests/performance_fixture.sql) | docker exec -i "$DB" psql -U satac -d satac_benchmark -v ON_ERROR_STOP=1
           python pipelines/benchmark_api.py --scale --server-root .benchmark-baseline --output benchmark-results/a13-before.json
+          python pipelines/benchmark_api.py --scale --server-root .benchmark-previous --output benchmark-results/a13-previous.json
           python pipelines/benchmark_api.py --scale --output benchmark-results/a13.json
           python pipelines/compare_performance.py benchmark-results/a13-before.json benchmark-results/a13.json benchmark-results/a13-comparison.json
+          python pipelines/compare_performance.py benchmark-results/a13-previous.json benchmark-results/a13.json benchmark-results/a13-incremental-comparison.json
           python -m pipelines.diagnose_a13 --output benchmark-results/a13-query-plans.json
       - name: Public access revocation HTTP integration
         env:

@@ -180,7 +180,7 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
         conditions.append("version_id>%s")
         args.append(after)
     # A structured quantitative observation is neither a binary relation nor a map extent.
-    if bbox is not None or exclude_observations:
+    if bbox is None and exclude_observations:
         conditions.append("payload->>'predicate'<>'OBSERVATION'")
     if entity is not None:
         conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC','OBSERVATION','TEXT_EXCERPT','TEXT_READING')")
@@ -209,12 +209,18 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
         if lens is not None:
             geom_filter += " AND g->>'role'=%s"
             geom_args.append(lens)
-        temporal = "TRUE"
+        # The protected view's JSON predicate above LIMIT caused full remaining-
+        # release projection and top-N sorting in #615. Apply the observation
+        # exclusion *inside* the bounded materialized batch instead. Nonmatches
+        # still advance only the internal cursor; never emit observations.
+        match_condition = "payload->>'predicate'<>'OBSERVATION'"
         time_args = []
         if bounds is not None:
-            temporal = "public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"
+            match_condition += " AND public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"
             time_args = [*bounds, ["possible","certain"] if certainty == "any" else [certainty]]
-        chunk_size = 1024
+        # Sparse dated scans pay repeated projection costs. Keep ordinary
+        # first-page scans small, but amortize dated scans in bounded batches.
+        chunk_size = 4096 if bounds is not None else 1024
         scan_after = None
         rows = []
         import time
@@ -231,7 +237,7 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
                 SELECT version_id,payload FROM public_read.release_claims WHERE """+" AND ".join(scan_conditions)+"""
                 ORDER BY version_id LIMIT %s
             ), matched AS MATERIALIZED (
-                SELECT version_id,payload,CASE WHEN """+temporal+""" THEN (
+                SELECT version_id,payload,CASE WHEN """+match_condition+""" THEN (
                     SELECT jsonb_agg(g ORDER BY ord)
                     FROM jsonb_array_elements(coalesce(payload->'geometries','[]'::jsonb))
                       WITH ORDINALITY AS a(g,ord)

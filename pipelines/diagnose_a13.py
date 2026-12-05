@@ -69,6 +69,26 @@ def diagnose():
                               "planning_ms":plan.get("Planning Time"),
                               "execution_ms":plan.get("Execution Time"),
                               "plan":plan})
+            if label=="a13_filtered_map":
+                # Traverse a selective result across real external cursors.
+                # Compare against the full result from the same read snapshot.
+                paged=[]
+                after=None
+                for _ in range(7):
+                    page_rid,page,next_after=query_claims(conn,RELEASE,after,7,bounds,certainty,
+                                                         bbox=bbox,lens="location")
+                    if page_rid!=RELEASE:
+                        raise AssertionError("pagination release drift")
+                    paged.extend(page)
+                    if next_after is None:
+                        break
+                    if next_after==after or next_after!=str(page[-1]["version_id"]):
+                        raise AssertionError("pagination cursor drift")
+                    after=UUID(next_after)
+                else:
+                    raise AssertionError("pagination failed to terminate")
+                if paged!=rows:
+                    raise AssertionError("filtered pagination payload drift")
             settings=conn.execute("""SELECT current_setting('jit') AS jit,
                 current_setting('work_mem') AS work_mem,
                 current_setting('shared_buffers') AS shared_buffers,
