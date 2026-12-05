@@ -2,6 +2,7 @@ import {useEffect,useRef,useState} from 'react';
 import {get,type Entity,type Claim} from './api';
 import LiteraryRelations,{literaryKindLabels} from './LiteraryRelations';
 import TextExcerpts from './TextExcerpts';
+import TextReadings from './TextReadings';
 
 export type KnowledgeLink={entity_id:string;kind:string;name:string;name_version_id:string;section:string};
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -15,7 +16,7 @@ export default function ArticleKnowledge({release,links,sections,dated}:{release
   setLoaded(null);setError(false);if(!selected)return;
   const c=new AbortController();
   (async()=>{
-   const e=await get<Entity>('/api/v1/entities/'+selected,{release,include_text_excerpts:'true'},c.signal);
+   const e=await get<Entity>('/api/v1/entities/'+selected,{release,include_text_excerpts:'true',include_text_readings:'true'},c.signal);
    if(e.release_id!==release||e.entity_id!==selected||!kinds.has(e.kind)||!e.names.length)throw Error('entity context mismatch');
    const link=visible.find(l=>l.entity_id===selected);
    if(link&&(e.kind!==link.kind||!e.names.some(n=>n.version_id===link.name_version_id&&n.name===link.name)))throw Error('association no longer available');
@@ -41,6 +42,7 @@ export default function ArticleKnowledge({release,links,sections,dated}:{release
  {loaded?.claim?.scientific_note&&<p>{loaded.claim.scientific_note}</p>}
  {!!loaded?.claim?.references?.length&&<details><summary>مراجع الكيان</summary><ul>{loaded.claim.references.map((r,i)=><li key={r.source_version_id+':'+i}>{r.title}{r.locator&&<small>{r.locator}</small>}</li>)}</ul></details>}
  <TextExcerpts entity={entity}/>
+ <TextReadings entity={entity}/>
  <LiteraryRelations key={release+':'+entity.entity_id} entity={entity} onEntity={setSelected}/>
  </>}
  </section>}

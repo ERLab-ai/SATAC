@@ -198,6 +198,8 @@ jobs:
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/tests/canonical_resolution.sql
       - name: Install bounded text excerpt migration
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0022_text_excerpts.sql
+      - name: Install source-specific literary reading migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0023_text_readings.sql
       - name: D11-e disposable observation integration rehearsal (rollback only)
         run: |
           (printf "SET satac.observation_rehearsal='on';\n"; cat db/tests/observation_rehearsal.sql) | docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1
@@ -397,6 +399,7 @@ jobs:
           trap 'docker exec "$DB" dropdb -U satac --force satac_d14_rehearsal' EXIT
           python -m unittest discover -s apps/api/tests -p test_literary_combined_release.py -v
           (cd apps/web && npx playwright test tests/literary-combined.spec.ts)
+          python -m unittest discover -s apps/api/tests -p test_literary_text_access.py -v
       - name: Checkout exact pre-optimization API for same-host comparison
         uses: actions/checkout@v4
         with:

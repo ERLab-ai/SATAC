@@ -158,6 +158,13 @@
       ],
       "note": "SourceVersion evidence remains a separate record"
     },
+    "TEXT_READING": {
+      "domain": ["Work"],
+      "range": [],
+      "literal_type": "text_reading",
+      "languages": ["ar"],
+      "note": "Bounded source-specific full textual reading; independent of excerpt, name, commentary and editorial article."
+    },
     "TEXT_EXCERPT": {
       "domain": ["Work", "Artifact", "Manuscript"],
       "range": [],

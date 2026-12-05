@@ -183,7 +183,7 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
     if bbox is not None or exclude_observations:
         conditions.append("payload->>'predicate'<>'OBSERVATION'")
     if entity is not None:
-        conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC','OBSERVATION','TEXT_EXCERPT')")
+        conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC','OBSERVATION','TEXT_EXCERPT','TEXT_READING')")
         if direction == "out":
             conditions.append("payload->>'subject_id'=%s")
             args.append(str(entity))
@@ -540,7 +540,7 @@ def canonical_identity(entity_id: UUID, release: UUID):
 
 
 @app.get("/api/v1/entities/{entity_id}")
-def entity_detail(entity_id: UUID, release: UUID | None=None, include_text_excerpts: bool=False):
+def entity_detail(entity_id: UUID, release: UUID | None=None, include_text_excerpts: bool=False, include_text_readings: bool=False):
     with reader() as conn:
         rid=resolve_release(conn,release)
         rows=conn.execute("""SELECT claim_id,version_id,name,lang,kind FROM public_read.entity_names
@@ -551,6 +551,12 @@ def entity_detail(entity_id: UUID, release: UUID | None=None, include_text_excer
                 FROM public_read.release_claims WHERE release_id=%s
                 AND payload->>'subject_id'=%s AND payload->>'predicate'='TEXT_EXCERPT'
                 ORDER BY version_id LIMIT 11""", (rid,str(entity_id))).fetchall()]
+        readings = []
+        if include_text_readings and rows and rows[0]["kind"] == "Work":
+            readings = [decode_payload(r["raw"]) for r in conn.execute("""SELECT payload::text AS raw
+                FROM public_read.release_claims WHERE release_id=%s
+                AND payload->>'subject_id'=%s AND payload->>'predicate'='TEXT_READING'
+                ORDER BY version_id LIMIT 4""", (rid,str(entity_id))).fetchall()]
     if not rows:
         raise HTTPException(404,"entity_not_found")
     result={"release_id":str(rid),"entity_id":str(entity_id),"kind":rows[0]["kind"],
@@ -558,6 +564,9 @@ def entity_detail(entity_id: UUID, release: UUID | None=None, include_text_excer
     if include_text_excerpts:
         result["text_excerpts"] = excerpts[:10]
         result["text_excerpts_truncated"] = len(excerpts)>10
+    if include_text_readings:
+        result["text_readings"] = readings[:3]
+        result["text_readings_truncated"] = len(readings)>3
     return result
 
 
