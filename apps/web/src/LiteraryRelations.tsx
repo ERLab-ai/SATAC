@@ -1,14 +1,15 @@
 import {useEffect,useState} from 'react';
 import {get,type Claim,type Entity} from './api';
 
-export const literaryKindLabels:Record<string,string>={Person:'شخصية',Work:'عمل معرفي أو أدبي',Artifact:'شاهد مادي',Concept:'مفهوم',Manuscript:'مخطوط',Institution:'مؤسسة'};
-type Predicate='AUTHORED'|'ATTESTED_BY';
+export const literaryKindLabels:Record<string,string>={Person:'شخصية',Work:'عمل معرفي أو أدبي',Artifact:'شاهد مادي',Concept:'مفهوم',Manuscript:'مخطوط',Institution:'مؤسسة',Taxon:'وحدة تصنيف حيوية'};
+type Predicate='AUTHORED'|'ATTESTED_BY'|'TAXON_PARENT';
 type Relation=Claim&{claim_id:string;version_id:string;subject_id:string;object_id:string;predicate:Predicate;temporal?:{original_text?:string}};
 type Page={release_id:string;claims:Relation[];next_after:string|null};
 type Row={relation:Relation;target:Entity|null};
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const predicates:Record<string,Predicate[]>={Person:['AUTHORED','ATTESTED_BY'],Work:['AUTHORED','ATTESTED_BY'],Artifact:['ATTESTED_BY'],Manuscript:['ATTESTED_BY']};
+const predicates:Record<string,Predicate[]>={Person:['AUTHORED','ATTESTED_BY'],Work:['AUTHORED','ATTESTED_BY'],Artifact:['ATTESTED_BY'],Manuscript:['ATTESTED_BY'],Taxon:['TAXON_PARENT']};
 function label(r:Relation,id:string){
+ if(r.predicate==='TAXON_PARENT')return r.subject_id===id?'يندرج تصنيفيًا ضمن':'يضم تصنيفيًا';
  return r.predicate==='AUTHORED'?(r.subject_id===id?'ألّف':'المؤلف'):
   (r.subject_id===id?'يشهد عليه':'يشهد على');
 }
@@ -36,8 +37,8 @@ function RelationList({entity,predicate,onEntity}:{entity:Entity;predicate:Predi
   })().catch(()=>{if(!c.signal.aborted)setError(true)}).finally(()=>{if(!c.signal.aborted)setLoading(false)});
   return ()=>c.abort();
  },[release,id,predicate,request]);
- return <section aria-label={predicate==='AUTHORED'?'علاقات التأليف':'علاقات الشواهد'}>
- <h4>{predicate==='AUTHORED'?'التأليف':'الشواهد'}</h4>
+ return <section aria-label={predicate==='AUTHORED'?'علاقات التأليف':predicate==='TAXON_PARENT'?'علاقات التصنيف الحيوي':'علاقات الشواهد'}>
+ <h4>{predicate==='AUTHORED'?'التأليف':predicate==='TAXON_PARENT'?'التصنيف الحيوي بحسب المصدر':'الشواهد'}</h4>
  {loaded&&!rows.length&&<p>لا توجد علاقات من هذا النوع في النتائج المتاحة.</p>}
  <ul className="items">{rows.map(({relation:r,target})=>{
   const name=target?.names.find(n=>n.lang==='ar')?.name??target?.names[0]?.name;
@@ -60,7 +61,7 @@ export default function LiteraryRelations({entity,onEntity}:{entity:Entity;onEnt
  const [open,setOpen]=useState(false);
  const supported=predicates[entity.kind];
  if(!supported)return null;
- return <section data-testid="literary-relations"><h3>الأعمال والشواهد المرتبطة</h3>
+ return <section data-testid="literary-relations"><h3>{entity.kind==='Taxon'?'التصنيف الحيوي المرتبط':'الأعمال والشواهد المرتبطة'}</h3>
  <button className="secondary" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?'إخفاء العلاقات المعرفية':'استكشف العلاقات المعرفية'}</button>
  {open&&<><p className="muted">علاقات صريحة في الإصدار المختار، دون افتراض موقع أو زمن من مجرد الارتباط.</p>{supported.map(predicate=><RelationList key={predicate} entity={entity} predicate={predicate} onEntity={onEntity}/>)}</>}
  </section>;

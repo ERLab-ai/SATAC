@@ -1076,6 +1076,8 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "arabian_wolf_genetics": (
         ("mitochondrial-genetic-markers", "Concept", "4008f6d1ef559aa79fa015943c75ed06f8b48581c3c310ba15be5f532561fa99", "التنوع الوراثي وحدود الاستدلال", "8d7cc8644f0e791a690f62d90f0752a112974dbb5c324c370e799a3a404c9518"),
         ("field-wildlife-monitoring", "Concept", "43b91c86105ac028dbd704016fd00662fc14d4f2f1e7067fbc9ab080cbb7340e", "الرصد الميداني وأولويات الحفظ", "67a43328fdc6a9240a97e51e9ac57ceb3d9d3b4f4cbe831fb226d51d08540abb"),
+        ("taxon-canis-lupus-arabs", "Taxon", "9848bdb5e2fcea7be325eab2ff853b3e9343e361d3b1a99095462a34e6541c93", "الرصد الميداني وأولويات الحفظ", "67a43328fdc6a9240a97e51e9ac57ceb3d9d3b4f4cbe831fb226d51d08540abb"),
+        ("taxon-canis-lupus", "Taxon", "8df88773002d12dabdf02f15ec84f639e5115e2671abfb03e338adee8b9e3893", "التنوع الوراثي وحدود الاستدلال", "8d7cc8644f0e791a690f62d90f0752a112974dbb5c324c370e799a3a404c9518"),
     ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")

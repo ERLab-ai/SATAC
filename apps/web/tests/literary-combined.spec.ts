@@ -268,7 +268,7 @@ for(const spec of [
 test('real natural concepts keep the released source context and do not become map assertions',async({page,request})=>{
  for(const spec of [
   {slug:'farasan_biosphere',count:4,name:'مروج الأعشاب البحرية',note:'لا يحدد الوصف رقعة انتشار المروج أو مساحتها',source:'Juzur Farasan'},
-  {slug:'arabian_wolf_genetics',count:2,name:'الواسمات الوراثية المتقدرية',note:'لا تحسم التداخل الوراثي',source:'Genetic variation and subspecific status'}
+  {slug:'arabian_wolf_genetics',count:4,name:'الواسمات الوراثية المتقدرية',note:'لا تحسم التداخل الوراثي',source:'Genetic variation and subspecific status'}
  ]){
   const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
   expect(response.ok()).toBeTruthy();
@@ -293,4 +293,41 @@ test('real natural concepts keep the released source context and do not become m
   await expect(reader.locator('.article-title')).toHaveText(data.article.title);
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
+});
+
+
+test('real biological classification remains a sourced relation, not a mapped occurrence',async({page,request})=>{
+ const slug='arabian_wolf_genetics';
+ const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const data=await response.json();
+ const taxa=data.knowledge_entities.filter((x:{kind:string})=>x.kind==='Taxon');
+ expect(taxa).toHaveLength(2);
+ const child='الذئب العربي (Canis lupus arabs)',parent='الذئب الرمادي (Canis lupus)';
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ const origin=links.getByRole('button',{name:/^الذئب العربي /});
+ await expect(origin).toHaveCount(1);
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:child,exact:true})).toBeVisible();
+ await expect(card).toContainText('وحدة تصنيف حيوية');
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ const relation=card.getByTestId('literary-relation');
+ await expect(relation).toContainText('يندرج تصنيفيًا ضمن');
+ await relation.getByText('السياق والمراجع',{exact:true}).click();
+ await expect(relation).toContainText('Genetic variation and subspecific status');
+ await relation.getByRole('button',{name:parent,exact:true}).click();
+ await expect(card.getByRole('heading',{name:parent,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await expect(relation).toContainText('يضم تصنيفيًا');
+ await relation.getByRole('button',{name:child,exact:true}).click();
+ await expect(card.getByRole('heading',{name:child,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(origin).toBeFocused();
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
 });
