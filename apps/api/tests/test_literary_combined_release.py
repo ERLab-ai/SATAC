@@ -18,6 +18,9 @@ from pipelines.multidomain_knowledge import stage as stage_multidomain, report a
 from pipelines.multidomain_editorial import stage as stage_context, GROUPS, association_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
+ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
+# These two exact recorded successors are already members of BASE.
+REUSED_CONTEXTS = {"qasim_formation_ordinal", "al_falah_schools"}
 RELEASE = UUID("d1400000-0000-4000-8000-000000000003")
 DB = "satac_d14_rehearsal"
 
@@ -53,15 +56,33 @@ class CombinedLiteraryRelease(unittest.TestCase):
                       include_knowledge_entities="true") for r in runs}
             self.assertTrue(all(not a["knowledge_entities"] for a in before.values()))
             replacements = {}
+            reused = {}
             for run in runs:
                 slug = run["article_id"]
                 old = conn.execute("""SELECT version_id FROM public_read.articles
                     WHERE release_id=%s AND article->>'id'=%s""", (BASE, slug)).fetchone()[0]
+                if slug in REUSED_CONTEXTS:
+                    # Reconstruct the recorded successor from its actual original,
+                    # not from the enriched snapshot. Require the identical member.
+                    predecessor = conn.execute("""SELECT version_id FROM public_read.articles
+                        WHERE release_id=%s AND article->>'id'=%s""",
+                        (ORIGINAL_ARCHIVE,slug)).fetchone()[0]
+                    self.assertNotEqual(predecessor,old,slug)
+                    self.assertEqual(conn.execute("SELECT supersedes_id FROM knowledge.claim_version WHERE id=%s",
+                                                  (old,)).fetchone()[0],predecessor,slug)
+                    self.assertEqual(stage_context(conn,slug,predecessor),old,slug)
+                    with self.assertRaisesRegex(ValueError,"expected eligible original article snapshot not found"):
+                        stage_context(conn,slug,old)
+                    reused[slug]=old
+                    continue
                 stage_one = (lambda: stage_context(conn,slug,old)) if slug in contexts else (lambda: stage_article(conn,run["seed_id"],old))
                 new=stage_one()
                 self.assertEqual(new,stage_one())
                 replacements[old] = new
-            self.assertEqual(len(replacements), 7)
+            self.assertEqual(set(reused),REUSED_CONTEXTS)
+            self.assertEqual(len(replacements), 5)
+            self.assertTrue(set(reused.values()) <= set(base_members))
+            self.assertFalse(set(reused.values()) & set(replacements))
             staged = stage_entities(conn)
             self.assertEqual(staged, stage_entities(conn))
             ids = staged["entities"]
@@ -117,6 +138,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 self.assertEqual(row["article"]["sections"][:len(before[slug]["article"]["sections"])],
                                  before[slug]["article"]["sections"])
                 self.assertEqual(row["article"]["location"], before[slug]["article"]["location"])
+                if slug in reused:
+                    self.assertEqual(row["article"],before[slug]["article"])
+                    self.assertEqual(conn.execute("""SELECT version_id FROM public_read.articles
+                        WHERE release_id=%s AND article->>'id'=%s""",(RELEASE,slug)).fetchone()[0],reused[slug])
                 self.assertEqual(get("/api/v1/articles/" + slug, BASE, include_knowledge_entities="true"), before[slug])
                 if slug in contexts:
                     titles={v[3] for v in contexts[slug]}
@@ -222,6 +247,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertNotIn("text_readings",get("/api/v1/entities/"+work))
             self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (BASE,)).fetchone()[0])
             print(json.dumps({"rehearsal_release": str(RELEASE), "base": str(BASE), "members": len(members),
-                              "article_replacements": len(replacements), "new_claims": len(versions),
+                              "article_replacements": len(replacements), "reused_article_versions": len(reused),
+                              "article_contexts":len(runs), "new_claims": len(versions),
                               "editorial_associations": sum(len(v) for v in expected.values()),
                               "manifest_sha256": digest, "scope": "disposable_ci_clone"}, ensure_ascii=False))

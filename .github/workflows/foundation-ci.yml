@@ -427,6 +427,7 @@ jobs:
           python pipelines/benchmark_api.py --scale --server-root .benchmark-baseline --output benchmark-results/a13-before.json
           python pipelines/benchmark_api.py --scale --output benchmark-results/a13.json
           python pipelines/compare_performance.py benchmark-results/a13-before.json benchmark-results/a13.json benchmark-results/a13-comparison.json
+          python -m pipelines.diagnose_a13 --output benchmark-results/a13-query-plans.json
       - name: Public access revocation HTTP integration
         env:
           SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
