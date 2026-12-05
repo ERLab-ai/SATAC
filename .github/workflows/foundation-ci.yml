@@ -383,6 +383,18 @@ jobs:
         env:
           SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
         run: npm test
+      - name: D14-b3 isolated combined release and real reader journeys
+        env:
+          SATAC_D14_REHEARSAL: '1'
+          SATAC_ADMIN_TEST_DSN: postgresql://satac:disposable-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac_d14_rehearsal
+          SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac_d14_rehearsal
+        run: |
+          set -euo pipefail
+          DB="${{ job.services.db.id }}"
+          docker exec "$DB" createdb -U satac -T satac satac_d14_rehearsal
+          trap 'docker exec "$DB" dropdb -U satac --force satac_d14_rehearsal' EXIT
+          python -m unittest discover -s apps/api/tests -p test_literary_combined_release.py -v
+          (cd apps/web && npx playwright test tests/literary-combined.spec.ts)
       - name: Checkout exact pre-optimization API for same-host comparison
         uses: actions/checkout@v4
         with:

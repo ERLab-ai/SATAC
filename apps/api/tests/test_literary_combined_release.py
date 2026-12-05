@@ -1,0 +1,112 @@
+"""D14-b3: real archive + three recorded successors + seven claims, disposable CI clone only."""
+import json
+import os
+import unittest
+from uuid import UUID
+
+import psycopg
+from psycopg.conninfo import conninfo_to_dict
+from fastapi.testclient import TestClient
+from apps.api.main import app
+from pipelines.literary_epigraphic_entities import stage as stage_entities, candidate_report, MANIFEST
+from pipelines.stage_h3_domestic_enrichment import stage as stage_article
+
+BASE = UUID("a3700000-0000-4000-8000-000000000004")
+RELEASE = UUID("d1400000-0000-4000-8000-000000000003")
+DB = "satac_d14_rehearsal"
+
+
+@unittest.skipUnless(os.environ.get("SATAC_D14_REHEARSAL") == "1", "isolated D14 clone only")
+class CombinedLiteraryRelease(unittest.TestCase):
+    def test_combined_archive_and_public_read(self):
+        for key in ("SATAC_ADMIN_TEST_DSN", "SATAC_READER_DSN"):
+            config = conninfo_to_dict(os.environ[key])
+            self.assertEqual(config.get("dbname"), DB)
+            self.assertEqual(config.get("host"), "127.0.0.1")
+        client = TestClient(app)
+
+        def get(path, release=RELEASE, status=200, **params):
+            response = client.get(path, params={"release": str(release), **params})
+            self.assertEqual(response.status_code, status, response.text)
+            return response.json()
+
+        runs = json.loads(MANIFEST.read_bytes())["runs"]
+        self.assertEqual(len(runs), 3)
+        with psycopg.connect(os.environ["SATAC_ADMIN_TEST_DSN"]) as conn:
+            self.assertEqual(conn.execute("SELECT current_database()").fetchone()[0], DB)
+            prior = conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0]
+            self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (BASE,)).fetchone()[0])
+            base_members = [r[0] for r in conn.execute(
+                "SELECT version_id FROM knowledge.release_member WHERE release_id=%s ORDER BY version_id", (BASE,))]
+            before = {r["article_id"]: get("/api/v1/articles/" + r["article_id"], BASE,
+                      include_knowledge_entities="true") for r in runs}
+            self.assertTrue(all(not a["knowledge_entities"] for a in before.values()))
+            replacements = {}
+            for run in runs:
+                slug = run["article_id"]
+                old = conn.execute("""SELECT version_id FROM public_read.articles
+                    WHERE release_id=%s AND article->>'id'=%s""", (BASE, slug)).fetchone()[0]
+                new = stage_article(conn, run["seed_id"], old)
+                self.assertEqual(new, stage_article(conn, run["seed_id"], old))
+                replacements[old] = new
+            self.assertEqual(len(replacements), 3)
+            staged = stage_entities(conn)
+            self.assertEqual(staged, stage_entities(conn))
+            ids = staged["entities"]
+            versions = [UUID(v) for v in staged["staged_versions"]]
+            self.assertEqual(len(set(versions)), 7)
+            self.assertTrue(set(replacements) <= set(base_members))
+            self.assertEqual(conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0], prior)
+            self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
+                WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
+            members = [replacements.get(v, v) for v in base_members] + versions
+            self.assertEqual(len(set(members)), len(base_members) + 7)
+            # Use the authorized publisher only; the entire database is dropped by CI.
+            conn.execute("SET LOCAL ROLE satac_publisher")
+            digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
+            self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (RELEASE,)).fetchone()[0])
+            conn.execute("RESET ROLE")
+            self.assertEqual(conn.execute("SELECT count(*) FROM knowledge.release_member WHERE release_id=%s",
+                                         (RELEASE,)).fetchone()[0], len(members))
+            conn.commit()
+            expected = {}
+            for c in candidate_report()["claims"]:
+                if c["predicate"] == "NAME":
+                    expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
+            self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
+            for slug, names in expected.items():
+                row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
+                self.assertEqual(row["release_id"], str(RELEASE))
+                self.assertEqual({v["entity_id"]: v["name"] for v in row["knowledge_entities"]}, names)
+                self.assertEqual(row["article"]["sections"][:len(before[slug]["article"]["sections"])],
+                                 before[slug]["article"]["sections"])
+                self.assertEqual(row["article"]["location"], before[slug]["article"]["location"])
+                self.assertEqual(get("/api/v1/articles/" + slug, BASE, include_knowledge_entities="true"), before[slug])
+                for link in row["knowledge_entities"]:
+                    eid = link["entity_id"]
+                    entity = get("/api/v1/entities/" + eid)
+                    self.assertEqual(entity["kind"], link["kind"])
+                    self.assertTrue(any(n["version_id"] == link["name_version_id"] and n["name"] == link["name"]
+                                        for n in entity["names"]))
+                    get("/api/v1/entities/" + eid, BASE, status=404)
+                    self.assertIn(eid, {r["entity_id"] for r in get("/api/v1/search", q=link["name"],
+                                  type=link["kind"])["results"]})
+            for subject, predicate, obj in (("asha-maymun", "AUTHORED", "asha-waddi-hurayra"),
+                                             ("abraha", "ATTESTED_BY", "murayghan-ry506")):
+                out = get("/api/v1/relations", entity_id=ids[subject], predicate=predicate, direction="out")["claims"]
+                inc = get("/api/v1/relations", entity_id=ids[obj], predicate=predicate, direction="in")["claims"]
+                self.assertEqual(out, inc)
+                self.assertEqual(len(out), 1)
+                self.assertEqual((out[0]["subject_id"], out[0]["object_id"]), (ids[subject], ids[obj]))
+                self.assertTrue(out[0]["references"])
+                self.assertNotIn("temporal", out[0])
+                self.assertNotIn("geometries", out[0])
+                self.assertEqual(get("/api/v1/relations", entity_id=ids[subject], predicate=predicate,
+                                     as_of="550")["claims"], [])
+                self.assertEqual(get("/api/v1/relations", BASE, entity_id=ids[subject],
+                                     predicate=predicate)["claims"], [])
+            self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (BASE,)).fetchone()[0])
+            print(json.dumps({"rehearsal_release": str(RELEASE), "base": str(BASE), "members": len(members),
+                              "article_replacements": len(replacements), "new_claims": len(versions),
+                              "editorial_associations": sum(len(v) for v in expected.values()),
+                              "manifest_sha256": digest, "scope": "disposable_ci_clone"}, ensure_ascii=False))
