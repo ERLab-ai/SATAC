@@ -1,0 +1,154 @@
+{
+  "format": "satac-multidomain-knowledge-v1",
+  "checked": "2026-12-05",
+  "sources": {
+    "mah": {
+      "title": "المكتبة المحمودية — سعوديبيديا",
+      "url": "https://saudipedia.com/المكتبة-المحمودية",
+      "doi": null,
+      "published": "2023-08-15",
+      "locator": "موقع المكتبة المحمودية؛ مخطوطات المكتبة المحمودية",
+      "access": "readable_institutional_report"
+    },
+    "fal": {
+      "title": "Al-Falah Private Schools — Saudipedia",
+      "url": "https://saudipedia.com/en/al-falah-private-schools",
+      "doi": null,
+      "published": "2022-10-23",
+      "locator": "Opening paragraph; Education at al-Falah Private Schools",
+      "access": "readable_institutional_report"
+    },
+    "club": {
+      "title": "What Does Falconry Mean in Saudi Culture? — Saudipedia",
+      "url": "https://saudipedia.com/en/what-does-falconry-mean-in-saudi-culture",
+      "doi": null,
+      "published": "2023-01-26",
+      "locator": "Article body; establishment of Saudi Falcons Club and its preservation, training and research roles",
+      "access": "readable_institutional_report"
+    },
+    "ich": {
+      "title": "Ichnofossil insights into the Middle-Upper Ordovician Qasim Formation: implications for lithostratigraphy and paleoenvironmental interpretation in Saudi Arabia",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/08912963.2025.2545345",
+      "doi": "10.1080/08912963.2025.2545345",
+      "published": "2025-08-26 (online)",
+      "locator": "Abstract, ichnofacies models and sedimentological interpretation",
+      "access": "readable_abstract"
+    }
+  },
+  "entities": [
+    {
+      "key": "mahmudiyah-library",
+      "kind": "Institution",
+      "name": "المكتبة المحمودية",
+      "source": "mah",
+      "note": "مكتبة وقفية بالمدينة المنورة؛ يذكر المصدر تأسيسها سنة 1237هـ وانتقالها إلى مجمع الملك عبدالعزيز للمكتبات الوقفية. الوصف من سجل 2023."
+    },
+    {
+      "key": "al-bakri-andalusi",
+      "kind": "Person",
+      "name": "البكري الأندلسي",
+      "source": "mah",
+      "note": "صلة المؤلف بالنطاق السعودي هنا من خلال نسخة معجمه الموصوفة في المكتبة المحمودية، لا دعوى إقامة المؤلف أو سفره إلى المدينة."
+    },
+    {
+      "key": "bakri-mujam-mastajam",
+      "kind": "Work",
+      "name": "معجم ما استعجم من أسماء البلدان",
+      "source": "mah",
+      "note": "مؤلف منسوب للبكري الأندلسي في وصف مقتنيات المكتبة المحمودية؛ العمل مستقل عن النسخة الخطية."
+    },
+    {
+      "key": "bakri-mujam-mahmudiyah-669ah",
+      "kind": "Manuscript",
+      "name": "نسخة معجم ما استعجم — المحمودية (669هـ)",
+      "source": "mah",
+      "note": "يؤرخ وصف المكتبة المنشور سنة 2023 نسخها بسنة 669هـ. لم يُتحقق من رقم الحفظ أو الناسخ أو صور الأوراق؛ تاريخ النسخ ليس تاريخ التأليف."
+    },
+    {
+      "key": "al-firuzabadi",
+      "kind": "Person",
+      "name": "الفيروز آبادي",
+      "source": "mah",
+      "note": "ترد نسبة القاموس المحيط إليه في وصف مخطوطات المكتبة المحمودية؛ الصلة بالنطاق عبر النسخة الموصوفة لا موطن مفترض."
+    },
+    {
+      "key": "firuzabadi-qamus",
+      "kind": "Work",
+      "name": "القاموس المحيط",
+      "source": "mah",
+      "note": "المعجم المنسوب للفيروز آبادي في المصدر؛ العمل غير النسخة الخطية."
+    },
+    {
+      "key": "qamus-mahmudiyah-1016ah",
+      "kind": "Manuscript",
+      "name": "نسخة القاموس المحيط — المحمودية (1016هـ)",
+      "source": "mah",
+      "note": "نسخة يؤرخ المصدر نسخها بسنة 1016هـ؛ رقم الحفظ والناسخ والصور غير متحققة."
+    },
+    {
+      "key": "al-falah-schools",
+      "kind": "Institution",
+      "name": "مدارس الفلاح",
+      "source": "fal",
+      "note": "مؤسسة تعليمية أهلية وقفية؛ يميز المصدر بين فرعي جدة (1905م) ومكة (1912م). وصف التمويل والمناهج يعود إلى سجل 2022 لا كل مراحلها."
+    },
+    {
+      "key": "saudi-falcons-club",
+      "kind": "Institution",
+      "name": "نادي الصقور السعودي",
+      "source": "club",
+      "note": "تذكر المادة المنشورة سنة 2023 تأسيس النادي في يوليو 2017 وأدواره المعلنة في التدريب وصون التراث والبحث؛ لا تثبت الأهداف وحدها أثرًا بيولوجيًا مقاسًا."
+    },
+    {
+      "key": "skolithos-ichnofacies",
+      "kind": "Concept",
+      "name": "السحنة الأثرية سكوليثوس (Skolithos)",
+      "source": "ich",
+      "note": "نموذج لتجمعات آثار الكائنات؛ استخدمته الدراسة لتفسير رواسب ساحلية مرتفعة الطاقة في تكوين القصيم. لا يكفي أثر منفرد لتعيين البيئة."
+    },
+    {
+      "key": "cruziana-ichnofacies",
+      "kind": "Concept",
+      "name": "السحنة الأثرية كروزيانا (Cruziana)",
+      "source": "ich",
+      "note": "استعملت الدراسة النموذج لتفسير الانتقال من أسفل النطاق الساحلي نحو البحر المفتوح، بالجمع بين تجمعات الآثار وخصائص الرواسب."
+    },
+    {
+      "key": "zoophycos-ichnofacies",
+      "kind": "Concept",
+      "name": "السحنة الأثرية زوفيكوس (Zoophycos)",
+      "source": "ich",
+      "note": "ربطت الدراسة النموذج بتجمعات بحرية أبعد عن الساحل ومنخفضة الطاقة؛ لا يمثل موضعًا محددًا أو وجودًا في كل طبقة."
+    }
+  ],
+  "relations": [
+    {
+      "subject": "al-bakri-andalusi",
+      "predicate": "AUTHORED",
+      "object": "bakri-mujam-mastajam",
+      "note": "نسبة المعجم كما يوردها وصف مخطوطات المكتبة.",
+      "source": "mah"
+    },
+    {
+      "subject": "bakri-mujam-mastajam",
+      "predicate": "ATTESTED_BY",
+      "object": "bakri-mujam-mahmudiyah-669ah",
+      "note": "شاهد مخطوط للعمل بحسب وصف المكتبة؛ تاريخ النسخ المنقول لا يؤرخ تأليف المعجم.",
+      "source": "mah"
+    },
+    {
+      "subject": "al-firuzabadi",
+      "predicate": "AUTHORED",
+      "object": "firuzabadi-qamus",
+      "note": "نسبة القاموس كما ترد في وصف المكتبة.",
+      "source": "mah"
+    },
+    {
+      "subject": "firuzabadi-qamus",
+      "predicate": "ATTESTED_BY",
+      "object": "qamus-mahmudiyah-1016ah",
+      "note": "نسخة خطية للعمل في الوصف المنشور؛ لا تحديد لرقم الحفظ أو تاريخ التأليف.",
+      "source": "mah"
+    }
+  ]
+}

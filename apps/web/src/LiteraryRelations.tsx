@@ -1,13 +1,13 @@
 import {useEffect,useState} from 'react';
 import {get,type Claim,type Entity} from './api';
 
-export const literaryKindLabels:Record<string,string>={Person:'شخصية',Work:'عمل معرفي أو أدبي',Artifact:'شاهد مادي',Concept:'مفهوم'};
+export const literaryKindLabels:Record<string,string>={Person:'شخصية',Work:'عمل معرفي أو أدبي',Artifact:'شاهد مادي',Concept:'مفهوم',Manuscript:'مخطوط',Institution:'مؤسسة'};
 type Predicate='AUTHORED'|'ATTESTED_BY';
 type Relation=Claim&{claim_id:string;version_id:string;subject_id:string;object_id:string;predicate:Predicate;temporal?:{original_text?:string}};
 type Page={release_id:string;claims:Relation[];next_after:string|null};
 type Row={relation:Relation;target:Entity|null};
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const predicates:Record<string,Predicate[]>={Person:['AUTHORED','ATTESTED_BY'],Work:['AUTHORED'],Artifact:['ATTESTED_BY']};
+const predicates:Record<string,Predicate[]>={Person:['AUTHORED','ATTESTED_BY'],Work:['AUTHORED','ATTESTED_BY'],Artifact:['ATTESTED_BY'],Manuscript:['ATTESTED_BY']};
 function label(r:Relation,id:string){
  return r.predicate==='AUTHORED'?(r.subject_id===id?'ألّف':'المؤلف'):
   (r.subject_id===id?'يشهد عليه':'يشهد على');

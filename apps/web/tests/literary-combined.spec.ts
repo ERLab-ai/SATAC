@@ -120,3 +120,27 @@ test('real concept remains readable without fabricated relationship, date or loc
  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
  await expect(card).toHaveCount(0);
 });
+
+
+test('real manuscript is distinct from the authored work and searchable in the same release',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release);
+ await page.locator('#search').fill('البكري الأندلسي');
+ await page.locator('.search').getByRole('button',{name:'بحث',exact:true}).click();
+ await page.getByRole('region',{name:'نتائج البحث',exact:true}).getByRole('button',{name:/البكري الأندلسي/}).click();
+ const panel=page.getByRole('complementary',{name:'تفاصيل الكيان'}),relations=panel.getByTestId('literary-relations');
+ await expect(panel.getByRole('heading',{name:'البكري الأندلسي',exact:true})).toBeVisible();
+ await relations.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await relations.getByRole('button',{name:'معجم ما استعجم من أسماء البلدان',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'معجم ما استعجم من أسماء البلدان',exact:true})).toBeVisible();
+ await relations.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await relations.getByRole('button',{name:'نسخة معجم ما استعجم — المحمودية (669هـ)',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'نسخة معجم ما استعجم — المحمودية (669هـ)',exact:true})).toBeVisible();
+ await expect(panel).toContainText('مخطوط');
+ await expect(panel).toContainText('لم يُتحقق من رقم الحفظ');
+ await expect(panel.getByTestId('text-readings')).toHaveCount(0);
+ await relations.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await relations.getByRole('button',{name:'معجم ما استعجم من أسماء البلدان',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'معجم ما استعجم من أسماء البلدان',exact:true})).toBeVisible();
+ await expect(page.getByLabel('الإصدار المعرفي')).toHaveValue(release);
+});
