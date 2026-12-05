@@ -1,4 +1,5 @@
 """SATAC public read API candidate. Never connects as database owner."""
+import hashlib
 import json
 import logging
 import os
@@ -8,7 +9,7 @@ from contextlib import contextmanager
 from decimal import Decimal
 from typing import Literal
 from threading import BoundedSemaphore
-from uuid import UUID
+from uuid import UUID, uuid5
 
 import psycopg
 from psycopg.rows import dict_row
@@ -169,7 +170,7 @@ def parse_bbox(value):
     return parts
 
 
-def query_claims(conn, release, after, limit, bounds, certainty, entity=None, direction="both", predicate=None, bbox=None, lens=None):
+def query_claims(conn, release, after, limit, bounds, certainty, entity=None, direction="both", predicate=None, bbox=None, lens=None, exclude_observations=False):
     if after is not None and release is None:
         raise HTTPException(422, "pagination_requires_release")
     rid = resolve_release(conn, release)
@@ -178,8 +179,11 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
     if after is not None:
         conditions.append("version_id>%s")
         args.append(after)
+    # A structured quantitative observation is neither a binary relation nor a map extent.
+    if bbox is None and exclude_observations:
+        conditions.append("payload->>'predicate'<>'OBSERVATION'")
     if entity is not None:
-        conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC')")
+        conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC','OBSERVATION','TEXT_EXCERPT','TEXT_READING')")
         if direction == "out":
             conditions.append("payload->>'subject_id'=%s")
             args.append(str(entity))
@@ -205,12 +209,18 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
         if lens is not None:
             geom_filter += " AND g->>'role'=%s"
             geom_args.append(lens)
-        temporal = "TRUE"
+        # The protected view's JSON predicate above LIMIT caused full remaining-
+        # release projection and top-N sorting in #615. Apply the observation
+        # exclusion *inside* the bounded materialized batch instead. Nonmatches
+        # still advance only the internal cursor; never emit observations.
+        match_condition = "payload->>'predicate'<>'OBSERVATION'"
         time_args = []
         if bounds is not None:
-            temporal = "public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"
+            match_condition += " AND public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"
             time_args = [*bounds, ["possible","certain"] if certainty == "any" else [certainty]]
-        chunk_size = 1024
+        # Sparse dated scans pay repeated projection costs. Keep ordinary
+        # first-page scans small, but amortize dated scans in bounded batches.
+        chunk_size = 4096 if bounds is not None else 1024
         scan_after = None
         rows = []
         import time
@@ -227,7 +237,7 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
                 SELECT version_id,payload FROM public_read.release_claims WHERE """+" AND ".join(scan_conditions)+"""
                 ORDER BY version_id LIMIT %s
             ), matched AS MATERIALIZED (
-                SELECT version_id,payload,CASE WHEN """+temporal+""" THEN (
+                SELECT version_id,payload,CASE WHEN """+match_condition+""" THEN (
                     SELECT jsonb_agg(g ORDER BY ord)
                     FROM jsonb_array_elements(coalesce(payload->'geometries','[]'::jsonb))
                       WITH ORDINALITY AS a(g,ord)
@@ -363,6 +373,128 @@ def scientific_conflicts(entity_id: UUID, release: UUID | None=None,
             "next_after":str(groups[limit-1]["group_id"]) if len(groups)>limit else None}
 
 
+# Candidate D10 projection: classify explicit public assertions, never infer identity.
+IDENTITY_DIMENSIONS = {
+    "NAME":"names",
+    "LOCATED_IN":"spatial_context",
+    "BORN_IN":"people_and_settlement",
+    "LIVED_IN":"people_and_settlement",
+    "TRAVELED_TO":"mobility_and_connections",
+    "TRADED_WITH":"economy_and_connections",
+    "GOVERNED_BY":"authority_and_institutions",
+    "FOUNDED":"founding_and_institutions",
+    "AUTHORED":"works_and_culture",
+    "STUDIED_UNDER":"knowledge_transmission",
+    "PARTICIPATED_IN":"events_and_participation",
+    "CONNECTED_TO":"explicit_connections",
+    "INFLUENCED":"attributed_influence",
+    "ATTESTED_BY":"attestations",
+}
+
+
+PROFILE_SCOPES = {
+    "all": tuple(IDENTITY_DIMENSIONS),
+    "names": ("NAME",),
+    "relations": tuple(p for p in IDENTITY_DIMENSIONS if p not in ("NAME","INFLUENCED","ATTESTED_BY")),
+    "influence": ("INFLUENCED",),
+    "attestations": ("ATTESTED_BY",),
+}
+
+
+@app.get("/api/v1/entities/{entity_id}/dated-profile")
+def dated_entity_profile(entity_id: UUID, release: UUID,
+                         as_of: str | None=Query(None,max_length=32),
+                         start: str | None=Query(None,alias="from",max_length=32),
+                         end: str | None=Query(None,alias="to",max_length=32),
+                         certainty: Literal["any","possible","certain"]="any",
+                         after: UUID | None=None, limit: int=Query(25,ge=1,le=50),
+                         scope: Literal["all","names","relations","influence","attestations"]="all"):
+    """Bounded explicit dated assertions about an entity, not an identity verdict.
+
+    No article anchors, inferred relations, undated names, private tables or
+    geometry-derived attribution. Empty results do not establish entity absence.
+    """
+    bounds=time_range(as_of,start,end,certainty)
+    if bounds is None:
+        raise HTTPException(422,"time_required")
+    with reader() as conn:
+        rid=resolve_release(conn,release)
+        return _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,after,limit,scope)
+
+
+def _dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,after,limit,scope="all"):
+    where=["release_id=%s",
+           "payload->>'predicate'=ANY(%s::text[])",
+           "(payload->>'subject_id'=%s OR (payload->>'predicate'<>'NAME' AND payload->>'object_id'=%s))",
+           "public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])"]
+    args=[rid,list(PROFILE_SCOPES[scope]),str(entity_id),str(entity_id),*bounds,
+          ["possible","certain"] if certainty=="any" else [certainty]]
+    if after is not None:
+        where.append("version_id>%s");args.append(after)
+    rows=conn.execute("SELECT version_id,payload::text AS raw FROM public_read.release_claims WHERE "+
+                      " AND ".join(where)+" ORDER BY version_id LIMIT %s",[*args,limit+1]).fetchall()
+    records=[]
+    for row in rows[:limit]:
+        p=decode_payload(row["raw"])
+        pred=p["predicate"]
+        outgoing=p["subject_id"]==str(entity_id)
+        incoming=p.get("object_id")==str(entity_id)
+        r={k:p[k] for k in ("claim_id","version_id","subject_id","predicate","object_id",
+                            "object_text","language","scientific_note","temporal","references","conflict_group_id") if k in p}
+        # Preserve public evidence stances, not internal justification or review states.
+        r.update(dimension=IDENTITY_DIMENSIONS[pred],
+                 evidence_role="dated_name" if pred=="NAME" else
+                 "attributed_influence" if pred=="INFLUENCED" else
+                 "explicit_attestation_link" if pred=="ATTESTED_BY" else "explicit_noncausal_relation",
+                 direction="self" if outgoing and incoming else "out" if outgoing else "in",
+                 interpretation="explicit_name_claim" if pred=="NAME" else
+                 "explicit_influence_claim_not_causal_proof" if pred=="INFLUENCED" else "explicit_relation_claim")
+        records.append(r)
+    cursor=str(rows[limit-1]["version_id"]) if len(rows)>limit else None
+    return {"release_id":str(rid),"entity_id":str(entity_id),"as_of":as_of,"from":start,"to":end,
+            "certainty":certainty,"scope":scope,"records":records,"next_after":cursor,"complete":cursor is None,
+            "profile_semantics":"explicit_dated_assertions_only",
+            "identity_classification_asserted":False,"historical_change_asserted":False,
+            "causality_asserted":False,"knowledge_coverage":"not_assessed"}
+
+
+@app.get("/api/v1/entities/{entity_id}/dated-profile-comparison")
+def dated_entity_profile_comparison(entity_id: UUID, release: UUID,
+                                    as_of: str | None=Query(None,max_length=32),
+                                    start: str | None=Query(None,alias="from",max_length=32),
+                                    end: str | None=Query(None,alias="to",max_length=32),
+                                    compare_as_of: str | None=Query(None,max_length=32),
+                                    compare_from: str | None=Query(None,max_length=32),
+                                    compare_to: str | None=Query(None,max_length=32),
+                                    certainty: Literal["any","possible","certain"]="any",
+                                    limit: int=Query(25,ge=1,le=50)):
+    """Compare the first bounded pages for one entity and one public snapshot.
+
+    Set differences describe displayed claim versions only, never historical
+    emergence, disappearance, continuity, conflict or causation.
+    """
+    bounds=time_range(as_of,start,end,certainty)
+    other=time_range(compare_as_of,compare_from,compare_to,certainty)
+    if bounds is None or other is None:
+        raise HTTPException(422,"two_times_required")
+    if bounds==other:
+        raise HTTPException(422,"distinct_time_required")
+    with reader() as conn:
+        rid=resolve_release(conn,release)
+        left=_dated_profile_page(conn,rid,entity_id,bounds,certainty,as_of,start,end,None,limit)
+        right=_dated_profile_page(conn,rid,entity_id,other,certainty,compare_as_of,compare_from,compare_to,None,limit)
+    a={r["version_id"] for r in left["records"]}
+    b={r["version_id"] for r in right["records"]}
+    return {"release_id":str(rid),"entity_id":str(entity_id),"left":left,"right":right,
+            "shared_observed_version_ids":sorted(a&b),
+            "left_only_observed_version_ids":sorted(a-b),
+            "right_only_observed_version_ids":sorted(b-a),
+            "limit_per_side":limit,"complete":left["complete"] and right["complete"],
+            "comparison_semantics":"observed_dated_claim_versions_only",
+            "identity_classification_asserted":False,"historical_change_asserted":False,
+            "continuity_asserted":False,"causality_asserted":False,"knowledge_coverage":"not_assessed"}
+
+
 @app.get("/api/v1/relations")
 def relations(entity_id: UUID, direction: Literal["in","out","both"]="both", predicate: str | None=Query(None,max_length=64),
               release: UUID | None=None, after: UUID | None=None, limit: int=Query(50,ge=1,le=200),
@@ -414,15 +546,34 @@ def canonical_identity(entity_id: UUID, release: UUID):
 
 
 @app.get("/api/v1/entities/{entity_id}")
-def entity_detail(entity_id: UUID, release: UUID | None=None):
+def entity_detail(entity_id: UUID, release: UUID | None=None, include_text_excerpts: bool=False, include_text_readings: bool=False):
     with reader() as conn:
         rid=resolve_release(conn,release)
         rows=conn.execute("""SELECT claim_id,version_id,name,lang,kind FROM public_read.entity_names
             WHERE release_id=%s AND entity_id=%s ORDER BY CASE lang WHEN 'ar' THEN 0 ELSE 1 END,version_id LIMIT 200""",(rid,entity_id)).fetchall()
+        excerpts = []
+        if include_text_excerpts and rows and rows[0]["kind"] in ("Work","Artifact","Manuscript"):
+            excerpts = [decode_payload(r["raw"]) for r in conn.execute("""SELECT payload::text AS raw
+                FROM public_read.release_claims WHERE release_id=%s
+                AND payload->>'subject_id'=%s AND payload->>'predicate'='TEXT_EXCERPT'
+                ORDER BY version_id LIMIT 11""", (rid,str(entity_id))).fetchall()]
+        readings = []
+        if include_text_readings and rows and rows[0]["kind"] == "Work":
+            readings = [decode_payload(r["raw"]) for r in conn.execute("""SELECT payload::text AS raw
+                FROM public_read.release_claims WHERE release_id=%s
+                AND payload->>'subject_id'=%s AND payload->>'predicate'='TEXT_READING'
+                ORDER BY version_id LIMIT 4""", (rid,str(entity_id))).fetchall()]
     if not rows:
         raise HTTPException(404,"entity_not_found")
-    return {"release_id":str(rid),"entity_id":str(entity_id),"kind":rows[0]["kind"],
+    result={"release_id":str(rid),"entity_id":str(entity_id),"kind":rows[0]["kind"],
             "names":[{k:v for k,v in r.items() if k!="kind"} for r in rows]}
+    if include_text_excerpts:
+        result["text_excerpts"] = excerpts[:10]
+        result["text_excerpts_truncated"] = len(excerpts)>10
+    if include_text_readings:
+        result["text_readings"] = readings[:3]
+        result["text_readings_truncated"] = len(readings)>3
+    return result
 
 
 @app.get("/api/v1/search")
@@ -562,6 +713,262 @@ def h3_cell_articles(cell: str,release: UUID=Query(...),
             "temporal_extent_asserted":False,"spatial_domain":"unclassified"}
 
 
+@app.get("/api/v1/h3/cells/{cell}/neighborhood")
+def h3_neighborhood(cell: str, release: UUID=Query(...),
+                    era: Literal["all","deep","ancient","islamic","states","modern"]="all",
+                    include_reference: bool=False):
+    """Bounded one-ring plus direct center re-indexing at adjacent scales.
+    Counts, when requested, describe only released article anchors, not coverage.
+    """
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,point_cell,load_spec
+        load_spec()
+        info=cell_info(valid_cell(cell),1)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        resolution=info["resolution"]
+        def summary(ident,kind):
+            row=info if ident==cell else cell_info(ident,0)
+            return {"cell_id":ident,"resolution":row["resolution"],"center_lonlat":row["center_lonlat"],
+                    "area_km2":row["area_km2"],"pentagon":row["pentagon"],"relation":kind}
+        cells=[summary(cell,"selected")]+[summary(n,"neighbor") for n in info["neighbor_ids"]]
+        scales=[summary(point_cell(info["center_lonlat"],r),kind)
+                for r,kind in ((resolution-1,"coarser_center"),(resolution+1,"finer_center")) if 0<=r<=15]
+        with reader() as conn:
+            rid=resolve_release(conn,release)
+            rows=[]
+            if include_reference:
+                conditions=["release_id=%s"];args=[rid]
+                if era!="all":
+                    conditions.append("article->'eras' ? %s");args.append(era)
+                rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(conditions)
+                    +" ORDER BY article->>'id' LIMIT 501",args).fetchall()
+        if include_reference:
+            by_cell={r["cell_id"]:{} for r in cells}
+            for row in rows[:500]:
+                article=row["article"]
+                try:
+                    ident=point_cell(article.get("location"),resolution)
+                except ValueError:
+                    continue
+                if ident in by_cell:
+                    category=article["category"]
+                    counts=by_cell[ident]
+                    counts[category]=counts.get(category,0)+1
+            for row in cells:
+                row["anchor_counts_by_category"]=by_cell[row["cell_id"]]
+        return {"release_id":str(rid),"grid_version":"satac-h3-v1","cell_id":cell,
+                "resolution":resolution,"era":era,"cells":cells,"scale_options":scales,
+                "reference_included":include_reference,"scanned_articles":min(len(rows),500) if include_reference else None,
+                "reference_truncated":len(rows)>500 if include_reference else None,
+                "reference_role":"reference_anchor_only","scale_semantics":"direct_center_reindex_not_containment",
+                "knowledge_coverage":"not_assessed","local_presence_asserted":False,"temporal_extent_asserted":False}
+    finally:
+        H3_SLOTS.release()
+
+
+def _dated_point_page(conn, cell, info, release, after, limit, bounds, certainty, as_of, start, end):
+    from pipelines.h3_foundation import point_cell,point_prefilter_bounds
+    bbox=",".join(map(str,point_prefilter_bounds(info)))
+    rid,rows,cursor=query_claims(conn,release,after,limit,bounds,certainty,bbox=bbox,lens="location")
+    records=[]
+    for row in rows:
+        points=[]
+        for g in row["matched"]:
+            if g["geometry"]["type"]!="Point":
+                continue
+            point=g["geometry"]["coordinates"]
+            try:
+                match=point_cell(point,info["resolution"])==cell
+            except ValueError:
+                match=False
+            if match:
+                points.append({k:g[k] for k in ("geometry","role","precision","uncertainty_m") if k in g})
+        if not points:
+            continue
+        p=decode_payload(row["raw"])
+        record={k:p[k] for k in ("claim_id","version_id","subject_id","predicate","object_id",
+            "object_text","scientific_note","temporal","references") if k in p}
+        record["points"]=points
+        records.append(record)
+    return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
+            "as_of":as_of,"from":start,"to":end,"certainty":certainty,
+            "role":"dated_claim_location_point","records":records,
+            "scanned_candidates":len(rows),"next_after":cursor,"complete":cursor is None,
+            "local_presence_asserted":False,"coverage":"location_points_only"}
+
+
+@app.get("/api/v1/h3/cells/{cell}/dated-points")
+def h3_dated_points(cell: str, release: UUID=Query(...), after: UUID | None=None,
+                    limit: int=Query(50,ge=1,le=100),
+                    as_of: str | None=Query(None,max_length=32),
+                    start: str | None=Query(None,alias="from",max_length=32),
+                    end: str | None=Query(None,alias="to",max_length=32),
+                    certainty: Literal["any","possible","certain"]="any"):
+    """Dated public claim versions with a location point assigned directly to H3.
+    No inference from article anchors, entity name, logical hierarchy or nearby cells.
+    The cursor pages spatial candidates; an empty page can have a continuation.
+    """
+    bounds=time_range(as_of,start,end,certainty)
+    if bounds is None:
+        raise HTTPException(422,"time_required")
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,load_spec
+        load_spec()
+        info=cell_info(valid_cell(cell),0)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        with reader() as conn:
+            return _dated_point_page(conn,cell,info,release,after,limit,bounds,certainty,as_of,start,end)
+    finally:
+        H3_SLOTS.release()
+
+
+@app.get("/api/v1/h3/cells/{cell}/dated-comparison")
+def h3_dated_comparison(cell: str, release: UUID=Query(...),
+                         compare_cell: str | None=Query(None,max_length=15),
+                         compare_as_of: str | None=Query(None,max_length=32),
+                         compare_from: str | None=Query(None,max_length=32),
+                         compare_to: str | None=Query(None,max_length=32),
+                         as_of: str | None=Query(None,max_length=32),
+                         start: str | None=Query(None,alias="from",max_length=32),
+                         end: str | None=Query(None,alias="to",max_length=32),
+                         certainty: Literal["any","possible","certain"]="any",
+                         limit: int=Query(25,ge=1,le=50),
+                         compare_kind: Literal["points","extents"]="points"):
+    """Compare bounded evidence pages, not historical presence or change.
+    Both sides are read under the same repeatable-read public transaction.
+    Exactly one comparison dimension changes.
+    """
+    bounds=time_range(as_of,start,end,certainty)
+    if bounds is None:
+        raise HTTPException(422,"time_required")
+    alternate_time=any(v is not None for v in (compare_as_of,compare_from,compare_to))
+    if (compare_cell is not None)==alternate_time:
+        raise HTTPException(422,"one_comparison_dimension_required")
+    if alternate_time:
+        other=time_range(compare_as_of,compare_from,compare_to,certainty)
+        if other is None or other==bounds:
+            raise HTTPException(422,"distinct_time_required")
+        target=cell
+        second=(compare_as_of,compare_from,compare_to)
+        mode="time"
+    else:
+        target=compare_cell
+        if target==cell:
+            raise HTTPException(422,"distinct_cell_required")
+        other=bounds
+        second=(as_of,start,end)
+        mode="place"
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,load_spec
+        load_spec()
+        left_info=cell_info(valid_cell(cell),0)
+        right_info=cell_info(valid_cell(target),0)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    if left_info["resolution"]!=right_info["resolution"]:
+        raise HTTPException(422,"same_resolution_required")
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        with reader() as conn:
+            rid=resolve_release(conn,release)
+            if compare_kind=="extents":
+                from apps.api.h3_extents import regional_cell_polygon
+                if regional_cell_polygon(left_info) is None or regional_cell_polygon(right_info) is None:
+                    raise HTTPException(422,"extent_model_unsupported_cell")
+            page=_dated_extent_page if compare_kind=="extents" else _dated_point_page
+            left=page(conn,cell,left_info,rid,None,limit,bounds,certainty,as_of,start,end)
+            right=page(conn,target,right_info,rid,None,limit,other,certainty,*second)
+        shared=sorted({r["version_id"] for r in left["records"]}&{r["version_id"] for r in right["records"]})
+        return {"release_id":str(rid),"mode":mode,"left":left,"right":right,
+                "shared_observed_version_ids":shared,"candidate_limit_per_side":limit,
+                "complete":left["complete"] and right["complete"],
+                "comparison_semantics":"observed_extent_claim_versions_only" if compare_kind=="extents" else "observed_point_claim_versions_only",
+                "evidence_kind":compare_kind,
+                "historical_change_asserted":False,"local_presence_asserted":False}
+    finally:
+        H3_SLOTS.release()
+
+
+def _dated_extent_page(conn, cell, info, release, after, limit, bounds, certainty, as_of, start, end):
+    from apps.api.h3_extents import MODEL,regional_cell_polygon,match_extents
+    polygon=regional_cell_polygon(info)
+    rid=resolve_release(conn,release)
+    if polygon is None:
+        raise HTTPException(422,"extent_model_unsupported_cell")
+    # No planar bbox prefilter: it could miss a great-circle edge.
+    # Page dated public claim versions (not just matches) with bounded work.
+    rid,rows,cursor=query_claims(conn,rid,after,limit,bounds,certainty,exclude_observations=True)
+    payloads=[decode_payload(row["raw"]) for row in rows]
+    owners=[];geometries=[]
+    for i,p in enumerate(payloads):
+        for g in p.get("geometries",[]) or []:
+            owners.append(i);geometries.append(g)
+    try:
+        indices,skipped=match_extents(conn,polygon,geometries)
+    except ValueError:
+        raise HTTPException(503,"extent_page_budget_exceeded") from None
+    records={}
+    for i in indices:
+        owner=owners[i];p=payloads[owner];g=geometries[i]
+        if owner not in records:
+            records[owner]={k:p[k] for k in ("claim_id","version_id","subject_id","predicate",
+                "object_id","object_text","scientific_note","temporal","references") if k in p}
+            records[owner]["extents"]=[]
+        extent={k:g[k] for k in ("role","precision","uncertainty_m") if k in g}
+        extent["geometry_type"]=g["geometry"]["type"]
+        extent["spatial_match"]="intersects_including_boundary"
+        records[owner]["extents"].append(extent)
+    return {"release_id":str(rid),"cell_id":cell,"resolution":info["resolution"],
+            "as_of":as_of,"from":start,"to":end,"certainty":certainty,
+            "role":"dated_claim_reference_extent","geometry_model":MODEL,
+            "records":list(records.values()),"scanned_candidates":len(rows),
+            "unsupported_extents":skipped,"next_after":cursor,"complete":cursor is None,
+            "local_presence_asserted":False,"coverage":"supported_regional_lines_and_areas_only"}
+
+
+@app.get("/api/v1/h3/cells/{cell}/dated-extents")
+def h3_dated_extents(cell: str, release: UUID=Query(...), after: UUID | None=None,
+                     limit: int=Query(25,ge=1,le=50),
+                     as_of: str | None=Query(None,max_length=32),
+                     start: str | None=Query(None,alias="from",max_length=32),
+                     end: str | None=Query(None,alias="to",max_length=32),
+                     certainty: Literal["any","possible","certain"]="any"):
+    """Optional regional spherical interpretation of dated public lines/areas."""
+    bounds=time_range(as_of,start,end,certainty)
+    if bounds is None:
+        raise HTTPException(422,"time_required")
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,load_spec
+        load_spec()
+        info=cell_info(valid_cell(cell),0)
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        with reader() as conn:
+            return _dated_extent_page(conn,cell,info,release,after,limit,bounds,certainty,as_of,start,end)
+    finally:
+        H3_SLOTS.release()
+
+
 @app.get("/api/v1/h3/cells/{cell}/natural-features")
 def h3_natural_features(cell: str, release: UUID=Query(...),
                         limit: int=Query(100,ge=1,le=200),
@@ -625,8 +1032,90 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
         H3_SLOTS.release()
 
 
+# Bounded editorial associations from recorded D14 and D15 NAME claims and exact sections.
+# These are navigation references, not knowledge claims or a publication prerequisite.
+# The hashes are checked against the recorded research in the disposable D14 regression.
+_ARTICLE_ENTITY_CONTEXTS = {
+    "hajr_yamama": (
+        ("asha-maymun", "Person", "ed75996b20dad799ed75ef6b0c6d7c4312ec0c4b8078422b49745ac93e169551", "الأعشى ومعلقة ودّع هريرة", "6bbbb2be2dcdf5d1592caf6d4c4c3d4d2119c97df5893cbcb0e28801c07779f7"),
+        ("asha-waddi-hurayra", "Work", "b0efd88ade02e27047dd1c5eaa6525f77788b57478215cc4814f1c7c62a6b747", "الأعشى ومعلقة ودّع هريرة", "6bbbb2be2dcdf5d1592caf6d4c4c3d4d2119c97df5893cbcb0e28801c07779f7"),
+    ),
+    "region_najran": (
+        ("abraha", "Person", "6365d88fe6d45fc1dbdd8c6755b527ec2e8910affb1f1289c038e9c143878da8", "أبرهة وشاهد مريغان Ry 506", "db75364d3fd36ee0dad805d1f65015c4a3406c73300fc4a2d5f02f2462e5e5dc"),
+        ("murayghan-ry506", "Artifact", "9ea26d4ea7e7a8eb062c518172ff86dcc514d06a177de597e2f7eb9b53f49bb8", "تمييز الشواهد النقشية", "2d242d0f8c5f05cb4ce15ba38d424f953ab42f739819c825b7c526bf07174764"),
+    ),
+    "early_arabic_writing": (
+        ("jazm-script", "Concept", "c69ddd6fd003cd91b9ea332d0360d8a233754b738f4679a671e7cd68b436da0b", "خط الجزم والتصنيف النقشي", "3b3b799d974a6f1e8cbaa840cde8b473369a2ff219a21b430b78ae8b069f6fc0"),
+    ),
+    "qasim_formation_ordinal": (
+        ("skolithos-ichnofacies", "Concept", "caee16705f1859d16c6ff767acb731dcdb9f3502a1dcd148ef9f85635d36cee7", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
+        ("cruziana-ichnofacies", "Concept", "f8156cb12e887bb30b9f29d8faab1b278328e617b51f04cf946f649cf016b51f", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
+        ("zoophycos-ichnofacies", "Concept", "83b8d0d3b377801c1033083963c4e13745fa336ea324979f126ccc77f6469336", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
+    ),
+    "al_falah_schools": (
+        ("al-falah-schools", "Institution", "6958f71ad246b604622e79de4e50862545abb3d00cd5051a6d920e2ccea31355", "التأسيس واستمرار المؤسسة الوقفية", "e0fd5b3f1d28b0ef4806edc9db323e3bc5f1940a2765ac02cb62bd436c85f6a9"),
+    ),
+    "falconry_heritage": (
+        ("saudi-falcons-club", "Institution", "4e374e69f192637ec4c735418ddf7da9d30cb0de11ad2d52b8977e97090ae361", "المؤسسات وانتقال الخبرة بين الأجيال", "90c09356047241c2dc488127892407353b14a8017d5c845b36b27dd6dfab64ac"),
+    ),
+    "hejaz_waqf_libraries": (
+        ("mahmudiyah-library", "Institution", "29d180cb688cb8e8a5f6355685b507e2a9393e7302f05aa90caef596dfe7bf94", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("al-bakri-andalusi", "Person", "4d8b5e76e1c7e8e03d7fc3395a86263fb9d9fb5f0c86fc4cbe91824e283f4dce", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("bakri-mujam-mastajam", "Work", "bb87d43c1b7bc9cba2f1fc371ad195da572e61da24d5468be09cd0e773e8a74e", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("bakri-mujam-mahmudiyah-669ah", "Manuscript", "042da39e5e272483bbae1f81f212960c1c020e6e2f4a7ba89d0c54b8495b6c44", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("al-firuzabadi", "Person", "35471e6c713630f3d5b785958bc9b512c94207d3182dd1460a194beffcb83fe6", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("firuzabadi-qamus", "Work", "e502b164d2078b688ed9b36cf64670b6ab284c4a0b8b0bbad71eac1b30e0df6b", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("qamus-mahmudiyah-1016ah", "Manuscript", "c558ff1b1110719f6cf640a497d16f931ade7ce9f0eeba1b8c20bba4b455ecb6", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+    ),
+    "farasan_biosphere": (
+        ("seagrass-meadows", "Concept", "fd30f5277df9a4790a346296d1526bfa1327310c20fccfb0e9ac83d7b4225c43", "تكامل الموائل الساحلية والبرية", "0a7e4ab111d9647e7643bec0d8effaac25956a56048bcb5eee8313dcb5a03e8a"),
+        ("mangrove-habitats", "Concept", "1ad389622e5d62b59e84804ff07a8e5f25e004f452875422e4c472839488735c", "تكامل الموائل الساحلية والبرية", "0a7e4ab111d9647e7643bec0d8effaac25956a56048bcb5eee8313dcb5a03e8a"),
+        ("coral-reef-habitats", "Concept", "d2eb675380e46b28340d75fe41608f5705ad5f105552bd89d9ae42ff68eefdc5", "تكامل الموائل الساحلية والبرية", "0a7e4ab111d9647e7643bec0d8effaac25956a56048bcb5eee8313dcb5a03e8a"),
+        ("wetland-international-designation", "Concept", "5f00ca98d890d9bcee3feebe2b1337e24bb783660a2b5fecd520f5ec7a7482d9", "فرسان واتفاقية الأراضي الرطبة", "1e3bf5793a235951f3d8160a7d8ab9e238031a652593fd29399f384b023f8c02"),
+    ),
+    "arabian_wolf_genetics": (
+        ("mitochondrial-genetic-markers", "Concept", "4008f6d1ef559aa79fa015943c75ed06f8b48581c3c310ba15be5f532561fa99", "التنوع الوراثي وحدود الاستدلال", "8d7cc8644f0e791a690f62d90f0752a112974dbb5c324c370e799a3a404c9518"),
+        ("field-wildlife-monitoring", "Concept", "43b91c86105ac028dbd704016fd00662fc14d4f2f1e7067fbc9ab080cbb7340e", "الرصد الميداني وأولويات الحفظ", "67a43328fdc6a9240a97e51e9ac57ceb3d9d3b4f4cbe831fb226d51d08540abb"),
+        ("taxon-canis-lupus-arabs", "Taxon", "9848bdb5e2fcea7be325eab2ff853b3e9343e361d3b1a99095462a34e6541c93", "الرصد الميداني وأولويات الحفظ", "67a43328fdc6a9240a97e51e9ac57ceb3d9d3b4f4cbe831fb226d51d08540abb"),
+        ("taxon-canis-lupus", "Taxon", "8df88773002d12dabdf02f15ec84f639e5115e2671abfb03e338adee8b9e3893", "التنوع الوراثي وحدود الاستدلال", "8d7cc8644f0e791a690f62d90f0752a112974dbb5c324c370e799a3a404c9518"),
+    ),
+}
+_LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
+
+
+def _article_knowledge_entities(conn, rid, article):
+    descriptors = _ARTICLE_ENTITY_CONTEXTS.get(article.get("id"), ())
+    if not descriptors:
+        return []
+    section_hashes = {s["title"]: hashlib.sha256(json.dumps(
+        {"title": s["title"], "text": s["text"]}, ensure_ascii=False, sort_keys=True,
+        separators=(",", ":")).encode("utf-8")).hexdigest()
+        for s in article.get("sections", [])}
+    candidates = []
+    for key, kind, claim_hash, section, section_hash in descriptors:
+        if section_hashes.get(section) != section_hash:
+            continue
+        entity = uuid5(_LITERARY_NS, "literary-entity:" + key)
+        claim = uuid5(_LITERARY_NS, "literary-claim:" + key + ":NAME:ar")
+        version = uuid5(_LITERARY_NS, "literary-version:" + str(claim) + ":" + claim_hash)
+        candidates.append((entity, kind, version, section))
+    if not candidates:
+        return []
+    rows = conn.execute("""SELECT entity_id,kind,version_id,name FROM public_read.entity_names
+        WHERE release_id=%s AND version_id=ANY(%s)""",
+        (rid, [c[2] for c in candidates])).fetchall()
+    visible = {str(r["version_id"]): r for r in rows}
+    result = []
+    for entity, kind, version, section in candidates:
+        row = visible.get(str(version))
+        if row and str(row["entity_id"]) == str(entity) and row["kind"] == kind:
+            result.append({"entity_id": str(entity), "kind": kind, "name": row["name"],
+                           "name_version_id": str(version), "section": section})
+    return result
+
+
 @app.get("/api/v1/articles/{slug}")
-def article(slug: str,release: UUID | None=None,include_inbound: bool=False,include_related_anchors: bool=False):
+def article(slug: str,release: UUID | None=None,include_inbound: bool=False,include_related_anchors: bool=False,include_knowledge_entities: bool=False):
     if not re.fullmatch(r"[a-z0-9_]{1,80}",slug): raise HTTPException(404,"article_not_found")
     with reader() as conn:
         rid=resolve_release(conn,release)
@@ -639,9 +1128,12 @@ def article(slug: str,release: UUID | None=None,include_inbound: bool=False,incl
         anchors=conn.execute("""SELECT article FROM public_read.articles
             WHERE release_id=%s AND article->>'id'=ANY(%s::text[])""",
             (rid,row["article"]["related"])).fetchall() if include_related_anchors and row["article"]["related"] else []
+        knowledge_entities=_article_knowledge_entities(conn,rid,row["article"]) if include_knowledge_entities else []
     a=row["article"]
     a["related"]=[s for s in a["related"] if s in titles]
     result={"release_id":str(rid),"work_id":str(row["work_id"]),"article":a,"related_topics":[{"id":s,"title":titles[s]} for s in a["related"]]}
+    if include_knowledge_entities:
+        result["knowledge_entities"]=knowledge_entities
     if include_inbound:
         result["related_from"]=[r for r in inbound if r["id"]!=slug and r["id"] not in a["related"]]
     if include_related_anchors:
@@ -776,9 +1268,12 @@ def extended_topics(release: UUID | None=None):
 @app.get("/api/v1/explore")
 def explore(q: str=Query(...,min_length=1,max_length=120),release: UUID | None=None,
             after: UUID | None=None,limit: int=Query(25,ge=1,le=100),
-            as_of: str | None=Query(None,max_length=32),certainty: Literal["any","possible","certain"]="any"):
+            as_of: str | None=Query(None,max_length=32),
+            start: str | None=Query(None,alias="from",max_length=32),
+            end: str | None=Query(None,alias="to",max_length=32),
+            certainty: Literal["any","possible","certain"]="any"):
     """One release-consistent search. Reference hits are not temporal assertions."""
-    bounds=time_range(as_of,None,None,certainty)
+    bounds=time_range(as_of,start,end,certainty)
     if after is not None and release is None:
         raise HTTPException(422,"pagination_requires_release")
     with reader() as conn:

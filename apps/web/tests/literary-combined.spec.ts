@@ -1,0 +1,333 @@
+import {test,expect} from '@playwright/test';
+
+const release='d1400000-0000-4000-8000-000000000003',base='a3700000-0000-4000-8000-000000000004';
+test.skip(process.env.SATAC_D14_REHEARSAL!=='1','combined release exists only in a disposable CI clone');
+
+test('real author and literary work round trip from magazine and return to scene',async({page,request})=>{
+ const r=await request.get('/api/v1/articles/hajr_yamama',{params:{release,include_knowledge_entities:'true'}});
+ expect(r.ok()).toBeTruthy();const data=await r.json();
+ expect(data.knowledge_entities).toHaveLength(2);
+ const person=data.knowledge_entities.find((x:{kind:string})=>x.kind==='Person'),work=data.knowledge_entities.find((x:{kind:string})=>x.kind==='Work');
+ expect(person.name).toBe('الأعشى ميمون بن قيس');expect(work.name).toContain('معلقة الأعشى');
+ await page.goto('/?view=discovery&release='+release+'&scene=ancient&lens=human');
+ const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+ await magazine.getByTestId('discovery-hajr_yamama').getByRole('button',{name:/اكتشف المزيد/}).click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await links.getByRole('button',{name:/الأعشى ميمون بن قيس/}).click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:person.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ let relation=card.getByTestId('literary-relation');
+ await expect(relation).toContainText('ألّف');
+ await relation.getByText('السياق والمراجع',{exact:true}).click();
+ await expect(relation).toContainText('المعلقة الثامنة');
+ await relation.getByRole('button',{name:work.name,exact:true}).click();
+ await expect(card.getByRole('heading',{name:work.name,exact:true})).toBeVisible();
+ const excerpts=card.getByTestId('text-excerpts');
+ await expect(excerpts.getByTestId('text-excerpt')).toHaveCount(1);
+ await expect(excerpts.locator('blockquote')).toContainText('ودِّع هريرة إنَّ الرَّكب مرتحل');
+ await excerpts.getByText('مصدر المقتطف',{exact:true}).click();
+ await expect(excerpts).toContainText('البيت الأول');
+ const reading=card.getByTestId('text-reading');
+ await reading.locator('summary').first().click();
+ await expect(reading.getByTestId('reading-verse')).toHaveCount(64);
+ await expect(reading.getByTestId('reading-verse').first()).toContainText('ودِّع هريرة');
+ await expect(reading.getByTestId('reading-verse').last()).toContainText('البطل');
+ await reading.getByText('مصدر القراءة',{exact:true}).click();
+ await expect(reading).toContainText('٣٦٦–٤٢٩');
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ relation=card.getByTestId('literary-relation');
+ await expect(relation).toContainText('المؤلف');
+ await relation.getByRole('button',{name:person.name,exact:true}).click();
+ await expect(card.getByRole('heading',{name:person.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(card).toHaveCount(0);
+ await reader.getByRole('button',{name:'العودة إلى المجلة'}).click();
+ await expect(magazine.getByLabel('عدسة معرفة المجلة')).toHaveValue('human');
+ await expect.poll(()=>new URL(page.url()).searchParams.get('scene')).toBe('ancient');
+ await expect(magazine.getByLabel('إصدار المجلة')).toHaveValue(release);
+ await magazine.getByLabel('إصدار المجلة').selectOption(base);
+ await magazine.getByTestId('discovery-hajr_yamama').getByRole('button',{name:/اكتشف المزيد/}).click();
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});
+
+test('real inscription and historical person round trip from atlas H3 reference article',async({page,request})=>{
+ const r=await request.get('/api/v1/articles/region_najran',{params:{release,include_knowledge_entities:'true'}});
+ expect(r.ok()).toBeTruthy();const data=await r.json();
+ const person=data.knowledge_entities.find((x:{kind:string})=>x.kind==='Person'),artifact=data.knowledge_entities.find((x:{kind:string})=>x.kind==='Artifact');
+ expect(person.name).toBe('أبرهة');expect(artifact.name).toContain('Ry 506');
+ const [lon,lat]=data.article.location;
+ const p=await request.get('/api/v1/h3/point',{params:{lon,lat,resolution:5}});
+ expect(p.ok()).toBeTruthy();const {cell_id}=await p.json();
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&lens=all');
+ const place=page.getByTestId('h3-place-card');
+ await place.getByTestId('h3-discovery-topics').getByRole('button').filter({hasText:data.article.title}).click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await links.getByRole('button',{name:/أبرهة/}).click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:person.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ let relation=card.getByTestId('literary-relation');
+ await expect(relation).toHaveCount(2);
+ const third=relation.filter({hasText:'نقش مريغان 3'});
+ await expect(third).toContainText('يشهد عليه');
+ await third.getByRole('button',{name:'نقش مريغان 3',exact:true}).click();
+ await expect(card.getByRole('heading',{name:'نقش مريغان 3',exact:true})).toBeVisible();
+ await expect(card).toContainText('لا يحمل النقش تاريخًا صريحًا');
+ await expect(card.getByTestId('text-excerpts')).toHaveCount(0);
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await card.getByTestId('literary-relation').getByRole('button',{name:person.name,exact:true}).click();
+ await expect(card.getByRole('heading',{name:person.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ relation=card.getByTestId('literary-relation');
+ await expect(relation).toHaveCount(2);
+ await relation.getByRole('button',{name:artifact.name,exact:true}).click();
+ await expect(card.getByRole('heading',{name:artifact.name,exact:true})).toBeVisible();
+ await expect(card.getByTestId('text-excerpts')).toHaveCount(0);
+ await expect(card.getByTestId('text-readings')).toHaveCount(0);
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ relation=card.getByTestId('literary-relation');
+ await expect(relation).toContainText('يشهد على');
+ await relation.getByText('السياق والمراجع',{exact:true}).click();
+ await expect(relation).toContainText('Beeston');
+ await relation.getByRole('button',{name:person.name,exact:true}).click();
+ await expect(card.getByRole('heading',{name:person.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await reader.getByRole('button',{name:'العودة إلى المكان'}).click();
+ await expect(place.getByTestId('h3-cell-id')).toHaveText(cell_id);
+ await expect.poll(()=>new URL(page.url()).searchParams.get('cell')).toBe(cell_id);
+ expect(new URL(page.url()).searchParams.get('release')).toBe(release);
+});
+
+test('real concept remains readable without fabricated relationship, date or location',async({page,request})=>{
+ const r=await request.get('/api/v1/articles/early_arabic_writing',{params:{release,include_knowledge_entities:'true'}});
+ expect(r.ok()).toBeTruthy();const data=await r.json();
+ expect(data.knowledge_entities).toHaveLength(1);
+ expect(data.knowledge_entities[0].kind).toBe('Concept');
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article=early_arabic_writing');
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ const links=reader.getByTestId('article-knowledge');
+ await links.getByRole('button',{name:/خط الجزم/}).click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:'خط الجزم',exact:true})).toBeVisible();
+ await expect(card.getByTestId('literary-relations')).toHaveCount(0);
+ await card.getByText('مراجع الكيان',{exact:true}).click();
+ await expect(card).toContainText('واس');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(card).toHaveCount(0);
+});
+
+
+test('real manuscript is distinct from the authored work and searchable in the same release',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release);
+ await page.locator('#search').fill('البكري الأندلسي');
+ await page.locator('.search').getByRole('button',{name:'بحث',exact:true}).click();
+ await page.getByRole('region',{name:'نتائج البحث',exact:true}).getByRole('button',{name:/البكري الأندلسي/}).click();
+ const panel=page.getByRole('complementary',{name:'تفاصيل الكيان'}),relations=panel.getByTestId('literary-relations');
+ await expect(panel.getByRole('heading',{name:'البكري الأندلسي',exact:true})).toBeVisible();
+ await relations.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await relations.getByRole('button',{name:'معجم ما استعجم من أسماء البلدان',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'معجم ما استعجم من أسماء البلدان',exact:true})).toBeVisible();
+ await relations.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await relations.getByRole('button',{name:'نسخة معجم ما استعجم — المحمودية (669هـ)',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'نسخة معجم ما استعجم — المحمودية (669هـ)',exact:true})).toBeVisible();
+ await expect(panel).toContainText('مخطوط');
+ await expect(panel).toContainText('لم يُتحقق من رقم الحفظ');
+ await expect(panel.getByTestId('text-readings')).toHaveCount(0);
+ await relations.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await relations.getByRole('button',{name:'معجم ما استعجم من أسماء البلدان',exact:true}).click();
+ await expect(panel.getByRole('heading',{name:'معجم ما استعجم من أسماء البلدان',exact:true})).toBeVisible();
+ await expect(page.getByLabel('الإصدار المعرفي')).toHaveValue(release);
+});
+
+
+test('real waqf library article connects all seven entities and keeps magazine context',async({page,request})=>{
+ const slug='hejaz_waqf_libraries';
+ const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const data=await response.json();
+ expect(data.knowledge_entities).toHaveLength(7);
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?view=discovery&release='+release+'&scene=all&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(links.getByRole('button')).toHaveCount(7);
+ const context=page.url();
+ const origin=links.getByRole('button',{name:/البكري الأندلسي/});
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:'البكري الأندلسي',exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await card.getByRole('button',{name:'معجم ما استعجم من أسماء البلدان',exact:true}).click();
+ await expect(card.getByRole('heading',{name:'معجم ما استعجم من أسماء البلدان',exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await card.getByRole('button',{name:'نسخة معجم ما استعجم — المحمودية (669هـ)',exact:true}).click();
+ await expect(card.getByRole('heading',{name:'نسخة معجم ما استعجم — المحمودية (669هـ)',exact:true})).toBeVisible();
+ await expect(card).toContainText('لم يُتحقق من رقم الحفظ');
+ await card.getByText('مراجع الكيان',{exact:true}).click();
+ await expect(card).toContainText('المكتبة المحمودية — سعوديبيديا');
+ expect(page.url()).toBe(context);
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(card).toHaveCount(0);
+ await expect(origin).toBeFocused();
+ await reader.getByRole('button',{name:'العودة إلى المجلة'}).click();
+ await expect(page.getByRole('complementary',{name:'مجلة الاكتشاف'})).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});
+
+test('real scientific and institutional article links use existing entity cards',async({page,request})=>{
+ for(const [slug,name,count] of [
+  ['qasim_formation_ordinal','السحنة الأثرية سكوليثوس (Skolithos)',3],
+  ['al_falah_schools','مدارس الفلاح',1],
+  ['falconry_heritage','نادي الصقور السعودي',1]
+ ] as const){
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(count);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  await expect(links.getByRole('button')).toHaveCount(count);
+  await links.getByRole('button',{name}).click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(data.knowledge_entities.find((e:{name:string})=>e.name===name).kind==='Concept'?'Qasim Formation':'Saudipedia');
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(card).toHaveCount(0);
+ }
+});
+
+
+// The existing journey player consumes real released EDITORIAL_JOURNEY rows.
+// Exercise each new itinerary from the magazine, including the entity layer.
+for(const spec of [
+ {ordinal:8,title:'من الشاهد إلى النص',ids:['region_najran','early_arabic_writing','hajr_yamama','hejaz_waqf_libraries'],entity:'أبرهة'},
+ {ordinal:9,title:'كيف تنتقل المعرفة بين الأجيال؟',ids:['hejaz_waqf_libraries','hejaz_manuscript_lending','al_falah_schools','falconry_heritage'],entity:'المكتبة المحمودية'},
+ {ordinal:10,title:'قراءة البحار القديمة في الصخور',ids:['qasim_formation_ordinal','hanadir_microfossils','jurassic_tuwaiq_fossils'],entity:'السحنة الأثرية سكوليثوس (Skolithos)'}
+]){
+ test('real curated journey '+spec.ordinal+' preserves station, knowledge and magazine origin',async({page,request})=>{
+  const response=await request.get('/api/v1/editorial-network',{params:{release}});
+  expect(response.ok()).toBeTruthy();const data=await response.json();
+  const record=data.journeys.find((j:{ordinal:number})=>j.ordinal===spec.ordinal).record;
+  expect(record.ids).toEqual(spec.ids);
+  expect(record.title).toBe(spec.title);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('/?view=discovery&release='+release+'&scene=all');
+  const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+  const network=page.getByRole('complementary',{name:'العلاقات والرحلات'});
+  const reader=page.getByRole('complementary',{name:'الموسوعة'});
+  await magazine.getByRole('button',{name:'استكشف الرحلات الموضوعية'}).click();
+  await expect(network.getByLabel('اختيار الرحلة').locator('option[value="'+spec.ordinal+'"]')).toHaveCount(1);
+  await network.getByLabel('اختيار الرحلة').selectOption(String(spec.ordinal));
+  for(let step=0;step<spec.ids.length;step++){
+   await expect(network.getByTestId('journey-progress')).toContainText('المحطة '+(step+1)+' من');
+   await network.getByRole('button',{name:'قراءة مقال المحطة'}).click();
+   await expect(reader.locator('.article-title')).toHaveText(data.articles.find((a:{id:string})=>a.id===spec.ids[step]).title);
+   await expect(reader.getByTestId('journey-reader-context')).toContainText(spec.title);
+   await expect(reader.getByTestId('journey-reader-context')).toContainText('المحطة '+(step+1)+' من');
+   if(step===0){
+    const links=reader.getByTestId('article-knowledge');
+    // Match the entity name at the start, not the shared section label.
+    const entityName=spec.entity.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    const entityButton=links.getByRole('button',{name:new RegExp('^'+entityName+'\\s')});
+    await expect(entityButton).toHaveCount(1);
+    await entityButton.click();
+    const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+    await expect(card.getByRole('heading',{name:spec.entity,exact:true})).toBeVisible();
+    await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+    await expect(card).toHaveCount(0);
+   }
+   if(step===spec.ids.length-1){
+    await expect.poll(()=>new URL(page.url()).searchParams.get('story_step')).toBe(String(step));
+    await page.reload();
+    await expect(reader.getByTestId('journey-reader-context')).toContainText(spec.title);
+    await expect(reader.getByTestId('journey-reader-context')).toContainText('المحطة '+(step+1)+' من');
+   }
+   await reader.getByRole('button',{name:'العودة إلى الرحلة والعلاقات'}).click();
+   await expect(network.getByTestId('journey-progress')).toContainText('المحطة '+(step+1)+' من');
+   if(step<spec.ids.length-1)await network.getByRole('button',{name:'المحطة التالية'}).click();
+  }
+  await network.getByRole('button',{name:'العودة إلى مشهد المجلة'}).click();
+  await expect(magazine).toBeVisible();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('view')).toBe('discovery');
+  expect(new URL(page.url()).searchParams.get('release')).toBe(release);
+ });
+}
+
+
+test('real natural concepts keep the released source context and do not become map assertions',async({page,request})=>{
+ for(const spec of [
+  {slug:'farasan_biosphere',count:4,name:'مروج الأعشاب البحرية',note:'لا يحدد الوصف رقعة انتشار المروج أو مساحتها',source:'Juzur Farasan'},
+  {slug:'arabian_wolf_genetics',count:4,name:'الواسمات الوراثية المتقدرية',note:'لا تحسم التداخل الوراثي',source:'Genetic variation and subspecific status'}
+ ]){
+  const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(spec.count);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('/?release='+release+'&article='+spec.slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await expect(origin).toHaveCount(1);
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await expect(card).toContainText(spec.note);
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.source);
+  await expect(card.getByTestId('literary-relations')).toHaveCount(0);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await page.goto('/?release='+base+'&article='+spec.slug);
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
+
+
+test('real biological classification remains a sourced relation, not a mapped occurrence',async({page,request})=>{
+ const slug='arabian_wolf_genetics';
+ const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const data=await response.json();
+ const taxa=data.knowledge_entities.filter((x:{kind:string})=>x.kind==='Taxon');
+ expect(taxa).toHaveLength(2);
+ const child='الذئب العربي (Canis lupus arabs)',parent='الذئب الرمادي (Canis lupus)';
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ const origin=links.getByRole('button',{name:/^الذئب العربي /});
+ await expect(origin).toHaveCount(1);
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:child,exact:true})).toBeVisible();
+ await expect(card).toContainText('وحدة تصنيف حيوية');
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ const relation=card.getByTestId('literary-relation');
+ await expect(relation).toContainText('يندرج تصنيفيًا ضمن');
+ await relation.getByText('السياق والمراجع',{exact:true}).click();
+ await expect(relation).toContainText('Genetic variation and subspecific status');
+ await relation.getByRole('button',{name:parent,exact:true}).click();
+ await expect(card.getByRole('heading',{name:parent,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await expect(relation).toContainText('يضم تصنيفيًا');
+ await relation.getByRole('button',{name:child,exact:true}).click();
+ await expect(card.getByRole('heading',{name:child,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(origin).toBeFocused();
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});

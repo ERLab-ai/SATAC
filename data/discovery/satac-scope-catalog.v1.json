@@ -1,6 +1,6 @@
 {
   "version": "satac-scope-catalog-v1",
-  "active": "satac-discovery-scope-v3",
+  "active": "satac-discovery-scope-v4",
   "revisions": [
     {
       "version": "satac-discovery-scope-v1",
@@ -19,6 +19,12 @@
       "file": "satac-scope-seeds.v3.json",
       "git_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
       "parent": "satac-discovery-scope-v2"
+    },
+    {
+      "version": "satac-discovery-scope-v4",
+      "file": "satac-scope-seeds.v4.json",
+      "git_blob": "628d133268901dafde93f9ebcf089d034076445d",
+      "parent": "satac-discovery-scope-v3"
     }
   ]
 }

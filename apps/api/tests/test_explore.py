@@ -21,6 +21,15 @@ class ExploreIntegration(unittest.TestCase):
         self.assertEqual(r["results"],[])
         self.assertTrue(any(x["kind"]=="article" for x in r["references"]))
         self.assertTrue(any(x["kind"]=="snapshot" for x in self.search("1727",as_of="550")["references"]))
+    def test_calendar_period_isolation(self):
+        r=self.search("الحجر",**{"from":"550","to":"550","certainty":"any"})
+        self.assertEqual(r,self.search("الحجر",as_of="550"))
+        r=self.search("الحجر",**{"from":"501","to":"600"})
+        self.assertEqual(r["results"],[])
+        self.assertTrue(any(x["kind"]=="article" for x in r["references"]))
+        self.assertEqual(r["reference_semantics"],"context_not_temporal_matches")
+        for params in ({"from":"550"},{"from":"600","to":"501"},{"as_of":"550","from":"501","to":"600"}):
+            self.assertEqual(self.client.get("/api/v1/explore",params={"q":"الحجر",**params}).status_code,422)
     def test_release_isolation(self):
         r=self.search("سلمى",release=str(uid("test-release:cells")))
         self.assertFalse(any(x["kind"]=="topic" for x in r["references"]))

@@ -1,0 +1,328 @@
+"""D15-b: real archive and recorded editorial/knowledge growth, disposable CI clone only."""
+import json
+import os
+import unittest
+from uuid import UUID, uuid4
+
+import psycopg
+from psycopg.conninfo import conninfo_to_dict
+from fastapi.testclient import TestClient
+from apps.api.main import app, _ARTICLE_ENTITY_CONTEXTS, _article_knowledge_entities, query_claims
+from psycopg.rows import dict_row
+from pipelines.literary_epigraphic_entities import stage as stage_entities, candidate_report, MANIFEST
+from pipelines.stage_h3_domestic_enrichment import stage as stage_article
+from pipelines.literary_text_excerpt import stage as stage_excerpt, report as excerpt_report
+from pipelines.literary_text_reading import stage as stage_reading, report as reading_report
+from pipelines.murayghan_witnesses import stage as stage_witnesses, report as witnesses_report
+from pipelines.multidomain_knowledge import stage as stage_multidomain, report as multidomain_report
+from pipelines.multidomain_editorial import stage as stage_context, GROUPS, association_specs
+from pipelines.cultural_journeys import stage as stage_journeys, report as journey_report
+from pipelines.natural_concepts import stage as stage_natural, report as natural_report, association_specs as natural_specs
+from pipelines.wolf_taxonomy import stage as stage_taxa, report as taxa_report, association_specs as taxa_specs
+
+BASE = UUID("a3700000-0000-4000-8000-000000000004")
+ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
+# These three exact recorded successors are already members of BASE.
+REUSED_CONTEXTS = {"qasim_formation_ordinal", "al_falah_schools", "farasan_biosphere"}
+RELEASE = UUID("d1400000-0000-4000-8000-000000000003")
+DB = "satac_d14_rehearsal"
+
+
+@unittest.skipUnless(os.environ.get("SATAC_D14_REHEARSAL") == "1", "isolated D14 clone only")
+class CombinedLiteraryRelease(unittest.TestCase):
+    def test_combined_archive_and_public_read(self):
+        for key in ("SATAC_ADMIN_TEST_DSN", "SATAC_READER_DSN"):
+            config = conninfo_to_dict(os.environ[key])
+            self.assertEqual(config.get("dbname"), DB)
+            self.assertEqual(config.get("host"), "127.0.0.1")
+        client = TestClient(app)
+
+        def get(path, release=RELEASE, status=200, **params):
+            response = client.get(path, params={"release": str(release), **params})
+            self.assertEqual(response.status_code, status, response.text)
+            return response.json()
+
+        runs = json.loads(MANIFEST.read_bytes())["runs"]
+        self.assertEqual(len(runs), 3)
+        earlier_contexts=association_specs()
+        contexts={**earlier_contexts,**natural_specs()}
+        for slug, specs in taxa_specs().items():
+            contexts[slug]=contexts.get(slug,())+specs
+        self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
+        self.assertEqual(sum(len(v) for v in contexts.values()),20)
+        runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
+        runs.extend([{"article_id":"farasan_biosphere","seed_id":"farasan-habitats"},
+                     {"article_id":"arabian_wolf_genetics","seed_id":"wolf-fauna"}])
+        self.assertEqual(len({r["article_id"] for r in runs}),9)
+        with psycopg.connect(os.environ["SATAC_ADMIN_TEST_DSN"]) as conn:
+            self.assertEqual(conn.execute("SELECT current_database()").fetchone()[0], DB)
+            prior = conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0]
+            self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (BASE,)).fetchone()[0])
+            base_members = [r[0] for r in conn.execute(
+                "SELECT version_id FROM knowledge.release_member WHERE release_id=%s ORDER BY version_id", (BASE,))]
+            before = {r["article_id"]: get("/api/v1/articles/" + r["article_id"], BASE,
+                      include_knowledge_entities="true") for r in runs}
+            self.assertTrue(all(not a["knowledge_entities"] for a in before.values()))
+            replacements = {}
+            reused = {}
+            for run in runs:
+                slug = run["article_id"]
+                old = conn.execute("""SELECT version_id FROM public_read.articles
+                    WHERE release_id=%s AND article->>'id'=%s""", (BASE, slug)).fetchone()[0]
+                if slug in REUSED_CONTEXTS:
+                    # Reconstruct the recorded successor from its actual original,
+                    # not from the enriched snapshot. Require the identical member.
+                    predecessor = conn.execute("""SELECT version_id FROM public_read.articles
+                        WHERE release_id=%s AND article->>'id'=%s""",
+                        (ORIGINAL_ARCHIVE,slug)).fetchone()[0]
+                    self.assertNotEqual(predecessor,old,slug)
+                    self.assertEqual(conn.execute("SELECT supersedes_id FROM knowledge.claim_version WHERE id=%s",
+                                                  (old,)).fetchone()[0],predecessor,slug)
+                    replay_one = (lambda vid: stage_context(conn,slug,vid)) if slug in earlier_contexts else (lambda vid: stage_article(conn,run["seed_id"],vid))
+                    self.assertEqual(replay_one(predecessor),old,slug)
+                    with self.assertRaisesRegex(ValueError,"expected eligible original article snapshot not found"):
+                        replay_one(old)
+                    reused[slug]=old
+                    continue
+                stage_one = (lambda: stage_context(conn,slug,old)) if slug in earlier_contexts else (lambda: stage_article(conn,run["seed_id"],old))
+                new=stage_one()
+                self.assertEqual(new,stage_one())
+                replacements[old] = new
+            self.assertEqual(set(reused),REUSED_CONTEXTS)
+            self.assertEqual(len(replacements), 6)
+            self.assertTrue(set(reused.values()) <= set(base_members))
+            self.assertFalse(set(reused.values()) & set(replacements))
+            staged = stage_entities(conn)
+            self.assertEqual(staged, stage_entities(conn))
+            ids = staged["entities"]
+            versions = [UUID(v) for v in staged["staged_versions"]]
+            self.assertEqual(len(set(versions)), 7)
+            excerpt = stage_excerpt(conn)
+            self.assertEqual(excerpt,stage_excerpt(conn))
+            versions.append(excerpt)
+            self.assertEqual(len(set(versions)),8)
+            full_reading=stage_reading(conn)
+            self.assertEqual(full_reading,stage_reading(conn))
+            versions.append(full_reading)
+            self.assertEqual(len(set(versions)),9)
+            witnesses=stage_witnesses(conn)
+            self.assertEqual(witnesses,stage_witnesses(conn))
+            self.assertEqual(ids['abraha'],witnesses['entities']['abraha'])
+            ids.update(witnesses['entities'])
+            versions.extend(UUID(v) for v in witnesses['staged_versions'])
+            self.assertEqual(len(set(versions)),12)
+            growth=stage_multidomain(conn)
+            self.assertEqual(growth,stage_multidomain(conn))
+            self.assertFalse(set(ids)&set(growth["entities"]))
+            ids.update(growth["entities"])
+            versions.extend(UUID(v) for v in growth["staged_versions"])
+            self.assertEqual(len(set(versions)),28)
+            natural=stage_natural(conn)
+            self.assertEqual(natural,stage_natural(conn))
+            self.assertFalse(set(ids)&set(natural["entities"]))
+            ids.update(natural["entities"])
+            versions.extend(UUID(v) for v in natural["staged_versions"])
+            self.assertEqual(len(set(versions)),34)
+            taxa=stage_taxa(conn)
+            self.assertEqual(taxa,stage_taxa(conn))
+            self.assertFalse(set(ids)&set(taxa['entities']))
+            ids.update(taxa['entities'])
+            versions.extend(UUID(v) for v in taxa['staged_versions'])
+            self.assertEqual(len(set(versions)),37)
+            child=ids['taxon-canis-lupus-arabs']
+            parent=ids['taxon-canis-lupus']
+            concept=ids['field-wildlife-monitoring']
+            for subject,obj in ((child,concept),(concept,parent),(child,child)):
+                with self.assertRaises(psycopg.errors.CheckViolation):
+                    with conn.transaction():
+                        cid=uuid4()
+                        conn.execute('INSERT INTO knowledge.claim(id) VALUES(%s)',(cid,))
+                        conn.execute("""INSERT INTO knowledge.claim_version(id,claim_id,subject_id,predicate,object_id)
+                            VALUES(%s,%s,%s,'TAXON_PARENT',%s)""",(uuid4(),cid,subject,obj))
+            self.assertTrue(set(replacements) <= set(base_members))
+            self.assertEqual(conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0], prior)
+            self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
+                WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
+            members = [replacements.get(v, v) for v in base_members] + versions
+            self.assertEqual(len(set(members)), len(base_members) + 37)
+            original_network=get("/api/v1/editorial-network",BASE)
+            self.assertEqual(len(original_network["journeys"]),8)
+            # Original archive lacks the new library and literary sections.
+            with self.assertRaisesRegex(ValueError,"journey station section differs"):
+                stage_journeys(conn,base_members)
+            editorial_versions=stage_journeys(conn,members)
+            self.assertEqual(editorial_versions,stage_journeys(conn,members))
+            self.assertEqual(len(set(editorial_versions)),3)
+            # Existing ordinals must not be admitted a second time.
+            with self.assertRaisesRegex(ValueError,"journey ordinal already in proposed release"):
+                stage_journeys(conn,members+editorial_versions)
+            self.assertFalse(set(editorial_versions)&set(members))
+            self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
+                WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
+            members+=editorial_versions
+            self.assertEqual(len(set(members)),len(base_members)+40)
+            # Use the authorized publisher only; the entire database is dropped by CI.
+            conn.execute("SET LOCAL ROLE satac_publisher")
+            digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
+            self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (RELEASE,)).fetchone()[0])
+            conn.execute("RESET ROLE")
+            self.assertEqual(conn.execute("SELECT count(*) FROM knowledge.release_member WHERE release_id=%s",
+                                         (RELEASE,)).fetchone()[0], len(members))
+            conn.commit()
+            network=get("/api/v1/editorial-network")
+            self.assertEqual(network["geometry_semantics"],"editorial_connections_not_routes")
+            self.assertEqual(len(network["journeys"]),11)
+            self.assertEqual(network["journeys"][:8],original_network["journeys"])
+            for row,vid in zip(journey_report()["journeys"],editorial_versions):
+                expected_journey={"ordinal":row["ordinal"],"record":row["record"]}
+                self.assertEqual(next(j for j in network["journeys"] if j["ordinal"]==row["ordinal"]),expected_journey)
+                cid=conn.execute("SELECT claim_id FROM knowledge.claim_version WHERE id=%s",(vid,)).fetchone()[0]
+                claim=get("/api/v1/claims/"+str(cid))["claim"]
+                self.assertEqual(claim["editorial"],expected_journey)
+                self.assertNotIn("geometries",claim)
+                self.assertNotIn("temporal",claim)
+                self.assertTrue(claim["references"])
+                self.assertTrue(all(e["stance"]=="context" for e in claim["references"]))
+                get("/api/v1/claims/"+str(cid),BASE,status=404)
+            self.assertEqual(get("/api/v1/editorial-network",BASE),original_network)
+            expected = {}
+            for c in candidate_report()["claims"]:
+                if c["predicate"] == "NAME":
+                    expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"] if c["predicate"]=="NAME"}
+            for slug,specs in contexts.items():
+                expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
+            self.assertEqual(sum(len(v) for v in expected.values()),25)
+            self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
+            for slug, names in expected.items():
+                row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
+                self.assertEqual(row["release_id"], str(RELEASE))
+                self.assertEqual({v["entity_id"]: v["name"] for v in row["knowledge_entities"]}, names)
+                self.assertEqual(row["article"]["sections"][:len(before[slug]["article"]["sections"])],
+                                 before[slug]["article"]["sections"])
+                self.assertEqual(row["article"]["location"], before[slug]["article"]["location"])
+                if slug in reused:
+                    self.assertEqual(row["article"],before[slug]["article"])
+                    self.assertEqual(conn.execute("""SELECT version_id FROM public_read.articles
+                        WHERE release_id=%s AND article->>'id'=%s""",(RELEASE,slug)).fetchone()[0],reused[slug])
+                self.assertEqual(get("/api/v1/articles/" + slug, BASE, include_knowledge_entities="true"), before[slug])
+                if slug in contexts:
+                    titles={v[3] for v in contexts[slug]}
+                    changed={**row["article"],"sections":[{**s,"text":s["text"]+" تعديل اختباري"} if s["title"] in titles else s for s in row["article"]["sections"]]}
+                    conn.execute("SET LOCAL ROLE satac_reader")
+                    with conn.cursor(row_factory=dict_row) as reader:
+                        self.assertEqual(_article_knowledge_entities(reader,RELEASE,changed),[])
+                        self.assertEqual(_article_knowledge_entities(reader,BASE,row["article"]),[])
+                    conn.execute("RESET ROLE")
+                for link in row["knowledge_entities"]:
+                    eid = link["entity_id"]
+                    entity = get("/api/v1/entities/" + eid)
+                    self.assertEqual(entity["kind"], link["kind"])
+                    self.assertTrue(any(n["version_id"] == link["name_version_id"] and n["name"] == link["name"]
+                                        for n in entity["names"]))
+                    get("/api/v1/entities/" + eid, BASE, status=404)
+                    self.assertIn(eid, {r["entity_id"] for r in get("/api/v1/search", q=link["name"],
+                                  type=link["kind"])["results"]})
+            for subject, predicate, obj in (("asha-maymun", "AUTHORED", "asha-waddi-hurayra"),
+                                             ("abraha", "ATTESTED_BY", "murayghan-ry506")):
+                out = get("/api/v1/relations", entity_id=ids[subject], predicate=predicate, direction="out")["claims"]
+                inc = get("/api/v1/relations", entity_id=ids[obj], predicate=predicate, direction="in")["claims"]
+                self.assertEqual(len(out), 1 if predicate=="AUTHORED" else 2)
+                matched=[c for c in out if c["object_id"]==ids[obj]]
+                self.assertEqual(matched,inc)
+                self.assertEqual(len(matched),1)
+                self.assertEqual(matched[0]["subject_id"],ids[subject])
+                self.assertTrue(matched[0]["references"])
+                self.assertNotIn("temporal",matched[0])
+                self.assertNotIn("geometries",matched[0])
+                self.assertEqual(get("/api/v1/relations", entity_id=ids[subject], predicate=predicate,
+                                     as_of="550")["claims"], [])
+                self.assertEqual(get("/api/v1/relations", BASE, entity_id=ids[subject],
+                                     predicate=predicate)["claims"], [])
+            self.assertEqual(len({ids[k] for k in ("murayghan-ry506","murayghan-2","murayghan-3")}),3)
+            for c in witnesses_report()["claims"]:
+                if c["predicate"]!="NAME":
+                    continue
+                eid=ids[c["subject"]]
+                row=get("/api/v1/entities/"+eid,include_text_excerpts="true",include_text_readings="true")
+                self.assertEqual(row["kind"],"Artifact")
+                self.assertEqual(row["names"][0]["name"],c["object"])
+                self.assertEqual(row["text_excerpts"],[])
+                self.assertEqual(row["text_readings"],[])
+                claim=get("/api/v1/claims/"+row["names"][0]["claim_id"])["claim"]
+                self.assertEqual(claim["references"][0]["locator"],c["locator"])
+                self.assertNotIn("temporal",claim)
+                self.assertNotIn("geometries",claim)
+                get("/api/v1/entities/"+eid,BASE,status=404)
+                self.assertIn(eid,{r["entity_id"] for r in get("/api/v1/search",q=c["object"],type="Artifact")["results"]})
+            out=get("/api/v1/relations",entity_id=ids["abraha"],predicate="ATTESTED_BY",direction="out")["claims"]
+            self.assertEqual({c["object_id"] for c in out},{ids["murayghan-ry506"],ids["murayghan-3"]})
+            inc=get("/api/v1/relations",entity_id=ids["murayghan-3"],predicate="ATTESTED_BY",direction="in")["claims"]
+            self.assertEqual(inc,[c for c in out if c["object_id"]==ids["murayghan-3"]])
+            self.assertEqual(get("/api/v1/relations",entity_id=ids["murayghan-2"],predicate="ATTESTED_BY")["claims"],[])
+            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]:
+                eid=ids[c["subject"]]
+                if c["predicate"]=="NAME":
+                    row=get("/api/v1/entities/"+eid,include_text_excerpts="true",include_text_readings="true")
+                    self.assertEqual(row["names"][0]["name"],c["object"])
+                    self.assertEqual(row["text_excerpts"],[])
+                    self.assertEqual(row["text_readings"],[])
+                    claim=get("/api/v1/claims/"+row["names"][0]["claim_id"])["claim"]
+                    self.assertEqual(claim["scientific_note"],c["note"])
+                    self.assertTrue(claim["references"])
+                    self.assertNotIn("temporal",claim)
+                    self.assertNotIn("geometries",claim)
+                    get("/api/v1/entities/"+eid,BASE,status=404)
+                    self.assertIn(eid,{r["entity_id"] for r in get("/api/v1/search",q=c["object"],type=row["kind"])["results"]})
+                else:
+                    obj=ids[c["object"]]
+                    out=get("/api/v1/relations",entity_id=eid,predicate=c["predicate"],direction="out")["claims"]
+                    inc=get("/api/v1/relations",entity_id=obj,predicate=c["predicate"],direction="in")["claims"]
+                    self.assertEqual(out,inc)
+                    self.assertEqual(len(out),1)
+                    self.assertEqual(out[0]["object_id"],obj)
+                    self.assertNotIn("temporal",out[0])
+                    self.assertNotIn("geometries",out[0])
+            self.assertEqual(get("/api/v1/relations",BASE,entity_id=child,predicate="TAXON_PARENT")["claims"],[])
+            self.assertEqual(get("/api/v1/relations",entity_id=child,predicate="TAXON_PARENT",as_of="2025")["claims"],[])
+            self.assertEqual(get("/api/v1/search",q="Canis lupus arabs",type="Concept")["results"],[])
+            self.assertIn(child,{r["entity_id"] for r in get("/api/v1/search",q="Canis lupus arabs",type="Taxon")["results"]})
+            conn.execute("SET LOCAL ROLE satac_reader")
+            with conn.cursor(row_factory=dict_row) as rd:
+                rid, rows, cursor=query_claims(rd,RELEASE,None,200,None,"any",predicate="TAXON_PARENT",bbox="-180,-85,180,85")
+                self.assertEqual(rid,RELEASE)
+                self.assertEqual(rows,[])
+                self.assertIsNone(cursor)
+            conn.execute("RESET ROLE")
+            work=ids["asha-waddi-hurayra"]
+            reading=get("/api/v1/entities/"+work,include_text_excerpts="true")
+            self.assertEqual(len(reading["text_excerpts"]),1)
+            self.assertFalse(reading["text_excerpts_truncated"])
+            text=reading["text_excerpts"][0]
+            self.assertEqual(text["version_id"],str(excerpt))
+            self.assertEqual(text["object_text"],excerpt_report()["text"])
+            self.assertEqual(text["references"][0]["locator"],excerpt_report()["locator"])
+            self.assertNotIn("temporal",text)
+            self.assertNotIn("geometries",text)
+            self.assertEqual(get("/api/v1/entities/"+ids["murayghan-ry506"],include_text_excerpts="true")["text_excerpts"],[])
+            self.assertNotIn("text_excerpts",get("/api/v1/entities/"+work))
+            self.assertTrue(all(c["predicate"]!="TEXT_EXCERPT" for c in get("/api/v1/relations",entity_id=work)["claims"]))
+            full=get("/api/v1/entities/"+work,include_text_readings="true")
+            self.assertEqual(len(full["text_readings"]),1)
+            self.assertFalse(full["text_readings_truncated"])
+            payload=full["text_readings"][0]
+            self.assertEqual(payload["version_id"],str(full_reading))
+            self.assertEqual(payload["object_text"],reading_report()["text"])
+            self.assertEqual(len(payload["object_text"].split("\n\n")),64)
+            self.assertEqual(payload["references"][0]["locator"],reading_report()["locator"])
+            self.assertNotIn("temporal",payload)
+            self.assertNotIn("geometries",payload)
+            self.assertTrue(all(c["predicate"]!="TEXT_READING" for c in get("/api/v1/relations",entity_id=work)["claims"]))
+            self.assertNotIn("text_readings",get("/api/v1/entities/"+work))
+            self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (BASE,)).fetchone()[0])
+            print(json.dumps({"rehearsal_release": str(RELEASE), "base": str(BASE), "members": len(members),
+                              "article_replacements": len(replacements), "reused_article_versions": len(reused),
+                              "article_contexts":len(runs), "new_claims": len(versions),
+                              "new_editorial_journeys":len(editorial_versions),
+                              "editorial_associations": sum(len(v) for v in expected.values()),
+                              "manifest_sha256": digest, "scope": "disposable_ci_clone"}, ensure_ascii=False))
