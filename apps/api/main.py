@@ -183,7 +183,7 @@ def query_claims(conn, release, after, limit, bounds, certainty, entity=None, di
     if bbox is not None or exclude_observations:
         conditions.append("payload->>'predicate'<>'OBSERVATION'")
     if entity is not None:
-        conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC','OBSERVATION')")
+        conditions.append("payload->>'predicate' NOT IN ('NAME','ARTICLE','EDITORIAL_LINK','EDITORIAL_JOURNEY','DIRECTORY_ENTRY','ROUTE_SEGMENT','HISTORICAL_SNAPSHOT','GEOLOGY_RECORD','CELL_METRIC','EXTENDED_TOPIC','OBSERVATION','TEXT_EXCERPT')")
         if direction == "out":
             conditions.append("payload->>'subject_id'=%s")
             args.append(str(entity))
@@ -540,15 +540,25 @@ def canonical_identity(entity_id: UUID, release: UUID):
 
 
 @app.get("/api/v1/entities/{entity_id}")
-def entity_detail(entity_id: UUID, release: UUID | None=None):
+def entity_detail(entity_id: UUID, release: UUID | None=None, include_text_excerpts: bool=False):
     with reader() as conn:
         rid=resolve_release(conn,release)
         rows=conn.execute("""SELECT claim_id,version_id,name,lang,kind FROM public_read.entity_names
             WHERE release_id=%s AND entity_id=%s ORDER BY CASE lang WHEN 'ar' THEN 0 ELSE 1 END,version_id LIMIT 200""",(rid,entity_id)).fetchall()
+        excerpts = []
+        if include_text_excerpts and rows and rows[0]["kind"] in ("Work","Artifact","Manuscript"):
+            excerpts = [decode_payload(r["raw"]) for r in conn.execute("""SELECT payload::text AS raw
+                FROM public_read.release_claims WHERE release_id=%s
+                AND payload->>'subject_id'=%s AND payload->>'predicate'='TEXT_EXCERPT'
+                ORDER BY version_id LIMIT 11""", (rid,str(entity_id))).fetchall()]
     if not rows:
         raise HTTPException(404,"entity_not_found")
-    return {"release_id":str(rid),"entity_id":str(entity_id),"kind":rows[0]["kind"],
+    result={"release_id":str(rid),"entity_id":str(entity_id),"kind":rows[0]["kind"],
             "names":[{k:v for k,v in r.items() if k!="kind"} for r in rows]}
+    if include_text_excerpts:
+        result["text_excerpts"] = excerpts[:10]
+        result["text_excerpts_truncated"] = len(excerpts)>10
+    return result
 
 
 @app.get("/api/v1/search")

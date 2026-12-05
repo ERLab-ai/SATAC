@@ -196,6 +196,8 @@ jobs:
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0021_canonical_resolution.sql
       - name: Canonical resolution SQL regression
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/tests/canonical_resolution.sql
+      - name: Install bounded text excerpt migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0022_text_excerpts.sql
       - name: D11-e disposable observation integration rehearsal (rollback only)
         run: |
           (printf "SET satac.observation_rehearsal='on';\n"; cat db/tests/observation_rehearsal.sql) | docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1

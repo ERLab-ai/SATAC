@@ -158,6 +158,13 @@
       ],
       "note": "SourceVersion evidence remains a separate record"
     },
+    "TEXT_EXCERPT": {
+      "domain": ["Work", "Artifact", "Manuscript"],
+      "range": [],
+      "literal_type": "text_excerpt",
+      "languages": ["ar"],
+      "note": "Short source-specific excerpt, not a complete edition, transcription or translation; separate from NAME and ARTICLE."
+    },
     "NAME": {
       "domain": [
         "*"

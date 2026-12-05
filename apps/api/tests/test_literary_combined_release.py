@@ -10,6 +10,7 @@ from fastapi.testclient import TestClient
 from apps.api.main import app
 from pipelines.literary_epigraphic_entities import stage as stage_entities, candidate_report, MANIFEST
 from pipelines.stage_h3_domestic_enrichment import stage as stage_article
+from pipelines.literary_text_excerpt import stage as stage_excerpt, report as excerpt_report
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 RELEASE = UUID("d1400000-0000-4000-8000-000000000003")
@@ -55,12 +56,16 @@ class CombinedLiteraryRelease(unittest.TestCase):
             ids = staged["entities"]
             versions = [UUID(v) for v in staged["staged_versions"]]
             self.assertEqual(len(set(versions)), 7)
+            excerpt = stage_excerpt(conn)
+            self.assertEqual(excerpt,stage_excerpt(conn))
+            versions.append(excerpt)
+            self.assertEqual(len(set(versions)),8)
             self.assertTrue(set(replacements) <= set(base_members))
             self.assertEqual(conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0], prior)
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 7)
+            self.assertEqual(len(set(members)), len(base_members) + 8)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -105,6 +110,19 @@ class CombinedLiteraryRelease(unittest.TestCase):
                                      as_of="550")["claims"], [])
                 self.assertEqual(get("/api/v1/relations", BASE, entity_id=ids[subject],
                                      predicate=predicate)["claims"], [])
+            work=ids["asha-waddi-hurayra"]
+            reading=get("/api/v1/entities/"+work,include_text_excerpts="true")
+            self.assertEqual(len(reading["text_excerpts"]),1)
+            self.assertFalse(reading["text_excerpts_truncated"])
+            text=reading["text_excerpts"][0]
+            self.assertEqual(text["version_id"],str(excerpt))
+            self.assertEqual(text["object_text"],excerpt_report()["text"])
+            self.assertEqual(text["references"][0]["locator"],excerpt_report()["locator"])
+            self.assertNotIn("temporal",text)
+            self.assertNotIn("geometries",text)
+            self.assertEqual(get("/api/v1/entities/"+ids["murayghan-ry506"],include_text_excerpts="true")["text_excerpts"],[])
+            self.assertNotIn("text_excerpts",get("/api/v1/entities/"+work))
+            self.assertTrue(all(c["predicate"]!="TEXT_EXCERPT" for c in get("/api/v1/relations",entity_id=work)["claims"]))
             self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (BASE,)).fetchone()[0])
             print(json.dumps({"rehearsal_release": str(RELEASE), "base": str(BASE), "members": len(members),
                               "article_replacements": len(replacements), "new_claims": len(versions),

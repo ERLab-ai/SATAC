@@ -24,6 +24,11 @@ test('real author and literary work round trip from magazine and return to scene
  await expect(relation).toContainText('المعلقة الثامنة');
  await relation.getByRole('button',{name:work.name,exact:true}).click();
  await expect(card.getByRole('heading',{name:work.name,exact:true})).toBeVisible();
+ const excerpts=card.getByTestId('text-excerpts');
+ await expect(excerpts.getByTestId('text-excerpt')).toHaveCount(1);
+ await expect(excerpts.locator('blockquote')).toContainText('ودِّع هريرة إنَّ الرَّكب مرتحل');
+ await excerpts.getByText('مصدر المقتطف',{exact:true}).click();
+ await expect(excerpts).toContainText('البيت الأول');
  await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
  relation=card.getByTestId('literary-relation');
  await expect(relation).toContainText('المؤلف');
@@ -62,6 +67,7 @@ test('real inscription and historical person round trip from atlas H3 reference 
  await expect(relation).toContainText('يشهد عليه');
  await relation.getByRole('button',{name:artifact.name,exact:true}).click();
  await expect(card.getByRole('heading',{name:artifact.name,exact:true})).toBeVisible();
+ await expect(card.getByTestId('text-excerpts')).toHaveCount(0);
  await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
  relation=card.getByTestId('literary-relation');
  await expect(relation).toContainText('يشهد على');
