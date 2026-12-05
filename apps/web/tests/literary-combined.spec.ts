@@ -144,3 +144,65 @@ test('real manuscript is distinct from the authored work and searchable in the s
  await expect(panel.getByRole('heading',{name:'معجم ما استعجم من أسماء البلدان',exact:true})).toBeVisible();
  await expect(page.getByLabel('الإصدار المعرفي')).toHaveValue(release);
 });
+
+
+test('real waqf library article connects all seven entities and keeps magazine context',async({page,request})=>{
+ const slug='hejaz_waqf_libraries';
+ const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const data=await response.json();
+ expect(data.knowledge_entities).toHaveLength(7);
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?view=discovery&release='+release+'&scene=all&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(links.getByRole('button')).toHaveCount(7);
+ const context=page.url();
+ const origin=links.getByRole('button',{name:/البكري الأندلسي/});
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:'البكري الأندلسي',exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await card.getByRole('button',{name:'معجم ما استعجم من أسماء البلدان',exact:true}).click();
+ await expect(card.getByRole('heading',{name:'معجم ما استعجم من أسماء البلدان',exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await card.getByRole('button',{name:'نسخة معجم ما استعجم — المحمودية (669هـ)',exact:true}).click();
+ await expect(card.getByRole('heading',{name:'نسخة معجم ما استعجم — المحمودية (669هـ)',exact:true})).toBeVisible();
+ await expect(card).toContainText('لم يُتحقق من رقم الحفظ');
+ await card.getByText('مراجع الكيان',{exact:true}).click();
+ await expect(card).toContainText('المكتبة المحمودية — سعوديبيديا');
+ expect(page.url()).toBe(context);
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(card).toHaveCount(0);
+ await expect(origin).toBeFocused();
+ await reader.getByRole('button',{name:'العودة إلى المجلة'}).click();
+ await expect(page.getByRole('complementary',{name:'مجلة الاكتشاف'})).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});
+
+test('real scientific and institutional article links use existing entity cards',async({page,request})=>{
+ for(const [slug,name,count] of [
+  ['qasim_formation_ordinal','السحنة الأثرية سكوليثوس (Skolithos)',3],
+  ['al_falah_schools','مدارس الفلاح',1],
+  ['falconry_heritage','نادي الصقور السعودي',1]
+ ] as const){
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(count);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  await expect(links.getByRole('button')).toHaveCount(count);
+  await links.getByRole('button',{name}).click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(data.knowledge_entities.find((e:{name:string})=>e.name===name).kind==='Concept'?'Qasim Formation':'Saudipedia');
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(card).toHaveCount(0);
+ }
+});

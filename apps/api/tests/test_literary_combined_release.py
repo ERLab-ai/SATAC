@@ -1,4 +1,4 @@
-"""D14-b3: real archive + three recorded successors + seven claims, disposable CI clone only."""
+"""D15-b: real archive and recorded editorial/knowledge growth, disposable CI clone only."""
 import json
 import os
 import unittest
@@ -7,13 +7,15 @@ from uuid import UUID
 import psycopg
 from psycopg.conninfo import conninfo_to_dict
 from fastapi.testclient import TestClient
-from apps.api.main import app
+from apps.api.main import app, _ARTICLE_ENTITY_CONTEXTS, _article_knowledge_entities
+from psycopg.rows import dict_row
 from pipelines.literary_epigraphic_entities import stage as stage_entities, candidate_report, MANIFEST
 from pipelines.stage_h3_domestic_enrichment import stage as stage_article
 from pipelines.literary_text_excerpt import stage as stage_excerpt, report as excerpt_report
 from pipelines.literary_text_reading import stage as stage_reading, report as reading_report
 from pipelines.murayghan_witnesses import stage as stage_witnesses, report as witnesses_report
 from pipelines.multidomain_knowledge import stage as stage_multidomain, report as multidomain_report
+from pipelines.multidomain_editorial import stage as stage_context, GROUPS, association_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 RELEASE = UUID("d1400000-0000-4000-8000-000000000003")
@@ -36,6 +38,11 @@ class CombinedLiteraryRelease(unittest.TestCase):
 
         runs = json.loads(MANIFEST.read_bytes())["runs"]
         self.assertEqual(len(runs), 3)
+        contexts=association_specs()
+        self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
+        self.assertEqual(sum(len(v) for v in contexts.values()),12)
+        runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
+        self.assertEqual(len({r["article_id"] for r in runs}),7)
         with psycopg.connect(os.environ["SATAC_ADMIN_TEST_DSN"]) as conn:
             self.assertEqual(conn.execute("SELECT current_database()").fetchone()[0], DB)
             prior = conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0]
@@ -50,10 +57,11 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 slug = run["article_id"]
                 old = conn.execute("""SELECT version_id FROM public_read.articles
                     WHERE release_id=%s AND article->>'id'=%s""", (BASE, slug)).fetchone()[0]
-                new = stage_article(conn, run["seed_id"], old)
-                self.assertEqual(new, stage_article(conn, run["seed_id"], old))
+                stage_one = (lambda: stage_context(conn,slug,old)) if slug in contexts else (lambda: stage_article(conn,run["seed_id"],old))
+                new=stage_one()
+                self.assertEqual(new,stage_one())
                 replacements[old] = new
-            self.assertEqual(len(replacements), 3)
+            self.assertEqual(len(replacements), 7)
             staged = stage_entities(conn)
             self.assertEqual(staged, stage_entities(conn))
             ids = staged["entities"]
@@ -97,6 +105,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"] if c["predicate"]=="NAME"}
+            for slug,specs in contexts.items():
+                expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
+            self.assertEqual(sum(len(v) for v in expected.values()),17)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
             for slug, names in expected.items():
                 row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
@@ -106,6 +118,14 @@ class CombinedLiteraryRelease(unittest.TestCase):
                                  before[slug]["article"]["sections"])
                 self.assertEqual(row["article"]["location"], before[slug]["article"]["location"])
                 self.assertEqual(get("/api/v1/articles/" + slug, BASE, include_knowledge_entities="true"), before[slug])
+                if slug in contexts:
+                    titles={v[3] for v in contexts[slug]}
+                    changed={**row["article"],"sections":[{**s,"text":s["text"]+" تعديل اختباري"} if s["title"] in titles else s for s in row["article"]["sections"]]}
+                    conn.execute("SET LOCAL ROLE satac_reader")
+                    with conn.cursor(row_factory=dict_row) as reader:
+                        self.assertEqual(_article_knowledge_entities(reader,RELEASE,changed),[])
+                        self.assertEqual(_article_knowledge_entities(reader,BASE,row["article"]),[])
+                    conn.execute("RESET ROLE")
                 for link in row["knowledge_entities"]:
                     eid = link["entity_id"]
                     entity = get("/api/v1/entities/" + eid)

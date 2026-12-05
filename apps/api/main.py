@@ -1026,7 +1026,7 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
         H3_SLOTS.release()
 
 
-# Bounded editorial associations derived from the pinned D14-a NAME claims and v4 sections.
+# Bounded editorial associations from recorded D14 and D15 NAME claims and exact sections.
 # These are navigation references, not knowledge claims or a publication prerequisite.
 # The hashes are checked against the recorded research in the disposable D14 regression.
 _ARTICLE_ENTITY_CONTEXTS = {
@@ -1040,6 +1040,26 @@ _ARTICLE_ENTITY_CONTEXTS = {
     ),
     "early_arabic_writing": (
         ("jazm-script", "Concept", "c69ddd6fd003cd91b9ea332d0360d8a233754b738f4679a671e7cd68b436da0b", "خط الجزم والتصنيف النقشي", "3b3b799d974a6f1e8cbaa840cde8b473369a2ff219a21b430b78ae8b069f6fc0"),
+    ),
+    "qasim_formation_ordinal": (
+        ("skolithos-ichnofacies", "Concept", "caee16705f1859d16c6ff767acb731dcdb9f3502a1dcd148ef9f85635d36cee7", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
+        ("cruziana-ichnofacies", "Concept", "f8156cb12e887bb30b9f29d8faab1b278328e617b51f04cf946f649cf016b51f", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
+        ("zoophycos-ichnofacies", "Concept", "83b8d0d3b377801c1033083963c4e13745fa336ea324979f126ccc77f6469336", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
+    ),
+    "al_falah_schools": (
+        ("al-falah-schools", "Institution", "6958f71ad246b604622e79de4e50862545abb3d00cd5051a6d920e2ccea31355", "التأسيس واستمرار المؤسسة الوقفية", "e0fd5b3f1d28b0ef4806edc9db323e3bc5f1940a2765ac02cb62bd436c85f6a9"),
+    ),
+    "falconry_heritage": (
+        ("saudi-falcons-club", "Institution", "4e374e69f192637ec4c735418ddf7da9d30cb0de11ad2d52b8977e97090ae361", "المؤسسات وانتقال الخبرة بين الأجيال", "90c09356047241c2dc488127892407353b14a8017d5c845b36b27dd6dfab64ac"),
+    ),
+    "hejaz_waqf_libraries": (
+        ("mahmudiyah-library", "Institution", "29d180cb688cb8e8a5f6355685b507e2a9393e7302f05aa90caef596dfe7bf94", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("al-bakri-andalusi", "Person", "4d8b5e76e1c7e8e03d7fc3395a86263fb9d9fb5f0c86fc4cbe91824e283f4dce", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("bakri-mujam-mastajam", "Work", "bb87d43c1b7bc9cba2f1fc371ad195da572e61da24d5468be09cd0e773e8a74e", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("bakri-mujam-mahmudiyah-669ah", "Manuscript", "042da39e5e272483bbae1f81f212960c1c020e6e2f4a7ba89d0c54b8495b6c44", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("al-firuzabadi", "Person", "35471e6c713630f3d5b785958bc9b512c94207d3182dd1460a194beffcb83fe6", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("firuzabadi-qamus", "Work", "e502b164d2078b688ed9b36cf64670b6ab284c4a0b8b0bbad71eac1b30e0df6b", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
+        ("qamus-mahmudiyah-1016ah", "Manuscript", "c558ff1b1110719f6cf640a497d16f931ade7ce9f0eeba1b8c20bba4b455ecb6", "المكتبة المحمودية وانتقال المؤلفات", "5b599f31e92d9fa67aebde6a5f6fbf1ecba88b13401db78f769a1a658fee12c1"),
     ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
