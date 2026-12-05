@@ -12,6 +12,7 @@ from pipelines.literary_epigraphic_entities import stage as stage_entities, cand
 from pipelines.stage_h3_domestic_enrichment import stage as stage_article
 from pipelines.literary_text_excerpt import stage as stage_excerpt, report as excerpt_report
 from pipelines.literary_text_reading import stage as stage_reading, report as reading_report
+from pipelines.murayghan_witnesses import stage as stage_witnesses, report as witnesses_report
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 RELEASE = UUID("d1400000-0000-4000-8000-000000000003")
@@ -65,12 +66,18 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(full_reading,stage_reading(conn))
             versions.append(full_reading)
             self.assertEqual(len(set(versions)),9)
+            witnesses=stage_witnesses(conn)
+            self.assertEqual(witnesses,stage_witnesses(conn))
+            self.assertEqual(ids['abraha'],witnesses['entities']['abraha'])
+            ids.update(witnesses['entities'])
+            versions.extend(UUID(v) for v in witnesses['staged_versions'])
+            self.assertEqual(len(set(versions)),12)
             self.assertTrue(set(replacements) <= set(base_members))
             self.assertEqual(conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0], prior)
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 9)
+            self.assertEqual(len(set(members)), len(base_members) + 12)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -105,16 +112,39 @@ class CombinedLiteraryRelease(unittest.TestCase):
                                              ("abraha", "ATTESTED_BY", "murayghan-ry506")):
                 out = get("/api/v1/relations", entity_id=ids[subject], predicate=predicate, direction="out")["claims"]
                 inc = get("/api/v1/relations", entity_id=ids[obj], predicate=predicate, direction="in")["claims"]
-                self.assertEqual(out, inc)
-                self.assertEqual(len(out), 1)
-                self.assertEqual((out[0]["subject_id"], out[0]["object_id"]), (ids[subject], ids[obj]))
-                self.assertTrue(out[0]["references"])
-                self.assertNotIn("temporal", out[0])
-                self.assertNotIn("geometries", out[0])
+                self.assertEqual(len(out), 1 if predicate=="AUTHORED" else 2)
+                matched=[c for c in out if c["object_id"]==ids[obj]]
+                self.assertEqual(matched,inc)
+                self.assertEqual(len(matched),1)
+                self.assertEqual(matched[0]["subject_id"],ids[subject])
+                self.assertTrue(matched[0]["references"])
+                self.assertNotIn("temporal",matched[0])
+                self.assertNotIn("geometries",matched[0])
                 self.assertEqual(get("/api/v1/relations", entity_id=ids[subject], predicate=predicate,
                                      as_of="550")["claims"], [])
                 self.assertEqual(get("/api/v1/relations", BASE, entity_id=ids[subject],
                                      predicate=predicate)["claims"], [])
+            self.assertEqual(len({ids[k] for k in ("murayghan-ry506","murayghan-2","murayghan-3")}),3)
+            for c in witnesses_report()["claims"]:
+                if c["predicate"]!="NAME":
+                    continue
+                eid=ids[c["subject"]]
+                row=get("/api/v1/entities/"+eid,include_text_excerpts="true",include_text_readings="true")
+                self.assertEqual(row["kind"],"Artifact")
+                self.assertEqual(row["names"][0]["name"],c["object"])
+                self.assertEqual(row["text_excerpts"],[])
+                self.assertEqual(row["text_readings"],[])
+                claim=get("/api/v1/claims/"+row["names"][0]["claim_id"])["claim"]
+                self.assertEqual(claim["references"][0]["locator"],c["locator"])
+                self.assertNotIn("temporal",claim)
+                self.assertNotIn("geometries",claim)
+                get("/api/v1/entities/"+eid,BASE,status=404)
+                self.assertIn(eid,{r["entity_id"] for r in get("/api/v1/search",q=c["object"],type="Artifact")["results"]})
+            out=get("/api/v1/relations",entity_id=ids["abraha"],predicate="ATTESTED_BY",direction="out")["claims"]
+            self.assertEqual({c["object_id"] for c in out},{ids["murayghan-ry506"],ids["murayghan-3"]})
+            inc=get("/api/v1/relations",entity_id=ids["murayghan-3"],predicate="ATTESTED_BY",direction="in")["claims"]
+            self.assertEqual(inc,[c for c in out if c["object_id"]==ids["murayghan-3"]])
+            self.assertEqual(get("/api/v1/relations",entity_id=ids["murayghan-2"],predicate="ATTESTED_BY")["claims"],[])
             work=ids["asha-waddi-hurayra"]
             reading=get("/api/v1/entities/"+work,include_text_excerpts="true")
             self.assertEqual(len(reading["text_excerpts"]),1)

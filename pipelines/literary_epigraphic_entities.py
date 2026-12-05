@@ -63,8 +63,12 @@ def candidate_report():
 
 
 def stage(conn):
+    return stage_report(conn, candidate_report())
+
+
+def stage_report(conn, report):
+    """Shared deterministic staging for recorded literary/epigraphic batches."""
     from pipelines.import_genesis_places import uid
-    report = candidate_report()
     ids = {e["key"]: uid("literary-entity:" + e["key"]) for e in report["entities"]}
     versions = []
     with conn.transaction():
@@ -99,7 +103,7 @@ def stage(conn):
                          (sid, source["title"]))
             if conn.execute("SELECT title FROM knowledge.source_version WHERE id=%s", (sid,)).fetchone() != (source["title"],):
                 raise ValueError("source identity mismatch")
-            evidence = (vid, sid, source["locator"], "supports")
+            evidence = (vid, sid, claim.get("locator", source["locator"]), "supports")
             eid = uid("literary-evidence:" + str(vid) + ":" + str(sid))
             conn.execute("""INSERT INTO knowledge.evidence(id,version_id,source_version_id,locator,stance)
                 VALUES(%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING""", (eid, *evidence))
