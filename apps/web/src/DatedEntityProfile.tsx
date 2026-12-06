@@ -94,7 +94,7 @@ function Evidence({row,entity,release}:{row:RecordRow;entity:string;release:stri
  {row.conflict_group_id&&<RegisteredAlternatives key={row.conflict_group_id} row={row} release={release}/>}
  </li>;
 }
-function ProfileResults({release,entity,time,scope}:Props&{scope:Scope}){
+export function ProfileResults({release,entity,time,scope}:Props&{scope:Scope}){
  const [records,setRecords]=useState<RecordRow[]>([]),[cursor,setCursor]=useState<string|null>(null);
  const [request,setRequest]=useState<{after:string|null;attempt:number}>({after:null,attempt:0});
  const [loading,setLoading]=useState(true),[error,setError]=useState(false),[started,setStarted]=useState(false),[complete,setComplete]=useState(false);

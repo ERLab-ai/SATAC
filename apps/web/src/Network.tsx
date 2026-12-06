@@ -2,7 +2,8 @@ import {useMemo} from 'react';
 import type {EditorialPathSelection} from './discoveryContext';
 import {editorialPath} from './editorialPath';
 import type {EditorialNetwork} from './api';
-export default function Network({data,journey,step,onJourney,onStep,onArticle,links,onLinks,dated,onClose,error,onPath,selection,onSelection,originCell,onReturnToPlace,onReturnToMagazine}:{originCell?:string;onReturnToPlace?:()=>void;onReturnToMagazine?:()=>void;selection:EditorialPathSelection;onSelection:(s:EditorialPathSelection)=>void;data:EditorialNetwork|null;journey:number|null;step:number;onJourney:(id:number|null)=>void;onStep:(i:number)=>void;onArticle:(id:string)=>void;links:boolean;onLinks:(v:boolean)=>void;dated:boolean;onClose:()=>void;error:string;onPath:(ids:string[])=>void}){
+import RockUnitComparison from './RockUnitComparison';
+export default function Network({release,data,journey,step,onJourney,onStep,onArticle,links,onLinks,dated,onClose,error,onPath,selection,onSelection,originCell,onReturnToPlace,onReturnToMagazine}:{release:string;originCell?:string;onReturnToPlace?:()=>void;onReturnToMagazine?:()=>void;selection:EditorialPathSelection;onSelection:(s:EditorialPathSelection)=>void;data:EditorialNetwork|null;journey:number|null;step:number;onJourney:(id:number|null)=>void;onStep:(i:number)=>void;onArticle:(id:string)=>void;links:boolean;onLinks:(v:boolean)=>void;dated:boolean;onClose:()=>void;error:string;onPath:(ids:string[])=>void}){
  const active=data?.journeys.find(j=>j.ordinal===journey);
  const titles=new Map(data?.articles.map(a=>[a.id,a.title]));
  const {start,end,depth}=selection;
@@ -33,6 +34,7 @@ export default function Network({data,journey,step,onJourney,onStep,onArticle,li
  {active&&step>=0&&step<active.record.ids.length&&<section><h3>{active.record.title}</h3><p>{active.record.subtitle}</p><p className="muted">ترتيب تحريري للاستكشاف؛ لا يفيد تسلسلًا تاريخيًا أو علاقة سببية. {dated?'يظل الزمن المختار محفوظًا، ولا تعرض معالم المحطات عليه.':''}</p><p data-testid="journey-progress">المحطة {step+1} من {active.record.ids.length}</p>
  <div className="network-endpoints"><button disabled={step===0} onClick={()=>onStep(step-1)}>المحطة السابقة</button><button disabled={step===active.record.ids.length-1} onClick={()=>onStep(step+1)}>المحطة التالية</button></div>
  <ol>{active.record.ids.map((id,i)=><li key={i}><button aria-pressed={step===i} onClick={()=>onStep(i)}>{titles.get(id)??id}</button></li>)}</ol>
- <button onClick={()=>onArticle(active.record.ids[step])}>قراءة مقال المحطة</button></section>}
+ <button onClick={()=>onArticle(active.record.ids[step])}>قراءة مقال المحطة</button>
+ {data?.release_id===release&&active.record.ids.join(',')==='qasim_formation_ordinal,hanadir_microfossils,jurassic_tuwaiq_fossils'&&<RockUnitComparison key={release+':'+active.ordinal} release={release} stations={active.record.ids} onRead={i=>{onStep(i);onArticle(active.record.ids[i]);}}/>}</section>}
  </aside>;
 }
