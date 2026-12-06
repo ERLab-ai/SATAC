@@ -389,6 +389,7 @@ IDENTITY_DIMENSIONS = {
     "CONNECTED_TO":"explicit_connections",
     "INFLUENCED":"attributed_influence",
     "ATTESTED_BY":"attestations",
+    "DEPOSITION_AGE":"geological_age",
 }
 
 
@@ -1096,6 +1097,8 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "jurassic_tuwaiq_fossils": (
         ("marine-lagoon-paleoenvironment", "Concept", "37c9b9e8c54fe944bd59cc3c5952def00b2df7c88867a5a06e8e1d2aeb75aae9", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
         ("open-marine-shelf-paleoenvironment", "Concept", "de1b0e08031a32eb783bb843e2888de699306a146efa71b5885c50f3fae1c895", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
+        ("rock-unit-tuwaiq-limestone", "RockUnit", "2d3b2840c0b852218194b480da07148ac6a36c4f868834befa48f604c64885d0", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
+        ("geologic-age-callovian", "Concept", "ce5f3e3e64b04252556b22d826be3d9e13052fa8656a0d597eb9716eb6782750", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
     ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")

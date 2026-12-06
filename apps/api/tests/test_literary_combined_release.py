@@ -22,6 +22,7 @@ from pipelines.wolf_taxonomy import stage as stage_taxa, report as taxa_report, 
 from pipelines.wolf_occurrence import stage as stage_occurrence, report as occurrence_report
 from pipelines.biodiversity_taxa import stage as stage_biodiversity, report as biodiversity_report, association_specs as biodiversity_specs
 from pipelines.deep_history_concepts import stage as stage_deep_history, report as deep_history_report, association_specs as deep_history_specs
+from pipelines.stratigraphic_age import stage as stage_stratigraphic, report as stratigraphic_report, association_specs as stratigraphic_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -57,8 +58,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
         for slug,specs in deep_history_specs().items():
             self.assertNotIn(slug,contexts)
             contexts[slug]=specs
+        for slug,specs in stratigraphic_specs().items():
+            contexts[slug]=contexts[slug]+specs
         self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
-        self.assertEqual(sum(len(v) for v in contexts.values()),28)
+        self.assertEqual(sum(len(v) for v in contexts.values()),30)
         runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
         runs.extend([{"article_id":"farasan_biosphere","seed_id":"farasan-habitats"},
                      {"article_id":"arabian_wolf_genetics","seed_id":"wolf-fauna"}])
@@ -195,12 +198,27 @@ class CombinedLiteraryRelease(unittest.TestCase):
             ids.update(deep["entities"])
             versions.extend(UUID(v) for v in deep["staged_versions"])
             self.assertEqual(len(set(versions)),48)
+            strata=stage_stratigraphic(conn)
+            self.assertEqual(strata,stage_stratigraphic(conn))
+            self.assertFalse(set(ids)&set(strata['entities']))
+            ids.update(strata['entities'])
+            versions.extend(UUID(v) for v in strata['staged_versions'])
+            self.assertEqual(len(set(versions)),51)
+            rock=ids['rock-unit-tuwaiq-limestone']
+            age=ids['geologic-age-callovian']
+            for subject,obj in ((concept,age),(rock,scope),(rock,rock)):
+                with self.assertRaises(psycopg.errors.CheckViolation):
+                    with conn.transaction():
+                        cid=uuid4()
+                        conn.execute('INSERT INTO knowledge.claim(id) VALUES(%s)',(cid,))
+                        conn.execute("""INSERT INTO knowledge.claim_version(id,claim_id,subject_id,predicate,object_id)
+                            VALUES(%s,%s,%s,'DEPOSITION_AGE',%s)""",(uuid4(),cid,subject,obj))
             self.assertTrue(set(replacements) <= set(base_members))
             self.assertEqual(conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0], prior)
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 48)
+            self.assertEqual(len(set(members)), len(base_members) + 51)
             original_network=get("/api/v1/editorial-network",BASE)
             self.assertEqual(len(original_network["journeys"]),8)
             # Original archive lacks the new library and literary sections.
@@ -216,7 +234,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
             members+=editorial_versions
-            self.assertEqual(len(set(members)),len(base_members)+51)
+            self.assertEqual(len(set(members)),len(base_members)+54)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -245,10 +263,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
-            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"] if c["predicate"]=="NAME"}
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"] if c["predicate"]=="NAME"}
             for slug,specs in contexts.items():
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
-            self.assertEqual(sum(len(v) for v in expected.values()),33)
+            self.assertEqual(sum(len(v) for v in expected.values()),35)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
             for slug, names in expected.items():
                 row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
@@ -319,7 +337,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             inc=get("/api/v1/relations",entity_id=ids["murayghan-3"],predicate="ATTESTED_BY",direction="in")["claims"]
             self.assertEqual(inc,[c for c in out if c["object_id"]==ids["murayghan-3"]])
             self.assertEqual(get("/api/v1/relations",entity_id=ids["murayghan-2"],predicate="ATTESTED_BY")["claims"],[])
-            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]:
+            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+[c for c in stratigraphic_report()["claims"] if c["predicate"]=="NAME"]:
                 eid=ids[c["subject"]]
                 if c["predicate"]=="NAME":
                     row=get("/api/v1/entities/"+eid,include_text_excerpts="true",include_text_readings="true")
@@ -390,6 +408,33 @@ class CombinedLiteraryRelease(unittest.TestCase):
             conn.execute("SET LOCAL ROLE satac_reader")
             with conn.cursor(row_factory=dict_row) as rd:
                 rid, rows, cursor=query_claims(rd,RELEASE,None,200,None,"any",predicate="TAXON_USES_HABITAT",bbox="-180,-85,180,85")
+                self.assertEqual(rid,RELEASE)
+                self.assertEqual(rows,[])
+                self.assertIsNone(cursor)
+            conn.execute("RESET ROLE")
+            p=get("/api/v1/relations",entity_id=rock,predicate="DEPOSITION_AGE",direction="out")["claims"]
+            self.assertEqual(len(p),1)
+            self.assertEqual(p[0]["object_id"],age)
+            self.assertEqual(p[0]["temporal"]["start_low"],"-167000000")
+            self.assertEqual(p[0]["temporal"]["end_high"],"-160000000")
+            self.assertEqual({e["stance"] for e in p[0]["references"]},{"supports","context"})
+            self.assertEqual(len(p[0]["references"]),2)
+            self.assertNotIn("geometries",p[0])
+            self.assertEqual(get("/api/v1/relations",entity_id=age,predicate="DEPOSITION_AGE",direction="in")["claims"],p)
+            self.assertEqual(get("/api/v1/relations",entity_id=rock,predicate="DEPOSITION_AGE",as_of="-163000000",certainty="possible")["claims"],p)
+            self.assertEqual(get("/api/v1/relations",entity_id=rock,predicate="DEPOSITION_AGE",as_of="-163000000",certainty="certain")["claims"],[])
+            self.assertEqual(get("/api/v1/relations",entity_id=rock,predicate="DEPOSITION_AGE",certainty="certain",**{"from":"-167000000","to":"-160000000"})["claims"],p)
+            for year in ("-180000000","-150000000","2026"):
+                self.assertEqual(get("/api/v1/relations",entity_id=rock,predicate="DEPOSITION_AGE",as_of=year)["claims"],[])
+            self.assertEqual(get("/api/v1/relations",BASE,entity_id=rock,predicate="DEPOSITION_AGE")["claims"],[])
+            profile=get("/api/v1/entities/"+rock+"/dated-profile",as_of="-163000000",certainty="possible")
+            self.assertEqual(len(profile["records"]),1)
+            self.assertEqual(profile["records"][0]["dimension"],"geological_age")
+            self.assertEqual(profile["records"][0]["version_id"],p[0]["version_id"])
+            self.assertEqual(get("/api/v1/entities/"+rock+"/dated-profile",as_of="2026")["records"],[])
+            conn.execute("SET LOCAL ROLE satac_reader")
+            with conn.cursor(row_factory=dict_row) as rd:
+                rid, rows, cursor=query_claims(rd,RELEASE,None,200,None,"any",predicate="DEPOSITION_AGE",bbox="-180,-85,180,85")
                 self.assertEqual(rid,RELEASE)
                 self.assertEqual(rows,[])
                 self.assertIsNone(cursor)

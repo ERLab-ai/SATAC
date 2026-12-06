@@ -9,19 +9,19 @@ const dimensions:Record<string,string>={
  authority_and_institutions:'السلطة والمؤسسات',founding_and_institutions:'التأسيس والمؤسسات',
  works_and_culture:'الأعمال والثقافة',knowledge_transmission:'انتقال المعرفة',
  events_and_participation:'الأحداث والمشاركة',explicit_connections:'الاتصالات الصريحة',
- attributed_influence:'التأثير المنسوب',attestations:'الشواهد',
+ attributed_influence:'التأثير المنسوب',attestations:'الشواهد',geological_age:'عمر الترسيب الجيولوجي',
 };
 const predicates:Record<string,string>={
  NAME:'اسم',LOCATED_IN:'يقع في',BORN_IN:'وُلد في',LIVED_IN:'أقام في',
  TRAVELED_TO:'انتقل إلى',TRADED_WITH:'تاجر مع',GOVERNED_BY:'حُكم بواسطة',
  FOUNDED:'أسس',AUTHORED:'ألّف',STUDIED_UNDER:'تتلمذ على',PARTICIPATED_IN:'شارك في',
- CONNECTED_TO:'اتصل بـ',INFLUENCED:'أثّر في (ادعاء منسوب)',ATTESTED_BY:'يشهد له',
+ CONNECTED_TO:'اتصل بـ',INFLUENCED:'أثّر في (ادعاء منسوب)',ATTESTED_BY:'يشهد له',DEPOSITION_AGE:'عمر ترسيب الطبقات المدروسة',
 };
 const expectedDimension:Record<string,string>={
  NAME:'names',LOCATED_IN:'spatial_context',BORN_IN:'people_and_settlement',LIVED_IN:'people_and_settlement',
  TRAVELED_TO:'mobility_and_connections',TRADED_WITH:'economy_and_connections',GOVERNED_BY:'authority_and_institutions',
  FOUNDED:'founding_and_institutions',AUTHORED:'works_and_culture',STUDIED_UNDER:'knowledge_transmission',
- PARTICIPATED_IN:'events_and_participation',CONNECTED_TO:'explicit_connections',INFLUENCED:'attributed_influence',ATTESTED_BY:'attestations',
+ PARTICIPATED_IN:'events_and_participation',CONNECTED_TO:'explicit_connections',INFLUENCED:'attributed_influence',ATTESTED_BY:'attestations',DEPOSITION_AGE:'geological_age',
 };
 const stances:Record<string,string>={supports:'مؤيد',contradicts:'معارض',context:'سياق'};
 type Scope='all'|'names'|'relations'|'influence'|'attestations';

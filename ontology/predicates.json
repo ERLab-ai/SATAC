@@ -12,7 +12,8 @@
     "Manuscript",
     "Artifact",
     "Concept",
-    "Taxon"
+    "Taxon",
+    "RockUnit"
   ],
   "epistemic_status": [
     "well_supported",
@@ -158,6 +159,11 @@
         "Work"
       ],
       "note": "SourceVersion evidence remains a separate record"
+    },
+    "DEPOSITION_AGE": {
+      "domain": ["RockUnit"],
+      "range": ["Concept"],
+      "note": "Source-specific age assignment for studied strata, not the complete depositional duration of a formation or age of a modern landform. Numerical calibration is approximate and versioned."
     },
     "TAXON_USES_HABITAT": {
       "domain": ["Taxon"],

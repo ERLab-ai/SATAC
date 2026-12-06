@@ -1,0 +1,58 @@
+{
+  "format": "satac-stratigraphic-age-v1",
+  "checked": "2026-12-06",
+  "seed": "tuwaiq-fossils",
+  "section": "تعاقب البيئات البحرية في الصخور",
+  "calibration": {
+    "title": "International Chronostratigraphic Chart — ICS v2026/06",
+    "url": "https://stratigraphy.org/chart/",
+    "doi": null,
+    "published": "2026/06",
+    "locator": "Jurassic — Middle — Callovian; lower boundary 165.3 ± 1.1 Ma, upper boundary (Oxfordian base) 161.5 ± 1.0 Ma; https://stratigraphy.org/chart/",
+    "access": "readable_html_chart"
+  },
+  "age_ma": {
+    "older": {
+      "central": 165.3,
+      "uncertainty": 1.1
+    },
+    "younger": {
+      "central": 161.5,
+      "uncertainty": 1
+    }
+  },
+  "entities": [
+    {
+      "key": "rock-unit-tuwaiq-limestone",
+      "kind": "RockUnit",
+      "name": "تكوين حجر طويق الجيري",
+      "source": "stratigraphy",
+      "note": "وحدة صخرية طبقية تدرسها دراسة 2016 في وسط المملكة. لا تمثل هويتها الجبل أو الحافة التضاريسية الحالية، ولا يثبت تأريخ المقطع المدروس عمر التكوين كله أو حدوده."
+    },
+    {
+      "key": "geologic-age-callovian",
+      "kind": "Concept",
+      "name": "العمر الكالوفي (Callovian)",
+      "source": "ics",
+      "note": "وحدة زمنية جيولوجية من الجوراسي الأوسط. يورد مخطط اللجنة الدولية للطبقات إصدار 2026/06 حدًا أقدم 165.3 ± 1.1 مليون سنة وحدًا أحدث 161.5 ± 1.0 مليون سنة. المعايرة العددية قابلة للتحديث ولا تعني أن كل تكوين منسوب إلى الكالوفي يغطي كامل الفترة."
+    }
+  ],
+  "relation": {
+    "subject": "rock-unit-tuwaiq-limestone",
+    "predicate": "DEPOSITION_AGE",
+    "object": "geologic-age-callovian",
+    "note": "تنسب دراسة 2016 الطبقات التي تناولتها من تكوين حجر طويق الجيري إلى الكالوفي. هذا إسناد عمر ترسيب للطبقات المدروسة فقط؛ لا يحدد بدء أو نهاية ترسيب التكوين كله ولا زمن رفع الصخور أو تشكل الحافة الحديثة. حدود المطابقة نطاق احتمالي مقرب إلى مليون سنة فلكية، لا مدة ترسيب مستمرة."
+  },
+  "temporal": {
+    "start_kind": "bounded",
+    "start_low": -167000000,
+    "start_high": -160000000,
+    "end_kind": "bounded",
+    "end_low": -167000000,
+    "end_high": -160000000,
+    "original_text": "الكالوفي؛ نحو 165.3 ± 1.1 إلى 161.5 ± 1.0 مليون سنة وفق ICS 2026/06",
+    "calendar": "geologic_Ma",
+    "precision_label": "نافذة عمر تقريبية للطبقات المدروسة؛ لا مدة ترسيب مثبتة",
+    "normalization_method": "outer rounding to integer million astronomical years; modern epoch offset negligible at this precision; both endpoints uncertain within envelope"
+  }
+}
