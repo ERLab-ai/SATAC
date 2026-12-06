@@ -159,6 +159,11 @@
       ],
       "note": "SourceVersion evidence remains a separate record"
     },
+    "TAXON_RECORDED_IN": {
+      "domain": ["Taxon"],
+      "range": ["Place"],
+      "note": "Reported occurrence within a source-defined study area and observation period; not a range boundary, abundance, continuous occupancy, or inherited occurrence of parent taxa."
+    },
     "TAXON_PARENT": {
       "domain": ["Taxon"],
       "range": ["Taxon"],

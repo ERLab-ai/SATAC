@@ -6,7 +6,7 @@ import TextReadings from './TextReadings';
 
 export type KnowledgeLink={entity_id:string;kind:string;name:string;name_version_id:string;section:string};
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const kinds=new Set(['Person','Work','Artifact','Concept','Manuscript','Institution','Taxon']);
+const kinds=new Set(['Person','Work','Artifact','Concept','Manuscript','Institution','Taxon','Place']);
 export default function ArticleKnowledge({release,links,sections,dated}:{release:string;links:KnowledgeLink[];sections:string[];dated:boolean}){
  const [selected,setSelected]=useState<string|null>(null),[loaded,setLoaded]=useState<{entity:Entity;claim:Claim|null}|null>(null),[error,setError]=useState(false),[attempt,setAttempt]=useState(0);
  const heading=useRef<HTMLHeadingElement>(null),origin=useRef<HTMLButtonElement|null>(null);

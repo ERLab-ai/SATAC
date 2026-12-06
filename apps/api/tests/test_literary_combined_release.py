@@ -19,6 +19,7 @@ from pipelines.multidomain_editorial import stage as stage_context, GROUPS, asso
 from pipelines.cultural_journeys import stage as stage_journeys, report as journey_report
 from pipelines.natural_concepts import stage as stage_natural, report as natural_report, association_specs as natural_specs
 from pipelines.wolf_taxonomy import stage as stage_taxa, report as taxa_report, association_specs as taxa_specs
+from pipelines.wolf_occurrence import stage as stage_occurrence, report as occurrence_report
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -139,12 +140,26 @@ class CombinedLiteraryRelease(unittest.TestCase):
                         conn.execute('INSERT INTO knowledge.claim(id) VALUES(%s)',(cid,))
                         conn.execute("""INSERT INTO knowledge.claim_version(id,claim_id,subject_id,predicate,object_id)
                             VALUES(%s,%s,%s,'TAXON_PARENT',%s)""",(uuid4(),cid,subject,obj))
+            occurrence=stage_occurrence(conn)
+            self.assertEqual(occurrence,stage_occurrence(conn))
+            self.assertEqual(occurrence["entities"]["taxon-canis-lupus-arabs"],child)
+            scope=occurrence["entities"]["wolf-study-area-tabuk-2025"]
+            self.assertNotIn(scope,ids.values())
+            versions.extend(UUID(v) for v in occurrence["staged_versions"])
+            self.assertEqual(len(set(versions)),39)
+            for subject,obj in ((concept,scope),(child,parent)):
+                with self.assertRaises(psycopg.errors.CheckViolation):
+                    with conn.transaction():
+                        cid=uuid4()
+                        conn.execute("INSERT INTO knowledge.claim(id) VALUES(%s)",(cid,))
+                        conn.execute("""INSERT INTO knowledge.claim_version(id,claim_id,subject_id,predicate,object_id)
+                            VALUES(%s,%s,%s,'TAXON_RECORDED_IN',%s)""",(uuid4(),cid,subject,obj))
             self.assertTrue(set(replacements) <= set(base_members))
             self.assertEqual(conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0], prior)
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 37)
+            self.assertEqual(len(set(members)), len(base_members) + 39)
             original_network=get("/api/v1/editorial-network",BASE)
             self.assertEqual(len(original_network["journeys"]),8)
             # Original archive lacks the new library and literary sections.
@@ -160,7 +175,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
             members+=editorial_versions
-            self.assertEqual(len(set(members)),len(base_members)+40)
+            self.assertEqual(len(set(members)),len(base_members)+42)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -290,6 +305,31 @@ class CombinedLiteraryRelease(unittest.TestCase):
             conn.execute("SET LOCAL ROLE satac_reader")
             with conn.cursor(row_factory=dict_row) as rd:
                 rid, rows, cursor=query_claims(rd,RELEASE,None,200,None,"any",predicate="TAXON_PARENT",bbox="-180,-85,180,85")
+                self.assertEqual(rid,RELEASE)
+                self.assertEqual(rows,[])
+                self.assertIsNone(cursor)
+            conn.execute("RESET ROLE")
+            place=get("/api/v1/entities/"+scope)
+            self.assertEqual(place["kind"],"Place")
+            self.assertEqual(place["names"][0]["name"],occurrence_report()["claims"][0]["object"])
+            get("/api/v1/entities/"+scope,BASE,status=404)
+            out=get("/api/v1/relations",entity_id=child,predicate="TAXON_RECORDED_IN",direction="out")["claims"]
+            self.assertEqual(len(out),1)
+            c=out[0]
+            self.assertEqual(c["object_id"],scope)
+            self.assertEqual(c["scientific_note"],occurrence_report()["claims"][1]["note"])
+            self.assertEqual(c["references"][0]["locator"],occurrence_report()["claims"][1]["locator"])
+            self.assertEqual(c["temporal"]["original_text"],occurrence_report()["claims"][1]["temporal"]["original_text"])
+            self.assertNotIn("geometries",c)
+            self.assertEqual(get("/api/v1/relations",entity_id=scope,predicate="TAXON_RECORDED_IN",direction="in")["claims"],out)
+            self.assertEqual(get("/api/v1/relations",entity_id=child,predicate="TAXON_RECORDED_IN",as_of="2025",certainty="certain")["claims"],out)
+            for year in ("2024","2026"):
+                self.assertEqual(get("/api/v1/relations",entity_id=child,predicate="TAXON_RECORDED_IN",as_of=year)["claims"],[])
+            self.assertEqual(get("/api/v1/relations",entity_id=parent,predicate="TAXON_RECORDED_IN")["claims"],[])
+            self.assertEqual(get("/api/v1/relations",BASE,entity_id=child,predicate="TAXON_RECORDED_IN")["claims"],[])
+            conn.execute("SET LOCAL ROLE satac_reader")
+            with conn.cursor(row_factory=dict_row) as rd:
+                rid, rows, cursor=query_claims(rd,RELEASE,None,200,None,"any",predicate="TAXON_RECORDED_IN",bbox="-180,-85,180,85")
                 self.assertEqual(rid,RELEASE)
                 self.assertEqual(rows,[])
                 self.assertIsNone(cursor)

@@ -315,7 +315,7 @@ test('real biological classification remains a sourced relation, not a mapped oc
  await expect(card.getByRole('heading',{name:child,exact:true})).toBeVisible();
  await expect(card).toContainText('وحدة تصنيف حيوية');
  await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
- const relation=card.getByTestId('literary-relation');
+ const relation=card.getByRole('region',{name:'علاقات التصنيف الحيوي'}).getByTestId('literary-relation');
  await expect(relation).toContainText('يندرج تصنيفيًا ضمن');
  await relation.getByText('السياق والمراجع',{exact:true}).click();
  await expect(relation).toContainText('Genetic variation and subspecific status');
@@ -330,4 +330,34 @@ test('real biological classification remains a sourced relation, not a mapped oc
  await page.goto('/?release='+base+'&article='+slug);
  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});
+
+
+test('real reported occurrence is distinct from classification and retains observation year',async({page,request})=>{
+ const data=await (await request.get('/api/v1/articles/arabian_wolf_genetics',{params:{release,include_knowledge_entities:'true'}})).json();
+ const taxon=data.knowledge_entities.find((x:{kind:string;name:string})=>x.kind==='Taxon'&&x.name.includes('arabs'));
+ expect(taxon).toBeTruthy();
+ for(const [year,count] of [['2024',0],['2025',1],['2026',0]] as const){
+  const response=await request.get('/api/v1/relations',{params:{release,entity_id:taxon.entity_id,predicate:'TAXON_RECORDED_IN',as_of:year}});
+  expect(response.ok()).toBeTruthy();expect((await response.json()).claims).toHaveLength(count);
+ }
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article=arabian_wolf_genetics');
+ const links=page.getByRole('complementary',{name:'الموسوعة'}).getByTestId('article-knowledge');
+ const origin=links.getByRole('button',{name:/^الذئب العربي /});
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:taxon.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ const occurrence=card.getByRole('region',{name:'شواهد الوجود الحيوي'}).getByTestId('literary-relation');
+ await expect(occurrence).toContainText('يناير–مايو 2025');
+ await occurrence.getByText('السياق والمراجع',{exact:true}).click();
+ await expect(occurrence).toContainText('لا بإشغال مستمر أو تعداد أو توزيع شامل');
+ await expect(occurrence).toContainText('PMC12292966');
+ const scope='نطاق دراسة الذئب — شمال غرب منطقة تبوك';
+ await occurrence.getByRole('button',{name:scope,exact:true}).click();
+ await expect(card.getByRole('heading',{name:scope,exact:true})).toBeVisible();
+ await expect(card).toContainText('لا يمثل كامل منطقة تبوك');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(origin).toBeFocused();
 });
