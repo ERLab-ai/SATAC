@@ -3,6 +3,7 @@ import {get,type Entity,type Claim} from './api';
 import LiteraryRelations,{literaryKindLabels} from './LiteraryRelations';
 import TextExcerpts from './TextExcerpts';
 import TextReadings from './TextReadings';
+import RockUnitTimeExplorer from './RockUnitTimeExplorer';
 
 export type KnowledgeLink={entity_id:string;kind:string;name:string;name_version_id:string;section:string};
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -44,6 +45,7 @@ export default function ArticleKnowledge({release,links,sections,dated}:{release
  <TextExcerpts entity={entity}/>
  <TextReadings entity={entity}/>
  <LiteraryRelations key={release+':'+entity.entity_id} entity={entity} onEntity={setSelected}/>
+ {entity.kind==='RockUnit'&&<RockUnitTimeExplorer key={release+':'+entity.entity_id} release={release} entity={entity.entity_id}/>}
  </>}
  </section>}
  </section>;

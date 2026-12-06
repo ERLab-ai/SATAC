@@ -1,5 +1,6 @@
 import {useEffect,useState,type FormEvent} from 'react';
 import {calendarWindowBounds,timeWindows,type DiscoveryWindow} from './DiscoveryChronology';
+import {GeologicalWindowSelect,geologicalWindowBounds,geologicalWindowLabel} from './GeologicalTime';
 import {get,type TimeFilter,type ConflictPage,type ConflictAlternative} from './api';
 import type {H3DatedPointRecord} from './H3Display';
 
@@ -128,6 +129,7 @@ type Comparison={release_id:string;entity_id:string;left:Page;right:Page;shared_
  comparison_semantics:'observed_dated_claim_versions_only';identity_classification_asserted:false;historical_change_asserted:false;
  continuity_asserted:false;causality_asserted:false;knowledge_coverage:'not_assessed'};
 function timeLabel(time:TimeFilter){
+ if(time.from!==undefined&&time.to!==undefined){const geological=geologicalWindowLabel(time.from,time.to);if(geological)return geological;}
  const label=(s:string)=>{const n=BigInt(s);return n<=0n?(1n-n).toString()+' ق.م':n.toString()+' م';};
  return time.as_of!==undefined?label(time.as_of):time.from!==undefined&&time.to!==undefined?label(time.from)+' – '+label(time.to):'';
 }
@@ -171,13 +173,16 @@ function ComparisonResults({release,entity,time,other}:Props&{other:TimeFilter})
  </>;
 }
 function EntityComparison(props:Props){
- const [target,setTarget]=useState<TimeFilter|null>(null),[open,setOpen]=useState(false),[mode,setMode]=useState<'year'|'period'>('year');
- const [year,setYear]=useState(''),[era,setEra]=useState('CE'),[window,setWindow]=useState<DiscoveryWindow>(''),[error,setError]=useState('');
+ const [target,setTarget]=useState<TimeFilter|null>(null),[open,setOpen]=useState(false),[mode,setMode]=useState<'year'|'period'|'geological'>('year');
+ const [year,setYear]=useState(''),[era,setEra]=useState('CE'),[window,setWindow]=useState<DiscoveryWindow>(''),[geoWindow,setGeoWindow]=useState(''),[error,setError]=useState('');
  function submit(e:FormEvent){
   e.preventDefault();setError('');
   try{
    let t:TimeFilter;
-   if(mode==='period'){
+   if(mode==='geological'){
+    const bounds=geologicalWindowBounds(geoWindow);if(!bounds)throw Error('اختر نافذة جيولوجية.');
+    t=bounds;
+   }else if(mode==='period'){
     const bounds=calendarWindowBounds(window);if(!bounds)throw Error('اختر فترة تقويمية.');
     t=bounds;
    }else{
@@ -195,8 +200,8 @@ function EntityComparison(props:Props){
  <p>الزمن الأول: {timeLabel(props.time)} · الإصدار واليقين نفسيهما.</p>
  {target?<><button className="secondary" onClick={()=>setTarget(null)}>غيّر زمن ملف الكيان</button><button className="secondary" onClick={()=>{setTarget(null);setOpen(false);}}>إغلاق مقارنة ملف الكيان</button><ComparisonResults key={JSON.stringify(target)} {...props} other={target}/></>:<>
  <button className="secondary" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?'إخفاء خيارات ملف الكيان':'قارن ملف الكيان عبر الزمن'}</button>
- {open&&<form onSubmit={submit}><label>نوع الزمن الثاني<select aria-label="نوع زمن ملف الكيان" value={mode} onChange={e=>{setMode(e.target.value as typeof mode);setError('');}}><option value="year">سنة</option><option value="period">فترة تقويمية</option></select></label>
- {mode==='year'?<><label>سنة ملف الكيان<input aria-label="سنة ملف الكيان" inputMode="numeric" maxLength={31} value={year} onChange={e=>setYear(e.target.value)}/></label><label>تقويم ملف الكيان<select aria-label="تقويم ملف الكيان" value={era} onChange={e=>setEra(e.target.value)}><option value="CE">ميلادي</option><option value="BCE">قبل الميلاد</option></select></label></>:<label>فترة ملف الكيان<select aria-label="فترة ملف الكيان" value={window} onChange={e=>setWindow(e.target.value as DiscoveryWindow)}><option value="">اختر فترة</option>{timeWindows.filter(w=>w.scale!=='deep').map(w=><option key={w.id} value={w.id}>{w.label}</option>)}</select></label>}
+ {open&&<form onSubmit={submit}><label>نوع الزمن الثاني<select aria-label="نوع زمن ملف الكيان" value={mode} onChange={e=>{setMode(e.target.value as typeof mode);setError('');}}><option value="year">سنة</option><option value="period">فترة تقويمية</option><option value="geological">نافذة جيولوجية تقريبية</option></select></label>
+ {mode==='year'?<><label>سنة ملف الكيان<input aria-label="سنة ملف الكيان" inputMode="numeric" maxLength={31} value={year} onChange={e=>setYear(e.target.value)}/></label><label>تقويم ملف الكيان<select aria-label="تقويم ملف الكيان" value={era} onChange={e=>setEra(e.target.value)}><option value="CE">ميلادي</option><option value="BCE">قبل الميلاد</option></select></label></>:mode==='geological'?<><GeologicalWindowSelect name="نافذة مقارنة ملف الكيان" value={geoWindow} onChange={setGeoWindow}/><p className="muted">المقارنة تخص الشواهد المطابقة للنوافذ، لا تثبت الاستمرار أو الزوال.</p></>:<label>فترة ملف الكيان<select aria-label="فترة ملف الكيان" value={window} onChange={e=>setWindow(e.target.value as DiscoveryWindow)}><option value="">اختر فترة</option>{timeWindows.filter(w=>w.scale!=='deep').map(w=><option key={w.id} value={w.id}>{w.label}</option>)}</select></label>}
  {error&&<p role="alert">{error}</p>}<button>اعرض مقارنة ملف الكيان</button></form>}</>}
  </section>;
 }

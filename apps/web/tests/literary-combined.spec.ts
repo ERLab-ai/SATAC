@@ -500,3 +500,69 @@ test('real Ordovician rock units preserve the narrower sampled age versus the br
   await expect(origin).toBeFocused();
  }
 });
+
+
+test('geological window selects the existing atlas time and restores it on reload',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?view=atlas&release='+release);
+ const timeline=page.getByRole('region',{name:'الشريط الزمني'});
+ await timeline.getByText('اختيار زمن جيولوجي',{exact:true}).click();
+ await timeline.getByLabel('النافذة الجيولوجية',{exact:true}).selectOption('darriwilian');
+ await timeline.getByLabel('التطابق',{exact:true}).selectOption('certain');
+ await timeline.getByRole('button',{name:'تطبيق النافذة الجيولوجية'}).click();
+ await expect.poll(()=>{const q=new URL(page.url()).searchParams;return [q.get('from'),q.get('to'),q.get('certainty'),q.get('release')]}).toEqual(['-471000000','-457000000','certain',release]);
+ await expect(timeline.locator('.time-heading')).toContainText('الداريويلي');
+ await page.reload();
+ await expect(timeline.locator('.time-heading')).toContainText('الداريويلي');
+ await expect(timeline.getByLabel('التطابق',{exact:true})).toHaveValue('certain');
+ await timeline.getByRole('button',{name:'كل الأزمنة',exact:true}).click();
+ await expect.poll(()=>new URL(page.url()).searchParams.has('from')).toBe(false);
+});
+
+test('rock unit geological comparison uses real dated profiles without leaving the reader',async({page,request})=>{
+ const slug='hanadir_microfossils';
+ const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const data=await response.json();
+ const rock=data.knowledge_entities.find((x:{kind:string;name:string})=>x.kind==='RockUnit'&&x.name==='تكوين الساق');
+ expect(rock).toBeTruthy();
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ const origin=links.getByRole('button',{name:/^تكوين الساق /});
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:rock.name,exact:true})).toBeVisible();
+ const url=page.url(),explorer=card.getByTestId('rock-unit-time-explorer');
+ await explorer.getByText('استكشف شواهد العمر الجيولوجي',{exact:true}).click();
+ await explorer.getByLabel('النافذة الجيولوجية',{exact:true}).selectOption('darriwilian');
+ const profileResponse=page.waitForResponse(r=>r.url().includes('/dated-profile?')&&r.url().includes(rock.entity_id)&&r.ok());
+ await explorer.getByRole('button',{name:'تطبيق النافذة الجيولوجية'}).click();
+ await explorer.getByRole('button',{name:'استكشف ملف الشواهد المؤرخة'}).click();
+ const profileUrl=new URL((await profileResponse).url());
+ expect(profileUrl.searchParams.get('from')).toBe('-471000000');
+ expect(profileUrl.searchParams.get('to')).toBe('-457000000');
+ expect(profileUrl.searchParams.get('release')).toBe(release);
+ await expect(explorer.getByTestId('dated-profile-status')).toContainText('1 شاهدًا');
+ await expect(explorer.getByTestId('dated-profile-record')).toContainText('الداريويلي');
+ await explorer.getByRole('button',{name:'قارن ملف الكيان عبر الزمن'}).click();
+ await explorer.getByLabel('نوع زمن ملف الكيان').selectOption('geological');
+ await explorer.getByLabel('نافذة مقارنة ملف الكيان').selectOption('darriwilian');
+ await explorer.getByRole('button',{name:'اعرض مقارنة ملف الكيان'}).click();
+ await expect(explorer.getByRole('alert')).toContainText('اختر زمنًا مختلفًا');
+ await explorer.getByLabel('نافذة مقارنة ملف الكيان').selectOption('callovian');
+ await explorer.getByRole('button',{name:'اعرض مقارنة ملف الكيان'}).click();
+ await expect(explorer.getByTestId('entity-comparison-left')).toContainText('1 شاهدًا معروضًا');
+ await expect(explorer.getByTestId('entity-comparison-right')).toContainText('0 شاهدًا معروضًا');
+ await expect(explorer.getByTestId('entity-comparison-right')).toContainText('الكالوفي');
+ await expect(explorer.getByTestId('entity-comparison-right')).toContainText('لا يعني ذلك غياب الكيان');
+ expect(page.url()).toBe(url);
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(origin).toBeFocused();
+ await origin.click();
+ await expect(card.getByTestId('rock-unit-time-explorer')).not.toHaveAttribute('open','');
+ await expect(card.getByTestId('dated-entity-profile')).toHaveCount(0);
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});

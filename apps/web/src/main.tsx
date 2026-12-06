@@ -20,6 +20,7 @@ import {get,releases,mapFeatures,emptyFeatures,type Release,type Features,type T
 import {eraLabels,thematicEras,sourceEraAllows} from './legacyVisuals';
 import ScientificConflicts from './ScientificConflicts';
 import DatedEntityProfile from './DatedEntityProfile';
+import GeologicalTimePicker,{geologicalWindowLabel} from './GeologicalTime';
 import LiteraryRelations,{literaryKindLabels} from './LiteraryRelations';
 import TextExcerpts from './TextExcerpts';
 import TextReadings from './TextReadings';
@@ -36,7 +37,7 @@ function yearValue(value:string,era:string){
 }
 const YEAR_LIMIT=10n**30n;
 function displayYear(a:bigint){return a<=0n?{year:(1n-a).toString(),era:'BCE'}:{year:a.toString(),era:'CE'};}
-function periodLabel(from:string,to:string){const a=displayYear(BigInt(from)),b=displayYear(BigInt(to));const label=(d:{year:string;era:string})=>d.year+(d.era==='BCE'?' ق.م':' م');return label(a)+' – '+label(b);}
+function periodLabel(from:string,to:string){const geological=geologicalWindowLabel(from,to);if(geological)return geological;const a=displayYear(BigInt(from)),b=displayYear(BigInt(to));const label=(d:{year:string;era:string})=>d.year+(d.era==='BCE'?' ق.م':' م');return label(a)+' – '+label(b);}
 function App(){
  const appRef=useRef<HTMLDivElement>(null);
  const [full,setFull]=useState(false),[fullError,setFullError]=useState('');
@@ -244,6 +245,7 @@ function App(){
 
  function applyTime(e:FormEvent){e.preventDefault();setPlaying(false);try{const as_of=yearValue(year,era);setH3Comparison(undefined);setTheme('all');setTime({as_of,certainty});setTimeLabel(year.trim()+(era==='BCE'?' ق.م':' م'));setTimeError('');resetSelection();}catch(err){setTimeError((err as Error).message);}}
  function applyDiscoveryPeriod(window:DiscoveryWindow){const bounds=calendarWindowBounds(window);if(!bounds)return;setH3Comparison(undefined);setTheme('all');setPlaying(false);setYear('');setTime({...bounds,certainty:'any'});setCertainty('any');setTimeLabel(periodLabel(bounds.from,bounds.to));setTimeError('');resetSelection();toggleH3(true);setCellLayer(false);setPanel(null);}
+ function applyGeologicalPeriod(bounds:{from:string;to:string}){setH3Comparison(undefined);setTheme('all');setPlaying(false);setYear('');setTime({...bounds,certainty});setTimeLabel(periodLabel(bounds.from,bounds.to));setTimeError('');resetSelection();toggleH3(true);setCellLayer(false);setPanel(null);}
  function clearTime(){setH3Comparison(undefined);setTheme('all');setPlaying(false);setTime({});setYear('');setTimeLabel('');setTimeError('');resetSelection();}
  function moveTime(delta:bigint){
  if(!time.as_of)return;
@@ -335,6 +337,7 @@ function App(){
  <label>التطابق<select aria-label="التطابق" value={certainty} onChange={e=>setCertainty(e.target.value)}><option value="any">مؤكد ومحتمل</option><option value="certain">مؤكد فقط</option><option value="possible">محتمل فقط</option></select></label>
  {time.from&&time.to&&<button type="button" className="secondary" onClick={()=>{setPlaying(false);setH3Comparison(undefined);setTime({...time,certainty});resetSelection();}}>تطبيق التطابق على الفترة</button>}
  <button type="submit" disabled={!release}>تطبيق الزمن</button><button className="secondary" type="button" onClick={clearTime}>كل الأزمنة</button></form>
+ <details><summary>اختيار زمن جيولوجي</summary><GeologicalTimePicker disabled={!release} onApply={applyGeologicalPeriod}/></details>
  <p className="theme-note">الحقبة الموضوعية ليست نطاقًا زمنيًا مثبتًا؛ اختيارها يلغي الزمن المحدد.</p>{timeError&&<p role="alert">{timeError}</p>}</section>
  <aside aria-label="البحث والمواضع" className="sidebar floating-panel" hidden={panel!=='search'}><button className="panel-close" aria-label="إغلاق البحث" onClick={()=>setPanel(null)}>×</button><h2>استكشف المعرفة</h2>
  {submitted&&<section aria-label="نتائج البحث"><h3>نتائج البحث</h3><p role="status">{searchLoading?'جارٍ البحث…':results.length+' نتائج'}</p>{searchError&&<p role="alert">{searchError}</p>}
