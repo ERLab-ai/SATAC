@@ -400,3 +400,33 @@ test('real biodiversity taxa connect existing articles and habitat without asser
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('real deep-history concepts enrich the existing ancient seas journey',async({page,request})=>{
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of [
+  {slug:'hanadir_microfossils',count:3,name:'الأكريتاركات (Acritarchs)',prefix:'الأكريتاركات',source:'Middle Ordovician acritarchs'},
+  {slug:'jurassic_tuwaiq_fossils',count:2,name:'بيئة الرف البحري المفتوح القديمة',prefix:'بيئة الرف البحري المفتوح القديمة',source:'Sequence stratigraphy'}
+ ]){
+  const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(spec.count);
+  expect(data.knowledge_entities.every((x:{kind:string})=>x.kind==='Concept')).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+spec.slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.prefix)});
+  await expect(origin).toHaveCount(1);
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.source);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await page.goto('/?release='+base+'&article='+spec.slug);
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});

@@ -1088,6 +1088,15 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "juniper_dieback": (
         ("taxon-juniperus-procera", "Taxon", "21ad9806714e78b40362299c53f8fabe545393f4e61493a2ffd12a857b100ced", "التفاوت بين مواقع الرصد", "32cdfbccf69e0eb74eff11fb55126a029e8f445efaf107d313b52c5a98391878"),
     ),
+    "hanadir_microfossils": (
+        ("organic-walled-microfossils", "Concept", "aa04bb93ecead6c1fea9090deb9dd985d6ba50a8372220528606db729d8cde2c", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
+        ("acritarchs", "Concept", "b39b53c54135ab3f9b0772fcd26a20436ce58efbbfc3b5e63ffb0dd3f98cd22a", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
+        ("chitinozoans", "Concept", "a95cc92d88836aeb38ffed5438ce9974b3210abee1efe812639a076dd513a892", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
+    ),
+    "jurassic_tuwaiq_fossils": (
+        ("marine-lagoon-paleoenvironment", "Concept", "37c9b9e8c54fe944bd59cc3c5952def00b2df7c88867a5a06e8e1d2aeb75aae9", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
+        ("open-marine-shelf-paleoenvironment", "Concept", "de1b0e08031a32eb783bb843e2888de699306a146efa71b5885c50f3fae1c895", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
