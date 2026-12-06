@@ -20,6 +20,7 @@ from pipelines.cultural_journeys import stage as stage_journeys, report as journ
 from pipelines.natural_concepts import stage as stage_natural, report as natural_report, association_specs as natural_specs
 from pipelines.wolf_taxonomy import stage as stage_taxa, report as taxa_report, association_specs as taxa_specs
 from pipelines.wolf_occurrence import stage as stage_occurrence, report as occurrence_report
+from pipelines.biodiversity_taxa import stage as stage_biodiversity, report as biodiversity_report, association_specs as biodiversity_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -49,12 +50,18 @@ class CombinedLiteraryRelease(unittest.TestCase):
         contexts={**earlier_contexts,**natural_specs()}
         for slug, specs in taxa_specs().items():
             contexts[slug]=contexts.get(slug,())+specs
+        for slug, specs in biodiversity_specs().items():
+            self.assertNotIn(slug,contexts)
+            contexts[slug]=specs
         self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
-        self.assertEqual(sum(len(v) for v in contexts.values()),20)
+        self.assertEqual(sum(len(v) for v in contexts.values()),23)
         runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
         runs.extend([{"article_id":"farasan_biosphere","seed_id":"farasan-habitats"},
                      {"article_id":"arabian_wolf_genetics","seed_id":"wolf-fauna"}])
         self.assertEqual(len({r["article_id"] for r in runs}),9)
+        retained_contexts=set(biodiversity_specs())
+        runs.extend({"article_id":slug,"seed_id":None} for slug in sorted(retained_contexts))
+        self.assertEqual(len({r["article_id"] for r in runs}),12)
         with psycopg.connect(os.environ["SATAC_ADMIN_TEST_DSN"]) as conn:
             self.assertEqual(conn.execute("SELECT current_database()").fetchone()[0], DB)
             prior = conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0]
@@ -66,10 +73,14 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertTrue(all(not a["knowledge_entities"] for a in before.values()))
             replacements = {}
             reused = {}
+            retained = {}
             for run in runs:
                 slug = run["article_id"]
                 old = conn.execute("""SELECT version_id FROM public_read.articles
                     WHERE release_id=%s AND article->>'id'=%s""", (BASE, slug)).fetchone()[0]
+                if slug in retained_contexts:
+                    retained[slug]=old
+                    continue
                 if slug in REUSED_CONTEXTS:
                     # Reconstruct the recorded successor from its actual original,
                     # not from the enriched snapshot. Require the identical member.
@@ -154,12 +165,32 @@ class CombinedLiteraryRelease(unittest.TestCase):
                         conn.execute("INSERT INTO knowledge.claim(id) VALUES(%s)",(cid,))
                         conn.execute("""INSERT INTO knowledge.claim_version(id,claim_id,subject_id,predicate,object_id)
                             VALUES(%s,%s,%s,'TAXON_RECORDED_IN',%s)""",(uuid4(),cid,subject,obj))
+            biodiversity=stage_biodiversity(conn)
+            self.assertEqual(biodiversity,stage_biodiversity(conn))
+            self.assertEqual(biodiversity["entities"]["seagrass-meadows"],ids["seagrass-meadows"])
+            new_taxa={k:v for k,v in biodiversity["entities"].items() if k!="seagrass-meadows"}
+            self.assertFalse(set(ids)&set(new_taxa))
+            ids.update(new_taxa)
+            versions.extend(UUID(v) for v in biodiversity["staged_versions"])
+            self.assertEqual(len(set(versions)),43)
+            turtle=ids["taxon-chelonia-mydas"]
+            meadow=ids["seagrass-meadows"]
+            for subject,obj in ((concept,meadow),(turtle,parent),(turtle,scope)):
+                with self.assertRaises(psycopg.errors.CheckViolation):
+                    with conn.transaction():
+                        cid=uuid4()
+                        conn.execute("INSERT INTO knowledge.claim(id) VALUES(%s)",(cid,))
+                        conn.execute("""INSERT INTO knowledge.claim_version(id,claim_id,subject_id,predicate,object_id)
+                            VALUES(%s,%s,%s,'TAXON_USES_HABITAT',%s)""",(uuid4(),cid,subject,obj))
+            self.assertEqual(set(retained),retained_contexts)
+            self.assertTrue(set(retained.values()) <= set(base_members))
+            self.assertFalse(set(retained.values()) & set(replacements))
             self.assertTrue(set(replacements) <= set(base_members))
             self.assertEqual(conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0], prior)
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 39)
+            self.assertEqual(len(set(members)), len(base_members) + 43)
             original_network=get("/api/v1/editorial-network",BASE)
             self.assertEqual(len(original_network["journeys"]),8)
             # Original archive lacks the new library and literary sections.
@@ -175,7 +206,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
             members+=editorial_versions
-            self.assertEqual(len(set(members)),len(base_members)+42)
+            self.assertEqual(len(set(members)),len(base_members)+46)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -204,10 +235,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
-            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"] if c["predicate"]=="NAME"}
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"] if c["predicate"]=="NAME"}
             for slug,specs in contexts.items():
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
-            self.assertEqual(sum(len(v) for v in expected.values()),25)
+            self.assertEqual(sum(len(v) for v in expected.values()),28)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
             for slug, names in expected.items():
                 row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
@@ -216,6 +247,9 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 self.assertEqual(row["article"]["sections"][:len(before[slug]["article"]["sections"])],
                                  before[slug]["article"]["sections"])
                 self.assertEqual(row["article"]["location"], before[slug]["article"]["location"])
+                if slug in retained:
+                    self.assertEqual(row['article'],before[slug]['article'])
+                    self.assertEqual(conn.execute("SELECT version_id FROM public_read.articles WHERE release_id=%s AND article->>'id'=%s",(RELEASE,slug)).fetchone()[0],retained[slug])
                 if slug in reused:
                     self.assertEqual(row["article"],before[slug]["article"])
                     self.assertEqual(conn.execute("""SELECT version_id FROM public_read.articles
@@ -275,7 +309,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             inc=get("/api/v1/relations",entity_id=ids["murayghan-3"],predicate="ATTESTED_BY",direction="in")["claims"]
             self.assertEqual(inc,[c for c in out if c["object_id"]==ids["murayghan-3"]])
             self.assertEqual(get("/api/v1/relations",entity_id=ids["murayghan-2"],predicate="ATTESTED_BY")["claims"],[])
-            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]:
+            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]:
                 eid=ids[c["subject"]]
                 if c["predicate"]=="NAME":
                     row=get("/api/v1/entities/"+eid,include_text_excerpts="true",include_text_readings="true")
@@ -334,6 +368,22 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 self.assertEqual(rows,[])
                 self.assertIsNone(cursor)
             conn.execute("RESET ROLE")
+            use=get("/api/v1/relations",entity_id=turtle,predicate="TAXON_USES_HABITAT",direction="out")["claims"]
+            self.assertEqual(len(use),1)
+            self.assertEqual(use[0]["object_id"],meadow)
+            self.assertEqual(use[0]["scientific_note"],biodiversity_report()["claims"][-1]["note"])
+            self.assertTrue(use[0]["references"])
+            self.assertEqual(get("/api/v1/relations",entity_id=meadow,predicate="TAXON_USES_HABITAT",direction="in")["claims"],use)
+            self.assertEqual(get("/api/v1/relations",BASE,entity_id=turtle,predicate="TAXON_USES_HABITAT")["claims"],[])
+            self.assertEqual(get("/api/v1/relations",entity_id=turtle,predicate="TAXON_USES_HABITAT",as_of="2022")["claims"],[])
+            self.assertEqual(get("/api/v1/relations",entity_id=turtle,predicate="TAXON_RECORDED_IN")["claims"],[])
+            conn.execute("SET LOCAL ROLE satac_reader")
+            with conn.cursor(row_factory=dict_row) as rd:
+                rid, rows, cursor=query_claims(rd,RELEASE,None,200,None,"any",predicate="TAXON_USES_HABITAT",bbox="-180,-85,180,85")
+                self.assertEqual(rid,RELEASE)
+                self.assertEqual(rows,[])
+                self.assertIsNone(cursor)
+            conn.execute("RESET ROLE")
             work=ids["asha-waddi-hurayra"]
             reading=get("/api/v1/entities/"+work,include_text_excerpts="true")
             self.assertEqual(len(reading["text_excerpts"]),1)
@@ -362,7 +412,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertTrue(conn.execute("SELECT knowledge.verify_release(%s)", (BASE,)).fetchone()[0])
             print(json.dumps({"rehearsal_release": str(RELEASE), "base": str(BASE), "members": len(members),
                               "article_replacements": len(replacements), "reused_article_versions": len(reused),
-                              "article_contexts":len(runs), "new_claims": len(versions),
+                              "article_contexts":len(runs), "retained_article_versions":len(retained), "new_claims": len(versions),
                               "new_editorial_journeys":len(editorial_versions),
                               "editorial_associations": sum(len(v) for v in expected.values()),
                               "manifest_sha256": digest, "scope": "disposable_ci_clone"}, ensure_ascii=False))

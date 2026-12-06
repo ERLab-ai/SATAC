@@ -361,3 +361,42 @@ test('real reported occurrence is distinct from classification and retains obser
  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
  await expect(origin).toBeFocused();
 });
+
+
+test('real biodiversity taxa connect existing articles and habitat without asserting distribution',async({page,request})=>{
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of [
+  {slug:'arabian_oryx',name:'المها العربي (Oryx leucoryx)',prefix:'المها العربي',source:'UNESCO World Heritage Centre'},
+  {slug:'juniper_dieback',name:'العرعر (Juniperus procera)',prefix:'العرعر',source:'Elevation, climate, and soil characteristics'},
+  {slug:'marine_turtles',name:'السلحفاة الخضراء (Chelonia mydas)',prefix:'السلحفاة الخضراء',source:'Green turtle tracking'}
+ ]){
+  const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities[0].kind).toBe('Taxon');
+  await page.goto('/?release='+release+'&article='+spec.slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.prefix)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.source);
+  if(spec.slug==='marine_turtles'){
+   await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+   const habitat=card.getByRole('region',{name:'علاقات الموائل'}).getByTestId('literary-relation');
+   await expect(habitat).toContainText('يستخدم نوع الموئل');
+   await habitat.getByText('السياق والمراجع',{exact:true}).click();
+   await expect(habitat).toContainText('لا بمروج فرسان تحديدًا');
+   await habitat.getByRole('button',{name:'مروج الأعشاب البحرية',exact:true}).click();
+   await expect(card.getByRole('heading',{name:'مروج الأعشاب البحرية',exact:true})).toBeVisible();
+  }
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await page.goto('/?release='+base+'&article='+spec.slug);
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});

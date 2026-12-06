@@ -159,6 +159,11 @@
       ],
       "note": "SourceVersion evidence remains a separate record"
     },
+    "TAXON_USES_HABITAT": {
+      "domain": ["Taxon"],
+      "range": ["Concept"],
+      "note": "Source-backed use of a habitat type; contextual and not a site occurrence, spatial distribution or universal ecological requirement."
+    },
     "TAXON_RECORDED_IN": {
       "domain": ["Taxon"],
       "range": ["Place"],

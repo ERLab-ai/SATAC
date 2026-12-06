@@ -204,6 +204,8 @@ jobs:
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0024_taxon_identity.sql
       - name: Install reported taxon occurrence migration
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0025_taxon_occurrence.sql
+      - name: Install taxon habitat-use migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0026_taxon_habitat.sql
       - name: D11-e disposable observation integration rehearsal (rollback only)
         run: |
           (printf "SET satac.observation_rehearsal='on';\n"; cat db/tests/observation_rehearsal.sql) | docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1

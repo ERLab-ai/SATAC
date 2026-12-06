@@ -1079,6 +1079,15 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("taxon-canis-lupus-arabs", "Taxon", "9848bdb5e2fcea7be325eab2ff853b3e9343e361d3b1a99095462a34e6541c93", "الرصد الميداني وأولويات الحفظ", "67a43328fdc6a9240a97e51e9ac57ceb3d9d3b4f4cbe831fb226d51d08540abb"),
         ("taxon-canis-lupus", "Taxon", "8df88773002d12dabdf02f15ec84f639e5115e2671abfb03e338adee8b9e3893", "التنوع الوراثي وحدود الاستدلال", "8d7cc8644f0e791a690f62d90f0752a112974dbb5c324c370e799a3a404c9518"),
     ),
+    "arabian_oryx": (
+        ("taxon-oryx-leucoryx", "Taxon", "efa5a81eabc16f8a80c135e0529a81e9d2a5174f700b1d07929d35aaa814136a", "العودة إلى الموطن", "7b676efc375fa93430fab1d79cd5a41526b42bf2b4b5aa6748db72761c3bd5ac"),
+    ),
+    "marine_turtles": (
+        ("taxon-chelonia-mydas", "Taxon", "2e49512e2a25ee4d97ff5886146c4270630b52fd139a7fe81b272818e59b5683", "المسح العلمي", "bf9c4b9bc703bedcfb1ced2cfb27e95e68f5a2107bec9357bb2c87159f740806"),
+    ),
+    "juniper_dieback": (
+        ("taxon-juniperus-procera", "Taxon", "21ad9806714e78b40362299c53f8fabe545393f4e61493a2ffd12a857b100ced", "التفاوت بين مواقع الرصد", "32cdfbccf69e0eb74eff11fb55126a029e8f445efaf107d313b52c5a98391878"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
