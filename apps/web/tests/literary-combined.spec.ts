@@ -185,7 +185,7 @@ test('real waqf library article connects all seven entities and keeps magazine c
 
 test('real scientific and institutional article links use existing entity cards',async({page,request})=>{
  for(const [slug,name,count] of [
-  ['qasim_formation_ordinal','السحنة الأثرية سكوليثوس (Skolithos)',3],
+  ['qasim_formation_ordinal','السحنة الأثرية سكوليثوس (Skolithos)',5],
   ['al_falah_schools','مدارس الفلاح',1],
   ['falconry_heritage','نادي الصقور السعودي',1]
  ] as const){
@@ -405,14 +405,14 @@ test('real biodiversity taxa connect existing articles and habitat without asser
 test('real deep-history concepts enrich the existing ancient seas journey',async({page,request})=>{
  await page.setViewportSize({width:390,height:844});
  for(const spec of [
-  {slug:'hanadir_microfossils',count:3,name:'الأكريتاركات (Acritarchs)',prefix:'الأكريتاركات',source:'Middle Ordovician acritarchs'},
+  {slug:'hanadir_microfossils',count:6,name:'الأكريتاركات (Acritarchs)',prefix:'الأكريتاركات',source:'Middle Ordovician acritarchs'},
   {slug:'jurassic_tuwaiq_fossils',count:4,name:'بيئة الرف البحري المفتوح القديمة',prefix:'بيئة الرف البحري المفتوح القديمة',source:'Sequence stratigraphy'}
  ]){
   const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
   expect(response.ok()).toBeTruthy();
   const data=await response.json();
   expect(data.knowledge_entities).toHaveLength(spec.count);
-  expect(data.knowledge_entities.filter((x:{kind:string})=>x.kind==='Concept')).toHaveLength(3);
+  expect(data.knowledge_entities.filter((x:{kind:string})=>x.kind==='Concept')).toHaveLength(spec.slug==='hanadir_microfossils'?4:3);
   await page.goto('/?release='+release+'&article='+spec.slug);
   const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
   await expect(reader.locator('.article-title')).toHaveText(data.article.title);
@@ -462,4 +462,41 @@ test('real rock unit age keeps calibration uncertainty and modern landform separ
  await expect(card.getByRole('heading',{name:'العمر الكالوفي (Callovian)',exact:true})).toBeVisible();
  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
  await expect(origin).toBeFocused();
+});
+
+
+test('real Ordovician rock units preserve the narrower sampled age versus the broad assignment',async({page,request})=>{
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of [
+  {slug:'qasim_formation_ordinal',prefix:'تكوين القصيم',name:'تكوين القصيم',age:'الأردوفيسي الأوسط والمتأخر',count450:1,source:'Ichnofossil insights'},
+  {slug:'hanadir_microfossils',prefix:'تكوين الساق',name:'تكوين الساق',age:'العمر الداريويلي (Darriwilian)',count450:0,source:'Middle Ordovician acritarchs'},
+  {slug:'hanadir_microfossils',prefix:'عضو الحنادر',name:'عضو الحنادر من تكوين القصيم',age:'العمر الداريويلي (Darriwilian)',count450:0,source:'Middle Ordovician acritarchs'}
+ ]){
+  const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  const rock=data.knowledge_entities.find((x:{kind:string;name:string})=>x.kind==='RockUnit'&&x.name===spec.name);
+  expect(rock).toBeTruthy();
+  for(const [year,count] of [['-465000000',1],['-450000000',spec.count450],['-163000000',0]] as const){
+   const q=await request.get('/api/v1/relations',{params:{release,entity_id:rock.entity_id,predicate:'DEPOSITION_AGE',as_of:year}});
+   expect(q.ok()).toBeTruthy();
+   expect((await q.json()).claims).toHaveLength(count);
+  }
+  await page.goto('/?release='+release+'&article='+spec.slug);
+  const links=page.getByRole('complementary',{name:'الموسوعة'}).getByTestId('article-knowledge');
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.prefix+' ')});
+  await expect(origin).toHaveCount(1);
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+  const age=card.getByRole('region',{name:'عمر الترسيب'}).getByTestId('literary-relation');
+  await age.getByText('السياق والمراجع',{exact:true}).click();
+  await expect(age).toContainText(spec.source);
+  await expect(age).toContainText('International Chronostratigraphic Chart');
+  await age.getByRole('button',{name:spec.age,exact:true}).click();
+  await expect(card.getByRole('heading',{name:spec.age,exact:true})).toBeVisible();
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+ }
 });

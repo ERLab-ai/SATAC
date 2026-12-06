@@ -1052,6 +1052,8 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("skolithos-ichnofacies", "Concept", "caee16705f1859d16c6ff767acb731dcdb9f3502a1dcd148ef9f85635d36cee7", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
         ("cruziana-ichnofacies", "Concept", "f8156cb12e887bb30b9f29d8faab1b278328e617b51f04cf946f649cf016b51f", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
         ("zoophycos-ichnofacies", "Concept", "83b8d0d3b377801c1033083963c4e13745fa336ea324979f126ccc77f6469336", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
+        ("rock-unit-qasim", "RockUnit", "2b98a80a8cf85bb0ff4dc050a1cad64cd78ffeab572c00bc4fd53189e3e9c643", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
+        ("geologic-age-middle-upper-ordovician", "Concept", "6d49eba4632a0f71f4295ffbc28e9cb954fe0d69a9a7bbad4f562cbc2b177396", "آثار الكائنات وتفسير بيئات الترسيب", "c5b9a59b0937b8242a36599cc723c79566f969caa794c2459d51ecbb1485d499"),
     ),
     "al_falah_schools": (
         ("al-falah-schools", "Institution", "6958f71ad246b604622e79de4e50862545abb3d00cd5051a6d920e2ccea31355", "التأسيس واستمرار المؤسسة الوقفية", "e0fd5b3f1d28b0ef4806edc9db323e3bc5f1940a2765ac02cb62bd436c85f6a9"),
@@ -1093,6 +1095,9 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("organic-walled-microfossils", "Concept", "aa04bb93ecead6c1fea9090deb9dd985d6ba50a8372220528606db729d8cde2c", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
         ("acritarchs", "Concept", "b39b53c54135ab3f9b0772fcd26a20436ce58efbbfc3b5e63ffb0dd3f98cd22a", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
         ("chitinozoans", "Concept", "a95cc92d88836aeb38ffed5438ce9974b3210abee1efe812639a076dd513a892", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
+        ("rock-unit-saq", "RockUnit", "887cbdbaa042830de8bc8067ed8ce75d4dcac9167da6eb83e86c7837936a8788", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
+        ("rock-unit-hanadir-member", "RockUnit", "1d379ec425bc49028a9364c6c40340ba9f35ec9d5b857389ee2f08e021224842", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
+        ("geologic-age-darriwilian", "Concept", "a7aa7b67b2c42d8d0d9fde6704f715f82ac0075a76333d991cec57799d946dc7", "المنهج", "ad417e764380ac1873258c3172749ceef0bbfe0463ffd69b7918bb1b8856785a"),
     ),
     "jurassic_tuwaiq_fossils": (
         ("marine-lagoon-paleoenvironment", "Concept", "37c9b9e8c54fe944bd59cc3c5952def00b2df7c88867a5a06e8e1d2aeb75aae9", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
