@@ -582,11 +582,23 @@ test('compare released rock units in ancient seas journey and return through a s
  await comparison.getByRole('button',{name:'قارن الوحدات الصخرية',exact:true}).click();
  await expect(comparison.getByRole('status')).toContainText('4 وحدة صخرية');
  const a='hanadir_microfossils:'+saq.entity_id,b='jurassic_tuwaiq_fossils:'+tuwaiq.entity_id;
- await comparison.getByLabel('الوحدة الصخرية الأولى').selectOption(a);
- await expect(comparison.getByLabel('الوحدة الصخرية الثانية').locator('option[value="'+a+'"]')).toBeDisabled();
- await comparison.getByLabel('الوحدة الصخرية الثانية').selectOption(b);
+ const first= comparison.getByLabel('الوحدة الصخرية الأولى'),second=comparison.getByLabel('الوحدة الصخرية الثانية');
+ const apply=comparison.getByRole('button',{name:'اعرض مقارنة الوحدات'});
+ await first.selectOption(a);
+ // Playwright's disabled matcher did not recognize native OPTION in #627.
+ // Assert the actual DOM property and the form's behavior independently.
+ await expect(second.locator('option[value="'+a+'"]')).toHaveJSProperty('disabled',true);
+ await second.selectOption(b);
  await comparison.getByLabel('نافذة مقارنة الوحدات').selectOption('darriwilian');
- await comparison.getByRole('button',{name:'اعرض مقارنة الوحدات'}).click();
+ await expect(apply).toBeEnabled();
+ await first.selectOption(b);
+ await expect(second).toHaveValue('');
+ await expect(second.locator('option[value="'+b+'"]')).toHaveJSProperty('disabled',true);
+ await expect(apply).toBeDisabled();
+ await expect(comparison.getByTestId('rock-comparison-left')).toHaveCount(0);
+ await first.selectOption(a);
+ await second.selectOption(b);
+ await apply.click();
  const left=comparison.getByTestId('rock-comparison-left'),right=comparison.getByTestId('rock-comparison-right');
  await expect(left.getByTestId('dated-profile-status')).toContainText('1 شاهدًا');
  await expect(right.getByTestId('dated-profile-status')).toContainText('0 شاهدًا');

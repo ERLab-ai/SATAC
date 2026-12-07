@@ -40,6 +40,17 @@ export default function RockUnitComparison({release,stations,onRead}:{release:st
  const a=units.find(u=>key(u)===left),b=units.find(u=>key(u)===right);
  const bounds=geologicalWindowBounds(window);
  const selectedA=units.find(u=>key(u)===selection?.left),selectedB=units.find(u=>key(u)===selection?.right);
+ function selectFirst(value:string){
+  const next=units.find(u=>key(u)===value);
+  setLeft(value);
+  if(next&&next.link.entity_id===b?.link.entity_id)setRight('');
+  setSelection(null);
+ }
+ function selectSecond(value:string){
+  const next=units.find(u=>key(u)===value);
+  setRight(next&&next.link.entity_id===a?.link.entity_id?'':value);
+  setSelection(null);
+ }
  function toggle(){
   if(open){setLoaded(null);setSelection(null);setLeft('');setRight('');setWindow('');setCertainty('any');}
   setOpen(v=>!v);
@@ -52,8 +63,8 @@ export default function RockUnitComparison({release,stations,onRead}:{release:st
  {error?<p role="alert">تعذر تحميل إحالات محطات الرحلة. <button onClick={()=>setAttempt(n=>n+1)}>إعادة المحاولة</button></p>:!current?<p role="status">جارٍ تحميل إحالات المحطات…</p>:<>
  <p role="status">{new Set(units.map(u=>u.link.entity_id)).size} وحدة صخرية مرتبطة بمحطات الرحلة في الإصدار.</p>
  {new Set(units.map(u=>u.link.entity_id)).size<2?<p>لا توجد وحدتان مختلفتان متاحتان للمقارنة ضمن الإحالات المعروضة.</p>:<>
- <label>الوحدة الأولى<select aria-label="الوحدة الصخرية الأولى" value={left} onChange={e=>{setLeft(e.target.value);setSelection(null);}}><option value="">اختر وحدة</option>{units.map(u=><option key={key(u)} value={key(u)}>{u.link.name} · {u.station.article.title}</option>)}</select></label>
- <label>الوحدة الثانية<select aria-label="الوحدة الصخرية الثانية" value={right} onChange={e=>{setRight(e.target.value);setSelection(null);}}><option value="">اختر وحدة</option>{units.map(u=><option key={key(u)} value={key(u)} disabled={u.link.entity_id===a?.link.entity_id}>{u.link.name} · {u.station.article.title}</option>)}</select></label>
+ <label>الوحدة الأولى<select aria-label="الوحدة الصخرية الأولى" value={left} onChange={e=>selectFirst(e.target.value)}><option value="">اختر وحدة</option>{units.map(u=><option key={key(u)} value={key(u)}>{u.link.name} · {u.station.article.title}</option>)}</select></label>
+ <label>الوحدة الثانية<select aria-label="الوحدة الصخرية الثانية" value={right} onChange={e=>selectSecond(e.target.value)}><option value="">اختر وحدة</option>{units.map(u=><option key={key(u)} value={key(u)} disabled={u.link.entity_id===a?.link.entity_id}>{u.link.name} · {u.station.article.title}</option>)}</select></label>
  <GeologicalWindowSelect value={window} onChange={v=>{setWindow(v);setSelection(null);}} name="نافذة مقارنة الوحدات"/>
  <label>المطابقة<select aria-label="مطابقة مقارنة الوحدات" value={certainty} onChange={e=>{setCertainty(e.target.value);setSelection(null);}}><option value="any">مؤكد ومحتمل</option><option value="certain">مؤكد فقط</option><option value="possible">محتمل فقط</option></select></label>
  <button disabled={!a||!b||a.link.entity_id===b.link.entity_id||!bounds} onClick={()=>{if(a&&b&&a.link.entity_id!==b.link.entity_id&&bounds)setSelection({left,right,time:{...bounds,certainty}});}}>اعرض مقارنة الوحدات</button>
