@@ -1128,6 +1128,19 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "naqira_station": (
         ("naqira-copper-extraction", "Concept", "15c89352ba5510cc4c596556c17ed632c4f296a6a767dd5bcd5415e2b2307e28", "المعدن", "9b65a269377d61cd7844ae75e64293e3daa02b61fbf1f67885193759758ec4c9"),
     ),
+    "jeddah": (
+        ("jeddah-roshan-tower-houses", "Concept", "9e479e6d3c18409652a30b019d2b667e902a5859a8af3892124da78e2b954445", "الروشان والبحر", "188272a9b26888530d3b1f35076188ed40a06d4951f7a0dad478a1020e83c846"),
+        ("jeddah-pilgrim-wakala-lodging", "Concept", "1a049d10b7d854fd3e021c36a93f1647cb13e9b58499ed9013a3e00ad80b2a3b", "ميناء الحجاج", "1c8bc8f951a96114933a3bc452fab3aea7ceb74e5269c106e7742129e30028db"),
+    ),
+    "africa": (
+        ("jeddah-african-asian-pilgrim-commerce", "Concept", "9703005ff497bb3df1209ef89f46704e77af5f471a40bfb10da4a4150d4502c9", "التجارة المصاحبة للحج", "4648cc2adc3db8ed5072ef73e05b41247c8bb76b4b599468ba880552cda671e6"),
+    ),
+    "ocean": (
+        ("jeddah-steam-navigation-suez", "Concept", "402da01d19d4157bf16bb151d26a32a11e309bef2327a4511d3ebeb49d9e073f", "من القرن التاسع عشر", "cac16d41ec5719523272a0742c03421e252716197ad685bb6efca2fd9fa9a98e"),
+    ),
+    "java": (
+        ("jeddah-java-india-scholarly-exchange", "Concept", "9925f9d6cbf791649a0e08a9efe14a5920bd14a6122732716ed34402555a38c9", "اللقاء في جدة", "4a0114a3e763f3650b967914b9db1e20e5fb44dac4124a4b0f6ff72e233264fe"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

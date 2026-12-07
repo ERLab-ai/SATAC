@@ -740,3 +740,57 @@ test('real station functions retain exact documentary context without duplicatin
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('real maritime concepts enrich the existing sea journey with exact documentary context',async({page,request})=>{
+ const networkResponse=await request.get('/api/v1/editorial-network',{params:{release}});
+ expect(networkResponse.ok()).toBeTruthy();
+ const data=await networkResponse.json();
+ const journey=data.journeys.find((j:{ordinal:number})=>j.ordinal===2);
+ expect(journey.record.ids).toEqual(['jeddah','africa','ocean','java']);
+ expect(journey.record.title).toBe('البحر الذي وصل القارات');
+ const specs=[
+  {slug:'jeddah',name:'بيوت جدة البرجية ذات الرواشين',count:2,locator:'Criterion (iv)'},
+  {slug:'africa',name:'تجارة الحجاج من أفريقيا وآسيا في جدة',count:1,locator:'Criterion (vi)'},
+  {slug:'ocean',name:'الملاحة البخارية واتصالات جدة بعد افتتاح قناة السويس',count:1,locator:'Suez Canal opening in 1869'},
+  {slug:'java',name:'اللقاءات العلمية الدينية مع علماء جاوة والهند في جدة',count:1,locator:'religious debates with scholars from Java and India'}
+ ];
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?view=discovery&release='+release+'&scene=all');
+ const magazine=page.getByRole('complementary',{name:'مجلة الاكتشاف'});
+ const network=page.getByRole('complementary',{name:'العلاقات والرحلات'});
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await magazine.getByRole('button',{name:'استكشف الرحلات الموضوعية'}).click();
+ await network.getByLabel('اختيار الرحلة').selectOption('2');
+ for(let i=0;i<specs.length;i++){
+  const spec=specs[i];
+  const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const article=await response.json();
+  expect(article.knowledge_entities).toHaveLength(spec.count);
+  expect(article.knowledge_entities.every((x:{kind:string})=>x.kind==='Concept')).toBeTruthy();
+  await expect(network.getByTestId('journey-progress')).toContainText('المحطة '+(i+1)+' من');
+  await network.getByRole('button',{name:'قراءة مقال المحطة'}).click();
+  await expect(reader.locator('.article-title')).toHaveText(article.article.title);
+  await expect(reader.getByTestId('journey-reader-context')).toContainText(journey.record.title);
+  const links=reader.getByTestId('article-knowledge');
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await reader.getByRole('button',{name:'العودة إلى الرحلة والعلاقات'}).click();
+  if(i<specs.length-1)await network.getByRole('button',{name:'المحطة التالية',exact:true}).click();
+ }
+ await network.getByRole('button',{name:'العودة إلى مشهد المجلة'}).click();
+ await expect(magazine).toBeVisible();
+ await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+ for(const spec of specs){
+  const archived=await request.get('/api/v1/articles/'+spec.slug,{params:{release:base,include_knowledge_entities:'true'}});
+  expect(archived.ok()).toBeTruthy();
+  expect((await archived.json()).knowledge_entities??[]).toHaveLength(0);
+ }
+});
