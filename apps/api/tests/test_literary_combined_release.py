@@ -264,7 +264,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 stage_journeys(conn,base_members)
             editorial_versions=stage_journeys(conn,members)
             self.assertEqual(editorial_versions,stage_journeys(conn,members))
-            self.assertEqual(len(set(editorial_versions)),3)
+            journey_rows=journey_report()["journeys"]
+            self.assertEqual([row["ordinal"] for row in journey_rows],[8,9,10,11])
+            self.assertEqual(len(editorial_versions),len(journey_rows))
+            self.assertEqual(len(set(editorial_versions)),len(journey_rows))
             # Existing ordinals must not be admitted a second time.
             with self.assertRaisesRegex(ValueError,"journey ordinal already in proposed release"):
                 stage_journeys(conn,members+editorial_versions)
@@ -283,9 +286,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             conn.commit()
             network=get("/api/v1/editorial-network")
             self.assertEqual(network["geometry_semantics"],"editorial_connections_not_routes")
-            self.assertEqual(len(network["journeys"]),12)
+            self.assertEqual(len(network["journeys"]),len(original_network["journeys"])+len(journey_rows))
+            self.assertEqual([j["ordinal"] for j in network["journeys"]],list(range(12)))
             self.assertEqual(network["journeys"][:8],original_network["journeys"])
-            for row,vid in zip(journey_report()["journeys"],editorial_versions):
+            for row,vid in zip(journey_rows,editorial_versions,strict=True):
                 expected_journey={"ordinal":row["ordinal"],"record":row["record"]}
                 self.assertEqual(next(j for j in network["journeys"] if j["ordinal"]==row["ordinal"]),expected_journey)
                 cid=conn.execute("SELECT claim_id FROM knowledge.claim_version WHERE id=%s",(vid,)).fetchone()[0]
@@ -541,6 +545,12 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(get("/api/v1/relations",entity_id=route,predicate="ATTESTED_BY",as_of="2022")["claims"],[])
             # The whole historical identity is not a legacy segment or a new geometry.
             self.assertFalse(conn.execute("SELECT 1 FROM knowledge.legacy_crosswalk WHERE entity_id=%s",(route,)).fetchone())
+            # Station-specific locators are part of the recorded evidence;
+            # verify the real released NAME claims before the reader rehearsal.
+            for c in station_report()["claims"]:
+                entity=get("/api/v1/entities/"+ids[c["subject"]])
+                claim=get("/api/v1/claims/"+entity["names"][0]["claim_id"])["claim"]
+                self.assertIn(c["locator"],{e["locator"] for e in claim["references"]})
             work=ids["asha-waddi-hurayra"]
             reading=get("/api/v1/entities/"+work,include_text_excerpts="true")
             self.assertEqual(len(reading["text_excerpts"]),1)
