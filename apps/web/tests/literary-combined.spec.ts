@@ -750,9 +750,9 @@ test('real maritime concepts enrich the existing sea journey with exact document
  expect(journey.record.ids).toEqual(['jeddah','africa','ocean','java']);
  expect(journey.record.title).toBe('البحر الذي وصل القارات');
  const specs=[
-  {slug:'jeddah',name:'بيوت جدة البرجية ذات الرواشين',count:2,locator:'Criterion (iv)'},
+  {slug:'jeddah',name:'بيوت جدة البرجية ذات الرواشين',count:4,locator:'Criterion (iv)'},
   {slug:'africa',name:'تجارة الحجاج من أفريقيا وآسيا في جدة',count:1,locator:'Criterion (vi)'},
-  {slug:'ocean',name:'الملاحة البخارية واتصالات جدة بعد افتتاح قناة السويس',count:1,locator:'Suez Canal opening in 1869'},
+  {slug:'ocean',name:'الملاحة البخارية واتصالات جدة بعد افتتاح قناة السويس',count:2,locator:'Suez Canal opening in 1869'},
   {slug:'java',name:'اللقاءات العلمية الدينية مع علماء جاوة والهند في جدة',count:1,locator:'religious debates with scholars from Java and India'}
  ];
  await page.setViewportSize({width:390,height:844});
@@ -768,7 +768,7 @@ test('real maritime concepts enrich the existing sea journey with exact document
   expect(response.ok()).toBeTruthy();
   const article=await response.json();
   expect(article.knowledge_entities).toHaveLength(spec.count);
-  expect(article.knowledge_entities.every((x:{kind:string})=>x.kind==='Concept')).toBeTruthy();
+  expect(article.knowledge_entities.filter((x:{kind:string})=>x.kind==='Concept')).toHaveLength(spec.slug==='jeddah'?2:1);
   await expect(network.getByTestId('journey-progress')).toContainText('المحطة '+(i+1)+' من');
   await network.getByRole('button',{name:'قراءة مقال المحطة'}).click();
   await expect(reader.locator('.article-title')).toHaveText(article.article.title);
@@ -782,6 +782,16 @@ test('real maritime concepts enrich the existing sea journey with exact document
   await expect(card).toContainText(spec.locator);
   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
   await expect(origin).toBeFocused();
+  const witness=spec.slug==='jeddah'?{name:'السفينة البخارية زمزم (Zemzem)',locator:'fol. 121v'}:spec.slug==='ocean'?{name:'خريطة البحر الأحمر من السويس إلى جدة (1836)',locator:'IOR/X/3630/9/1-2'}:null;
+  if(witness){
+   const entry=links.getByRole('button',{name:new RegExp('^'+witness.name.split(' (')[0])});
+   await entry.click();
+   await expect(card.getByRole('heading',{name:witness.name,exact:true})).toBeVisible();
+   await card.getByText('مراجع الكيان',{exact:true}).click();
+   await expect(card).toContainText(witness.locator);
+   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+   await expect(entry).toBeFocused();
+  }
   await reader.getByRole('button',{name:'العودة إلى الرحلة والعلاقات'}).click();
   if(i<specs.length-1)await network.getByRole('button',{name:'المحطة التالية',exact:true}).click();
  }

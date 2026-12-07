@@ -1131,15 +1131,22 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "jeddah": (
         ("jeddah-roshan-tower-houses", "Concept", "9e479e6d3c18409652a30b019d2b667e902a5859a8af3892124da78e2b954445", "الروشان والبحر", "188272a9b26888530d3b1f35076188ed40a06d4951f7a0dad478a1020e83c846"),
         ("jeddah-pilgrim-wakala-lodging", "Concept", "1a049d10b7d854fd3e021c36a93f1647cb13e9b58499ed9013a3e00ad80b2a3b", "ميناء الحجاج", "1c8bc8f951a96114933a3bc452fab3aea7ceb74e5269c106e7742129e30028db"),
+        ("jeddah-zemzem-steamship-1935", "Artifact", "1d6ca257c814ce823c43cba9be411bb05829fe24704e5b981e6425f10204a536", "ميناء الحجاج", "1c8bc8f951a96114933a3bc452fab3aea7ceb74e5269c106e7742129e30028db"),
+        ("jeddah-kawsar-steamship-1935", "Artifact", "ba6fa0e2228f290026661fcd3392d88550edaf1d07f2994e25c202f2286a8494", "ميناء الحجاج", "1c8bc8f951a96114933a3bc452fab3aea7ceb74e5269c106e7742129e30028db"),
     ),
     "africa": (
         ("jeddah-african-asian-pilgrim-commerce", "Concept", "9703005ff497bb3df1209ef89f46704e77af5f471a40bfb10da4a4150d4502c9", "التجارة المصاحبة للحج", "4648cc2adc3db8ed5072ef73e05b41247c8bb76b4b599468ba880552cda671e6"),
     ),
     "ocean": (
         ("jeddah-steam-navigation-suez", "Concept", "402da01d19d4157bf16bb151d26a32a11e309bef2327a4511d3ebeb49d9e073f", "من القرن التاسع عشر", "cac16d41ec5719523272a0742c03421e252716197ad685bb6efca2fd9fa9a98e"),
+        ("red-sea-suez-jeddah-chart-1836", "Work", "e47fb16d4aa842c08492f9840c84299a4d106aa82abf086c3e332f29cfca17dd", "من القرن التاسع عشر", "cac16d41ec5719523272a0742c03421e252716197ad685bb6efca2fd9fa9a98e"),
     ),
     "java": (
         ("jeddah-java-india-scholarly-exchange", "Concept", "9925f9d6cbf791649a0e08a9efe14a5920bd14a6122732716ed34402555a38c9", "اللقاء في جدة", "4a0114a3e763f3650b967914b9db1e20e5fb44dac4124a4b0f6ff72e233264fe"),
+    ),
+    "ibn_majid_navigation": (
+        ("ibn-majid-bab-jeddah-coastal-poem", "Work", "fde018edc3a5c3e656200ac87acc62b15a39fdcb795a2ceec4e7f40caddff272", "المصدر", "af7ef8f6e2ec8dd9f2814970eb2506237be1104b6043107445ef1fe2d57450e3"),
+        ("bodleian-selden-superius-24", "Manuscript", "7b3acdff87d52b0bbf5828afb14210c60ca28d490a245d392c6c8a905c669b69", "المصدر", "af7ef8f6e2ec8dd9f2814970eb2506237be1104b6043107445ef1fe2d57450e3"),
     ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
