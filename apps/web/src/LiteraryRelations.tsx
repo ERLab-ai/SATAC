@@ -1,13 +1,13 @@
 import {useEffect,useState} from 'react';
 import {get,type Claim,type Entity} from './api';
 
-export const literaryKindLabels:Record<string,string>={Person:'شخصية',Work:'عمل معرفي أو أدبي',Artifact:'شاهد مادي',Concept:'مفهوم',Manuscript:'مخطوط',Institution:'مؤسسة',Taxon:'وحدة تصنيف حيوية',Place:'موضع جغرافي',RockUnit:'وحدة صخرية طبقية',Community:'جماعة',Event:'حدث'};
+export const literaryKindLabels:Record<string,string>={Person:'شخصية',Work:'عمل معرفي أو أدبي',Artifact:'شاهد مادي',Concept:'مفهوم',Manuscript:'مخطوط',Institution:'مؤسسة',Taxon:'وحدة تصنيف حيوية',Place:'موضع جغرافي',RockUnit:'وحدة صخرية طبقية',Community:'جماعة',Event:'حدث',Route:'طريق تاريخي'};
 type Predicate='AUTHORED'|'ATTESTED_BY'|'TAXON_PARENT'|'TAXON_RECORDED_IN'|'TAXON_USES_HABITAT'|'DEPOSITION_AGE'|'PARTICIPATED_IN';
 type Relation=Claim&{claim_id:string;version_id:string;subject_id:string;object_id:string;predicate:Predicate;temporal?:{original_text?:string}};
 type Page={release_id:string;claims:Relation[];next_after:string|null};
 type Row={relation:Relation;target:Entity|null};
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const predicates:Record<string,Predicate[]>={Person:['AUTHORED','ATTESTED_BY'],Work:['AUTHORED','ATTESTED_BY'],Artifact:['ATTESTED_BY'],Manuscript:['ATTESTED_BY'],Taxon:['TAXON_PARENT','TAXON_RECORDED_IN','TAXON_USES_HABITAT'],RockUnit:['DEPOSITION_AGE'],Community:['PARTICIPATED_IN'],Event:['PARTICIPATED_IN','ATTESTED_BY']};
+const predicates:Record<string,Predicate[]>={Person:['AUTHORED','ATTESTED_BY'],Work:['AUTHORED','ATTESTED_BY'],Artifact:['ATTESTED_BY'],Manuscript:['ATTESTED_BY'],Taxon:['TAXON_PARENT','TAXON_RECORDED_IN','TAXON_USES_HABITAT'],RockUnit:['DEPOSITION_AGE'],Community:['PARTICIPATED_IN'],Event:['PARTICIPATED_IN','ATTESTED_BY'],Route:['ATTESTED_BY']};
 function label(r:Relation,id:string){
  if(r.predicate==='PARTICIPATED_IN')return r.subject_id===id?'شارك في':'شارك فيه';
  if(r.predicate==='DEPOSITION_AGE')return r.subject_id===id?'عمر ترسيب الطبقات المدروسة':'طبقات منسوبة إلى هذا العمر';

@@ -1111,6 +1111,16 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("un-charter-1945", "Work", "faf8675cca7cc2cb2556f16fcb9ba91bc3fbe6639fd30f107cd3220165660f44", "دبلوماسية عابرة للقارات", "75e9a993dd0862e40d31c0bb2136a93e94d7e588b181e0953cdfc355edbc2108"),
         ("frus-yalta-draft-469", "Work", "46ec1bcb7687f0bcbba57aa5dc6ce0766093d3606774b57c27502bef5f31e531", "دبلوماسية عابرة للقارات", "75e9a993dd0862e40d31c0bb2136a93e94d7e588b181e0953cdfc355edbc2108"),
     ),
+    "zub": (
+        ("darb-zubaydah-historical-route", "Route", "86caa3b8b61575158f496437d21c81b8d2285203511390424c2f248f52763faf", "طريق عابر للأقاليم", "2996925320859ed6523a5cb43b9ddbce330e9b4d760d08f605a420f1dc7689b7"),
+        ("darb-zubaydah-saudi-tentative-file-2022", "Work", "9646f3ea24d7ceaa52c19e595c9bf2b0e0a657ed0ebb1a178d077c5118a0006c", "الطريق بوصفه تراثًا", "e9160d5a99b61b8c05bb0aca2bb3f7cf818c83446d0064ad7122c16f0257cb02"),
+        ("darb-zubaydah-iraqi-tentative-file-2022", "Work", "27b1e55cd35897d4fdb7b3e42cddcab3d68dfd25b34f2dbdd39762890936c54b", "الطريق بوصفه تراثًا", "e9160d5a99b61b8c05bb0aca2bb3f7cf818c83446d0064ad7122c16f0257cb02"),
+        ("pilgrimage-intermediate-stations", "Concept", "837b66cdacab3b32fc7b2977918660d7846d1ce930ab958ed96e27c60352b3cb", "الطريق بوصفه تراثًا", "e9160d5a99b61b8c05bb0aca2bb3f7cf818c83446d0064ad7122c16f0257cb02"),
+        ("pilgrimage-road-markers", "Concept", "b566e1bb8318fb6b114ba0628ee7a88f71242d8bda7155963d3182b0c590743b", "الطريق بوصفه تراثًا", "e9160d5a99b61b8c05bb0aca2bb3f7cf818c83446d0064ad7122c16f0257cb02"),
+    ),
+    "rabadhah_station": (
+        ("rabadhah-domestic-water-storage", "Concept", "5da7c1b629e64ad88d817266fcaeb64291cb1083c2f1a63e647765de72568964", "العمران", "496588f0d56941327ce1c685b587461c8fe43a933be503ac5acfd97d689a98fe"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

@@ -670,3 +670,42 @@ test('real Saudi diplomatic connection separates representation, charter and cro
  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
 });
+
+
+test('real pilgrimage route identity opens two distinct tentative files and preserves infrastructure context',async({page,request})=>{
+ const data=await (await request.get('/api/v1/articles/zub',{params:{release,include_knowledge_entities:'true'}})).json();
+ expect(data.knowledge_entities).toHaveLength(5);
+ const route=data.knowledge_entities.find((x:{kind:string})=>x.kind==='Route');
+ expect(route).toBeTruthy();
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article=zub');
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ const origin=links.getByRole('button',{name:/^درب زبيدة — الطريق التاريخي/});
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:route.name,exact:true})).toBeVisible();
+ await expect(card).toContainText('ليست مقطعًا');
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ const witnesses=card.getByRole('region',{name:'علاقات الشواهد'}).getByTestId('literary-relation');
+ await expect(witnesses).toHaveCount(2);
+ await witnesses.filter({hasText:'القائمة التمهيدية (6577)'}).getByRole('button',{name:'ملف درب زبيدة السعودي — القائمة التمهيدية (6577)',exact:true}).click();
+ await expect(card).toContainText('لا يعني إدراج الطريق');
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await card.getByRole('region',{name:'علاقات الشواهد'}).getByRole('button',{name:route.name,exact:true}).click();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ await card.getByRole('button',{name:'ملف درب زبيدة العراقي — القائمة التمهيدية (6576)',exact:true}).click();
+ await expect(card).toContainText('لا يمثل قرار إدراج نهائيًا');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(origin).toBeFocused();
+ await page.goto('/?release='+release+'&article=rabadhah_station');
+ const water=reader.getByTestId('article-knowledge').getByRole('button',{name:/^تخزين المياه المنزلية في الربذة/});
+ await water.click();
+ await expect(card).toContainText('لا حصر عددي أو هندسي');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(water).toBeFocused();
+ for(const slug of ['zub','rabadhah_station']){
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
