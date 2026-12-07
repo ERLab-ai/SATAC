@@ -282,7 +282,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
-            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+diplomatic_report()["claims"] if c["predicate"]=="NAME"}
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"] if c["predicate"]=="NAME"}
             for slug,specs in contexts.items():
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
             self.assertEqual(sum(len(v) for v in expected.values()),44)
@@ -356,7 +356,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             inc=get("/api/v1/relations",entity_id=ids["murayghan-3"],predicate="ATTESTED_BY",direction="in")["claims"]
             self.assertEqual(inc,[c for c in out if c["object_id"]==ids["murayghan-3"]])
             self.assertEqual(get("/api/v1/relations",entity_id=ids["murayghan-2"],predicate="ATTESTED_BY")["claims"],[])
-            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+[c for c in stratigraphic_report()["claims"]+ordovician_report()["claims"] if c["predicate"]=="NAME"]:
+            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+[c for c in stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"] if c["predicate"]=="NAME"]:
                 eid=ids[c["subject"]]
                 if c["predicate"]=="NAME":
                     row=get("/api/v1/entities/"+eid,include_text_excerpts="true",include_text_readings="true")
