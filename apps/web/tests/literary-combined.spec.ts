@@ -627,3 +627,46 @@ test('compare released rock units in ancient seas journey and return through a s
  await expect(network.getByLabel('اختيار الرحلة').locator('option[value="10"]')).toHaveCount(0);
  await expect(network.getByTestId('rock-unit-comparison')).toHaveCount(0);
 });
+
+
+test('real Saudi diplomatic connection separates representation, charter and crossed-out draft',async({page,request})=>{
+ const slug='un';
+ const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const data=await response.json();
+ expect(data.knowledge_entities).toHaveLength(4);
+ const delegation=data.knowledge_entities.find((x:{kind:string})=>x.kind==='Community');
+ const event=data.knowledge_entities.find((x:{kind:string})=>x.kind==='Event');
+ for(const [year,count] of [['1944',0],['1945',1],['1946',0]] as const){
+  const q=await request.get('/api/v1/relations',{params:{release,entity_id:delegation.entity_id,predicate:'PARTICIPATED_IN',as_of:year}});
+  expect(q.ok()).toBeTruthy();
+  expect((await q.json()).claims).toHaveLength(count);
+ }
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ const origin=links.getByRole('button',{name:/^الوفد السعودي في مؤتمر سان فرانسيسكو/});
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:delegation.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ const relation=card.getByRole('region',{name:'علاقات المشاركة'}).getByTestId('literary-relation');
+ await expect(relation).toContainText('1945');
+ await relation.getByText('السياق والمراجع',{exact:true}).click();
+ await expect(relation).toContainText('editorial footnote 1');
+ await relation.getByRole('button',{name:event.name,exact:true}).click();
+ await expect(card.getByRole('heading',{name:event.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ const witness=card.getByRole('region',{name:'علاقات الشواهد'}).getByTestId('literary-relation');
+ await witness.getByRole('button',{name:'ميثاق الأمم المتحدة (1945)',exact:true}).click();
+ await expect(card.getByRole('heading',{name:'ميثاق الأمم المتحدة (1945)',exact:true})).toBeVisible();
+ await expect(card).toContainText('24 أكتوبر 1945');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(origin).toBeFocused();
+ await links.getByRole('button',{name:/^مسودة مذكرة دعوة السعودية/}).click();
+ await expect(card).toContainText('مشطوبة في الأصل');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+ await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});

@@ -1105,6 +1105,12 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("rock-unit-tuwaiq-limestone", "RockUnit", "2d3b2840c0b852218194b480da07148ac6a36c4f868834befa48f604c64885d0", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
         ("geologic-age-callovian", "Concept", "ce5f3e3e64b04252556b22d826be3d9e13052fa8656a0d597eb9716eb6782750", "تعاقب البيئات البحرية في الصخور", "4249867cdf5572be4ef6f53e9b94d683bb3da05cca181948483a1a7333a3b4d4"),
     ),
+    "un": (
+        ("san-francisco-conference-1945", "Event", "8e2d2deffd2347dbdb1c09789cedf8706310919d966e38d6513f02a802d892b6", "دبلوماسية عابرة للقارات", "75e9a993dd0862e40d31c0bb2136a93e94d7e588b181e0953cdfc355edbc2108"),
+        ("saudi-delegation-san-francisco-1945", "Community", "f36072f530d0fd6b4cfaba59362484e1263801d0046926193b0e54a4edf9df6f", "دبلوماسية عابرة للقارات", "75e9a993dd0862e40d31c0bb2136a93e94d7e588b181e0953cdfc355edbc2108"),
+        ("un-charter-1945", "Work", "faf8675cca7cc2cb2556f16fcb9ba91bc3fbe6639fd30f107cd3220165660f44", "دبلوماسية عابرة للقارات", "75e9a993dd0862e40d31c0bb2136a93e94d7e588b181e0953cdfc355edbc2108"),
+        ("frus-yalta-draft-469", "Work", "46ec1bcb7687f0bcbba57aa5dc6ce0766093d3606774b57c27502bef5f31e531", "دبلوماسية عابرة للقارات", "75e9a993dd0862e40d31c0bb2136a93e94d7e588b181e0953cdfc355edbc2108"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

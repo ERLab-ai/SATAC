@@ -24,6 +24,7 @@ from pipelines.biodiversity_taxa import stage as stage_biodiversity, report as b
 from pipelines.deep_history_concepts import stage as stage_deep_history, report as deep_history_report, association_specs as deep_history_specs
 from pipelines.stratigraphic_age import stage as stage_stratigraphic, report as stratigraphic_report, association_specs as stratigraphic_specs
 from pipelines.ordovician_rock_units import stage as stage_ordovician, report as ordovician_report, association_specs as ordovician_specs
+from pipelines.diplomatic_connections import stage as stage_diplomatic, report as diplomatic_report, association_specs as diplomatic_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -63,15 +64,18 @@ class CombinedLiteraryRelease(unittest.TestCase):
             contexts[slug]=contexts[slug]+specs
         for slug,specs in ordovician_specs().items():
             contexts[slug]=contexts[slug]+specs
+        for slug,specs in diplomatic_specs().items():
+            self.assertNotIn(slug,contexts)
+            contexts[slug]=specs
         self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
-        self.assertEqual(sum(len(v) for v in contexts.values()),35)
+        self.assertEqual(sum(len(v) for v in contexts.values()),39)
         runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
         runs.extend([{"article_id":"farasan_biosphere","seed_id":"farasan-habitats"},
                      {"article_id":"arabian_wolf_genetics","seed_id":"wolf-fauna"}])
         self.assertEqual(len({r["article_id"] for r in runs}),9)
-        retained_contexts=set(biodiversity_specs()) | set(deep_history_specs())
+        retained_contexts=set(biodiversity_specs()) | set(deep_history_specs()) | set(diplomatic_specs())
         runs.extend({"article_id":slug,"seed_id":None} for slug in sorted(retained_contexts))
-        self.assertEqual(len({r["article_id"] for r in runs}),14)
+        self.assertEqual(len({r["article_id"] for r in runs}),15)
         with psycopg.connect(os.environ["SATAC_ADMIN_TEST_DSN"]) as conn:
             self.assertEqual(conn.execute("SELECT current_database()").fetchone()[0], DB)
             prior = conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0]
@@ -213,6 +217,12 @@ class CombinedLiteraryRelease(unittest.TestCase):
             ids.update(ordovician["entities"])
             versions.extend(UUID(v) for v in ordovician["staged_versions"])
             self.assertEqual(len(set(versions)),59)
+            diplomatic=stage_diplomatic(conn)
+            self.assertEqual(diplomatic,stage_diplomatic(conn))
+            self.assertFalse(set(ids)&set(diplomatic['entities']))
+            ids.update(diplomatic['entities'])
+            versions.extend(UUID(v) for v in diplomatic['staged_versions'])
+            self.assertEqual(len(set(versions)),65)
             rock=ids['rock-unit-tuwaiq-limestone']
             age=ids['geologic-age-callovian']
             for subject,obj in ((concept,age),(rock,scope),(rock,rock)):
@@ -227,7 +237,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 59)
+            self.assertEqual(len(set(members)), len(base_members) + 65)
             original_network=get("/api/v1/editorial-network",BASE)
             self.assertEqual(len(original_network["journeys"]),8)
             # Original archive lacks the new library and literary sections.
@@ -243,7 +253,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
             members+=editorial_versions
-            self.assertEqual(len(set(members)),len(base_members)+62)
+            self.assertEqual(len(set(members)),len(base_members)+68)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -272,10 +282,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
-            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"] if c["predicate"]=="NAME"}
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+diplomatic_report()["claims"] if c["predicate"]=="NAME"}
             for slug,specs in contexts.items():
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
-            self.assertEqual(sum(len(v) for v in expected.values()),40)
+            self.assertEqual(sum(len(v) for v in expected.values()),44)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
             for slug, names in expected.items():
                 row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
@@ -478,6 +488,26 @@ class CombinedLiteraryRelease(unittest.TestCase):
                     observed.append(claim["version_id"])
             inverse=get("/api/v1/relations",entity_id=ids["geologic-age-darriwilian"],predicate="DEPOSITION_AGE",direction="in")["claims"]
             self.assertEqual({c["version_id"] for c in inverse},set(observed))
+            delegation=ids["saudi-delegation-san-francisco-1945"]
+            event=ids["san-francisco-conference-1945"]
+            charter=ids["un-charter-1945"]
+            for subject,predicate,obj in ((delegation,"PARTICIPATED_IN",event),(event,"ATTESTED_BY",charter)):
+                out=get("/api/v1/relations",entity_id=subject,predicate=predicate,direction="out")["claims"]
+                self.assertEqual(len(out),1)
+                self.assertEqual(out[0]["object_id"],obj)
+                self.assertTrue(out[0]["references"])
+                self.assertNotIn("geometries",out[0])
+                self.assertEqual(get("/api/v1/relations",entity_id=obj,predicate=predicate,direction="in")["claims"],out)
+                self.assertEqual(get("/api/v1/relations",BASE,entity_id=subject,predicate=predicate)["claims"],[])
+                if predicate=="PARTICIPATED_IN":
+                    self.assertIn("editorial footnote 1",out[0]["references"][0]["locator"])
+                    self.assertEqual(get("/api/v1/relations",entity_id=subject,predicate=predicate,as_of="1945",certainty="certain")["claims"],out)
+                    for year in ("1944","1946"):
+                        self.assertEqual(get("/api/v1/relations",entity_id=subject,predicate=predicate,as_of=year)["claims"],[])
+                else:
+                    self.assertNotIn("temporal",out[0])
+            self.assertEqual(get("/api/v1/relations",entity_id=ids["frus-yalta-draft-469"],predicate="ATTESTED_BY")["claims"],[])
+            self.assertEqual(get("/api/v1/relations",entity_id=delegation,predicate="TRAVELED_TO")["claims"],[])
             work=ids["asha-waddi-hurayra"]
             reading=get("/api/v1/entities/"+work,include_text_excerpts="true")
             self.assertEqual(len(reading["text_excerpts"]),1)
