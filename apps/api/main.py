@@ -1120,6 +1120,13 @@ _ARTICLE_ENTITY_CONTEXTS = {
     ),
     "rabadhah_station": (
         ("rabadhah-domestic-water-storage", "Concept", "5da7c1b629e64ad88d817266fcaeb64291cb1083c2f1a63e647765de72568964", "العمران", "496588f0d56941327ce1c685b587461c8fe43a933be503ac5acfd97d689a98fe"),
+        ("rabadhah-fortified-residential-quarters", "Concept", "a9adf617d2ca0a3c30f0ba0e8cb1f5d2f8ab4a15dfce512974a0412d223017b6", "العمران", "496588f0d56941327ce1c685b587461c8fe43a933be503ac5acfd97d689a98fe"),
+    ),
+    "fayd_station": (
+        ("fayd-return-provision-storage", "Concept", "1716c1830e12a2eece09332e9e067a3bb2f8a8e2ee6fde19643c3757ab618078", "المحطة والمدينة", "a59acbc5a1242a8c9fd0f36e770f627bc4c0d5035c5979cb493868ffd38aa491"),
+    ),
+    "naqira_station": (
+        ("naqira-copper-extraction", "Concept", "15c89352ba5510cc4c596556c17ed632c4f296a6a767dd5bcd5415e2b2307e28", "المعدن", "9b65a269377d61cd7844ae75e64293e3daa02b61fbf1f67885193759758ec4c9"),
     ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")

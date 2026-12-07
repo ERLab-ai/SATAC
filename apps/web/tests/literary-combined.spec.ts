@@ -213,7 +213,8 @@ test('real scientific and institutional article links use existing entity cards'
 for(const spec of [
  {ordinal:8,title:'من الشاهد إلى النص',ids:['region_najran','early_arabic_writing','hajr_yamama','hejaz_waqf_libraries'],entity:'أبرهة'},
  {ordinal:9,title:'كيف تنتقل المعرفة بين الأجيال؟',ids:['hejaz_waqf_libraries','hejaz_manuscript_lending','al_falah_schools','falconry_heritage'],entity:'المكتبة المحمودية'},
- {ordinal:10,title:'قراءة البحار القديمة في الصخور',ids:['qasim_formation_ordinal','hanadir_microfossils','jurassic_tuwaiq_fossils'],entity:'السحنة الأثرية سكوليثوس (Skolithos)'}
+ {ordinal:10,title:'قراءة البحار القديمة في الصخور',ids:['qasim_formation_ordinal','hanadir_microfossils','jurassic_tuwaiq_fossils'],entity:'السحنة الأثرية سكوليثوس (Skolithos)'},
+ {ordinal:11,title:'محطات الحج: الماء والمؤن والعمران',ids:['zub','fayd_station','naqira_station','rabadhah_station'],entity:'درب زبيدة — الطريق التاريخي'}
 ]){
  test('real curated journey '+spec.ordinal+' preserves station, knowledge and magazine origin',async({page,request})=>{
   const response=await request.get('/api/v1/editorial-network',{params:{release}});
@@ -706,6 +707,36 @@ test('real pilgrimage route identity opens two distinct tentative files and pres
  for(const slug of ['zub','rabadhah_station']){
   await page.goto('/?release='+base+'&article='+slug);
   await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
+
+
+test('real station functions retain exact documentary context without duplicating places',async({page,request})=>{
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of [
+  {slug:'fayd_station',name:'حفظ مؤن رحلة العودة في فيد',count:1,locator:'storage of provisions for the return journey'},
+  {slug:'naqira_station',name:'استغلال النحاس في معدن النقرة',count:1,locator:'ancient mines and copper extraction'},
+  {slug:'rabadhah_station',name:'الأحياء السكنية المحصنة في الربذة',count:2,locator:'excavated residential quarters'}
+ ]){
+  const response=await request.get('/api/v1/articles/'+spec.slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(spec.count);
+  expect(data.knowledge_entities.every((x:{kind:string})=>x.kind==='Concept')).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+spec.slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await page.goto('/?release='+base+'&article='+spec.slug);
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
