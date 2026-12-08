@@ -1209,6 +1209,24 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "rijal_almaa_local": (
         ("rijal-almaa-multistorey-local-materials", "Concept", "8396f827846b2af5fb788cc43148955cb11892ac809381e87b33d1d1e95a71b0", "العمارة", "84d19d1311d4a9f1e541c0d679ea658a7873522131806d9c26e2d39fdc06e430"),
     ),
+    "sadu_weaving": (
+        ("sadu-warp-faced-plain-weave", "Concept", "7102afa819eb5c779a34daabed32465e0c71d683a1f3326b8f0f5950a04489ba", "المواد والنسج", "51d5a0f9d29233c7751f95e6f96f72a63485deeb6573a533535ae571a0a3f4ae"),
+    ),
+    "bisht_craft": (
+        ("hasawi-bisht-zari-edge-embroidery", "Concept", "572ff1efbb39581356155693064514901805f5ae4ed954115797f1c44f521d3d", "التطريز", "a12a77d537890b95344186506cc07d7e8cd1566f69b1326ab7ea5435e9cc1141"),
+    ),
+    "palm_weaving": (
+        ("palm-frond-misalla-stitching-tool", "Concept", "7b773bd00ac16d4c3b882fa7e64d84a4fe04aefaf67a462594d3cd70881578e6", "المادة", "dea8758f503b53aa6918b65b2250ddbe7174e9f36fcbcd164974aa299c92f14b"),
+    ),
+    "traditional_pottery": (
+        ("tarut-white-pottery-jar-inventory-1144", "Artifact", "79543523c9993a89165044bb17e006822999956fa63af937d8a950b318f43beb", "بين الأثر والحرفة", "c0a89ca66ebe1b4dc164fc8f134d8f358f90e8e031231d72c558ed78c9bbc64f"),
+    ),
+    "metal_engraving": (
+        ("makkah-copper-star-pattern-ornament", "Concept", "41ef4f744a327f61b5720ccec7efa7fff79f66d72f1afab7f6cf40f97d160fe0", "التصميم والتنفيذ", "d26cc9ebd9492efbfab8e0b348c7da6dccccec6d2cda7b63c267f96880631a65"),
+    ),
+    "qallafa_shipbuilding": (
+        ("eastern-qallafa-teak-and-sidr-wood", "Concept", "4e682303aa889f101872d80a207a0000fefa1f3b279b5927fe8a065688fdac4d", "الخشب والبناء", "44b424162944401ff5696c9cdcbb75acea94a499b5ad058bf04b452bd7ef11e2"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

@@ -1128,3 +1128,70 @@ test('traditional resource concepts preserve historical and environmental eviden
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('traditional craft witnesses distinguish techniques from catalogued artifacts',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "sadu_weaving",
+    "name": "النسيج السدوي ذو السدى الظاهر",
+    "kind": "Concept",
+    "locator": "Decision 15.COM 8.B.4; warp-faced plain weave on a ground loom"
+  },
+  {
+    "slug": "bisht_craft",
+    "name": "التطريز بالزري في البشت الحساوي",
+    "kind": "Concept",
+    "locator": "Types of Hasawi Bisht; metallic Zari threads on edges"
+  },
+  {
+    "slug": "palm_weaving",
+    "name": "استعمال المسلة في صناعة الخوص",
+    "kind": "Concept",
+    "locator": "أدوات صناعة الخوص؛ المسلة لخياطة السفيف والخصف"
+  },
+  {
+    "slug": "traditional_pottery",
+    "name": "الجرة الفخارية البيضاء من تاروت (1144)",
+    "kind": "Artifact",
+    "locator": "opening paragraphs; inventory 1144; wheel-throwing and oxidizing atmosphere"
+  },
+  {
+    "slug": "metal_engraving",
+    "name": "الزخرفة النجمية في النقش على النحاس",
+    "kind": "Concept",
+    "locator": "حرفة النقش على النحاس في منطقة مكة المكرمة؛ الترس واللوزات والكندات"
+  },
+  {
+    "slug": "qallafa_shipbuilding",
+    "name": "استعمال الساج والسدر في القلافة",
+    "kind": "Concept",
+    "locator": "Types of traditional ships; Indian teak and Ziziphus spina-christi wood"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name.split(' (')[0])});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
