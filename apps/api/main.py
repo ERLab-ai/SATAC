@@ -1325,6 +1325,15 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "jeddah_flash_flood_hydrology": (
         ("jeddah-2009-flood-hydrograph-reconstruction", "Concept", "a95abff4b6faaad9929b49bbdbec9a536712eef9057e2c45e6e503c295f19f88", "النمذجة", "2b91105ff047cbac6a8be19cb89e38c659c0f804e79eca3704f540aaa4b034eb"),
     ),
+    "wadi_baysh_sediments": (
+        ("wadi-baysh-rusle-terrset-sediment-modelling", "Concept", "31f881c49260b7685d0596a9e0aceffb18646c2e0da4bd2b33fb4d5c36e67560", "النمذجة", "eef4a4cfca7cd596be7cf99e746c1f546e63c1be580d2de7cea5de0f9aeeb57e"),
+    ),
+    "tarut_coastal_sediment": (
+        ("tarut-surface-sediment-icp-ms-assessment-2015", "Concept", "f44cbb9071692bec8e70955bdaad25632e4193637b3894b547e2a47d3a82e34f", "الرواسب", "0351b80339acd2d7cfb2ef207f57c3accbfa02b97aa6f279c5cf3b4e6043566a"),
+    ),
+    "baha_vegetation_gradient": (
+        ("al-baha-elevation-vegetation-plot-classification-2016", "Concept", "8b40400966879a3a7ae3170f28ddea0969d24002354d5ed4fd9d75d8d14eaedf", "التدرج", "a31be9f5f2e32b894fd449e010d696b1c8114f7f70cd32c1f7ba966deb314f9d"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

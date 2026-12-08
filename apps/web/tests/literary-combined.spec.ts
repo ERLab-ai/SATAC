@@ -1667,3 +1667,52 @@ test('physical environment witnesses preserve study scope and release isolation'
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('watershed and coastal ecology witnesses retain study context and release isolation',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "wadi_baysh_sediments",
+    "name": "نمذجة تعرية التربة واحتجاز الرواسب في حوض وادي بيش",
+    "kind": "Concept",
+    "locator": "Abstract; RUSLE and TerrSet; CHIRPS rainfall erosivity 2015–2020"
+  },
+  {
+    "slug": "tarut_coastal_sediment",
+    "name": "تحليل العناصر في الرواسب الساحلية حول تاروت في دراسة 2015م",
+    "kind": "Concept",
+    "locator": "University publication abstract; 38 samples; ICP-MS"
+  },
+  {
+    "slug": "baha_vegetation_gradient",
+    "name": "تصنيف الغطاء النباتي في الباحة باستخدام قطع المعاينة وتدرج الارتفاع",
+    "kind": "Concept",
+    "locator": "Abstract; 59 stratified randomly placed plots; 15 vegetation types"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
