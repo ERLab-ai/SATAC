@@ -1227,6 +1227,19 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "qallafa_shipbuilding": (
         ("eastern-qallafa-teak-and-sidr-wood", "Concept", "4e682303aa889f101872d80a207a0000fefa1f3b279b5927fe8a065688fdac4d", "الخشب والبناء", "44b424162944401ff5696c9cdcbb75acea94a499b5ad058bf04b452bd7ef11e2"),
     ),
+    "mahd_gold_geology": (
+        ("mahd-quartz-vein-ore-mineral-association", "Concept", "7bb7c496aa9e0b5e07492e8d4efe2fd89d36fc00a96b1b1044419a3456eafc43", "المعادن", "195f8706e27facc9b3ac114e7efdab2504a8ba1642b2e14cef2f367a9ad417cc"),
+    ),
+    "asham_mining": (
+        ("asham-market-benches-commercial-interpretation", "Concept", "099a8df410d501504f34ab876bc46c1e38588256ec0462718a183a604f27b262", "المدينة والطرق", "b3b08a6cfd75b710e26c338792c3ab1d6f5c898b4c2e913aa4fa0fe0a572045e"),
+    ),
+    "jabal_sayid_sulfides": (
+        ("jabal-sayid-metavolcanic-hydrothermal-alteration", "Concept", "7859ee4d4ce6d9efa6368d6d250bc36af86c9d89ad3dcd02892862b2564d8102", "البيئة", "62578d5a470b6a0568e83164f15337d8b81206d92bf251ead467cbeffd06ed18"),
+    ),
+    "magan_copper": (
+        ("wadi-salh-oxidized-copper-ore-smelting", "Concept", "faf2bba7bce804d99280b98c821138a2f63d95e65ad6f197a59cbdb9715f27d4", "من الخام إلى المعدن", "07275f50ac5b3fed6a08e32c64944fb1027c6c0109b74e3c11675a9b2c47ab64"),
+        ("salh-one-seasonal-metallurgical-production", "Concept", "299dbfa910b74d1d21bcb43afe40f3b8bbc245b7fe7bba3feb395b7c1fc57891", "من الخام إلى المعدن", "07275f50ac5b3fed6a08e32c64944fb1027c6c0109b74e3c11675a9b2c47ab64"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

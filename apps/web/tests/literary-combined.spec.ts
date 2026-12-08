@@ -1195,3 +1195,66 @@ test('traditional craft witnesses distinguish techniques from catalogued artifac
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('mining concepts preserve geological and archaeological evidence boundaries',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "mahd_gold_geology",
+    "name": "اقتران الذهب والفضة والكبريتيدات بعروق الكوارتز في مهد الذهب",
+    "kind": "Concept",
+    "locator": "Publication abstract; first paragraph; ore minerals and quartz veinlet stockworks"
+  },
+  {
+    "slug": "asham_mining",
+    "name": "المقاعد ذات الوظيفة التجارية المحتملة في سوق عشم",
+    "kind": "Concept",
+    "locator": "Excavation work in Asham Village; architectural features and benches"
+  },
+  {
+    "slug": "jabal_sayid_sulfides",
+    "name": "التحول الحراري المائي في الصخور البركانية بجبل صايد",
+    "kind": "Concept",
+    "locator": "Abstract; sections 5–6; hydrothermal alteration and VMS mineralization"
+  },
+  {
+    "slug": "magan_copper",
+    "name": "صهر خامات النحاس المؤكسدة في وادي الصلح بعُمان",
+    "kind": "Concept",
+    "locator": "Abstract; slag analysis; oxidized ores from weathering zones"
+  },
+  {
+    "slug": "magan_copper",
+    "name": "التنظيم الموسمي المحتمل للإنتاج المعدني في موقع الصلح 1",
+    "kind": "Concept",
+    "locator": "Abstract; stone structures, processing tools, furnace fragments and absence of domestic architecture nearby"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const slug of ["mahd_gold_geology","asham_mining","jabal_sayid_sulfides","magan_copper"]){
+  const specs=witnesses.filter(w=>w.slug===slug);
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(specs.length);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  for(const spec of specs){
+   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+   const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+   await origin.click();
+   const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+   await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+   await card.getByText('مراجع الكيان',{exact:true}).click();
+   await expect(card).toContainText(spec.locator);
+   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+   await expect(origin).toBeFocused();
+  }
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
