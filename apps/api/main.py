@@ -1285,6 +1285,17 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "kairouan_city": (
         ("kairouan-mudawwana-study-witness-235-ah", "Concept", "729b95c373cf672114c3bcb1cb7faf6f2810282885f4fd3faf77a29b7d2fe246", "المعرفة", "478dccd09cfe925d544ee827e854fdbfd46acca122751bcb03100b8f6ecdd212"),
     ),
+    "saudi_health": (
+        ("makkah-public-health-department-establishment-1925", "Concept", "454a5ff487dda0eec71da474edc10f7f5e365a65e47c88d2e52fb1de36ca83a7", "الصحة والحج", "7d18040777bbc07b11a6f282274ce3f84d20f54d069092adf5395cabcc28b04f"),
+        ("early-public-health-council-supervisory-function", "Concept", "03fb915e59c75249de00b722e8b6dbba67d0240277a782549155afd692bfa6da", "الصحة والحج", "7d18040777bbc07b11a6f282274ce3f84d20f54d069092adf5395cabcc28b04f"),
+        ("ksu-medical-college-establishment-1967", "Concept", "5ab43674c101c566df518326399b0a447e93719c1c14a372494bb1f121305042", "الرعاية", "f24368389ed4dd2f1b07709fe0c927c07b27f965dc0ccbc5ac003b0635cb4d0a"),
+    ),
+    "saudi_education": (
+        ("ksu-pharmacy-four-department-curriculum-1959", "Concept", "8a08d280f92d3d002c57882f3e043205c0252a30c7c5732869cec1ecfa5d48a0", "التعليم والاقتصاد", "94d850a25003b8acd5124a0a9d3f586a2cde28741a9d0d3da58be12aeef15d81"),
+    ),
+    "hajj_maritime_quarantine": (
+        ("kamaran-quarantine-india-hejaz-pilgrimage-governance", "Concept", "293fa0fa7bb424955cbd56edf55e0bb8b9e8a32a5138b4abfda90063328e51f4", "المحطة", "58032bacbba9cf4cc0d6ba15b75f48b93b0887d0c0c11a97c287847de5672919"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

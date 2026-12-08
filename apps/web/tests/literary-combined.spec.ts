@@ -1441,3 +1441,66 @@ test('education witnesses retain institutional and textual transmission context'
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('health history concepts retain institutional and historical quarantine evidence',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "saudi_health",
+    "name": "إنشاء مصلحة الصحة العامة في مكة سنة 1925م",
+    "kind": "Concept",
+    "locator": "Page Content; 1343H/1925 Public Health Department in Makkah"
+  },
+  {
+    "slug": "saudi_health",
+    "name": "الإشراف المؤسسي المبكر لمجلس الصحة العامة",
+    "kind": "Concept",
+    "locator": "Page Content; Public Health Council oversight and workforce development"
+  },
+  {
+    "slug": "saudi_health",
+    "name": "تأسيس كلية الطب بجامعة الملك سعود سنة 1967م",
+    "kind": "Concept",
+    "locator": "College of Medicine; opening paragraph; establishment in 1967"
+  },
+  {
+    "slug": "saudi_education",
+    "name": "بداية التعليم الصيدلي بأربعة أقسام سنة 1959م",
+    "kind": "Concept",
+    "locator": "Graduate Programs; 1379 AH (1959 AD); initial four-year curriculum"
+  },
+  {
+    "slug": "hajj_maritime_quarantine",
+    "name": "دور محطة كمران في تنظيم الرحلات البحرية للحجاج بين الهند والحجاز",
+    "kind": "Concept",
+    "locator": "English abstract; first and second paragraphs; principal quarantine station and maritime health governance"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const slug of ["saudi_health","saudi_education","hajj_maritime_quarantine"]){
+  const specs=witnesses.filter(w=>w.slug===slug);
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(specs.length);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  for(const spec of specs){
+   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+   const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+   await origin.click();
+   const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+   await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+   await card.getByText('مراجع الكيان',{exact:true}).click();
+   await expect(card).toContainText(spec.locator);
+   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+   await expect(origin).toBeFocused();
+  }
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
