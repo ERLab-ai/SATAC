@@ -1191,6 +1191,24 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "baljurashi_local": (
         ("baljurashi-saturday-market-regional-exchange", "Concept", "d8d4e546e21bf3ff45175ae0890ea209236adef3485ef6ed4299affa4c53665a", "السوق", "2feb2805dcc7613f6e07892656220a44cdc613212c36618c5fa7c786f71d6f61"),
     ),
+    "dam_bint": (
+        ("bint-dam-field-water-channels", "Concept", "1045401a3554df11d5ed7dfe09fb37661dc4ee92ee132ae30ba9df31c73f28e2", "الري", "0a318f18a3466d3c63c25bbd094fb497a14af04bc97871d893c425e2cdc23dc8"),
+    ),
+    "dam_hasid": (
+        ("hasid-twin-dam-retention-system", "Concept", "843ec0d0074be304669d10d968b0915b0e6f33a2f24026d3716b08f093234c30", "استمرارية الهندسة", "a0e0596ce5799fffc99517367ca3cc9ac63608fd8f5f3992b5c3d0cf1c5b4c07"),
+    ),
+    "dam_aqrab": (
+        ("aqrab-dam-dry-stone-central-channel", "Concept", "da6a3d64d0654846448e619b2f359cb88fc7586172b90381862c7c38b00192c0", "تقنيات البناء", "1a3e674a72dcf5bc7ea6de943b481a9d482e8fa9b60eac29bc531e1276c3b12d"),
+    ),
+    "hegra_wells": (
+        ("hegra-rock-cut-agricultural-wells", "Concept", "8eb5b7d7984bf0fa13a4cb8d87d6b434d4abd44cc40a77d23e1d466a9bebffaa", "المشهد", "c1cdab7d10fe0c82f18e9c6119ae54c285ef1a64fb2f0be1f0427b0b3a2dda79"),
+    ),
+    "sarawat_terrace_hydrology": (
+        ("sarawat-maintained-terraces-rainwater-harvesting", "Concept", "1148d69abebc96eaebc5cc1cc44813047b52dae848be2c4873c47edffa6117dc", "الماء", "bb8e5c4ebea7a782e8a1586bfaf4871128ba1a3f94989a40e56cbd0624bdd5f7"),
+    ),
+    "rijal_almaa_local": (
+        ("rijal-almaa-multistorey-local-materials", "Concept", "8396f827846b2af5fb788cc43148955cb11892ac809381e87b33d1d1e95a71b0", "العمارة", "84d19d1311d4a9f1e541c0d679ea658a7873522131806d9c26e2d39fdc06e430"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

@@ -1061,3 +1061,70 @@ test('urban oasis concepts connect markets and water management without new plac
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('traditional resource concepts preserve historical and environmental evidence scope',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "dam_bint",
+    "name": "قنوات نقل مياه سد البنت إلى الحقول",
+    "kind": "Concept",
+    "locator": "Sadd Al-Bint; water channels to fields; partially unstudied hydraulic system"
+  },
+  {
+    "slug": "dam_hasid",
+    "name": "منظومة السدين في الحصيد",
+    "kind": "Concept",
+    "locator": "Sadd Al-Hasid; twin system of water retention"
+  },
+  {
+    "slug": "dam_aqrab",
+    "name": "القناة المركزية الحجرية في سد العقرب",
+    "kind": "Concept",
+    "locator": "Sadd Al-‘Aqrab; central water channel; dry-laid slabs"
+  },
+  {
+    "slug": "hegra_wells",
+    "name": "حفر آبار الحجر في الصخور",
+    "kind": "Concept",
+    "locator": "Outstanding Universal Value; Criterion (iii); wells sunk into rock"
+  },
+  {
+    "slug": "sarawat_terrace_hydrology",
+    "name": "صيانة مدرجات السروات وحصاد الأمطار",
+    "kind": "Concept",
+    "locator": "Abstract; study plots in four forests; maintained versus abandoned terraces"
+  },
+  {
+    "slug": "rijal_almaa_local",
+    "name": "البناء متعدد الطوابق بالحجر والطين والخشب في رجال ألمع",
+    "kind": "Concept",
+    "locator": "Description; Architecture of Rijal Almaa; local use of materials"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
