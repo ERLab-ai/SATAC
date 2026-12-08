@@ -752,7 +752,7 @@ test('real maritime concepts enrich the existing sea journey with exact document
  const specs=[
   {slug:'jeddah',name:'بيوت جدة البرجية ذات الرواشين',count:4,locator:'Criterion (iv)'},
   {slug:'africa',name:'تجارة الحجاج من أفريقيا وآسيا في جدة',count:1,locator:'Criterion (vi)'},
-  {slug:'ocean',name:'الملاحة البخارية واتصالات جدة بعد افتتاح قناة السويس',count:2,locator:'Suez Canal opening in 1869'},
+  {slug:'ocean',name:'الملاحة البخارية واتصالات جدة بعد افتتاح قناة السويس',count:6,locator:'Suez Canal opening in 1869'},
   {slug:'java',name:'اللقاءات العلمية الدينية مع علماء جاوة والهند في جدة',count:1,locator:'religious debates with scholars from Java and India'}
  ];
  await page.setViewportSize({width:390,height:844});
@@ -768,7 +768,7 @@ test('real maritime concepts enrich the existing sea journey with exact document
   expect(response.ok()).toBeTruthy();
   const article=await response.json();
   expect(article.knowledge_entities).toHaveLength(spec.count);
-  expect(article.knowledge_entities.filter((x:{kind:string})=>x.kind==='Concept')).toHaveLength(spec.slug==='jeddah'?2:1);
+  expect(article.knowledge_entities.filter((x:{kind:string})=>x.kind==='Concept')).toHaveLength(spec.slug==='jeddah'?2:spec.slug==='ocean'?3:1);
   await expect(network.getByTestId('journey-progress')).toContainText('المحطة '+(i+1)+' من');
   await network.getByRole('button',{name:'قراءة مقال المحطة'}).click();
   await expect(reader.locator('.article-title')).toHaveText(article.article.title);
@@ -802,5 +802,73 @@ test('real maritime concepts enrich the existing sea journey with exact document
   const archived=await request.get('/api/v1/articles/'+spec.slug,{params:{release:base,include_knowledge_entities:'true'}});
   expect(archived.ok()).toBeTruthy();
   expect((await archived.json()).knowledge_entities??[]).toHaveLength(0);
+ }
+});
+
+
+test('Red Sea archaeological witnesses retain source scope and archived reader context',async({page,request})=>{
+ test.setTimeout(90000);
+ const witnesses=[
+  {
+    "slug": "aynuna_leuke_kome",
+    "name": "مجمع التخزين التجاري في عينونة السفلى",
+    "kind": "Place",
+    "locator": "dc.description.abstract; lower site; interpretation of warehouses"
+  },
+  {
+    "slug": "aynuna_leuke_kome",
+    "name": "المستوطنة المحصنة في عينونة العليا",
+    "kind": "Place",
+    "locator": "Abstract; fortified settlement distinguished from commercial complex"
+  },
+  {
+    "slug": "ocean",
+    "name": "حطام السفينة التجارية قبالة أملج",
+    "kind": "Artifact",
+    "locator": "Abstract; 2015 survey and preliminary cargo dating"
+  },
+  {
+    "slug": "ocean",
+    "name": "العناصر الإنشائية الخشبية لهيكل سفينة أملج",
+    "kind": "Concept",
+    "locator": "Abstract; frames and stringers"
+  },
+  {
+    "slug": "ocean",
+    "name": "الخزف الصيني ضمن حمولة سفينة أملج",
+    "kind": "Concept",
+    "locator": "Abstract; blue and white Chinese porcelain cups"
+  },
+  {
+    "slug": "ocean",
+    "name": "حطام السفينة ذي الأمفورات الرومانية على ساحل الحجاز",
+    "kind": "Artifact",
+    "locator": "Field report summary; late third or fourth century shipwreck and Roman amphoras"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const slug of ['aynuna_leuke_kome','ocean']){
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(slug==='ocean'?6:2);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  for(const spec of witnesses.filter(w=>w.slug===slug)){
+   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+   const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+   await origin.click();
+   const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+   await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+   await card.getByText('مراجع الكيان',{exact:true}).click();
+   await expect(card).toContainText(spec.locator);
+   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+   await expect(origin).toBeFocused();
+  }
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });

@@ -1140,6 +1140,10 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "ocean": (
         ("jeddah-steam-navigation-suez", "Concept", "402da01d19d4157bf16bb151d26a32a11e309bef2327a4511d3ebeb49d9e073f", "من القرن التاسع عشر", "cac16d41ec5719523272a0742c03421e252716197ad685bb6efca2fd9fa9a98e"),
         ("red-sea-suez-jeddah-chart-1836", "Work", "e47fb16d4aa842c08492f9840c84299a4d106aa82abf086c3e332f29cfca17dd", "من القرن التاسع عشر", "cac16d41ec5719523272a0742c03421e252716197ad685bb6efca2fd9fa9a98e"),
+        ("umluj-merchant-wreck-2015", "Artifact", "48d1e113f2270f0e59fb2784fe3a655ccb30df73511e6018ffa050703837d193", "تبادل في الاتجاهين", "dd0a6e968c94148802e5888481b48b5657bd0b5ecb293383cde843ef5f4761d2"),
+        ("umluj-hull-structural-elements", "Concept", "d594f8abd7c993f3966706c39c98c49d665f0d0de20649e8ff897cce780564e2", "تبادل في الاتجاهين", "dd0a6e968c94148802e5888481b48b5657bd0b5ecb293383cde843ef5f4761d2"),
+        ("umluj-chinese-porcelain-cargo", "Concept", "55b1eda7655f2c18fb17c57da7aa669ff59faa29ad6c551eddfd0d541d2b7bb3", "تبادل في الاتجاهين", "dd0a6e968c94148802e5888481b48b5657bd0b5ecb293383cde843ef5f4761d2"),
+        ("hijaz-roman-amphora-wreck-survey-2012", "Artifact", "4ccdbdc25d6e578314d1266a052efd34275e42660c1158b0eb89a1a6adad71f3", "تبادل في الاتجاهين", "dd0a6e968c94148802e5888481b48b5657bd0b5ecb293383cde843ef5f4761d2"),
     ),
     "java": (
         ("jeddah-java-india-scholarly-exchange", "Concept", "9925f9d6cbf791649a0e08a9efe14a5920bd14a6122732716ed34402555a38c9", "اللقاء في جدة", "4a0114a3e763f3650b967914b9db1e20e5fb44dac4124a4b0f6ff72e233264fe"),
@@ -1147,6 +1151,10 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "ibn_majid_navigation": (
         ("ibn-majid-bab-jeddah-coastal-poem", "Work", "fde018edc3a5c3e656200ac87acc62b15a39fdcb795a2ceec4e7f40caddff272", "المصدر", "af7ef8f6e2ec8dd9f2814970eb2506237be1104b6043107445ef1fe2d57450e3"),
         ("bodleian-selden-superius-24", "Manuscript", "7b3acdff87d52b0bbf5828afb14210c60ca28d490a245d392c6c8a905c669b69", "المصدر", "af7ef8f6e2ec8dd9f2814970eb2506237be1104b6043107445ef1fe2d57450e3"),
+    ),
+    "aynuna_leuke_kome": (
+        ("aynuna-lower-commercial-complex", "Place", "2a89f826dd366a1115643e6f0bfbd56a9ec2f5779c350a4d024eeda0572724a2", "القرائن", "a847c00260cf09b0897ab46653edb0d3fe2a79ce55e7703b0c992af35c830180"),
+        ("aynuna-upper-settlement", "Place", "5ce36a21601e86cbad8a32fd5a84e91829bfdb777f6149069adf2c4f5a4c0210", "القرائن", "a847c00260cf09b0897ab46653edb0d3fe2a79ce55e7703b0c992af35c830180"),
     ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
