@@ -1306,6 +1306,13 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "date_palm_culture": (
         ("saad-al-suud-seasonal-date-palm-offshoot-planting", "Concept", "1ae34720c1e72d54d8fedb7425586330796e3b25a831c50f9211dae307c96765", "الزراعة", "2eddaeb5780c1d8cb67f022a6167c6936fb64297259078a235af53458f4bc0b5"),
     ),
+    "al_biruni": (
+        ("biruni-tahdid-nihayat-al-amakin", "Work", "e32862c8eb46b337eff1f6597bc596ca68bacb22522e5a4e89bc1734ee0bea1a", "قياس الأرض", "e38510601332a66137946270e4c07900657f9d848e7e1e4f9d534d3c57c2838e"),
+    ),
+    "arabia_pilgrimage_map_19c": (
+        ("qnl-map-arabia-12884", "Artifact", "27d3f94ad0adbd4e92deae15fc46d4d4a146495e14eaa7b8cbca34437d456fea", "المحتوى", "4663c49d55e9a87af56c86b905352d034480cbf9b96612f3b090c91596b423f9"),
+        ("qnl-map-arabia-12895", "Artifact", "ec85bf50d722e8b4863f9564f33cb31773e5209b5be0639b50fbd1cdb46711fa", "المنهج", "d815ab277c4a168f02f6d7b1b12b443409d8791a1686eab87375059598fce8e2"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

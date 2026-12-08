@@ -1561,3 +1561,54 @@ test('astronomy and timekeeping witnesses preserve object and seasonal knowledge
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('historical cartography witnesses distinguish documentary maps and mathematical geography',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "al_biruni",
+    "name": "تحديد نهايات الأماكن لتصحيح مسافات المساكن",
+    "kind": "Work",
+    "locator": "Page Content; Tahdīd, latitude, longitude differences and Qibla"
+  },
+  {
+    "slug": "arabia_pilgrimage_map_19c",
+    "name": "خريطة الجزيرة العربية، رقم الحفظ 12884",
+    "kind": "Artifact",
+    "locator": "Content; four pilgrimage routes and wells; QNL 12884"
+  },
+  {
+    "slug": "arabia_pilgrimage_map_19c",
+    "name": "خريطة الجزيرة العربية، طبعة 1856، رقم الحفظ 12895",
+    "kind": "Artifact",
+    "locator": "Content; 1856 atlas edition; English-mile scale and interior annotation; QNL 12895"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const slug of ["al_biruni","arabia_pilgrimage_map_19c"]){
+  const specs=witnesses.filter(w=>w.slug===slug);
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(specs.length);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  for(const spec of specs){
+   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+   const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+   await origin.click();
+   const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+   await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+   await card.getByText('مراجع الكيان',{exact:true}).click();
+   await expect(card).toContainText(spec.locator);
+   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+   await expect(origin).toBeFocused();
+  }
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
