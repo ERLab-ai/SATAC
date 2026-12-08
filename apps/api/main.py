@@ -1240,6 +1240,21 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("wadi-salh-oxidized-copper-ore-smelting", "Concept", "faf2bba7bce804d99280b98c821138a2f63d95e65ad6f197a59cbdb9715f27d4", "من الخام إلى المعدن", "07275f50ac5b3fed6a08e32c64944fb1027c6c0109b74e3c11675a9b2c47ab64"),
         ("salh-one-seasonal-metallurgical-production", "Concept", "299dbfa910b74d1d21bcb43afe40f3b8bbc245b7fe7bba3feb395b7c1fc57891", "من الخام إلى المعدن", "07275f50ac5b3fed6a08e32c64944fb1027c6c0109b74e3c11675a9b2c47ab64"),
     ),
+    "egyptian_hajj": (
+        ("muwaylih-castle-wells-pilgrim-services", "Concept", "cc3bca4453a0280dc333b2288df731e08b7d490e04506677c84a9ef3a8028ca8", "محطات الساحل", "9c4de11e6427618d2918eb4e5e2d8fa38705f7a7a4d4001576be1afd3ad9e4a1"),
+    ),
+    "hejaz_railway": (
+        ("hejaz-railway-local-stone-bridge-construction", "Concept", "121d749583661a092f863dab8fec65d6f769f42a8f7d58d81af8ba5354e643d1", "الإنشاء", "1d3b4f4ae51afbe83173f4b71221101b19e3345305b031fdac1ce627945bd8cf"),
+    ),
+    "tabuk_railway_station": (
+        ("tabuk-railway-accommodation-medical-quarantine", "Concept", "966521bb686a9a98e60b02bd70698fd5c8379491edb7a063112d0ddda417bd86", "المحطة", "bc0ccbd256722688118089111399c523e68c9bd955959ac3246cea4ec766d9ea"),
+    ),
+    "madinah_railway_museum": (
+        ("madinah-railway-locomotive-workshop-museum-reuse", "Concept", "47e31ea7f15d4c7b09bc9d159d5b62658835872b303ca944a6c60f5c4bf2d92e", "المتحف", "e516370163884377bfd88f7f38a3102386bdfb0c7e7eb8291cd272a4fe609c8a"),
+    ),
+    "damman_riyadh_rail": (
+        ("riyadh-dry-port-rail-freight-customs", "Concept", "b7f068b51168d3700d8f685bc7c3795ecc57270d429d288555e6e350577e6d66", "الشبكات اللاحقة", "0f6ad3d2aaae8da9234638e5d232530aadc4c87dc0ec10e1dee2d03421d32d14"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
