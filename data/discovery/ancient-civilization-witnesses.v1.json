@@ -1,0 +1,79 @@
+{
+  "format": "satac-ancient-civilization-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "3ad1fc728bcf59bf3284fa127f934a9040d55bc6",
+  "sources": {
+    "ociana": {
+      "title": "OCIANA — Ancient North Arabian",
+      "url": "https://ociana.osu.edu/scripts_north_arabian",
+      "published": "Page copyright 2024; individual publication date not stated",
+      "locator": "Ancient North Arabian; paragraphs 1–4",
+      "access": "Public HTML read; individual inscriptions, comparative chart and original objects not examined"
+    },
+    "hegra": {
+      "title": "UNESCO — Hegra Archaeological Site (al-Hijr)",
+      "url": "https://whc.unesco.org/en/list/1293/",
+      "published": "World Heritage List entry 1293; description date not stated",
+      "locator": "English property description, paragraphs 1–2",
+      "access": "Public HTML description read; description marked CC BY-SA IGO 3.0; no images, nomination dossier or excavation records imported"
+    },
+    "thaj": {
+      "title": "Saudipedia — Thaj Historical City",
+      "url": "https://saudipedia.com/en/thaj-historical-city",
+      "published": "Displayed date 10/08/2021",
+      "locator": "Thaj Historical City's construction style",
+      "access": "Public HTML read; secondary institutional description only; original survey, plan and excavation reports not examined"
+    },
+    "najran": {
+      "title": "Saudipedia — Al-Okhdood Archaeological City",
+      "url": "https://saudipedia.com/en/al-okhdood-archaeological-city",
+      "published": "Displayed date 09/02/2021; page also reports 2023 discoveries",
+      "locator": "The musnad inscriptions in the al-Okhdood City",
+      "access": "Public HTML read; secondary description; no original inscription, photograph, transcription or excavation report examined"
+    }
+  },
+  "entities": [
+    {
+      "key": "dadanitic-oasis-script-ociana-classification",
+      "kind": "Concept",
+      "name": "تصنيف الدادانية ضمن خطوط الواحات القديمة",
+      "article": "dadanitic_writing",
+      "section": "موقعها بين خطوط الجزيرة",
+      "source": "ociana",
+      "locator": "Ancient North Arabian; classification of oasis scripts and uncertainty of genetic grouping",
+      "note": "يصنف OCIANA الدادانية والدومية والتيمائية ضمن خطوط الواحات في شمال الجزيرة القديمة، ويشير إلى عدم حسم علاقات التطور بين هذه الخطوط. لا يثبت تصنيف الخط وحدة اللغة أو الهوية السياسية أو النسب المباشر بين الخطوط. لم تفحص النقوش الأصلية أو لوحة المقارنة."
+    },
+    {
+      "key": "hegra-nabataean-monumental-tombs-and-wells",
+      "kind": "Concept",
+      "name": "المقابر الصخرية والآبار في الحِجر بوصفها شواهد نبطية",
+      "article": "nabataean_kingdom",
+      "section": "مراكز العمران",
+      "source": "hegra",
+      "locator": "English property description; monumental tombs and water wells",
+      "note": "يصف سجل التراث العالمي في الحِجر 111 مقبرة ضخمة، منها 94 مزخرفة، وآبارًا مائية، ويؤرخ الواجهات المزخرفة إلى القرن الأول قبل الميلاد والقرن الأول الميلادي. الشاهد يتعلق بالعمارة وتقنيات المياه في الموقع، ولا يحدد عدد السكان أو وظيفة كل بئر أو امتداد حكم الأنباط. لم تفحص سجلات الحفريات."
+    },
+    {
+      "key": "thaj-limestone-fortified-enclosure-description",
+      "kind": "Concept",
+      "name": "السور الحجري المحصن في ثاج",
+      "article": "thaj_city",
+      "section": "آثار المجتمع",
+      "source": "thaj",
+      "locator": "Thaj Historical City's construction style; limestone blocks and towers",
+      "note": "يصف مرجع سعوديبيديا سور ثاج المبني من كتل حجر جيري مشذبة وأحجار مصقولة، مع أبراج نصف دائرية ومتعددة الأضلاع، وطول يقارب 2.5 كيلومتر وسماكة تقارب خمسة أمتار. هذه أوصاف من مرجع ثانوي وليست قياسًا هندسيًا مستقلًا؛ لا تثبت مطابقة ثاج بجرّهاء أو هوية منشئي السور أو حدود سلطة سياسية."
+    },
+    {
+      "key": "ukhdud-musnad-inscription-discovery-2023",
+      "kind": "Concept",
+      "name": "شاهد المسند المكتشف في الأخدود عام 2023",
+      "article": "najran_ukhdud",
+      "section": "النقوش الجنوبية",
+      "source": "najran",
+      "locator": "The musnad inscriptions in the al-Okhdood City; 2023 excavation discoveries",
+      "note": "يورد مرجع سعوديبيديا اكتشاف نقش مسند من سطر واحد على حجر جرانيت في أعمال 2023. السنة هنا تاريخ اكتشاف معلن، لا تاريخ كتابة النقش. لا يعتمد السجل قراءة أصلية للنص أو تعيينًا لزمنه أو تبعية سياسية، ولم تفحص صورة النقش أو تقرير التنقيب."
+    }
+  ],
+  "scope": "Four retained Saudi ancient civilization article contexts; source-scoped material and script descriptions; no new geometry, political borders, identity equivalence, inferred route, precise historical time or production publication.",
+  "publication_decision": null
+}

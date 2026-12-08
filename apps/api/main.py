@@ -1346,6 +1346,18 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "khaybar_natah": (
         ("al-natah-slow-urbanism-interpretive-model", "Concept", "151dcc93788ddb73c880052622b8a808df79c32de6448e2e4addfaf6aead1aa1", "التحضر ومساراته", "7b098fd874d386eb31d79cf86b339e3bdb43a3cae1b80b2146ef74b243406b95"),
     ),
+    "dadanitic_writing": (
+        ("dadanitic-oasis-script-ociana-classification", "Concept", "126141295c600be7982f29133b6fb9060c2e1c4ade233947dd320edc5f8738de", "موقعها بين خطوط الجزيرة", "c690acb6cb704608b87a6145861c1ae6bb620dbb613131c952dd738f93e704d6"),
+    ),
+    "nabataean_kingdom": (
+        ("hegra-nabataean-monumental-tombs-and-wells", "Concept", "7a1500534e04b0ac4b21a834d6551243828397281814140c3029e4834b6cbbac", "مراكز العمران", "7d1355ef47a60c3ace0d9bd79002f0583e586072b1c09236d4784fbeae702770"),
+    ),
+    "thaj_city": (
+        ("thaj-limestone-fortified-enclosure-description", "Concept", "d88cd2c846b3bd8d9183038c61b6b081c1f7803050c8d9842fd07ec9da9febfc", "آثار المجتمع", "e7ea8872234d03bd70f8049499f1675587e43d17b437fc4af9791856fe68e51a"),
+    ),
+    "najran_ukhdud": (
+        ("ukhdud-musnad-inscription-discovery-2023", "Concept", "6e958418d7f5506cf2bbecb603b974c27f330b39f006dc1b3210a4c8eba5fd50", "النقوش الجنوبية", "57b7cab25d93d8e86269d1f2393c057268223aacfbb94067fbcfca956b139ba9"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
