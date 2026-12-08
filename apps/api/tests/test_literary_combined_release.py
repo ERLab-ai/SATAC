@@ -31,6 +31,7 @@ from pipelines.jeddah_maritime_concepts import stage as stage_maritime, report a
 from pipelines.maritime_historical_witnesses import stage as stage_sea_witnesses, report as sea_witness_report, association_specs as sea_witness_specs
 from pipelines.maritime_archaeological_witnesses import stage as stage_sea_archaeology, report as sea_archaeology_report, association_specs as sea_archaeology_specs
 from pipelines.commodity_exchange_witnesses import stage as stage_commodities, report as commodity_report, association_specs as commodity_specs
+from pipelines.economic_institution_witnesses import stage as stage_economic, report as economic_report, association_specs as economic_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -88,15 +89,18 @@ class CombinedLiteraryRelease(unittest.TestCase):
         for slug,specs in commodity_specs().items():
             self.assertNotIn(slug,contexts)
             contexts[slug]=specs
+        for slug,specs in economic_specs().items():
+            self.assertNotIn(slug,contexts)
+            contexts[slug]=specs
         self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
-        self.assertEqual(sum(len(v) for v in contexts.values()),69)
+        self.assertEqual(sum(len(v) for v in contexts.values()),74)
         runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
         runs.extend([{"article_id":"farasan_biosphere","seed_id":"farasan-habitats"},
                      {"article_id":"arabian_wolf_genetics","seed_id":"wolf-fauna"}])
         self.assertEqual(len({r["article_id"] for r in runs}),9)
-        retained_contexts=set(biodiversity_specs()) | set(deep_history_specs()) | set(diplomatic_specs()) | set(pilgrimage_specs()) | set(station_specs()) | set(maritime_specs()) | set(sea_witness_specs()) | set(sea_archaeology_specs()) | set(commodity_specs())
+        retained_contexts=set(biodiversity_specs()) | set(deep_history_specs()) | set(diplomatic_specs()) | set(pilgrimage_specs()) | set(station_specs()) | set(maritime_specs()) | set(sea_witness_specs()) | set(sea_archaeology_specs()) | set(commodity_specs()) | set(economic_specs())
         runs.extend({"article_id":slug,"seed_id":None} for slug in sorted(retained_contexts))
-        self.assertEqual(len({r["article_id"] for r in runs}),29)
+        self.assertEqual(len({r["article_id"] for r in runs}),32)
         with psycopg.connect(os.environ["SATAC_ADMIN_TEST_DSN"]) as conn:
             self.assertEqual(conn.execute("SELECT current_database()").fetchone()[0], DB)
             prior = conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0]
@@ -280,6 +284,12 @@ class CombinedLiteraryRelease(unittest.TestCase):
             ids.update(commodities["entities"])
             versions.extend(UUID(v) for v in commodities["staged_versions"])
             self.assertEqual(len(set(versions)),97)
+            economic=stage_economic(conn)
+            self.assertEqual(economic,stage_economic(conn))
+            self.assertFalse(set(ids)&set(economic["entities"]))
+            ids.update(economic["entities"])
+            versions.extend(UUID(v) for v in economic["staged_versions"])
+            self.assertEqual(len(set(versions)),102)
             rock=ids['rock-unit-tuwaiq-limestone']
             age=ids['geologic-age-callovian']
             for subject,obj in ((concept,age),(rock,scope),(rock,rock)):
@@ -294,7 +304,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 97)
+            self.assertEqual(len(set(members)), len(base_members) + 102)
             original_network=get("/api/v1/editorial-network",BASE)
             self.assertEqual(len(original_network["journeys"]),8)
             # Original archive lacks the new library and literary sections.
@@ -313,7 +323,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
             members+=editorial_versions
-            self.assertEqual(len(set(members)),len(base_members)+101)
+            self.assertEqual(len(set(members)),len(base_members)+106)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -343,10 +353,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
-            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"] if c["predicate"]=="NAME"}
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"] if c["predicate"]=="NAME"}
             for slug,specs in contexts.items():
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
-            self.assertEqual(sum(len(v) for v in expected.values()),74)
+            self.assertEqual(sum(len(v) for v in expected.values()),79)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
             for slug, names in expected.items():
                 row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
@@ -417,7 +427,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             inc=get("/api/v1/relations",entity_id=ids["murayghan-3"],predicate="ATTESTED_BY",direction="in")["claims"]
             self.assertEqual(inc,[c for c in out if c["object_id"]==ids["murayghan-3"]])
             self.assertEqual(get("/api/v1/relations",entity_id=ids["murayghan-2"],predicate="ATTESTED_BY")["claims"],[])
-            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+[c for c in stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"] if c["predicate"]=="NAME"]:
+            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+[c for c in stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"] if c["predicate"]=="NAME"]:
                 eid=ids[c["subject"]]
                 if c["predicate"]=="NAME":
                     row=get("/api/v1/entities/"+eid,include_text_excerpts="true",include_text_readings="true")
@@ -585,7 +595,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertFalse(conn.execute("SELECT 1 FROM knowledge.legacy_crosswalk WHERE entity_id=%s",(route,)).fetchone())
             # Station-specific locators are part of the recorded evidence;
             # verify the real released NAME claims before the reader rehearsal.
-            for c in station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]:
+            for c in station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]:
                 entity=get("/api/v1/entities/"+ids[c["subject"]])
                 claim=get("/api/v1/claims/"+entity["names"][0]["claim_id"])["claim"]
                 self.assertIn(c["locator"],{e["locator"] for e in claim["references"]})

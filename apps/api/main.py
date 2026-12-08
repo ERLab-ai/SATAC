@@ -1169,6 +1169,17 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "sirrayn_harbour": (
         ("sirrayn-northern-song-jar-fragment-2025", "Artifact", "7cd388d05706d29827bb1b45aed3f9aec7a40763353659c9b293ca16d0c56809", "الميناء والداخل", "b312eb7aa2baf402ae346b4bc766dd4b03cd7ef5809e9862db0b880f6a8975e0"),
     ),
+    "darin_port": (
+        ("darin-harbour-dues-1882", "Concept", "34e1bfdfdfe7bbdb4046e1d1513c562b3252017f3b0a050396b1cec1c679d3ca", "السلع والأسواق", "4c290b73876f8660030b1710005d26e304015e6c3e15052db31e48859abf8f38"),
+        ("qatif-export-date-tax-dispute", "Concept", "560c1c20cda4014d1d8b0540ef5ed171c47edce8af23dc2faaf412142ef7cd4a", "السلع والأسواق", "4c290b73876f8660030b1710005d26e304015e6c3e15052db31e48859abf8f38"),
+    ),
+    "jeddah_chamber_history": (
+        ("jeddah-chamber-commerce", "Institution", "9367a20e060b134a2a5097a34fc8172b0727a5515e340335ae19973726c89367", "الوظيفة", "b788821cbb0b914b4a9d71a9095a7850af671d8496c5134c35d5ba56fca83f29"),
+        ("jeddah-chamber-al-tijara-periodical", "Work", "dd87a3075030b991917f6a2d93f56c2a791f9053ac9683db4e008b9c9166a89d", "السياق", "b73b89ac2ec7eb64281f42afad0362c25c7a95a48a2229a1057b5bcf13351f99"),
+    ),
+    "saudi_currency": (
+        ("sama-pilgrim-receipt-ten-riyals-1372", "Concept", "c4b5b0bd4d78e9ed61b97e180e1530ca89fc37514c6b9c0bc633b30b299762d7", "إيصالات الحجاج", "c3f4534abd59c74b5163a0182b8a5825494e6a7fdeac9589ddf452993cd8c162"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
