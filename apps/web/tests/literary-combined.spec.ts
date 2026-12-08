@@ -998,3 +998,66 @@ test('economic institutions retain fiscal and monetary source scope',async({page
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('urban oasis concepts connect markets and water management without new places',async({page,request})=>{
+ test.setTimeout(120000);
+ const witnesses=[
+  {
+    "slug": "ahsa",
+    "name": "تصميم دكاكين الكبنك في سوق القيصرية",
+    "kind": "Concept",
+    "locator": "تصميم سوق القيصرية التاريخي؛ الكبنك والقفة"
+  },
+  {
+    "slug": "ahsa",
+    "name": "التوزيع الأسبوعي للأسواق الشعبية في الأحساء",
+    "kind": "Concept",
+    "locator": "أنواع الأسواق الشعبية في الأحساء؛ توزيع الأيام بين القرى والمدن"
+  },
+  {
+    "slug": "alula_old_town",
+    "name": "قنوات الري الجوفية في واحة العلا",
+    "kind": "Concept",
+    "locator": "Old Town and the Oasis; paragraph on qanats — irrigation tunnels transporting water to crops"
+  },
+  {
+    "slug": "alula_old_town",
+    "name": "استخدام ساعة طنطورة في تنظيم حصص المياه",
+    "kind": "Concept",
+    "locator": "Old Town and the Oasis; paragraph on tantora — seasons and water distribution"
+  },
+  {
+    "slug": "baljurashi_local",
+    "name": "التبادل الإقليمي في سوق السبت ببلجرشي",
+    "kind": "Concept",
+    "locator": "الفقرتان الثانية والثالثة؛ الباعة من محافظات المنطقة وخارجها والبسطات النسائية"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const slug of ["ahsa","alula_old_town","baljurashi_local"]){
+  const specs=witnesses.filter(w=>w.slug===slug);
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(specs.length);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  for(const spec of specs){
+   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+   const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+   await origin.click();
+   const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+   await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+   await card.getByText('مراجع الكيان',{exact:true}).click();
+   await expect(card).toContainText(spec.locator);
+   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+   await expect(origin).toBeFocused();
+  }
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});

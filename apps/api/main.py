@@ -1180,6 +1180,17 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "saudi_currency": (
         ("sama-pilgrim-receipt-ten-riyals-1372", "Concept", "c4b5b0bd4d78e9ed61b97e180e1530ca89fc37514c6b9c0bc633b30b299762d7", "إيصالات الحجاج", "c3f4534abd59c74b5163a0182b8a5825494e6a7fdeac9589ddf452993cd8c162"),
     ),
+    "ahsa": (
+        ("ahsa-qaysariyah-kabank-shop-design", "Concept", "209674843ede8d85ca14651bc2125b11fd626b6d2b955eb0b6a66f0bb212fed9", "الهفوف والتجارة", "975b70c27b51e4c606bd13bf867f04ee88e843ec59e831031fefc08adeee10aa"),
+        ("ahsa-weekly-market-distribution", "Concept", "490c833714c10d417d8538cf84a9ae5b15129f78501210f50e13e78fd2ec13ad", "الهفوف والتجارة", "975b70c27b51e4c606bd13bf867f04ee88e843ec59e831031fefc08adeee10aa"),
+    ),
+    "alula_old_town": (
+        ("alula-oasis-qanat-irrigation", "Concept", "179d1cfce1ceea295c0172fc66d5e75822ea9d7ea1c36ba45d2646fd0f5bb015", "الواحة والمدينة", "2f1d79afa8683fd8acecb506adbea7b36da84fcec8f635e792d182e6edeca7be"),
+        ("alula-tantora-water-allocation", "Concept", "feda0fe5fdcf96d2f90b7e0b1d7068c59217e7f961c111634173f7e8bfed170e", "الواحة والمدينة", "2f1d79afa8683fd8acecb506adbea7b36da84fcec8f635e792d182e6edeca7be"),
+    ),
+    "baljurashi_local": (
+        ("baljurashi-saturday-market-regional-exchange", "Concept", "d8d4e546e21bf3ff45175ae0890ea209236adef3485ef6ed4299affa4c53665a", "السوق", "2feb2805dcc7613f6e07892656220a44cdc613212c36618c5fa7c786f71d6f61"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
