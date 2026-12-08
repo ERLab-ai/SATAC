@@ -1156,6 +1156,19 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("aynuna-lower-commercial-complex", "Place", "2a89f826dd366a1115643e6f0bfbd56a9ec2f5779c350a4d024eeda0572724a2", "القرائن", "a847c00260cf09b0897ab46653edb0d3fe2a79ce55e7703b0c992af35c830180"),
         ("aynuna-upper-settlement", "Place", "5ce36a21601e86cbad8a32fd5a84e91829bfdb777f6149069adf2c4f5a4c0210", "القرائن", "a847c00260cf09b0897ab46653edb0d3fe2a79ce55e7703b0c992af35c830180"),
     ),
+    "jeddah_market_streets": (
+        ("jeddah-yemeni-coffee-distribution", "Concept", "599c17ee0ab8e4ba08c58ff8faab0c2680d84926efc3938140dd6f5c1ab1502d", "الوظيفة", "780af0db8b78ad19031ce86376b4fb79555e7384fba2ec6b2908f1bf148e61a4"),
+        ("jeddah-mocha-indian-goods-redistribution", "Concept", "58ecbcff0b3304beb175f47313be73b31f31dfaff3e10e8d8084c4a6913df603", "الوظيفة", "780af0db8b78ad19031ce86376b4fb79555e7384fba2ec6b2908f1bf148e61a4"),
+    ),
+    "gulf_pearling": (
+        ("qatif-pearls-export-handbook-1917", "Concept", "83fad4c57d743f93699d7631146ea3211f98a72edf4011f66bdc9368f79c0363", "السوق", "619baaa2082b10e41fcf4c51e53972cde5a016064ea7527266d1eaa4aa78384f"),
+    ),
+    "faw_intercultural_landscape": (
+        ("faw-limestone-censer-24-f-10", "Artifact", "3e171770e79087f1b808199f5fe60f2490462f2aa93ccee1fd3f482bac66774b", "التبادل", "f4d3bbde902fb3be813d271c5d767e428a82e1ff02462d08c89a7084a0901b4a"),
+    ),
+    "sirrayn_harbour": (
+        ("sirrayn-northern-song-jar-fragment-2025", "Artifact", "7cd388d05706d29827bb1b45aed3f9aec7a40763353659c9b293ca16d0c56809", "الميناء والداخل", "b312eb7aa2baf402ae346b4bc766dd4b03cd7ef5809e9862db0b880f6a8975e0"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

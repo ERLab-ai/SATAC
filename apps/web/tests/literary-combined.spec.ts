@@ -872,3 +872,66 @@ test('Red Sea archaeological witnesses retain source scope and archived reader c
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('commodity witnesses distinguish archaeological finds from trade contexts',async({page,request})=>{
+ test.setTimeout(120000);
+ const witnesses=[
+  {
+    "slug": "jeddah_market_streets",
+    "name": "تجارة البن اليمني عبر جدة",
+    "kind": "Concept",
+    "locator": "Chapter 2; Summary; Yemeni ports linked to Jiddah and Cairo"
+  },
+  {
+    "slug": "jeddah_market_streets",
+    "name": "إعادة توزيع البضائع الهندية عبر المخا إلى جدة",
+    "kind": "Concept",
+    "locator": "Brokering Empire; paragraph on Surat imports and reexports; footnote 25"
+  },
+  {
+    "slug": "gulf_pearling",
+    "name": "اللؤلؤ ضمن صادرات القطيف في دليل 1917",
+    "kind": "Concept",
+    "locator": "p. 301; principal exports of Qatif; pearls"
+  },
+  {
+    "slug": "faw_intercultural_landscape",
+    "name": "مبخرة الفاو الحجرية (24 F 10)",
+    "kind": "Artifact",
+    "locator": "opening paragraph; Significance of the limestone censer; museum inventory 24 F 10"
+  },
+  {
+    "slug": "sirrayn_harbour",
+    "name": "جزء جرة صينية من عهد سونغ الشمالية في السرين",
+    "kind": "Artifact",
+    "locator": "2026-04-21 report; Northern Song ceramic jar fragment from the 2025 season"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const slug of ["jeddah_market_streets","gulf_pearling","faw_intercultural_landscape","sirrayn_harbour"]){
+  const specs=witnesses.filter(w=>w.slug===slug);
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(specs.length);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  for(const spec of specs){
+   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+   const origin=links.getByRole('button',{name:new RegExp('^'+spec.name.split(' (')[0])});
+   await origin.click();
+   const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+   await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+   await card.getByText('مراجع الكيان',{exact:true}).click();
+   await expect(card).toContainText(spec.locator);
+   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+   await expect(origin).toBeFocused();
+  }
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
