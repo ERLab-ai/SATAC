@@ -1716,3 +1716,58 @@ test('watershed and coastal ecology witnesses retain study context and release i
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('landscape and prehistory witnesses distinguish chronology and interpretation',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "al_wusta",
+    "name": "التأريخ المتكامل للبيئة القديمة في الوسطى",
+    "kind": "Concept",
+    "locator": "Abstract; Bayesian site chronology of approximately 95–86 ka"
+  },
+  {
+    "slug": "harrat_rahat_volcanism",
+    "name": "إعادة تأريخ مجموعة من المخاريط والتدفقات البركانية شمال رهط",
+    "kind": "Concept",
+    "locator": "Indexed USGS map publication description; geochronological finding (2); 13.3 ± 1.9 ka"
+  },
+  {
+    "slug": "mustatils_landscape",
+    "name": "الشواهد الحيوانية المؤرخة والتفسير الشعائري المحتمل للمستطيلات الحجرية",
+    "kind": "Concept",
+    "locator": "Discussion of faunal deposits and radiocarbon dating preceding and following Figure 10"
+  },
+  {
+    "slug": "khaybar_natah",
+    "name": "التحضر التدريجي بوصفه تفسيرًا لعمران النطاة في خيبر",
+    "kind": "Concept",
+    "locator": "Abstract; discussion of slow urbanism; Conclusion"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});

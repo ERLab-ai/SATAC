@@ -1334,6 +1334,18 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "baha_vegetation_gradient": (
         ("al-baha-elevation-vegetation-plot-classification-2016", "Concept", "8b40400966879a3a7ae3170f28ddea0969d24002354d5ed4fd9d75d8d14eaedf", "التدرج", "a31be9f5f2e32b894fd449e010d696b1c8114f7f70cd32c1f7ba966deb314f9d"),
     ),
+    "al_wusta": (
+        ("al-wusta-bayesian-palaeoenvironmental-chronology-2018", "Concept", "553033698efba3b1e2e4762d5cb9eec44fbc8ba9f5bb5718196e3d3820689016", "الماء والحيوان", "53746c2010762a3ed8577d160ba48b082d768395be03d62695e64be58e7c6eec"),
+    ),
+    "harrat_rahat_volcanism": (
+        ("northern-rahat-revised-late-pleistocene-eruption-age", "Concept", "07a2d5ebe4cee3b40661a755b3dad4d92967a698b405f4003c4522b33a2a32ec", "حين يصحح التأريخ الرواية", "dd4486bd2c91cff0a26fe48b84a7f74a985da2aba4503470b687c7c2e7c3f73e"),
+    ),
+    "mustatils_landscape": (
+        ("mustatil-dated-faunal-deposits-ritual-interpretation", "Concept", "b19b5a69e006c7bfa24802da7568626ebfb4cb75c818d314ea35e93b88d351ad", "وظائف محتملة", "8645f26b04348fa282a80bd7c93838259a9eb4c962e73d5b16ae71ecd39cdaaa"),
+    ),
+    "khaybar_natah": (
+        ("al-natah-slow-urbanism-interpretive-model", "Concept", "151dcc93788ddb73c880052622b8a808df79c32de6448e2e4addfaf6aead1aa1", "التحضر ومساراته", "7b098fd874d386eb31d79cf86b339e3bdb43a3cae1b80b2146ef74b243406b95"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

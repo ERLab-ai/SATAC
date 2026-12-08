@@ -1,0 +1,83 @@
+{
+  "format": "satac-landscape-prehistory-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "6befc157b9ee1d9446033dae601ff0ce4e07ef6f",
+  "sources": {
+    "wusta": {
+      "title": "Groucutt et al. — Homo sapiens in Arabia by 85,000 years ago",
+      "url": "https://www.nature.com/articles/s41559-018-0518-2",
+      "doi": "10.1038/s41559-018-0518-2",
+      "published": "2018; Nature Ecology & Evolution 2, 800–809",
+      "locator": "Abstract; Bayesian chronology and humid episode in later Marine Isotope Stage 5",
+      "access": "Publisher HTML abstract opened and read; subscription preview, not full text; no supplementary datasets or original fossil examined"
+    },
+    "rahat": {
+      "title": "Geologic Map of the Northern Harrat Rahat Volcanic Field, Kingdom of Saudi Arabia — USGS",
+      "url": "https://pubs.usgs.gov/publication/sim3428",
+      "doi": "10.3133/sim3428",
+      "published": "USGS Scientific Investigations Map 3428; publication year not used in this witness",
+      "locator": "Indexed publication description; geochronological finding (2)",
+      "access": "Indexed USGS publication description and DOI result read; direct opening of both URLs failed; map sheets, pamphlet PDF, samples and raw ages not examined"
+    },
+    "mustatil": {
+      "title": "Thomas et al. — The mustatils: cult and monumentality in Neolithic north-western Arabia",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/mustatils-cult-and-monumentality-in-neolithic-northwestern-arabia/80E2AD8B538C268E7CA5C3C29CB4EC52",
+      "doi": "10.15184/aqy.2021.51",
+      "published": "June 2021; Antiquity 95(381), 605–626",
+      "locator": "Abstract; discussion of excavated faunal remains and radiocarbon dates, text preceding and following Figure 10",
+      "access": "Publisher HTML abstract, bibliographic metadata and relevant discussion paragraphs read; no figures, PDF, coordinates or original sample data examined or imported"
+    },
+    "natah": {
+      "title": "Charloux et al. — A Bronze Age town in the Khaybar walled oasis: Debating early urbanization in Northwestern Arabia",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0309963",
+      "doi": "10.1371/journal.pone.0309963",
+      "published": "2024-10-30; PLoS ONE 19(10), e0309963",
+      "locator": "Abstract; discussion of slow urbanism; Conclusion",
+      "access": "Publisher HTML abstract, bibliographic metadata and relevant discussion and conclusion paragraphs read; no figures, PDF, excavation data or sample locations imported"
+    }
+  },
+  "entities": [
+    {
+      "key": "al-wusta-bayesian-palaeoenvironmental-chronology-2018",
+      "kind": "Concept",
+      "name": "التأريخ المتكامل للبيئة القديمة في الوسطى",
+      "article": "al_wusta",
+      "section": "الماء والحيوان",
+      "source": "wusta",
+      "locator": "Abstract; Bayesian site chronology of approximately 95–86 ka",
+      "note": "يجمع النموذج البايزي في دراسة 2018 تقديرات تأريخ مستقلة ويقترح نطاقًا لموقع الوسطى يقارب 95–86 ألف سنة مضت، يربطه الباحثون بفترة رطبة خلال الجزء المتأخر من المرحلة النظيرية البحرية الخامسة. يختلف تقدير سياق الموقع عن العمر المباشر للأحفورة البشرية، ولا يثبت استمرار البحيرة أو الإشغال دون انقطاع أو مسار هجرة بعينه. لم يفحص النموذج أو العينات الأصلية."
+    },
+    {
+      "key": "northern-rahat-revised-late-pleistocene-eruption-age",
+      "kind": "Concept",
+      "name": "إعادة تأريخ مجموعة من المخاريط والتدفقات البركانية شمال رهط",
+      "article": "harrat_rahat_volcanism",
+      "section": "حين يصحح التأريخ الرواية",
+      "source": "rahat",
+      "locator": "Indexed USGS map publication description; geochronological finding (2); 13.3 ± 1.9 ka",
+      "note": "يورد وصف خريطة USGS أن مجموعة من المخاريط والتدفقات الصغيرة التي نُسبت سابقًا إلى ثوران سنة 641م يعود عمر ثورانها وفق الدراسة إلى 13.3 ± 1.9 ألف سنة مضت. يتعلق التصحيح بهذه المجموعة لا بجميع وحدات الحرة، ولا ينفي كل رواية تاريخية أو يقدم توقعًا لنشاط بركاني حالي. اقتصر التحقق على الوصف المفهرس؛ لم تفحص الخريطة أو قياسات التأريخ الأصلية."
+    },
+    {
+      "key": "mustatil-dated-faunal-deposits-ritual-interpretation",
+      "kind": "Concept",
+      "name": "الشواهد الحيوانية المؤرخة والتفسير الشعائري المحتمل للمستطيلات الحجرية",
+      "article": "mustatils_landscape",
+      "section": "وظائف محتملة",
+      "source": "mustatil",
+      "locator": "Discussion of faunal deposits and radiocarbon dating preceding and following Figure 10",
+      "note": "تصف الدراسة بقايا قرون وعناصر من جماجم حيوانات في حجرة إحدى المنشآت، وتورد تأريخ قرن وسن من الأبقار إلى الألف السادس قبل الميلاد. يستند تفسير الوظيفة الشعائرية المحتملة إلى سياق هذه البقايا وطريقة وضعها، وليس إلى مجرد الشكل المستطيل. لا يحدد الشاهد طقوسًا بعينها أو معتقدات جماعة مسماة ولا يعمم التأريخ على جميع المنشآت. لا إحداثيات أثرية أو معرفات حفر دقيقة مستوردة."
+    },
+    {
+      "key": "al-natah-slow-urbanism-interpretive-model",
+      "kind": "Concept",
+      "name": "التحضر التدريجي بوصفه تفسيرًا لعمران النطاة في خيبر",
+      "article": "khaybar_natah",
+      "section": "التحضر ومساراته",
+      "source": "natah",
+      "locator": "Abstract; discussion of slow urbanism; Conclusion",
+      "note": "تقترح دراسة 2024 استعمال مفهوم التحضر التدريجي (slow urbanism) في تفسير الواحات المسورة والبلدات الصغيرة خلال العصر البرونزي بشمال غرب الجزيرة، استنادًا إلى بقايا النطاة والمقارنة الإقليمية. يمثل ذلك نموذجًا تفسيريًا للتعقيد الاجتماعي المتنامي وليس تصنيفًا سياسيًا نهائيًا أو إثبات وجود دولة مركزية أو مسار تطور موحد. تؤكد الدراسة الحاجة إلى مزيد من الحفريات؛ لم تفحص بياناتها الأولية."
+    }
+  ],
+  "scope": "Saudi palaeoenvironmental chronology, revised volcanic ages, archaeological deposits and comparative urban interpretation. No sensitive locations, new geometry, inferred migrations, exact temporal extent or publication decision.",
+  "publication_decision": null
+}
