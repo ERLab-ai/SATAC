@@ -24,8 +24,10 @@ jobs:
       - name: Require actual pinned H3 runtime
         run: python -c "import h3; assert h3.versions()['python'] == '4.3.1'"
       - run: python -m unittest discover -s tests -v
-      - name: Audit article catalog and bibliography structure
-        run: python -m pipelines.audit_article_catalog
+      - name: Audit article catalog and editorial context structure
+        run: |
+          python -m pipelines.audit_article_catalog
+          python -m pipelines.audit_editorial_contexts
       - name: Spatial foundation candidate inventory
         run: python -m pipelines.audit_spatial_foundation
       - name: Knowledge definition and spatial reference index
