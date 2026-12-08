@@ -1270,6 +1270,21 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "ben_yiju_letters": (
         ("geniza-letter-ts-24-64", "Work", "3a4659a6e5ae763152f70ac0b9a3146b9ce2d3478faa78d0911fded4839c2b92", "العلاقات", "3abc0553d02ce2d4f9d97401cb0a88058b5a811736f7b9ee28b3851604b73686"),
     ),
+    "dar_al_tawhid_school": (
+        ("dar-al-tawhid-fi-mizan-al-tarikh", "Work", "d5c8559c5479061a3f0590163c89ef6fe250b85298d6d1f9bfba7cbff58e6fe8", "الأرشيف", "9d3e0b1046335631dee2404649c72133fee2c7ff66a441045522cf39147398bc"),
+    ),
+    "makkah_sharia_college": (
+        ("makkah-sharia-postgraduate-approval-1388", "Concept", "c47ef25c7b9fcac2369448c16cf76ff55ba8390cf6d86c896be965462b6146f4", "التطور", "4a7effd5d15b6bfacaa2368c8cae701fada38af55d24f0dd60a5497207758312"),
+    ),
+    "king_saud_university": (
+        ("ksu-history-department-arts-opening-1957-1958", "Concept", "9c0bb055811d0022f86ee5378e196077bb819488a2e13df3096835cbadb0c1c5", "البداية", "3b6d258499d3e4297e9036658a0db2deb088ea6da8facc55ad856dc7e49fbe8e"),
+    ),
+    "kaust_research": (
+        ("kaust-core-lab-physical-characterization", "Concept", "5b9bac84200842bc6a41ab08f0dd53d1072ee3783b3fd7a3e2ed6e6b66d6cb49", "المرافق", "32c74af7e4ebec30537180bbb891b16d2352eddc3198128ad84028607a5d271f"),
+    ),
+    "kairouan_city": (
+        ("kairouan-mudawwana-study-witness-235-ah", "Concept", "729b95c373cf672114c3bcb1cb7faf6f2810282885f4fd3faf77a29b7d2fe246", "المعرفة", "478dccd09cfe925d544ee827e854fdbfd46acca122751bcb03100b8f6ecdd212"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

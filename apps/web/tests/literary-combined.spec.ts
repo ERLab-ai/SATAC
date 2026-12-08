@@ -1380,3 +1380,64 @@ test('communication witnesses distinguish institutional practices and documentar
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('education witnesses retain institutional and textual transmission context',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "dar_al_tawhid_school",
+    "name": "مدرسة دار التوحيد في ميزان التاريخ",
+    "kind": "Work",
+    "locator": "كتاب عن مدرسة دار التوحيد؛ وصف الطبعتين والملاحق"
+  },
+  {
+    "slug": "makkah_sharia_college",
+    "name": "الموافقة على افتتاح قسم الدراسات العليا الشرعية سنة 1388هـ",
+    "kind": "Concept",
+    "locator": "النبذة؛ البند 7، الأمر الملكي م/11 بتاريخ 1388/5/4هـ"
+  },
+  {
+    "slug": "king_saud_university",
+    "name": "نشأة قسم التاريخ مع افتتاح كلية الآداب سنة 1957–1958م",
+    "kind": "Concept",
+    "locator": "حول القسم؛ الفقرة الأولى، العام الدراسي 1377/1378هـ"
+  },
+  {
+    "slug": "kaust_research",
+    "name": "تقنيات التوصيف الفيزيائي في المختبرات المركزية بكاوست",
+    "kind": "Concept",
+    "locator": "Physical Characterization; X-ray diffraction and Raman spectroscopy"
+  },
+  {
+    "slug": "kairouan_city",
+    "name": "شاهد دراسة المدونة في القيروان سنة 235هـ",
+    "kind": "Concept",
+    "locator": "The Manuscripts; fragment of the Mudawwana studied with Sahnun in AH 235 (849–850 CE)"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
