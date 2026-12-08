@@ -1612,3 +1612,58 @@ test('historical cartography witnesses distinguish documentary maps and mathemat
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('physical environment witnesses preserve study scope and release isolation',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "wadi_recharge_process",
+    "name": "تغير آلية التغذية الجوفية في وادي قديد مع انخفاض المنسوب",
+    "kind": "Concept",
+    "locator": "Abstract; Wadi Qidayd; clay layers and fractured-rock recharge"
+  },
+  {
+    "slug": "khulais_groundwater_quality",
+    "name": "المقارنة الموسمية لعينات المياه الجوفية في خليص سنة 2021م",
+    "kind": "Concept",
+    "locator": "Abstract; nineteen sampling locations, winter and summer 2021"
+  },
+  {
+    "slug": "asir_fog_harvest",
+    "name": "تجربة مجمعات مياه الضباب في السودة بين 2009 و2010م",
+    "kind": "Concept",
+    "locator": "Indexed abstract; 27 December 2009–9 March 2010; two 40 m² collectors"
+  },
+  {
+    "slug": "jeddah_flash_flood_hydrology",
+    "name": "إعادة بناء منحنى التصريف لسيول جدة في نوفمبر 2009م",
+    "kind": "Concept",
+    "locator": "Indexed abstract; SCS curve number, unit hydrograph, GIS and HEC RAS scenarios"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});

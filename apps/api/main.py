@@ -1313,6 +1313,18 @@ _ARTICLE_ENTITY_CONTEXTS = {
         ("qnl-map-arabia-12884", "Artifact", "27d3f94ad0adbd4e92deae15fc46d4d4a146495e14eaa7b8cbca34437d456fea", "المحتوى", "4663c49d55e9a87af56c86b905352d034480cbf9b96612f3b090c91596b423f9"),
         ("qnl-map-arabia-12895", "Artifact", "ec85bf50d722e8b4863f9564f33cb31773e5209b5be0639b50fbd1cdb46711fa", "المنهج", "d815ab277c4a168f02f6d7b1b12b443409d8791a1686eab87375059598fce8e2"),
     ),
+    "wadi_recharge_process": (
+        ("wadi-qidayd-recharge-mechanism-change", "Concept", "9ab5391d4587224dfd19858fe7e8e011bb7e130949238b653952a4ad66a288e5", "الاستدلال", "0483166b921a669b47e054bda61b3f3ffb6a00713b370c38a3f4453f0a7b3b09"),
+    ),
+    "khulais_groundwater_quality": (
+        ("khulais-2021-seasonal-groundwater-sampling", "Concept", "513acd8a996e02c3d3af7541743323e63994e4ddb2c157c095d4bc095d8f9ca3", "المراقبة", "b3c49bbce8567fa4df44ccbc7bd00b5e8836289a9c5fddbb2a4739a4c0f760ad"),
+    ),
+    "asir_fog_harvest": (
+        ("al-sooda-fog-collector-field-trial-2009-2010", "Concept", "78b430e44ae9ff55ccba63dccfd2a87e4151daf52fa12f6fb30f072dfd349c6f", "آلية الجمع", "4ad5318b1214331942542f1cf62924e4416575dafdaa8a05746af2858dbbe94e"),
+    ),
+    "jeddah_flash_flood_hydrology": (
+        ("jeddah-2009-flood-hydrograph-reconstruction", "Concept", "a95abff4b6faaad9929b49bbdbec9a536712eef9057e2c45e6e503c295f19f88", "النمذجة", "2b91105ff047cbac6a8be19cb89e38c659c0f804e79eca3704f540aaa4b034eb"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
