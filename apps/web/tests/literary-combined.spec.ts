@@ -1319,3 +1319,64 @@ test('land transport concepts retain engineering and historical service context'
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('communication witnesses distinguish institutional practices and documentary texts',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "saudi_telegraph_network",
+    "name": "قرار إنشاء محطة لاسلكية دولية في جدة سنة 1948م",
+    "kind": "Concept",
+    "locator": "Communications sector development in Saudi Arabia; 1948 decision"
+  },
+  {
+    "slug": "hejaz_printing_press",
+    "name": "تدريب بعض موظفي مطبعة أم القرى على الطباعة في مصر",
+    "kind": "Concept",
+    "locator": "Printing and publishing during the reign of King Abdulaziz; government press and staff training in Egypt"
+  },
+  {
+    "slug": "saudi_postage_stamps",
+    "name": "إصدار طابع الحجاز ونجد التذكاري سنة 1930م",
+    "kind": "Concept",
+    "locator": "Notable Saudi stamps; Hejaz and Najd stamp 1930"
+  },
+  {
+    "slug": "cairo_geniza_indian_ocean",
+    "name": "رسالة الجنيزة عن فقد المراسلات في البحر (T-S Misc.25.103)",
+    "kind": "Work",
+    "locator": "PGP 4738; English translation recto lines 16–26"
+  },
+  {
+    "slug": "ben_yiju_letters",
+    "name": "رسالة الجنيزة عن تسلم البضائع والرسوم الجمركية (T-S 24.64)",
+    "kind": "Work",
+    "locator": "PGP 5538; English translation recto lines 14–20"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name.split(' (')[0])});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});

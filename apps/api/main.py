@@ -1255,6 +1255,21 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "damman_riyadh_rail": (
         ("riyadh-dry-port-rail-freight-customs", "Concept", "b7f068b51168d3700d8f685bc7c3795ecc57270d429d288555e6e350577e6d66", "الشبكات اللاحقة", "0f6ad3d2aaae8da9234638e5d232530aadc4c87dc0ec10e1dee2d03421d32d14"),
     ),
+    "saudi_telegraph_network": (
+        ("jeddah-international-wireless-station-decision-1948", "Concept", "66e5e2492c5374546c8f25940f59d51faff88cfea3e5af4fb8431a41ad050baf", "التنظيم", "1f44ad988fcce555330dd5f622cd2b1bf866d06bb3ab9448129471756de604c4"),
+    ),
+    "hejaz_printing_press": (
+        ("umm-al-qura-press-printing-staff-training-egypt", "Concept", "2ae150c0c024faad7e7a888debebc282ff25fbe8aa9a6f0bbb7f135b392cd9ba", "التغير", "710da952af46c4c2dd0579af0e032d5ad56292c08c17c43383ed14e1d0d6f298"),
+    ),
+    "saudi_postage_stamps": (
+        ("hejaz-najd-commemorative-stamp-issue-1930", "Concept", "757e0ae8e99637695dc34fd8fd108c4f99a2861c495e90ec4e5b1f454f0b36bd", "القراءة", "ce902d0a06b70a2e69d73c7ffd00ca3a2cbce9b00d3274959311b764a39eb2a4"),
+    ),
+    "cairo_geniza_indian_ocean": (
+        ("geniza-letter-ts-misc-25-103", "Work", "1fc87eb29643600025ef2a0d2804ddd9961cb089be5eb561ce01647ad0c196e9", "الوثائق", "1dffa8c0b4ba745c4fced1cf55c77f2d8f6b8c42d24608d1e97b85b0bb447ea4"),
+    ),
+    "ben_yiju_letters": (
+        ("geniza-letter-ts-24-64", "Work", "3a4659a6e5ae763152f70ac0b9a3146b9ce2d3478faa78d0911fded4839c2b92", "العلاقات", "3abc0553d02ce2d4f9d97401cb0a88058b5a811736f7b9ee28b3851604b73686"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
