@@ -1296,6 +1296,16 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "hajj_maritime_quarantine": (
         ("kamaran-quarantine-india-hejaz-pilgrimage-governance", "Concept", "293fa0fa7bb424955cbd56edf55e0bb8b9e8a32a5138b4abfda90063328e51f4", "المحطة", "58032bacbba9cf4cc0d6ba15b75f48b93b0887d0c0c11a97c287847de5672919"),
     ),
+    "islamic_astrolabe_history": (
+        ("met-astrolabe-91-1-535a-h", "Artifact", "305467b0843998fbb3009a4570a6468ff89f13e1c7d7c8c8da19511316346519", "المصادر", "7d32d623627ec434f413a50de4c852e24fbb41ea43fe916608f90df8acc7469c"),
+    ),
+    "islamic_sundials": (
+        ("zamzam-historical-sundial-timekeeping", "Concept", "035c26df643d3a44ba00e086b3cac5ca9db5982d97b01b18045bda614c24c5a9", "المبدأ", "ba72e8376e055c408839d62395b5ab962ab9a7fdddf875046c080fd572cb835a"),
+        ("umm-al-qura-first-printed-calendar-1927", "Concept", "68914b661128da43cfa61caf4d64b4c93920ce818ed7862b441ec7e6cd083a7e", "المصادر", "2bdc98e9161e26fa942ef9aa0a8a59162aaec18f684ab8fb273a49b97d967f06"),
+    ),
+    "date_palm_culture": (
+        ("saad-al-suud-seasonal-date-palm-offshoot-planting", "Concept", "1ae34720c1e72d54d8fedb7425586330796e3b25a831c50f9211dae307c96765", "الزراعة", "2eddaeb5780c1d8cb67f022a6167c6936fb64297259078a235af53458f4bc0b5"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

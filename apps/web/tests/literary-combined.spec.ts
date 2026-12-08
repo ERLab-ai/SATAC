@@ -1504,3 +1504,60 @@ test('health history concepts retain institutional and historical quarantine evi
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('astronomy and timekeeping witnesses preserve object and seasonal knowledge context',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "islamic_astrolabe_history",
+    "name": "الأسطرلاب الرسولي المؤرخ إلى 690هـ",
+    "kind": "Artifact",
+    "locator": "Artwork Details; Object Number 91.1.535a–h; audio transcript 6694"
+  },
+  {
+    "slug": "islamic_sundials",
+    "name": "مزولة زمزم وتحديد مواقيت الصلاة",
+    "kind": "Concept",
+    "locator": "Zamzam Hall; sundial dated 1614 and prayer timekeeping"
+  },
+  {
+    "slug": "islamic_sundials",
+    "name": "أول إصدار مطبوع لتقويم أم القرى سنة 1927م",
+    "kind": "Concept",
+    "locator": "تأريخ تقويم أم القرى؛ إصدار 1346هـ/1927م"
+  },
+  {
+    "slug": "date_palm_culture",
+    "name": "طالع سعد السعود وغرس فسائل النخيل",
+    "kind": "Concept",
+    "locator": "طوالع الربيع؛ سعد السعود، غرس فسائل النخيل"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const slug of ["islamic_astrolabe_history","islamic_sundials","date_palm_culture"]){
+  const specs=witnesses.filter(w=>w.slug===slug);
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(specs.length);
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  for(const spec of specs){
+   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+   const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+   await origin.click();
+   const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+   await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+   await card.getByText('مراجع الكيان',{exact:true}).click();
+   await expect(card).toContainText(spec.locator);
+   await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+   await expect(origin).toBeFocused();
+  }
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
