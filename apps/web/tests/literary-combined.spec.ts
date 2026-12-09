@@ -2228,3 +2228,28 @@ test('sample metadata from Al Wajh can be compared in the same recorded campaign
  await expect(card.getByTestId('h3-dated-points').getByRole('status').filter({hasText:'اكتمل فحص هذه الفئة'})).toBeVisible();
  await expect(row).toHaveCount(0);
 });
+
+
+test('coral age witnesses distinguish pooled and individual model ages without calendar or map inference',async({page,request})=>{
+ const slug='raised_coral_terraces';
+ const q=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(q.ok()).toBeTruthy();const data=await q.json();
+ expect(data.knowledge_entities).toHaveLength(3);
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ await links.getByRole('button',{name:/المتوسط المجمع لأعمار المرجان/}).click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('121.5 ± 0.2');
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('ليست عمر عينة منفردة');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await links.getByRole('button',{name:/Duba-03/}).click();
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('121.5 ± 0.8');
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('2σ');
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('لا تُستنتج سنة تقويمية أو هندسة');
+ await card.getByText('مراجع الكيان',{exact:true}).click();
+ await expect(card).toContainText('WZ05_13 DB7');
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await expect(links).toHaveCount(0);
+});

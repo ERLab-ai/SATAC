@@ -1059,6 +1059,11 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
 # These are navigation references, not knowledge claims or a publication prerequisite.
 # The hashes are checked against the recorded research in the disposable D14 regression.
 _ARTICLE_ENTITY_CONTEXTS = {
+    "raised_coral_terraces": (
+        ("coral-age-manaa-2016-pooled", "Concept", "b69120e95c713bc47da2e4cab682899339837df68f4f881ab47760130acefb76", "التأريخ", "fca5d148b0f432cbc60276423d42f755e87380fc75fa3bf03c80a1f07a3602e6"),
+        ("coral-age-pangaea-871477-haql-02", "Concept", "1b8c15dfefc08c3523773e4fa61a37b3ab214418275b64364ce8f4f5ae19b8da", "التأريخ", "fca5d148b0f432cbc60276423d42f755e87380fc75fa3bf03c80a1f07a3602e6"),
+        ("coral-age-pangaea-871477-duba-03", "Concept", "718dc6499e38deecb0b93b829ce2f85f33bf1ccbd5da247043905a2d420f2e76", "التأريخ", "fca5d148b0f432cbc60276423d42f755e87380fc75fa3bf03c80a1f07a3602e6"),
+    ),
     "al_wajh_carbonate_lagoon": (
         ("sampling-pangaea-940746-al-wajh-1", "Event", "8db8d0ad0b7168615d11a5c99f0bec97d19a2d35a8f06309c70b75baaf6db118", "المنهج", "f02864149b6b85e2d2f73426a8dede5ba73816c5ef7db7efb55963b639c5f282"),
         ("sampling-pangaea-940746-al-wajh-2", "Event", "051b717b56af57e7fe3c7a540b2d488efd919c884aaaf1bcdf2b2c30f200c603", "المنهج", "f02864149b6b85e2d2f73426a8dede5ba73816c5ef7db7efb55963b639c5f282"),
