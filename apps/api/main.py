@@ -1370,6 +1370,18 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "bosra_city": (
         ("bosra-nabataean-roman-incorporation-106", "Concept", "2ac1fa11784245fa93c4a4be454d60b3f320f3d3ee541b7942974565904a8aaf", "التحول السياسي", "150c6be119468507d3ded18519a64e237adfc5bcd08ab42bb8ef76aa59d883c4"),
     ),
+    "arabian_platform": (
+        ("arab-formation-late-jurassic-carbonate-evaporite-cycles-1966", "Concept", "b60c9d7c9334852e777c8d9b10c93c03476e3407b11a89571d6a5394ebaa4c80", "المصائد النفطية", "2485d7d05c2af864a1ea14f75a6997506c624a504beab1ef484758cfe7f5eace"),
+    ),
+    "red_sea_rift": (
+        ("saudi-crust-receiver-function-regional-means-2023", "Concept", "e5977de651f9c4f54ec498c07398bc0801facc1dcdefa70bcd9a04350af2d107", "أثر التمدد في القشرة", "5c20839097acc0f31b270e8b8e7be6bd6972c7d75245ba721d861f767cd21db4"),
+    ),
+    "green_arabia": (
+        ("nefud-superimposed-palaeolake-sedimentary-preservation-2021", "Concept", "8c2211b31df4853bd5f0a0e2c679719aa2d35219430725d453ee6283d81fc0d1", "قراءة رواسب البحيرات", "7283ec9b11cc1d1e2d823cbf8f7bf3bb4d8ed09199fcd2fdd4091fe4f21d9d36"),
+    ),
+    "dahna_geography": (
+        ("dahna-arched-sand-belt-connection-description", "Concept", "3060eba19adf9d1bb4dfa6ca92be4867b6ebde111bb2c1cfa3d03c707adb6242", "الاتصال الجغرافي", "6dc492a522f9727039e8b2e6ec376841b008b7bbe969f735783f165991ea66f2"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 

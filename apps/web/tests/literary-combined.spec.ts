@@ -1881,3 +1881,58 @@ test('ancient polity witnesses preserve attributed political and epigraphic cont
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('natural history witnesses preserve study scope and release isolation',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "arabian_platform",
+    "name": "تعاقب الرواسب الكربوناتية والمتبخرات في تكوين العرب",
+    "kind": "Concept",
+    "locator": "Abstract; Jurassic System paragraph; cyclic anhydrite and calcarenite deposits of the Arab Formation"
+  },
+  {
+    "slug": "red_sea_rift",
+    "name": "تقديرات سماكة القشرة الإقليمية باستخدام دوال استقبال الموجات الزلزالية",
+    "kind": "Concept",
+    "locator": "Abstract; 154 stations; mean Moho depths of 29, 35, 37 and 38 km"
+  },
+  {
+    "slug": "green_arabia",
+    "name": "تعاقب رواسب البحيرات القديمة وحفظ الشواهد في النفود",
+    "kind": "Concept",
+    "locator": "Main; paragraphs on stacked palaeolake deposits, fine-grained sediments and dune-mediated preservation"
+  },
+  {
+    "slug": "dahna_geography",
+    "name": "الاتصال الرملي بين النفود الكبير والدهناء والربع الخالي",
+    "kind": "Concept",
+    "locator": "Area of al-Dahna Desert; 1,200-km arched sandbar"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});
