@@ -1372,6 +1372,8 @@ _ARTICLE_ENTITY_CONTEXTS = {
     ),
     "arabian_platform": (
         ("arab-formation-late-jurassic-carbonate-evaporite-cycles-1966", "Concept", "b60c9d7c9334852e777c8d9b10c93c03476e3407b11a89571d6a5394ebaa4c80", "المصائد النفطية", "2485d7d05c2af864a1ea14f75a6997506c624a504beab1ef484758cfe7f5eace"),
+        ("rock-unit-arab-formation", "RockUnit", "e39b476e286c008242f102a454661ff32a91928cf01b0b38b6cc30d8cbd70286", "المصائد النفطية", "2485d7d05c2af864a1ea14f75a6997506c624a504beab1ef484758cfe7f5eace"),
+        ("geologic-age-kimmeridgian-tithonian-window", "Concept", "3161c87345ba304999f04c6ae4eefba65d92d6743b32ced2b1bacbff546f6dde", "المصائد النفطية", "2485d7d05c2af864a1ea14f75a6997506c624a504beab1ef484758cfe7f5eace"),
     ),
     "red_sea_rift": (
         ("saudi-crust-receiver-function-regional-means-2023", "Concept", "e5977de651f9c4f54ec498c07398bc0801facc1dcdefa70bcd9a04350af2d107", "أثر التمدد في القشرة", "5c20839097acc0f31b270e8b8e7be6bd6972c7d75245ba721d861f767cd21db4"),

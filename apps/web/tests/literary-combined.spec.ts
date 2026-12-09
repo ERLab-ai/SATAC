@@ -1917,7 +1917,7 @@ test('natural history witnesses preserve study scope and release isolation',asyn
   const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
   expect(response.ok()).toBeTruthy();
   const data=await response.json();
-  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities).toHaveLength(slug==='arabian_platform'?3:1);
   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
   await page.goto('/?release='+release+'&article='+slug);
   const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
@@ -1973,4 +1973,39 @@ test('article witness card displays the exact published name claim and its evide
  await page.goto('/?release='+base+'&article='+slug);
  await expect(reader.locator('.article-title')).toBeVisible();
  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});
+
+test('Arab Formation age is retrievable without inventing spatial presence',async({page,request})=>{
+ const slug='arabian_platform';
+ const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const data=await response.json();
+ expect(data.knowledge_entities).toHaveLength(3);
+ const rock=data.knowledge_entities.find((x:{kind:string;name:string})=>x.kind==='RockUnit'&&x.name==='تكوين العرب');
+ expect(rock).toBeTruthy();
+ for(const [year,certainty,count] of [['-150000000','possible',1],['-150000000','certain',0],['-163000000','any',0],['2026','any',0]] as const){
+  const res=await request.get('/api/v1/entities/'+rock.entity_id+'/dated-profile',{params:{release,as_of:year,certainty}});
+  expect(res.ok()).toBeTruthy();expect((await res.json()).records).toHaveLength(count);
+ }
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article='+slug);
+ const links=page.getByRole('complementary',{name:'الموسوعة'}).getByTestId('article-knowledge');
+ const origin=links.getByRole('button',{name:/^تكوين العرب /});
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:rock.name,exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'استكشف العلاقات المعرفية'}).click();
+ const age=card.getByRole('region',{name:'عمر الترسيب'}).getByTestId('literary-relation');
+ await expect(age).toContainText('154.8');
+ await age.getByText('السياق والمراجع',{exact:true}).click();
+ await expect(age).toContainText('لا قياس مستقل');
+ await expect(age).toContainText('International Chronostratigraphic Chart');
+ await expect(age).toContainText('Update to Late Triassic');
+ await age.getByRole('button',{name:'نافذة الكيميريدجي والتيثوني',exact:true}).click();
+ await expect(card.getByRole('heading',{name:'نافذة الكيميريدجي والتيثوني',exact:true})).toBeVisible();
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(origin).toBeFocused();
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(page.getByRole('complementary',{name:'الموسوعة'}).locator('.article-title')).toBeVisible();
+ await expect(links).toHaveCount(0);
 });
