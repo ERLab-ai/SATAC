@@ -1917,7 +1917,7 @@ test('natural history witnesses preserve study scope and release isolation',asyn
   const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
   expect(response.ok()).toBeTruthy();
   const data=await response.json();
-  expect(data.knowledge_entities).toHaveLength(slug==='arabian_platform'?3:slug==='red_sea_rift'?2:1);
+  expect(data.knowledge_entities).toHaveLength(slug==='arabian_platform'?3:slug==='red_sea_rift'?3:1);
   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
   await page.goto('/?release='+release+'&article='+slug);
   const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
@@ -1943,7 +1943,7 @@ test('article witness card displays the exact published name claim and its evide
  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
  expect(response.ok()).toBeTruthy();
  const article=await response.json();
- expect(article.knowledge_entities).toHaveLength(2);
+ expect(article.knowledge_entities).toHaveLength(3);
  const link=article.knowledge_entities.find((x:{kind:string})=>x.kind==='Concept');
  expect(link).toBeTruthy();
  const entityResponse=await request.get('/api/v1/entities/'+link.entity_id,{params:{release}});
@@ -2069,7 +2069,7 @@ test('reported earthquake epicenter is retrieved by dated H3 independently of ar
  const res=await request.get('/api/v1/articles/red_sea_rift',{params:{release,include_knowledge_entities:'true'}});
  expect(res.ok()).toBeTruthy();
  const article=await res.json();
- const event=article.knowledge_entities.find((x:{kind:string})=>x.kind==='Event');
+ const event=article.knowledge_entities.find((x:{kind:string;name:string})=>x.kind==='Event'&&x.name.includes('usp000gxa6'));
  expect(event).toBeTruthy();
  const p=await request.get('/api/v1/h3/point',{params:{lon:37.768,lat:25.207,resolution:5}});
  expect(p.ok()).toBeTruthy();const {cell_id}=await p.json();
@@ -2104,7 +2104,7 @@ test('reported earthquake epicenter is retrieved by dated H3 independently of ar
 test('dated H3 witness opens its exact editorial article and returns to the same spatial and temporal query',async({page,request})=>{
  const r=await request.get('/api/v1/articles/red_sea_rift',{params:{release,include_knowledge_entities:'true'}});
  expect(r.ok()).toBeTruthy();const article=await r.json();
- const event=article.knowledge_entities.find((x:{kind:string})=>x.kind==='Event');
+ const event=article.knowledge_entities.find((x:{kind:string;name:string})=>x.kind==='Event'&&x.name.includes('usp000gxa6'));
  expect(event).toBeTruthy();
  const q=await request.get('/api/v1/h3/point',{params:{lon:37.768,lat:25.207,resolution:5}});
  expect(q.ok()).toBeTruthy();const {cell_id}=await q.json();
@@ -2140,4 +2140,28 @@ test('dated H3 witness opens its exact editorial article and returns to the same
  await expect(row).toHaveCount(1);
  await expect.poll(()=>{const u=new URL(page.url());return [u.searchParams.get('release'),u.searchParams.get('cell'),u.searchParams.get('as_of'),u.searchParams.get('certainty')];}).toEqual([release,cell_id,'2009','certain']);
  await expect(card.getByLabel('عدسة معرفة H3')).toHaveValue('all');
+});
+
+test('compare two separately catalogued Red Sea epicenters in a common period without inferring change',async({page,request})=>{
+ const getCell=async(lon:number,lat:number)=>{
+  const q=await request.get('/api/v1/h3/point',{params:{lon,lat,resolution:5}});
+  expect(q.ok()).toBeTruthy();return (await q.json()).cell_id;
+ };
+ const west=await getCell(36.499,25.203),east=await getCell(37.768,25.207);
+ expect(west).not.toBe(east);
+ const query='?view=h3&release='+release+'&cell='+west+'&from=1979&to=2009&certainty=certain&compare_cell='+east;
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/'+query);
+ const comparison=page.getByTestId('h3-dated-comparison');
+ const left=comparison.getByTestId('h3-comparison-left'),right=comparison.getByTestId('h3-comparison-right');
+ await expect(left.getByTestId('h3-dated-record').filter({hasText:'usp00010vz'})).toContainText('1979-05-25 17:10:56 UTC');
+ await expect(right.getByTestId('h3-dated-record').filter({hasText:'usp000gxa6'})).toContainText('2009-05-19 06:38:32 UTC');
+ await expect(left.getByTestId('h3-dated-record').filter({hasText:'usp000gxa6'})).toHaveCount(0);
+ await expect(right.getByTestId('h3-dated-record').filter({hasText:'usp00010vz'})).toHaveCount(0);
+ await expect(left).toContainText('4.7 mb');
+ await expect(right).toContainText('4.9 mwc');
+ await expect(comparison).toContainText('عدم التطابق ليس دليلًا على الغياب أو الزوال');
+ await page.goto('/'+query.replace(release,base));
+ await expect(comparison.getByTestId('h3-comparison-status')).toBeVisible();
+ await expect(comparison.getByTestId('h3-dated-record').filter({hasText:/usp00010vz|usp000gxa6/})).toHaveCount(0);
 });

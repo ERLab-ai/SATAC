@@ -42,9 +42,12 @@ def association_specs():
 
 
 def stage(conn):
-    """Attach only the recorded point/time and separately scoped context; replay safely."""
+    return stage_event_report(conn, report())
+
+
+def stage_event_report(conn, r):
+    """Attach a validated catalog event's point/time and scoped context; replay safely."""
     from pipelines.import_genesis_places import uid
-    r = report()
     c, = r["claims"]
     cid = uid("literary-claim:" + c["subject"] + ":NAME:ar")
     vid = uid("literary-version:" + str(cid) + ":" + digest(c))
