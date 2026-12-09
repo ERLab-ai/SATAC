@@ -45,7 +45,7 @@ def stage(conn):
     return stage_event_report(conn, report())
 
 
-def stage_event_report(conn, r):
+def stage_event_report(conn, r, *, point_id_prefix="earthquake-point:"):
     """Attach a validated catalog event's point/time and scoped context; replay safely."""
     from pipelines.import_genesis_places import uid
     c, = r["claims"]
@@ -54,7 +54,7 @@ def stage_event_report(conn, r):
     t = tuple(c["temporal"][k] for k in TEMPORAL_FIELDS)
     g = c["geometry"]
     expected = (g["role"], *g["coordinates"], g["precision_label"], g["derivation"], None, False)
-    gid = uid("earthquake-point:" + str(vid))
+    gid = uid(point_id_prefix + str(vid))
     tq = "SELECT " + ",".join(TEMPORAL_FIELDS) + " FROM knowledge.temporal_extent WHERE version_id=%s"
     gq = """SELECT role,public.ST_X(geom),public.ST_Y(geom),precision_label,derivation,uncertainty_m,restricted
             FROM knowledge.geometry_attestation WHERE version_id=%s ORDER BY id"""

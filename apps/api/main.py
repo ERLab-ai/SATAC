@@ -1059,6 +1059,11 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
 # These are navigation references, not knowledge claims or a publication prerequisite.
 # The hashes are checked against the recorded research in the disposable D14 regression.
 _ARTICLE_ENTITY_CONTEXTS = {
+    "al_wajh_carbonate_lagoon": (
+        ("sampling-pangaea-940746-al-wajh-1", "Event", "8db8d0ad0b7168615d11a5c99f0bec97d19a2d35a8f06309c70b75baaf6db118", "المنهج", "f02864149b6b85e2d2f73426a8dede5ba73816c5ef7db7efb55963b639c5f282"),
+        ("sampling-pangaea-940746-al-wajh-2", "Event", "051b717b56af57e7fe3c7a540b2d488efd919c884aaaf1bcdf2b2c30f200c603", "المنهج", "f02864149b6b85e2d2f73426a8dede5ba73816c5ef7db7efb55963b639c5f282"),
+        ("sampling-pangaea-940746-al-wajh-3", "Event", "e67523b3d8655515d8c82cbf2b81d65e00ae2078ef675f178b41caba1b07c368", "المنهج", "f02864149b6b85e2d2f73426a8dede5ba73816c5ef7db7efb55963b639c5f282"),
+    ),
     "hajr_yamama": (
         ("asha-maymun", "Person", "ed75996b20dad799ed75ef6b0c6d7c4312ec0c4b8078422b49745ac93e169551", "الأعشى ومعلقة ودّع هريرة", "6bbbb2be2dcdf5d1592caf6d4c4c3d4d2119c97df5893cbcb0e28801c07779f7"),
         ("asha-waddi-hurayra", "Work", "b0efd88ade02e27047dd1c5eaa6525f77788b57478215cc4814f1c7c62a6b747", "الأعشى ومعلقة ودّع هريرة", "6bbbb2be2dcdf5d1592caf6d4c4c3d4d2119c97df5893cbcb0e28801c07779f7"),

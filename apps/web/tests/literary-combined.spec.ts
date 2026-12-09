@@ -2200,3 +2200,31 @@ test('choose a separate dated point from the shared article without a direct com
  await expect(targets.getByRole('status')).toContainText('لا توجد شواهد مقارنة مطابقة');
  await expect(candidate).toHaveCount(0);
 });
+
+
+test('sample metadata from Al Wajh can be compared in the same recorded campaign year',async({page,request})=>{
+ const article=await request.get('/api/v1/articles/al_wajh_carbonate_lagoon',{params:{release,include_knowledge_entities:'true'}});
+ expect(article.ok()).toBeTruthy();const data=await article.json();
+ expect(data.knowledge_entities).toHaveLength(3);
+ const a=await request.get('/api/v1/h3/point',{params:{lon:36.718030,lat:25.575843,resolution:8}});
+ expect(a.ok()).toBeTruthy();const {cell_id}=await a.json();
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&as_of=2019&certainty=certain');
+ const card=page.getByTestId('h3-place-card');
+ const row=card.getByTestId('h3-dated-points').getByTestId('h3-dated-record').filter({hasText:'Al_Wajh_1'});
+ await expect(row).toHaveCount(1);
+ await expect(row).toContainText('لم تُسترجع قياسات الكربون');
+ await row.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click();
+ const targets=row.getByTestId('h3-witness-comparison-targets');
+ await targets.getByRole('button',{name:'استكشف شواهد المقارنة من المقال'}).click();
+ await expect(targets.getByRole('button',{name:/قارن مع.*Al_Wajh_2/})).toBeVisible();
+ await expect(targets.getByRole('button',{name:/قارن مع.*Al_Wajh_3/})).toBeVisible();
+ await targets.getByRole('button',{name:/قارن مع.*Al_Wajh_2/}).click();
+ const comparison=card.getByTestId('h3-dated-comparison');
+ await expect(comparison.getByTestId('h3-comparison-left')).toContainText('Al_Wajh_1');
+ await expect(comparison.getByTestId('h3-comparison-right')).toContainText('Al_Wajh_2');
+ await expect(comparison).toContainText('عدم التطابق ليس دليلًا على الغياب أو الزوال');
+ await page.goto('/?view=h3&release='+base+'&cell='+cell_id+'&as_of=2019&certainty=certain');
+ await expect(card.getByTestId('h3-dated-points').getByRole('status').filter({hasText:'اكتمل فحص هذه الفئة'})).toBeVisible();
+ await expect(row).toHaveCount(0);
+});
