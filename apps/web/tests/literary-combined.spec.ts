@@ -2165,3 +2165,38 @@ test('compare two separately catalogued Red Sea epicenters in a common period wi
  await expect(comparison.getByTestId('h3-comparison-status')).toBeVisible();
  await expect(comparison.getByTestId('h3-dated-record').filter({hasText:/usp00010vz|usp000gxa6/})).toHaveCount(0);
 });
+
+
+test('choose a separate dated point from the shared article without a direct comparison URL',async({page,request})=>{
+ const cell=async(lon:number,lat:number)=>{
+  const q=await request.get('/api/v1/h3/point',{params:{lon,lat,resolution:5}});
+  expect(q.ok()).toBeTruthy();return (await q.json()).cell_id;
+ };
+ const west=await cell(36.499,25.203),east=await cell(37.768,25.207);
+ let requests=0;
+ page.on('request',r=>{if(new URL(r.url()).searchParams.has('point_comparison_cell'))requests++;});
+ await page.setViewportSize({width:390,height:844});
+ const query='/?view=h3&release='+release+'&cell='+west+'&from=1979&to=2009&certainty=certain';
+ await page.goto(query);
+ const card=page.getByTestId('h3-place-card'),row=card.getByTestId('h3-dated-points').getByTestId('h3-dated-record').filter({hasText:'usp00010vz'});
+ await row.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click();
+ const targets=row.getByTestId('h3-witness-comparison-targets');
+ await expect(targets).toBeVisible();expect(requests).toBe(0);
+ const toggle=targets.getByRole('button',{name:'استكشف شواهد المقارنة من المقال'});
+ await toggle.click();
+ const candidate=targets.getByRole('button',{name:/قارن مع.*usp000gxa6/});
+ await expect(candidate).toBeVisible();expect(requests).toBe(1);
+ await expect(targets).toContainText('الاشتراك التحريري ليس دليلًا على علاقة علمية');
+ await candidate.click();
+ const comparison=card.getByTestId('h3-dated-comparison');
+ await expect(comparison.getByTestId('h3-comparison-left')).toContainText('usp00010vz');
+ await expect(comparison.getByTestId('h3-comparison-right')).toContainText('usp000gxa6');
+ await expect.poll(()=>{const u=new URL(page.url());return ['release','cell','from','to','certainty','compare_cell'].map(k=>u.searchParams.get(k));}).toEqual([release,west,'1979','2009','certain',east]);
+ await page.reload();
+ await expect(comparison.getByTestId('h3-comparison-right')).toContainText('usp000gxa6');
+ await page.goto('/?view=h3&release='+release+'&cell='+west+'&as_of=1979&certainty=certain');
+ await row.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click();
+ await toggle.click();
+ await expect(targets.getByRole('status')).toContainText('لا توجد شواهد مقارنة مطابقة');
+ await expect(candidate).toHaveCount(0);
+});

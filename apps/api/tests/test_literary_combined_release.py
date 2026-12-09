@@ -858,6 +858,25 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 self.assertEqual(set(pair["shared_observed_version_ids"])&{v79,v09},set())
                 self.assertFalse(pair["local_presence_asserted"])
                 self.assertFalse(pair["historical_change_asserted"])
+                # Discovery targets are exact released names and independent points.
+                claim_path="/api/v1/claims/"+quake79_name["claim_id"]
+                params={"point_comparison_cell":west,"from":"1979","to":"2009","certainty":"certain"}
+                candidates=get(claim_path,**params)["point_comparison"]
+                self.assertEqual(candidates["source_version_id"],v79)
+                self.assertEqual(candidates["role"],"shared_editorial_context_and_dated_point_only")
+                self.assertFalse(candidates["local_presence_asserted"])
+                self.assertTrue(candidates["complete"])
+                self.assertEqual([(x["name_version_id"],x["cell_id"],x["coordinates"]) for x in candidates["targets"]],
+                                 [(v09,east,[37.768,25.207])])
+                reverse_targets=get("/api/v1/claims/"+quake_name["claim_id"],
+                                    **{**params,"point_comparison_cell":east})["point_comparison"]["targets"]
+                self.assertEqual([(x["name_version_id"],x["cell_id"]) for x in reverse_targets],[(v79,west)])
+                self.assertEqual(get(claim_path,point_comparison_cell=west,as_of="1979")["point_comparison"]["targets"],[])
+                self.assertEqual(get(claim_path,point_comparison_cell=east,as_of="1979")["point_comparison"]["targets"],[])
+                self.assertEqual(get(claim_path,point_comparison_cell=east,**{"from":"1979","to":"2009"})["point_comparison"]["targets"],[])
+                get(claim_path,BASE,status=404,**params)
+                get(claim_path,status=422,point_comparison_cell=west)
+                get(claim_path,status=422,point_comparison_cell="invalid",as_of="1979")
                 time_pair=get(path+"/dated-comparison",as_of="1979",compare_as_of="2009",limit=50)
                 self.assertEqual(selected(time_pair["left"]),{v79})
                 self.assertEqual(selected(time_pair["right"]),set())

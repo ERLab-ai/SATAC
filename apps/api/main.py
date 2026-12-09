@@ -300,7 +300,19 @@ def releases(after: UUID | None = None, limit: int = Query(50,ge=1,le=200)):
 
 
 @app.get("/api/v1/claims/{claim_id}")
-def claim(claim_id: UUID, release: UUID | None = None, include_article_contexts: bool=False):
+def claim(claim_id: UUID, release: UUID | None = None, include_article_contexts: bool=False,
+          point_comparison_cell: str | None=Query(None,max_length=15),
+          as_of: str | None=Query(None,max_length=32),
+          start: str | None=Query(None,alias="from",max_length=32),
+          end: str | None=Query(None,alias="to",max_length=32),
+          certainty: Literal["any","possible","certain"]="any"):
+    bounds=None
+    if point_comparison_cell is not None:
+        if release is None:
+            raise HTTPException(422,"comparison_requires_release")
+        bounds=time_range(as_of,start,end,certainty)
+        if bounds is None:
+            raise HTTPException(422,"time_required")
     with reader() as conn:
         rid=resolve_release(conn,release)
         row=conn.execute("SELECT payload::text AS raw FROM public_read.release_claims WHERE release_id=%s AND payload->>'claim_id'=%s",(rid,str(claim_id))).fetchone()
@@ -308,9 +320,14 @@ def claim(claim_id: UUID, release: UUID | None = None, include_article_contexts:
             raise HTTPException(404,"claim_not_found")
         payload=decode_payload(row["raw"])
         result={"release_id":str(rid),"claim":payload}
-        if include_article_contexts:
-            result["article_contexts"]=_claim_article_contexts(conn,rid,payload)
-            result["article_contexts_role"]="editorial_context_only"
+        if include_article_contexts or point_comparison_cell is not None:
+            contexts=_claim_article_contexts(conn,rid,payload)
+            if include_article_contexts:
+                result["article_contexts"]=contexts
+                result["article_contexts_role"]="editorial_context_only"
+            if point_comparison_cell is not None:
+                result["point_comparison"]=_claim_point_comparison(conn,rid,payload,contexts,
+                    point_comparison_cell,bounds,certainty,as_of,start,end)
         return result
 
 
@@ -1429,6 +1446,80 @@ def _claim_article_contexts(conn, rid, payload):
                                "section": link["section"], "entity_id": link["entity_id"],
                                "name_version_id": link["name_version_id"]})
     return result
+
+
+def _claim_point_comparison(conn,rid,payload,contexts,cell,bounds,certainty,as_of,start,end):
+    """Opt-in candidates from shared editorial articles and exact public NAME points.
+    No article anchor, inferred local presence, or semantic equivalence. The
+    actual comparison remains a separate bounded H3 query for both cells.
+    """
+    try:
+        from pipelines.h3_foundation import valid_cell,cell_info,point_cell,load_spec
+        load_spec()
+        resolution=cell_info(valid_cell(cell),0)["resolution"]
+    except (ImportError,OSError):
+        raise HTTPException(503,"grid_unavailable") from None
+    except ValueError:
+        raise HTTPException(422,"invalid_h3_cell") from None
+    response={"source_cell":cell,"resolution":resolution,"source_version_id":payload["version_id"],
+              "as_of":as_of,"from":start,"to":end,"certainty":certainty,
+              "role":"shared_editorial_context_and_dated_point_only",
+              "local_presence_asserted":False,"historical_change_asserted":False,
+              "complete":True,"candidate_limit":20,"targets":[]}
+    if not contexts:
+        return response
+    slugs=sorted({x["article_id"] for x in contexts})
+    articles=conn.execute("""SELECT article FROM public_read.articles
+        WHERE release_id=%s AND article->>'id'=ANY(%s::text[])
+        ORDER BY article->>'id'""",(rid,slugs)).fetchall()
+    links={}
+    for row in articles:
+        article=row["article"]
+        for link in _article_knowledge_entities(conn,rid,article):
+            if link["entity_id"]!=payload["subject_id"]:
+                links.setdefault(link["name_version_id"],{**link,
+                    "article_id":article["id"],"title":article["title"]})
+    versions=sorted(links)
+    response["complete"]=len(versions)<=response["candidate_limit"]
+    versions=versions[:response["candidate_limit"]]
+    if not versions:
+        return response
+    # The source and target must match the same existing temporal predicate.
+    rows=conn.execute("""SELECT payload::text AS raw FROM public_read.release_claims
+        WHERE release_id=%s AND version_id=ANY(%s)
+          AND payload->>'predicate'='NAME'
+          AND public_read.temporal_match(payload->'temporal',%s,%s)=ANY(%s::text[])""",
+        (rid,[UUID(v) for v in [payload["version_id"],*versions]],*bounds,
+         ["possible","certain"] if certainty=="any" else [certainty])).fetchall()
+    matched={p["version_id"]:p for p in (decode_payload(row["raw"]) for row in rows)}
+
+    def point(p):
+        # A single direct public point only; do not select arbitrarily from
+        # multiple location attestations or convert other geometries to points.
+        locations=[g for g in p.get("geometries",[]) if g.get("role")=="location"]
+        if len(locations)!=1 or locations[0].get("geometry",{}).get("type")!="Point":
+            return None
+        return locations[0]["geometry"].get("coordinates")
+    if not H3_SLOTS.acquire(blocking=False):
+        raise HTTPException(503,"grid_busy")
+    try:
+        source=matched.get(payload["version_id"])
+        if not source or point(source) is None or point_cell(point(source),resolution)!=cell:
+            return response
+        for vid in versions:
+            target=matched.get(vid)
+            link=links[vid]
+            if not target or target["subject_id"]!=link["entity_id"] or point(target) is None:
+                continue
+            coords=point(target)
+            other=point_cell(coords,resolution)
+            if other==cell:
+                continue
+            response["targets"].append({**link,"cell_id":other,"coordinates":coords,
+                "temporal":target["temporal"]["original_text"]})
+    finally:
+        H3_SLOTS.release()
+    return response
 
 
 def _article_knowledge_entities(conn, rid, article):
