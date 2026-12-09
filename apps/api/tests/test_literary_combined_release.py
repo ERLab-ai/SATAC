@@ -7,7 +7,7 @@ from uuid import UUID, uuid4
 import psycopg
 from psycopg.conninfo import conninfo_to_dict
 from fastapi.testclient import TestClient
-from apps.api.main import app, _ARTICLE_ENTITY_CONTEXTS, _article_knowledge_entities, query_claims
+from apps.api.main import app, _ARTICLE_ENTITY_CONTEXTS, _article_knowledge_entities, _claim_article_contexts, query_claims
 from psycopg.rows import dict_row
 from pipelines.literary_epigraphic_entities import stage as stage_entities, candidate_report, MANIFEST
 from pipelines.stage_h3_domestic_enrichment import stage as stage_article
@@ -567,7 +567,12 @@ class CombinedLiteraryRelease(unittest.TestCase):
                     selected_name = next(n for n in entity["names"]
                                          if n["version_id"] == link["name_version_id"] and n["name"] == link["name"])
                     if slug in witness_contexts:
-                        claim = get("/api/v1/claims/" + selected_name["claim_id"])["claim"]
+                        response = get("/api/v1/claims/" + selected_name["claim_id"], include_article_contexts="true")
+                        claim = response["claim"]
+                        self.assertEqual(response["article_contexts_role"],"editorial_context_only")
+                        self.assertEqual(response["article_contexts"],[{
+                            "article_id":slug,"title":row["article"]["title"],"section":link["section"],
+                            "entity_id":eid,"name_version_id":link["name_version_id"]}])
                         self.assertEqual(claim["claim_id"], selected_name["claim_id"])
                         self.assertEqual(claim["version_id"], link["name_version_id"])
                         self.assertEqual(claim["subject_id"], eid)
