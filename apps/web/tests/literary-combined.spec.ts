@@ -1936,3 +1936,41 @@ test('natural history witnesses preserve study scope and release isolation',asyn
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('article witness card displays the exact published name claim and its evidence',async({page,request})=>{
+ const slug='red_sea_rift';
+ const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(response.ok()).toBeTruthy();
+ const article=await response.json();
+ expect(article.knowledge_entities).toHaveLength(1);
+ const link=article.knowledge_entities[0];
+ const entityResponse=await request.get('/api/v1/entities/'+link.entity_id,{params:{release}});
+ expect(entityResponse.ok()).toBeTruthy();
+ const entity=await entityResponse.json();
+ const selected=entity.names.find((n:{version_id:string})=>n.version_id===link.name_version_id);
+ expect(selected).toBeTruthy();
+ const claimResponse=await request.get('/api/v1/claims/'+selected.claim_id,{params:{release}});
+ expect(claimResponse.ok()).toBeTruthy();
+ const actual=await claimResponse.json();
+ expect(actual.claim.version_id).toBe(link.name_version_id);
+ expect(actual.claim.scientific_note).toContain('154 محطة');
+ expect(actual.claim.references[0].stance).toBe('supports');
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ const origin=links.getByRole('button',{name:new RegExp('^'+link.name)});
+ await origin.click();
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(card.getByRole('heading',{name:link.name,exact:true})).toBeFocused();
+ await expect(card).toContainText(link.section);
+ await expect(card.getByTestId('article-knowledge-note')).toContainText(actual.claim.scientific_note);
+ await card.getByText('مراجع الكيان',{exact:true}).click();
+ await expect(card).toContainText(actual.claim.references[0].locator);
+ await expect(card).toContainText('صلة المرجع: يدعم الادعاء');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await expect(origin).toBeFocused();
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+});

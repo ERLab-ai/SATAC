@@ -50,8 +50,9 @@ jobs:
   database:
     runs-on: ubuntu-24.04
     # Full functional, browser, paired scale and access regressions can exceed 20 min.
-    # Only the job budget changes; SQL deadlines and benchmark targets are unchanged.
-    timeout-minutes: 40
+    # D20-a: #656 reached the 40-minute budget after successful reader/scale tests.
+    # Allow remaining access regressions and artifact upload; SQL deadlines and targets unchanged.
+    timeout-minutes: 50
     services:
       db:
         image: postgis/postgis:16-3.4@sha256:44126d872ac91993766c341e369c539e8196614321765d36a6f1bab0419a5fa5

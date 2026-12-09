@@ -518,6 +518,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
             self.assertEqual(sum(len(v) for v in expected.values()),151)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
+            witness_contexts = set(physical_specs()) | set(watershed_specs()) | set(landscape_specs()) | set(ancient_specs()) | set(polity_specs()) | set(nathistory_specs())
             for slug, names in expected.items():
                 row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
                 self.assertEqual(row["release_id"], str(RELEASE))
@@ -545,8 +546,16 @@ class CombinedLiteraryRelease(unittest.TestCase):
                     eid = link["entity_id"]
                     entity = get("/api/v1/entities/" + eid)
                     self.assertEqual(entity["kind"], link["kind"])
-                    self.assertTrue(any(n["version_id"] == link["name_version_id"] and n["name"] == link["name"]
-                                        for n in entity["names"]))
+                    selected_name = next(n for n in entity["names"]
+                                         if n["version_id"] == link["name_version_id"] and n["name"] == link["name"])
+                    if slug in witness_contexts:
+                        claim = get("/api/v1/claims/" + selected_name["claim_id"])["claim"]
+                        self.assertEqual(claim["claim_id"], selected_name["claim_id"])
+                        self.assertEqual(claim["version_id"], link["name_version_id"])
+                        self.assertEqual(claim["subject_id"], eid)
+                        self.assertEqual(claim["predicate"], "NAME")
+                        self.assertTrue(claim["scientific_note"])
+                        self.assertTrue(claim["references"])
                     get("/api/v1/entities/" + eid, BASE, status=404)
                     self.assertIn(eid, {r["entity_id"] for r in get("/api/v1/search", q=link["name"],
                                   type=link["kind"])["results"]})
