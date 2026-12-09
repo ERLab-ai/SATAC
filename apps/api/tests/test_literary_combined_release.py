@@ -775,6 +775,12 @@ class CombinedLiteraryRelease(unittest.TestCase):
             reverse=get("/api/v1/claims/"+quake_name["claim_id"],include_article_contexts="true")
             self.assertEqual(reverse["claim"],quake_claim)
             self.assertEqual(reverse["article_contexts_role"],"editorial_context_only")
+            conn.execute("SET LOCAL ROLE satac_reader")
+            with conn.cursor(row_factory=dict_row) as rd:
+                for field in ("version_id","subject_id","claim_id"):
+                    self.assertEqual(_claim_article_contexts(rd,RELEASE,{**quake_claim,field:str(uuid4())}),[])
+                self.assertEqual(_claim_article_contexts(rd,BASE,quake_claim),[])
+            conn.execute("RESET ROLE")
             quake_article=get("/api/v1/articles/red_sea_rift",include_knowledge_entities="true")
             self.assertEqual(reverse["article_contexts"],[{
                 "article_id":"red_sea_rift","title":quake_article["article"]["title"],

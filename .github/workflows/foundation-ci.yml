@@ -29,6 +29,7 @@ jobs:
           python -m pipelines.audit_article_catalog
           python -m pipelines.audit_editorial_contexts
           python -m pipelines.audit_d19_witnesses
+          python -m pipelines.audit_d20_integration
       - name: Spatial foundation candidate inventory
         run: python -m pipelines.audit_spatial_foundation
       - name: Knowledge definition and spatial reference index
