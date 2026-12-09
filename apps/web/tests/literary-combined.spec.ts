@@ -1826,3 +1826,58 @@ test('ancient civilization witnesses retain material and script context',async({
   await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
  }
 });
+
+
+test('ancient polity witnesses preserve attributed political and epigraphic context',async({page,request})=>{
+ test.setTimeout(180000);
+ const witnesses=[
+  {
+    "slug": "qedar_polity",
+    "name": "معاهدة أبي ياتع مع آشور في سياق العلاقات القيدارية",
+    "kind": "Concept",
+    "locator": "Chapter 16, p. 305; reference to SAA 2, no. 10"
+  },
+  {
+    "slug": "arabian_queens",
+    "name": "لقب ملكة العرب في النصوص الآشورية وحدود دلالته",
+    "kind": "Concept",
+    "locator": "Abstract, paragraphs 1–3; title and source perspective"
+  },
+  {
+    "slug": "minaic_dedan",
+    "name": "النقوش المعينية في دادان والحِجر بوصفها شواهد اتصال تجاري",
+    "kind": "Concept",
+    "locator": "Indexed publisher HTML paragraph; Minaic epigraphic evidence in Dedan, Hegra and Egypt"
+  },
+  {
+    "slug": "bosra_city",
+    "name": "انتقال بصرى من المجال النبطي إلى الإدارة الرومانية",
+    "kind": "Concept",
+    "locator": "Outstanding Universal Value; Brief synthesis; Nabataean phase and AD 106"
+  }
+];
+ await page.setViewportSize({width:390,height:844});
+ for(const spec of witnesses){
+  const slug=spec.slug;
+  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+  expect(response.ok()).toBeTruthy();
+  const data=await response.json();
+  expect(data.knowledge_entities).toHaveLength(1);
+  expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
+  await page.goto('/?release='+release+'&article='+slug);
+  const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+  await expect(reader.locator('.article-title')).toHaveText(data.article.title);
+  const origin=links.getByRole('button',{name:new RegExp('^'+spec.name)});
+  await origin.click();
+  const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+  await expect(card.getByRole('heading',{name:spec.name,exact:true})).toBeVisible();
+  await card.getByText('مراجع الكيان',{exact:true}).click();
+  await expect(card).toContainText(spec.locator);
+  await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+  await expect(origin).toBeFocused();
+  await expect.poll(()=>new URL(page.url()).searchParams.get('release')).toBe(release);
+  await page.goto('/?release='+base+'&article='+slug);
+  await expect(reader.locator('.article-title')).toBeVisible();
+  await expect(reader.getByTestId('article-knowledge')).toHaveCount(0);
+ }
+});

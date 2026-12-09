@@ -46,6 +46,7 @@ from pipelines.physical_environment_witnesses import stage as stage_physical, re
 from pipelines.watershed_coastal_ecology_witnesses import stage as stage_watershed, report as watershed_report, association_specs as watershed_specs
 from pipelines.landscape_prehistory_witnesses import stage as stage_landscape, report as landscape_report, association_specs as landscape_specs
 from pipelines.ancient_civilization_witnesses import stage as stage_ancient, report as ancient_report, association_specs as ancient_specs
+from pipelines.ancient_polity_witnesses import stage as stage_polity, report as polity_report, association_specs as polity_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -148,15 +149,18 @@ class CombinedLiteraryRelease(unittest.TestCase):
         for slug,specs in ancient_specs().items():
             self.assertNotIn(slug,contexts)
             contexts[slug]=specs
+        for slug,specs in polity_specs().items():
+            self.assertNotIn(slug,contexts)
+            contexts[slug]=specs
         self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
-        self.assertEqual(sum(len(v) for v in contexts.values()),138)
+        self.assertEqual(sum(len(v) for v in contexts.values()),142)
         runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
         runs.extend([{"article_id":"farasan_biosphere","seed_id":"farasan-habitats"},
                      {"article_id":"arabian_wolf_genetics","seed_id":"wolf-fauna"}])
         self.assertEqual(len({r["article_id"] for r in runs}),9)
-        retained_contexts=set(biodiversity_specs()) | set(deep_history_specs()) | set(diplomatic_specs()) | set(pilgrimage_specs()) | set(station_specs()) | set(maritime_specs()) | set(sea_witness_specs()) | set(sea_archaeology_specs()) | set(commodity_specs()) | set(economic_specs()) | set(urban_oasis_specs()) | set(resource_specs()) | set(craft_specs()) | set(mining_specs()) | set(transport_specs()) | set(communication_specs()) | set(education_specs()) | set(health_specs()) | set(astronomy_specs()) | set(cartography_specs()) | set(physical_specs()) | set(watershed_specs()) | set(landscape_specs()) | set(ancient_specs())
+        retained_contexts=set(biodiversity_specs()) | set(deep_history_specs()) | set(diplomatic_specs()) | set(pilgrimage_specs()) | set(station_specs()) | set(maritime_specs()) | set(sea_witness_specs()) | set(sea_archaeology_specs()) | set(commodity_specs()) | set(economic_specs()) | set(urban_oasis_specs()) | set(resource_specs()) | set(craft_specs()) | set(mining_specs()) | set(transport_specs()) | set(communication_specs()) | set(education_specs()) | set(health_specs()) | set(astronomy_specs()) | set(cartography_specs()) | set(physical_specs()) | set(watershed_specs()) | set(landscape_specs()) | set(ancient_specs()) | set(polity_specs())
         runs.extend({"article_id":slug,"seed_id":None} for slug in sorted(retained_contexts))
-        self.assertEqual(len({r["article_id"] for r in runs}),89)
+        self.assertEqual(len({r["article_id"] for r in runs}),93)
         with psycopg.connect(os.environ["SATAC_ADMIN_TEST_DSN"]) as conn:
             self.assertEqual(conn.execute("SELECT current_database()").fetchone()[0], DB)
             prior = conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0]
@@ -430,6 +434,12 @@ class CombinedLiteraryRelease(unittest.TestCase):
             ids.update(ancient["entities"])
             versions.extend(UUID(v) for v in ancient["staged_versions"])
             self.assertEqual(len(set(versions)),166)
+            polity=stage_polity(conn)
+            self.assertEqual(polity,stage_polity(conn))
+            self.assertFalse(set(ids)&set(polity["entities"]))
+            ids.update(polity["entities"])
+            versions.extend(UUID(v) for v in polity["staged_versions"])
+            self.assertEqual(len(set(versions)),170)
             rock=ids['rock-unit-tuwaiq-limestone']
             age=ids['geologic-age-callovian']
             for subject,obj in ((concept,age),(rock,scope),(rock,rock)):
@@ -444,7 +454,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 166)
+            self.assertEqual(len(set(members)), len(base_members) + 170)
             original_network=get("/api/v1/editorial-network",BASE)
             self.assertEqual(len(original_network["journeys"]),8)
             # Original archive lacks the new library and literary sections.
@@ -463,7 +473,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
             members+=editorial_versions
-            self.assertEqual(len(set(members)),len(base_members)+170)
+            self.assertEqual(len(set(members)),len(base_members)+174)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -493,10 +503,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
-            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"] if c["predicate"]=="NAME"}
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"]+polity_report()["claims"] if c["predicate"]=="NAME"}
             for slug,specs in contexts.items():
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
-            self.assertEqual(sum(len(v) for v in expected.values()),143)
+            self.assertEqual(sum(len(v) for v in expected.values()),147)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
             for slug, names in expected.items():
                 row = get("/api/v1/articles/" + slug, include_knowledge_entities="true")
@@ -567,7 +577,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             inc=get("/api/v1/relations",entity_id=ids["murayghan-3"],predicate="ATTESTED_BY",direction="in")["claims"]
             self.assertEqual(inc,[c for c in out if c["object_id"]==ids["murayghan-3"]])
             self.assertEqual(get("/api/v1/relations",entity_id=ids["murayghan-2"],predicate="ATTESTED_BY")["claims"],[])
-            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+[c for c in stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"] if c["predicate"]=="NAME"]:
+            for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+[c for c in stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"]+polity_report()["claims"] if c["predicate"]=="NAME"]:
                 eid=ids[c["subject"]]
                 if c["predicate"]=="NAME":
                     row=get("/api/v1/entities/"+eid,include_text_excerpts="true",include_text_readings="true")
@@ -735,7 +745,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertFalse(conn.execute("SELECT 1 FROM knowledge.legacy_crosswalk WHERE entity_id=%s",(route,)).fetchone())
             # Station-specific locators are part of the recorded evidence;
             # verify the real released NAME claims before the reader rehearsal.
-            for c in station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"]:
+            for c in station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"]+polity_report()["claims"]:
                 entity=get("/api/v1/entities/"+ids[c["subject"]])
                 claim=get("/api/v1/claims/"+entity["names"][0]["claim_id"])["claim"]
                 self.assertIn(c["locator"],{e["locator"] for e in claim["references"]})

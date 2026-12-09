@@ -1358,6 +1358,18 @@ _ARTICLE_ENTITY_CONTEXTS = {
     "najran_ukhdud": (
         ("ukhdud-musnad-inscription-discovery-2023", "Concept", "6e958418d7f5506cf2bbecb603b974c27f330b39f006dc1b3210a4c8eba5fd50", "النقوش الجنوبية", "57b7cab25d93d8e86269d1f2393c057268223aacfbb94067fbcfca956b139ba9"),
     ),
+    "qedar_polity": (
+        ("qedar-assyrian-treaty-abiyate-saa2-10", "Concept", "75e1c0f3889b633b36b1e44a7b199c25d85afe43a0f873bf681f6ac27d90a378", "العلاقات السياسية", "6ab80e266cd9951b5cf64de8ec38afa06cf9170dea51f513fee8667154b39dfb"),
+    ),
+    "arabian_queens": (
+        ("arabian-queens-neo-assyrian-title-source-criticism", "Concept", "4ad5b706db9781f582a6f810c58998f3055be73ef96e41bf231ca6cb2d152698", "لغة المصدر", "2852e31ddca2331a8613ddb3d23895d047113b174b796e76618f66e813611043"),
+    ),
+    "minaic_dedan": (
+        ("minaic-inscriptions-dedan-hegra-trade-context", "Concept", "fa184e81ea8b8d1a2afef5ff2999940d33a93ac67226e8ddfeaffb8b753a2fa6", "النقوش", "03f3a17a8c8c411dc51350fd2eb767a2d0ab75b6050e13872ec1432f7dfbf021"),
+    ),
+    "bosra_city": (
+        ("bosra-nabataean-roman-incorporation-106", "Concept", "2ac1fa11784245fa93c4a4be454d60b3f320f3d3ee541b7942974565904a8aaf", "التحول السياسي", "150c6be119468507d3ded18519a64e237adfc5bcd08ab42bb8ef76aa59d883c4"),
+    ),
 }
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
