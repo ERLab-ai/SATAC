@@ -1377,6 +1377,7 @@ _ARTICLE_ENTITY_CONTEXTS = {
     ),
     "red_sea_rift": (
         ("saudi-crust-receiver-function-regional-means-2023", "Concept", "e5977de651f9c4f54ec498c07398bc0801facc1dcdefa70bcd9a04350af2d107", "أثر التمدد في القشرة", "5c20839097acc0f31b270e8b8e7be6bd6972c7d75245ba721d861f767cd21db4"),
+        ("earthquake-usgs-usp000gxa6", "Event", "4aba11bc4efd39c574545e5a81e94463dcb133d6ebe31ab4e7d716db90c36b07", "الحرات على الحافة العربية", "f8443d76ad6bf59287550c29229fa53c7600c1fa082e49eeace2ffdf25a912d2"),
     ),
     "green_arabia": (
         ("nefud-superimposed-palaeolake-sedimentary-preservation-2021", "Concept", "8c2211b31df4853bd5f0a0e2c679719aa2d35219430725d453ee6283d81fc0d1", "قراءة رواسب البحيرات", "7283ec9b11cc1d1e2d823cbf8f7bf3bb4d8ed09199fcd2fdd4091fe4f21d9d36"),

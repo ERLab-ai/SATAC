@@ -1917,7 +1917,7 @@ test('natural history witnesses preserve study scope and release isolation',asyn
   const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
   expect(response.ok()).toBeTruthy();
   const data=await response.json();
-  expect(data.knowledge_entities).toHaveLength(slug==='arabian_platform'?3:1);
+  expect(data.knowledge_entities).toHaveLength(slug==='arabian_platform'?3:slug==='red_sea_rift'?2:1);
   expect(data.knowledge_entities.some((x:{name:string,kind:string})=>x.name===spec.name&&x.kind===spec.kind)).toBeTruthy();
   await page.goto('/?release='+release+'&article='+slug);
   const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
@@ -1943,8 +1943,9 @@ test('article witness card displays the exact published name claim and its evide
  const response=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
  expect(response.ok()).toBeTruthy();
  const article=await response.json();
- expect(article.knowledge_entities).toHaveLength(1);
- const link=article.knowledge_entities[0];
+ expect(article.knowledge_entities).toHaveLength(2);
+ const link=article.knowledge_entities.find((x:{kind:string})=>x.kind==='Concept');
+ expect(link).toBeTruthy();
  const entityResponse=await request.get('/api/v1/entities/'+link.entity_id,{params:{release}});
  expect(entityResponse.ok()).toBeTruthy();
  const entity=await entityResponse.json();
@@ -2062,4 +2063,39 @@ test('compare Arab Formation with Tuwaiq through a released related topic withou
  await page.goto('/?view=discovery&release='+base+'&scene=all');
  await magazine.getByRole('button',{name:'استكشف الرحلات الموضوعية'}).click();
  await expect(network.getByTestId('rock-unit-comparison')).toHaveCount(0);
+});
+
+test('reported earthquake epicenter is retrieved by dated H3 independently of article anchors',async({page,request})=>{
+ const res=await request.get('/api/v1/articles/red_sea_rift',{params:{release,include_knowledge_entities:'true'}});
+ expect(res.ok()).toBeTruthy();
+ const article=await res.json();
+ const event=article.knowledge_entities.find((x:{kind:string})=>x.kind==='Event');
+ expect(event).toBeTruthy();
+ const p=await request.get('/api/v1/h3/point',{params:{lon:37.768,lat:25.207,resolution:5}});
+ expect(p.ok()).toBeTruthy();const {cell_id}=await p.json();
+ const path='/api/v1/h3/cells/'+cell_id+'/dated-points';
+ const match=await request.get(path,{params:{release,as_of:'2009',certainty:'certain',limit:100}});
+ expect(match.ok()).toBeTruthy();const data=await match.json();
+ const record=data.records.find((x:{subject_id:string})=>x.subject_id===event.entity_id);
+ expect(record.version_id).toBe(event.name_version_id);
+ expect(data.local_presence_asserted).toBe(false);
+ expect(record.points[0].geometry.coordinates).toEqual([37.768,25.207]);
+ for(const [rid,year] of [[release,'2010'],[base,'2009']]){
+  const q=await request.get(path,{params:{release:rid,as_of:year,limit:100}});
+  expect(q.ok()).toBeTruthy();
+  expect((await q.json()).records.some((x:{subject_id:string})=>x.subject_id===event.entity_id)).toBe(false);
+ }
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&as_of=2009&certainty=certain');
+ const card=page.getByTestId('h3-place-card'),points=card.getByTestId('h3-dated-points');
+ const row=points.getByTestId('h3-dated-record').filter({hasText:'usp000gxa6'});
+ await expect(row).toHaveCount(1);
+ await expect(row).toContainText('2009-05-19 06:38:32 UTC');
+ await expect(row).toContainText('37.768, 25.207');
+ await expect(row).toContainText('لا موضع البؤرة');
+ await expect(row).toContainText('USGS ComCat');
+ await expect(points).toContainText('لا تثبت استمرار الكيان أو امتداده');
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&as_of=2010');
+ await expect(points.getByRole('status').filter({hasText:'اكتمل فحص هذه الفئة'})).toBeVisible();
+ await expect(row).toHaveCount(0);
 });

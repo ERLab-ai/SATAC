@@ -49,6 +49,7 @@ from pipelines.ancient_civilization_witnesses import stage as stage_ancient, rep
 from pipelines.ancient_polity_witnesses import stage as stage_polity, report as polity_report, association_specs as polity_specs
 from pipelines.natural_history_witnesses import stage as stage_nathistory, report as nathistory_report, association_specs as nathistory_specs
 from pipelines.arab_formation_age import stage as stage_arab_age, report as arab_age_report, association_specs as arab_age_specs
+from pipelines.umluj_earthquake_witness import stage as stage_quake, report as quake_report, association_specs as quake_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -159,8 +160,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             contexts[slug]=specs
         for slug,specs in arab_age_specs().items():
             contexts[slug]=contexts[slug]+specs
+        for slug,specs in quake_specs().items():
+            contexts[slug]=contexts[slug]+specs
         self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
-        self.assertEqual(sum(len(v) for v in contexts.values()),148)
+        self.assertEqual(sum(len(v) for v in contexts.values()),149)
         runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
         runs.extend([{"article_id":"farasan_biosphere","seed_id":"farasan-habitats"},
                      {"article_id":"arabian_wolf_genetics","seed_id":"wolf-fauna"}])
@@ -459,6 +462,12 @@ class CombinedLiteraryRelease(unittest.TestCase):
             ids.update(arab_age["entities"])
             versions.extend(UUID(v) for v in arab_age["staged_versions"])
             self.assertEqual(len(set(versions)),177)
+            quake=stage_quake(conn)
+            self.assertEqual(quake,stage_quake(conn))
+            self.assertFalse(set(ids)&set(quake["entities"]))
+            ids.update(quake["entities"])
+            versions.extend(UUID(v) for v in quake["staged_versions"])
+            self.assertEqual(len(set(versions)),178)
             rock=ids['rock-unit-tuwaiq-limestone']
             age=ids['geologic-age-callovian']
             for subject,obj in ((concept,age),(rock,scope),(rock,rock)):
@@ -473,7 +482,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 177)
+            self.assertEqual(len(set(members)), len(base_members) + 178)
             original_network=get("/api/v1/editorial-network",BASE)
             self.assertEqual(len(original_network["journeys"]),8)
             # Original archive lacks the new library and literary sections.
@@ -492,7 +501,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
             members+=editorial_versions
-            self.assertEqual(len(set(members)),len(base_members)+181)
+            self.assertEqual(len(set(members)),len(base_members)+182)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -522,10 +531,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
-            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"]+polity_report()["claims"]+nathistory_report()["claims"]+arab_age_report()["claims"] if c["predicate"]=="NAME"}
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"]+polity_report()["claims"]+nathistory_report()["claims"]+arab_age_report()["claims"]+quake_report()["claims"] if c["predicate"]=="NAME"}
             for slug,specs in contexts.items():
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
-            self.assertEqual(sum(len(v) for v in expected.values()),153)
+            self.assertEqual(sum(len(v) for v in expected.values()),154)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
             witness_contexts = set(physical_specs()) | set(watershed_specs()) | set(landscape_specs()) | set(ancient_specs()) | set(polity_specs()) | set(nathistory_specs())
             for slug, names in expected.items():
@@ -758,6 +767,35 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(profile["records"][0]["dimension"],"geological_age")
             self.assertEqual(get("/api/v1/relations",BASE,entity_id=arab_rock,predicate="DEPOSITION_AGE")["claims"],[])
             self.assertEqual(get("/api/v1/entities/"+arab_rock+"/dated-profile",as_of="2026")["records"],[])
+            quake_id=ids["earthquake-usgs-usp000gxa6"]
+            quake_name=get("/api/v1/entities/"+quake_id)["names"][0]
+            quake_claim=get("/api/v1/claims/"+quake_name["claim_id"])["claim"]
+            self.assertEqual(quake_claim["scientific_note"],quake_report()["claims"][0]["note"])
+            self.assertEqual({e["stance"] for e in quake_claim["references"]},{"supports","context"})
+            self.assertEqual(quake_claim["temporal"]["original_text"],"2009-05-19 06:38:32 UTC")
+            self.assertEqual(quake_claim["geometries"][0]["geometry"]["coordinates"],[37.768,25.207])
+            def observed(page):
+                return [v for v in page["records"] if v["version_id"]==quake_name["version_id"]]
+            for resolution in (5,8,15):
+                cell=get("/api/v1/h3/point",lon=37.768,lat=25.207,resolution=resolution)["cell_id"]
+                path="/api/v1/h3/cells/"+cell+"/dated-points"
+                page=get(path,as_of="2009",certainty="certain",limit=100)
+                self.assertTrue(page["complete"])
+                self.assertFalse(page["local_presence_asserted"])
+                self.assertEqual(len(observed(page)),1)
+                self.assertEqual(observed(page)[0]["points"][0]["geometry"]["coordinates"],[37.768,25.207])
+                self.assertFalse(observed(get(path,as_of="2008",limit=100)))
+                self.assertFalse(observed(get(path,as_of="2010",limit=100)))
+                self.assertFalse(observed(get(path,BASE,as_of="2009",limit=100)))
+                if resolution==5:
+                    other=get("/api/v1/h3/point",lon=38.768,lat=25.207,resolution=resolution)["cell_id"]
+                    self.assertNotEqual(cell,other)
+                    self.assertFalse(observed(get("/api/v1/h3/cells/"+other+"/dated-points",as_of="2009",limit=100)))
+                    cmp=get("/api/v1/h3/cells/"+cell+"/dated-comparison",as_of="2009",compare_as_of="2010",limit=50)
+                    self.assertTrue(cmp["complete"])
+                    self.assertEqual(len(observed(cmp["left"])),1)
+                    self.assertFalse(observed(cmp["right"]))
+                    self.assertFalse(cmp["historical_change_asserted"])
             delegation=ids["saudi-delegation-san-francisco-1945"]
             event=ids["san-francisco-conference-1945"]
             charter=ids["un-charter-1945"]

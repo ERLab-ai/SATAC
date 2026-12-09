@@ -1,0 +1,51 @@
+{
+  "format": "satac-umlju-earthquake-witness-v1",
+  "checked": "2026-12-09",
+  "article": "red_sea_rift",
+  "section": "الحرات على الحافة العربية",
+  "source": {
+    "title": "USGS ComCat — M 4.9 - 54 km ENE of Umluj, Saudi Arabia (usp000gxa6)",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usp000gxa6",
+    "event_id": "usp000gxa6",
+    "locator": "Indexed event page; Origin: 2009-05-19 06:38:32 UTC; 25.207°N 37.768°E; 10.0 km; 4.9 mwc",
+    "access": "Indexed official event-page content read; direct page required JavaScript; GeoJSON and origin detail unavailable; location uncertainty not retrieved"
+  },
+  "context_source": {
+    "title": "Pallister et al. — Broad accommodation of rift-related extension recorded by dyke intrusion in Saudi Arabia",
+    "url": "https://www.usgs.gov/publications/broad-accommodation-rift-related-extension-recorded-dyke-intrusion-saudi-arabia-0",
+    "doi": "10.1038/ngeo966",
+    "published": "2010-09-26",
+    "locator": "Institutional HTML abstract, paragraphs 1–3; 2009 Harrat Lunayyir swarm and rift-margin extension",
+    "access": "USGS institutional HTML abstract read; no individual-event matching or raw data reviewed"
+  },
+  "entity": {
+    "key": "earthquake-usgs-usp000gxa6",
+    "kind": "Event",
+    "name": "زلزال قرب أملج في 19 مايو 2009 (usp000gxa6)",
+    "note": "يسجل فهرس USGS الحدث عند 06:38:32 UTC بمقدار 4.9 mwc وعمق منشور 10 كم. النقطة هي المركز السطحي المبلغ عنه (25.207 شمالًا، 37.768 شرقًا)، لا موضع البؤرة ثلاثية الأبعاد ولا نطاق الاهتزاز أو حدود الصدع. لم تتوفر قيمة عدم اليقين المكاني، ولا تعني الأرقام الثلاثية دقة موضعية مؤكدة. تعرض دراسة 2010 النشاط الزلزالي في حرة الشاقة ضمن سياق تمدد حافة البحر الأحمر؛ لا يثبت الملخص مطابقة هذا المعرف لحدث بعينه في الدراسة أو آليته. لا يثبت السجل استمرار الخطر أو حالة الخلية في بقية السنة."
+  },
+  "temporal": {
+    "start_kind": "bounded",
+    "start_low": 2009,
+    "start_high": 2009,
+    "end_kind": "bounded",
+    "end_low": 2009,
+    "end_high": 2009,
+    "original_text": "2009-05-19 06:38:32 UTC",
+    "calendar": "gregorian",
+    "precision_label": "حدث لحظي؛ المطابقة على مستوى سنة الفهرس",
+    "normalization_method": "UTC event timestamp retained; Gregorian year bucket only, not year-long duration"
+  },
+  "geometry": {
+    "role": "location",
+    "type": "Point",
+    "coordinates": [
+      37.768,
+      25.207
+    ],
+    "precision_label": "مركز سطحي تقريبي كما في الفهرس؛ عدم اليقين غير متاح",
+    "derivation": "USGS ComCat usp000gxa6 indexed event-page coordinates; WGS84 lon/lat; no inferred footprint",
+    "uncertainty_m": null
+  },
+  "publication_decision": null
+}
