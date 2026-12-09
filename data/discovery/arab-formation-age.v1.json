@@ -1,0 +1,71 @@
+{
+  "format": "satac-arab-formation-age-v1",
+  "checked": "2026-12-09",
+  "base_commit": "bbb255a4bcb56fe2ba75925c4fc1b50215394f77",
+  "article": "arabian_platform",
+  "section": "المصائد النفطية",
+  "sources": {
+    "stratigraphy": {
+      "title": "Al-Husseini — Update to Late Triassic – Jurassic stratigraphy of Saudi Arabia for the Middle East Geologic Time Scale",
+      "url": "https://pubs.geoscienceworld.org/gpl/geoarabia/article/14/2/145/566933/Update-to-Late-Triassic-Jurassic-stratigraphy-of",
+      "doi": "10.2113/geoarabia1402145",
+      "published": "2009-04; GeoArabia 14(2), 145–186",
+      "locator": "Abstract (9–11); indexed publisher Stage Assignment paragraph for Arab Formation",
+      "access": "Publisher opening failed; indexed Stage Assignment paragraph and public ResearchGate HTML abstract read; no full article PDF, figures or original biostratigraphic data examined"
+    },
+    "ics": {
+      "title": "International Chronostratigraphic Chart — ICS v2026/06",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+      "doi": null,
+      "published": "2026/06",
+      "locator": "p. 1; Kimmeridgian base 154.8 ± 0.8 Ma; Tithonian base 149.2 ± 0.7 Ma; Berriasian base 143.1 ± 0.6 Ma",
+      "access": "Static official chart page visually inspected; numerical calibration only"
+    }
+  },
+  "entities": [
+    {
+      "key": "rock-unit-arab-formation",
+      "kind": "RockUnit",
+      "name": "تكوين العرب",
+      "source": "stratigraphy",
+      "note": "وحدة صخرية طبقية من تتابع الجوراسي في السعودية؛ تضم أعضاء D إلى A في مراجعة 2009. تفصل هذه الهوية عن وصف دورات الترسيب في الشاهد السابق وعن الرصيف الجغرافي أو المكمن النفطي. لا يحدد السجل امتداد التكوين أو عمر كل عضو أو حدود مكمن."
+    },
+    {
+      "key": "geologic-age-kimmeridgian-tithonian-window",
+      "kind": "Concept",
+      "name": "نافذة الكيميريدجي والتيثوني",
+      "source": "ics",
+      "note": "نافذة مرجعية تجمع مرحلتين متتاليتين من الجوراسي المتأخر، وليست وحدة زمنية رسمية واحدة. يحدد مخطط ICS إصدار 2026/06 قاعدة الكيميريدجي 154.8 ± 0.8 مليون سنة وقاعدة البرياسي 143.1 ± 0.6 مليون سنة. الأرقام معايرة مرجعية قابلة للمراجعة وليست قياسًا مباشرًا لصخور التكوين."
+    }
+  ],
+  "age_ma": {
+    "older": {
+      "central": 154.8,
+      "uncertainty": 0.8
+    },
+    "younger": {
+      "central": 143.1,
+      "uncertainty": 0.6
+    }
+  },
+  "temporal": {
+    "start_kind": "bounded",
+    "start_low": -156000000,
+    "start_high": -142000000,
+    "end_kind": "bounded",
+    "end_low": -156000000,
+    "end_high": -142000000,
+    "original_text": "الكيميريدجي إلى التيثوني؛ 154.8 ± 0.8 إلى 143.1 ± 0.6 مليون سنة وفق ICS 2026/06",
+    "calendar": "geologic_Ma",
+    "precision_label": "نافذة عمر تقريبية؛ لا مدة ترسيب مثبتة",
+    "normalization_method": "outer rounding to integer million astronomical years; modern epoch offset negligible at this precision; both endpoints uncertain within envelope"
+  },
+  "relation": {
+    "subject": "rock-unit-arab-formation",
+    "predicate": "DEPOSITION_AGE",
+    "object": "geologic-age-kimmeridgian-tithonian-window",
+    "locator": "Abstract (9–11); indexed publisher Stage Assignment paragraph for Arab Formation",
+    "note": "تقترح مراجعة Al-Husseini (2009) إسناد تكوين العرب إلى الكيميريدجي والتيثوني استنادًا إلى الأدلة الأحفورية المجهرية المنشورة، مع عدم يقين في إسناد الأعضاء وتسلسلها. هذا نطاق واسع منسوب إلى المرجع، لا قياس مستقل ولا تأكيد لبدء أو نهاية ترسيب التكوين كله أو استمرار الترسيب خلال النافذة. لا يثبت موقعًا جغرافيًا أو حجم احتياطي. المعايرة العددية من ICS 2026/06 منفصلة عن الدليل الطباقي."
+  },
+  "publication_decision": null
+}

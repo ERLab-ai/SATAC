@@ -28,7 +28,11 @@ MANIFESTS = (MANIFEST, MANIFEST.with_name("h3-domestic-ahsa-jeddah-rabadhah.v1.j
              MANIFEST.with_name("h3-domestic-qassim-falah-manuscripts.v1.json"),
              MANIFEST.with_name("h3-domestic-wolf-falconry-sadu.v1.json"),
              MANIFEST.with_name("h3-domestic-baljurashi-census-hejaz.v1.json"),
-             MANIFEST.with_name("h3-domestic-coffee-terraces-wajh.v1.json"))
+             MANIFEST.with_name("h3-domestic-coffee-terraces-wajh.v1.json"),
+             MANIFEST.with_name("h3-domestic-asha-abraha-jazm.v1.json"))
+
+
+EXTERNAL_MANIFEST = MANIFEST.with_name("h3-external-kufa-san-francisco.v1.json")
 
 
 def source_identities(source):
@@ -179,9 +183,17 @@ def next_cycle(root=ROOT, limit=6, resolution=4):
         raise ValueError("limit must be 1..24")
     raw = scope_report(root=root, policy_path=active_policy_path(), limit=24, resolution=resolution)
     recorded_history = history(root=root)
-    if any(raw[k] != recorded_history[k] for k in ("catalog_fingerprint","registry_fingerprint")):
+    external_history = replay(root=root,path=EXTERNAL_MANIFEST,expected_scope="external")
+    if any(raw[k] != h[k] for h in (recorded_history,external_history)
+           for k in ("catalog_fingerprint","registry_fingerprint")):
         raise ValueError("research basis changed; reconcile history")
-    used = {(r["seed_id"], normalized(r["recorded_queries"][0])):r for r in recorded_history["results"]}
+    results = recorded_history["results"] + external_history["results"]
+    used = {(r["seed_id"], normalized(r["recorded_queries"][0])):r for r in results}
+    if len(used) != len(results) or len({r["seed_id"] for r in results}) != len(results) or len({r["run_id"] for r in results}) != len(results):
+        raise ValueError("duplicate recorded domestic/external research")
+    queries = [normalized(q) for r in results for q in r["recorded_queries"]]
+    if len(set(queries)) != len(queries):
+        raise ValueError("duplicate recorded domestic/external query")
     available, recorded = [], []
     for candidate in [*raw["selected"], *raw["budget_deferred"]]:
         key = (candidate["seed_id"],normalized(candidate["query"]))
@@ -196,6 +208,9 @@ def next_cycle(root=ROOT, limit=6, resolution=4):
             "selected":available[:limit],"budget_deferred":available[limit:],
             "recorded_topic_queries":recorded,"recorded_domestic_runs":recorded_history["recorded_runs"],
             "recorded_domestic_query_texts":recorded_history["distinct_query_texts"],
+            "recorded_external_runs":external_history["recorded_runs"],
+            "recorded_external_query_texts":external_history["distinct_query_texts"],
+            "external_history_fingerprint":digest(external_history),
             "historical_policy_blobs":recorded_history["policy_blobs"],
             "active_policy_blob":git_blob(active_policy_path()),
             "domestic_history_fingerprint":digest(recorded_history),

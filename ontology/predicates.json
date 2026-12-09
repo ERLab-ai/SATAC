@@ -11,7 +11,9 @@
     "Work",
     "Manuscript",
     "Artifact",
-    "Concept"
+    "Concept",
+    "Taxon",
+    "RockUnit"
   ],
   "epistemic_status": [
     "well_supported",
@@ -157,6 +159,40 @@
         "Work"
       ],
       "note": "SourceVersion evidence remains a separate record"
+    },
+    "DEPOSITION_AGE": {
+      "domain": ["RockUnit"],
+      "range": ["Concept"],
+      "note": "Source-specific age assignment for studied strata, not the complete depositional duration of a formation or age of a modern landform. Numerical calibration is approximate and versioned."
+    },
+    "TAXON_USES_HABITAT": {
+      "domain": ["Taxon"],
+      "range": ["Concept"],
+      "note": "Source-backed use of a habitat type; contextual and not a site occurrence, spatial distribution or universal ecological requirement."
+    },
+    "TAXON_RECORDED_IN": {
+      "domain": ["Taxon"],
+      "range": ["Place"],
+      "note": "Reported occurrence within a source-defined study area and observation period; not a range boundary, abundance, continuous occupancy, or inherited occurrence of parent taxa."
+    },
+    "TAXON_PARENT": {
+      "domain": ["Taxon"],
+      "range": ["Taxon"],
+      "note": "Source-specific classification of a taxon under a broader taxon; not a location, occurrence, ancestry assertion, or globally resolved hierarchy."
+    },
+    "TEXT_READING": {
+      "domain": ["Work"],
+      "range": [],
+      "literal_type": "text_reading",
+      "languages": ["ar"],
+      "note": "Bounded source-specific full textual reading; independent of excerpt, name, commentary and editorial article."
+    },
+    "TEXT_EXCERPT": {
+      "domain": ["Work", "Artifact", "Manuscript"],
+      "range": [],
+      "literal_type": "text_excerpt",
+      "languages": ["ar"],
+      "note": "Short source-specific excerpt, not a complete edition, transcription or translation; separate from NAME and ARTICLE."
     },
     "NAME": {
       "domain": [

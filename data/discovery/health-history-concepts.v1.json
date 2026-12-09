@@ -1,0 +1,93 @@
+{
+  "format": "satac-health-history-concepts-v1",
+  "checked": "2026-12-08",
+  "base_commit": "8110905670bf19ddcf10bcbc386246b92ba29674",
+  "sources": {
+    "moh": {
+      "title": "Overview about the Ministry — Saudi Ministry of Health",
+      "url": "https://www.moh.gov.sa/en/ministry/about/pages/default.aspx",
+      "doi": null,
+      "published": "last update 2026-06-08",
+      "locator": "Page Content; paragraphs on 1343H/1925 and the Public Health Council",
+      "access": "public institutional HTML read; original orders and administrative records not inspected; overview also cites establishment of Ministry in 1951"
+    },
+    "medicine": {
+      "title": "About Us — College of Medicine, King Saud University",
+      "url": "https://medicine.ksu.edu.sa/en/content/about-us",
+      "doi": null,
+      "published": "last update 2026-07-27",
+      "locator": "College of Medicine; opening paragraph; establishment in 1967",
+      "access": "public university HTML read; founding order not inspected; conflicting indexed hospital-affiliation dates not adopted"
+    },
+    "pharmacy": {
+      "title": "Postgraduate Programs — College of Pharmacy, King Saud University",
+      "url": "https://pharmacy.ksu.edu.sa/en/node/2939",
+      "doi": null,
+      "published": "last update 2026-06-22",
+      "locator": "Graduate Programs; first paragraph on 1379 AH (1959 AD)",
+      "access": "public university HTML read; original curricula and enrolment registers not inspected"
+    },
+    "kamaran": {
+      "title": "Recep Kürekli — From International Sanitary Conventions to Local Quarantine Practice: Camaran Island in the Late Ottoman Pilgrim Traffic Regulations",
+      "url": "https://dergipark.org.tr/tr/pub/vakanuvis/article/1803714",
+      "doi": "10.24186/vakanuvis.1803714",
+      "published": "2026-03-31; Vakanüvis 11(1), 505–548",
+      "locator": "English abstract and bibliographic metadata",
+      "access": "public HTML abstract and bibliographic metadata read on Turkish-language landing page; full article PDF and archival files not examined"
+    }
+  },
+  "entities": [
+    {
+      "key": "makkah-public-health-department-establishment-1925",
+      "kind": "Concept",
+      "name": "إنشاء مصلحة الصحة العامة في مكة سنة 1925م",
+      "article": "saudi_health",
+      "section": "الصحة والحج",
+      "source": "moh",
+      "locator": "Page Content; 1343H/1925 Public Health Department in Makkah",
+      "note": "تذكر وزارة الصحة إنشاء مصلحة الصحة العامة بمكة سنة 1343هـ/1925م في سياق تنظيم الرعاية ومكافحة الأمراض. يميز السجل تأسيس المصلحة عن إنشاء الوزارة سنة 1951، ولا يستنتج اكتمال التغطية الصحية أو تاريخ تشغيل جميع الفروع. لم يفحص أصل الأمر. لم يعتمد تاريخ التحول اللاحق إلى مديرية الصحة والإسعاف لاختلاف المقابل الميلادي في المصادر المؤسسية."
+    },
+    {
+      "key": "early-public-health-council-supervisory-function",
+      "kind": "Concept",
+      "name": "الإشراف المؤسسي المبكر لمجلس الصحة العامة",
+      "article": "saudi_health",
+      "section": "الصحة والحج",
+      "source": "moh",
+      "locator": "Page Content; Public Health Council oversight and workforce development",
+      "note": "يربط الوصف المؤسسي توسع الخدمات الصحية، ومنها خدمات الحجاج والمعتمرين، بالحاجة إلى مجلس للصحة العامة للإشراف على المستشفيات والمراكز الصحية وتنمية الكوادر ومكافحة الأوبئة. لا يحدد السجل سنة تأسيس المجلس أو صلاحياته القانونية التفصيلية أو يقيس نجاحه في الحد من الأمراض. لم تفحص محاضر المجلس، ولا تساوى هويته بالمجالس المعاصرة."
+    },
+    {
+      "key": "ksu-medical-college-establishment-1967",
+      "kind": "Concept",
+      "name": "تأسيس كلية الطب بجامعة الملك سعود سنة 1967م",
+      "article": "saudi_health",
+      "section": "الرعاية",
+      "source": "medicine",
+      "locator": "College of Medicine; opening paragraph; establishment in 1967",
+      "note": "تصف الجامعة كلية الطب التي تأسست سنة 1967 بأنها أول كلية طب في المملكة. يمثل الشاهد مرحلة في إعداد الكوادر الطبية، لا تاريخ بدء الدراسة في كل برنامج أو اكتمال التدريب السريري. تختلف الأوصاف المؤسسية المفهرسة في تواريخ إلحاق بعض المستشفيات؛ لم يعتمد أي تاريخ منها هنا، ولم يفحص أصل قرار التأسيس."
+    },
+    {
+      "key": "ksu-pharmacy-four-department-curriculum-1959",
+      "kind": "Concept",
+      "name": "بداية التعليم الصيدلي بأربعة أقسام سنة 1959م",
+      "article": "saudi_education",
+      "section": "التعليم والاقتصاد",
+      "source": "pharmacy",
+      "locator": "Graduate Programs; 1379 AH (1959 AD); initial four-year curriculum",
+      "note": "تذكر كلية الصيدلة بجامعة الملك سعود بدء الدراسة سنة 1379هـ/1959م بخطة بكالوريوس لأربع سنوات في الصيدلانيات وعلم الأدوية والعقاقير والكيمياء الصيدلية. الشاهد وصف تاريخي لبنية التعليم المتخصص، وليس خطة دراسية راهنة أو إرشادًا لصناعة دواء أو علاجه. لم تفحص المناهج الأصلية أو سجلات الدفعات."
+    },
+    {
+      "key": "kamaran-quarantine-india-hejaz-pilgrimage-governance",
+      "kind": "Concept",
+      "name": "دور محطة كمران في تنظيم الرحلات البحرية للحجاج بين الهند والحجاز",
+      "article": "hajj_maritime_quarantine",
+      "section": "المحطة",
+      "source": "kamaran",
+      "locator": "English abstract; first and second paragraphs; principal quarantine station and maritime health governance",
+      "note": "تقدم الدراسة المنشورة في مارس 2026 تفسيرًا لدور محطة كمران في تنظيم حركة الحج بين الهند والحجاز أواخر العهد العثماني، وتربط إجراءات الصحة البحرية بالتعاون الدولي والتنافس السياسي. اعتمد الباحث على أرشيفات عثمانية وبريطانية وفق الملخص. لا يثبت السجل مرور كل حاج بالمحطة أو يرسم مسارًا أو يحدد تواريخ إنشائها وإغلاقها أو فعالية إجراءاتها الطبية، ولا يقدم إرشادات صحية راهنة. لم تفحص الدراسة الكاملة أو الوثائق الأصلية."
+    }
+  ],
+  "scope": "Historical public health, medical and pharmaceutical education, and pilgrimage quarantine governance; no clinical recommendations, current operational assertions, new geometry, routes, temporal extent or publication decision.",
+  "publication_decision": null
+}

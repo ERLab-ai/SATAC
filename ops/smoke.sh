@@ -25,7 +25,7 @@ done
 curl -fsS http://127.0.0.1:18080/health
 test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:18080/ready)" = 503
 curl -fsS http://127.0.0.1:18080/api/v1/releases | python -c 'import json,sys;assert json.load(sys.stdin)["releases"]==[]'
-test "$(docker compose run --rm -T --no-deps migrate | tail -n1)" = '{"applied":21,"new":0}'
+test "$(docker compose run --rm -T --no-deps migrate | tail -n1)" = '{"applied":27,"new":0}'
 docker compose --profile tools build ops
 docker compose run --rm -T --no-deps ops stage > "$work/proposal.json"
 docker compose run --rm -T --no-deps ops stage > "$work/proposal-again.json"
@@ -41,12 +41,12 @@ curl -fsS http://127.0.0.1:18080/api/v1/articles | python -c 'import sys,json;as
 
 # Exercise the real administration command, without publishing any successor.
 docker compose run --rm -T --no-deps ops enrich > "$work/enrichment-preview.json"
-python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert d["count"]==41 and len({r["article_id"] for r in d["candidates"]})==41 and sum(r["added_sections"] for r in d["candidates"])==63 and sum(r["added_bibliography"] for r in d["candidates"])==45 and d["publication_decision"] is None' "$work/enrichment-preview.json"
+python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert d["count"]==44 and len({r["article_id"] for r in d["candidates"]})==44 and sum(r["added_sections"] for r in d["candidates"])==69 and sum(r["added_bibliography"] for r in d["candidates"])==53 and d["publication_decision"] is None' "$work/enrichment-preview.json"
 docker compose run --rm -T --no-deps ops enrich --release "$release" > "$work/enrichment-staged.json"
 docker compose run --rm -T --no-deps ops enrich --release "$release" > "$work/enrichment-again.json"
 cmp "$work/enrichment-staged.json" "$work/enrichment-again.json"
-python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert d["count"]==41 and len({r["staged_version"] for r in d["staged"]})==41 and d["publication_decision"] is None' "$work/enrichment-staged.json"
-test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT count(*) FROM knowledge.claim_version v WHERE v.predicate='ARTICLE' AND v.supersedes_id IS NOT NULL AND NOT EXISTS(SELECT 1 FROM knowledge.release_member m WHERE m.version_id=v.id);")" = 41
+python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert d["count"]==44 and len({r["staged_version"] for r in d["staged"]})==44 and d["publication_decision"] is None' "$work/enrichment-staged.json"
+test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT count(*) FROM knowledge.claim_version v WHERE v.predicate='ARTICLE' AND v.supersedes_id IS NOT NULL AND NOT EXISTS(SELECT 1 FROM knowledge.release_member m WHERE m.version_id=v.id);")" = 44
 test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT release_id FROM knowledge.current_release;")" = "$release"
 echo 'PASS: administration enrichment preview, atomic staging, repeated execution and unpublished isolation'
 
@@ -108,7 +108,7 @@ docker compose exec -T db pg_dump -U satac_admin -d satac -Fc > "$work/backup.du
 test -s "$work/backup.dump"
 docker compose exec -T db createdb -U satac_admin satac_restore
 docker compose exec -T db pg_restore -U satac_admin -d satac_restore --exit-on-error < "$work/backup.dump"
-check="SELECT (SELECT count(*) FROM satac_ops.schema_migrations)=21 AND (SELECT count(*) FROM knowledge.release_member)=3759 AND knowledge.verify_release('$release') AND (SELECT release_id FROM knowledge.current_release)='$release';"
+check="SELECT (SELECT count(*) FROM satac_ops.schema_migrations)=27 AND (SELECT count(*) FROM knowledge.release_member)=3759 AND knowledge.verify_release('$release') AND (SELECT release_id FROM knowledge.current_release)='$release';"
 test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON_ERROR_STOP=1 -c "$check")" = t
 test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON_ERROR_STOP=1 -c "SET ROLE satac_runtime; SELECT count(*) FROM public_read.release_claims;" | tail -n1)" = 3759
 test "$(docker compose exec -T db psql -U satac_admin -d satac_restore -At -v ON_ERROR_STOP=1 -c "SET ROLE satac_runtime; SELECT NOT public_read.asset_allowed('/physical/labels.json') AND public_read.asset_allowed('/physical/relief/0/0/0.webp');" | tail -n1)" = t
@@ -120,14 +120,20 @@ echo 'PASS: isolated compose startup, migration ledger, stage idempotence, expli
 # Complete the recorded enrichment release lifecycle in this disposable CI only.
 revision="dddd0000-0000-4000-8000-000000000003"
 docker compose run --rm -T --no-deps ops propose-enrichment-release --expected-current "$release" > "$work/enriched-proposal.json"
-python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert len(d["changes"])==41 and len(d["version_ids"])==3759 and sum(x["added_sections"] for x in d["changes"])==63 and sum(x["added_bibliography"] for x in d["changes"])==45' "$work/enriched-proposal.json"
+python -c 'import json,sys;d=json.load(open(sys.argv[1]));assert len(d["changes"])==44 and len(d["version_ids"])==3759 and sum(x["added_sections"] for x in d["changes"])==69 and sum(x["added_bibliography"] for x in d["changes"])==53' "$work/enriched-proposal.json"
 test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT release_id FROM knowledge.current_release;")" = "$release"
 enriched_hash="$(sha256sum "$work/enriched-proposal.json" | cut -d' ' -f1)"
 if docker compose run --rm -T --no-deps ops publish-enrichment-release --expected-current "$release" --release "$revision" --manifest-sha256 invalid < "$work/enriched-proposal.json"; then exit 1; fi
 docker compose run --rm -T --no-deps ops publish-enrichment-release --expected-current "$release" --release "$revision" --manifest-sha256 "$enriched_hash" < "$work/enriched-proposal.json"
 if docker compose run --rm -T --no-deps ops publish-enrichment-release --expected-current "$release" --release "$revision" --manifest-sha256 "$enriched_hash" < "$work/enriched-proposal.json"; then exit 1; fi
-test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT knowledge.verify_release('$release') AND knowledge.verify_release('$revision') AND (SELECT release_id FROM knowledge.current_release)='$revision' AND (SELECT count(*) FROM knowledge.release_member WHERE release_id='$revision')=3759 AND (SELECT count(*) FROM knowledge.release_member n JOIN knowledge.release_member o ON o.release_id='$release' AND n.version_id=o.version_id AND n.payload=o.payload WHERE n.release_id='$revision')=3718;")" = t
-test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT count(*)=41 AND sum(jsonb_array_length(n.article->'sections')-jsonb_array_length(o.article->'sections'))=63 AND sum(jsonb_array_length(n.article->'bibliography')-jsonb_array_length(o.article->'bibliography'))=45 FROM public_read.articles n JOIN public_read.articles o ON o.release_id='$release' AND o.work_id=n.work_id WHERE n.release_id='$revision' AND n.version_id<>o.version_id;")" = t
+test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT knowledge.verify_release('$release') AND knowledge.verify_release('$revision') AND (SELECT release_id FROM knowledge.current_release)='$revision' AND (SELECT count(*) FROM knowledge.release_member WHERE release_id='$revision')=3759 AND (SELECT count(*) FROM knowledge.release_member n JOIN knowledge.release_member o ON o.release_id='$release' AND n.version_id=o.version_id AND n.payload=o.payload WHERE n.release_id='$revision')=3715;")" = t
+test "$(docker compose exec -T db psql -U satac_admin -d satac -At -v ON_ERROR_STOP=1 -c "SELECT count(*)=44 AND sum(jsonb_array_length(n.article->'sections')-jsonb_array_length(o.article->'sections'))=69 AND sum(jsonb_array_length(n.article->'bibliography')-jsonb_array_length(o.article->'bibliography'))=53 FROM public_read.articles n JOIN public_read.articles o ON o.release_id='$release' AND o.work_id=n.work_id WHERE n.release_id='$revision' AND n.version_id<>o.version_id;")" = t
 curl -fsS http://127.0.0.1:18080/api/v1/articles/zub | python -c 'import json,sys;d=json.load(sys.stdin);assert len(d["article"]["sections"])==3 and len(d["article"]["bibliography"])==4'
 curl -fsS "http://127.0.0.1:18080/api/v1/articles/zub?release=$release" | python -c 'import json,sys;d=json.load(sys.stdin);assert len(d["article"]["sections"])==2 and len(d["article"]["bibliography"])==2'
-echo 'PASS: explicit enrichment publication, preserved archive, exact 41 replacements and 63 sections / 45 references'
+curl -fsS "http://127.0.0.1:18080/api/v1/articles/hajr_yamama?release=$revision" | python -c 'import json,sys;a=json.load(sys.stdin)["article"];assert len(a["sections"])==5 and len(a["bibliography"])==6 and [s["title"] for s in a["sections"][-2:]]==["الأعشى ومعلقة ودّع هريرة","قراءة الأدب بوصفه معرفة"]'
+curl -fsS "http://127.0.0.1:18080/api/v1/articles/hajr_yamama?release=$release" | python -c 'import json,sys;a=json.load(sys.stdin)["article"];assert len(a["sections"])==3 and len(a["bibliography"])==3 and not set(["الأعشى ومعلقة ودّع هريرة","قراءة الأدب بوصفه معرفة"]) & {s["title"] for s in a["sections"]}'
+curl -fsS "http://127.0.0.1:18080/api/v1/articles/region_najran?release=$revision" | python -c 'import json,sys;a=json.load(sys.stdin)["article"];assert len(a["sections"])==5 and len(a["bibliography"])==5 and [s["title"] for s in a["sections"][-2:]]==["أبرهة وشاهد مريغان Ry 506","تمييز الشواهد النقشية"]'
+curl -fsS "http://127.0.0.1:18080/api/v1/articles/region_najran?release=$release" | python -c 'import json,sys;a=json.load(sys.stdin)["article"];assert len(a["sections"])==3 and len(a["bibliography"])==3 and not set(["أبرهة وشاهد مريغان Ry 506","تمييز الشواهد النقشية"]) & {s["title"] for s in a["sections"]}'
+curl -fsS "http://127.0.0.1:18080/api/v1/articles/early_arabic_writing?release=$revision" | python -c 'import json,sys;a=json.load(sys.stdin)["article"];assert len(a["sections"])==5 and len(a["bibliography"])==6 and [s["title"] for s in a["sections"][-2:]]==["خط الجزم والتصنيف النقشي","مقارنة أشكال الحروف في الحجاز"]'
+curl -fsS "http://127.0.0.1:18080/api/v1/articles/early_arabic_writing?release=$release" | python -c 'import json,sys;a=json.load(sys.stdin)["article"];assert len(a["sections"])==3 and len(a["bibliography"])==3 and not set(["خط الجزم والتصنيف النقشي","مقارنة أشكال الحروف في الحجاز"]) & {s["title"] for s in a["sections"]}'
+echo 'PASS: explicit enrichment publication, preserved archive, exact 44 replacements and 69 sections / 53 references'

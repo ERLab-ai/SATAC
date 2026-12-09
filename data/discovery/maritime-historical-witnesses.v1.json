@@ -1,0 +1,83 @@
+{
+  "format": "satac-maritime-historical-witnesses-v1",
+  "checked": "2026-12-07",
+  "sources": {
+    "rutter": {
+      "title": "Indian Ocean Arab Navigation Studies Towards a Global Perspective — RUTTER technical note",
+      "url": "https://rutter-project.org/wp-content/uploads/2024/01/R_TN_Arab_Navigation-v51-1-1.pdf",
+      "doi": null,
+      "published": "version available at checked URL",
+      "locator": "p. 13, section 1.1.10 Oxford",
+      "access": "readable scholarly bibliographic description; PDF screenshot unavailable; no manuscript image imported"
+    },
+    "chart": {
+      "title": "British Library Archives and Manuscripts Catalogue — IOR/X/3630/9/1-2",
+      "url": "https://searcharchives.bl.uk/catalog/041-002753239",
+      "doi": null,
+      "published": "charted item dated 1 August 1836; catalogue description",
+      "locator": "IOR/X/3630/9/1-2; Title; Scope & Content; Date Range",
+      "access": "readable institutional catalogue; no chart image imported"
+    },
+    "report": {
+      "title": "Coll 6/19 Arabia: (Saudi Arabia) Hejaz-Nejd Annual Report — British Library, Qatar Digital Library",
+      "url": "https://www.qdl.qa/en/archive/81055/vdc_100036362871.0x00002c",
+      "doi": null,
+      "published": "1935 reporting period; file dated 1931–1945",
+      "locator": "IOR/L/PS/12/2085; fol. 121v; p. 36; para. 169",
+      "access": "readable archival transcription; Open Government Licence indicated; no facsimile imported"
+    }
+  },
+  "entities": [
+    {
+      "key": "ibn-majid-bab-jeddah-coastal-poem",
+      "kind": "Work",
+      "name": "قصيدة وصف الطريق من باب المندب إلى جدة في مسايرة الساحل",
+      "article": "ibn_majid_navigation",
+      "section": "المصدر",
+      "source": "rutter",
+      "locator": "p. 13; section 1.1.10; MS Selden superius 24; poem on Bab-el-Mandeb to Jeddah",
+      "note": "ينسب الوصف الببليوغرافي للمخطوط هذه القصيدة إلى ابن ماجد، ويحدد موضوعها بوصف الطريق الساحلي من باب المندب إلى جدة. العنوان العربي هنا صيغة تعريفية لا تحقيق للنص؛ لا يثبت قيام المؤلف برحلة معينة أو مسارًا هندسيًا."
+    },
+    {
+      "key": "bodleian-selden-superius-24",
+      "kind": "Manuscript",
+      "name": "مخطوط بودليان Selden superius 24",
+      "article": "ibn_majid_navigation",
+      "section": "المصدر",
+      "source": "rutter",
+      "locator": "p. 13; section 1.1.10; Bodleian Library, MS Selden superius 24",
+      "note": "يصف الفهرس البحثي المخطوط بأنه من القرن الخامس عشر، في 31 ورقة، ويورد ضمن محتوياته نصوصًا ملاحية لابن ماجد تتناول جدة. المخطوط نسخة مادية مستقلة عن الأعمال التي يحتويها؛ لم تُفحص أوراقه الأصلية ولا يُثبت تاريخ نسخ دقيق."
+    },
+    {
+      "key": "red-sea-suez-jeddah-chart-1836",
+      "kind": "Work",
+      "name": "خريطة البحر الأحمر من السويس إلى جدة (1836)",
+      "article": "ocean",
+      "section": "من القرن التاسع عشر",
+      "source": "chart",
+      "locator": "IOR/X/3630/9/1-2; Title; Scope & Content; Date Range",
+      "note": "يفهرس سجل المكتبة البريطانية خريطة ملاحية من السويس إلى جدة بتاريخ 1 أغسطس 1836، أعدت من مسوح 1830–1833 على سفينة بالينوروس. يصف السجل قياسات الأعماق وعلامات الملاحة ومراسي السفن. التاريخ للوثيقة لا لبداية الملاحة أو زمن كل مسح؛ لم تستخرج إحداثيات أو مسارات من الخريطة."
+    },
+    {
+      "key": "jeddah-zemzem-steamship-1935",
+      "kind": "Artifact",
+      "name": "السفينة البخارية زمزم (Zemzem)",
+      "article": "jeddah",
+      "section": "ميناء الحجاج",
+      "source": "report",
+      "locator": "IOR/L/PS/12/2085; fol. 121v; p. 36; para. 169; Zemzem",
+      "note": "يذكر التقرير السنوي لعام 1935 السفينة زمزم التابعة لشركة مصر للملاحة، ويذكر أنها وكوثر قامتا معًا بأربع رحلات من السويس إلى جدة في موسم الحج. العدد إجمالي للسفينتين لا لكل منهما. لا تعيين لهوية أخرى تحمل الاسم أو تاريخ بناء السفينة أو مصيرها."
+    },
+    {
+      "key": "jeddah-kawsar-steamship-1935",
+      "kind": "Artifact",
+      "name": "السفينة البخارية كوثر (Kawsar)",
+      "article": "jeddah",
+      "section": "ميناء الحجاج",
+      "source": "report",
+      "locator": "IOR/L/PS/12/2085; fol. 121v; p. 36; para. 169; Kawsar",
+      "note": "يذكر التقرير السنوي لعام 1935 انضمام السفينة كوثر إلى زمزم لخدمة موسم الحج؛ وينسب إليهما معًا أربع رحلات من السويس إلى جدة. لا يحدد عدد رحلات كوثر منفردة أو تواريخ الإبحار، ولا نستنتج تاريخ بناء أو هوية بديلة."
+    }
+  ],
+  "scope": "Jeddah-specific documentary witnesses; no inferred navigation geometry, no individual travel, no original manuscript or chart image, no production decision"
+}

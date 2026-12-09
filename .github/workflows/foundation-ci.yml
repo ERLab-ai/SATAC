@@ -24,8 +24,12 @@ jobs:
       - name: Require actual pinned H3 runtime
         run: python -c "import h3; assert h3.versions()['python'] == '4.3.1'"
       - run: python -m unittest discover -s tests -v
-      - name: Audit article catalog and bibliography structure
-        run: python -m pipelines.audit_article_catalog
+      - name: Audit article catalog and editorial context structure
+        run: |
+          python -m pipelines.audit_article_catalog
+          python -m pipelines.audit_editorial_contexts
+          python -m pipelines.audit_d19_witnesses
+          python -m pipelines.audit_d20_integration
       - name: Spatial foundation candidate inventory
         run: python -m pipelines.audit_spatial_foundation
       - name: Knowledge definition and spatial reference index
@@ -47,8 +51,9 @@ jobs:
   database:
     runs-on: ubuntu-24.04
     # Full functional, browser, paired scale and access regressions can exceed 20 min.
-    # Only the job budget changes; SQL deadlines and benchmark targets are unchanged.
-    timeout-minutes: 40
+    # D20-a: #656 reached the 40-minute budget after successful reader/scale tests.
+    # Allow remaining access regressions and artifact upload; SQL deadlines and targets unchanged.
+    timeout-minutes: 50
     services:
       db:
         image: postgis/postgis:16-3.4@sha256:44126d872ac91993766c341e369c539e8196614321765d36a6f1bab0419a5fa5
@@ -196,6 +201,29 @@ jobs:
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0021_canonical_resolution.sql
       - name: Canonical resolution SQL regression
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/tests/canonical_resolution.sql
+      - name: Install bounded text excerpt migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0022_text_excerpts.sql
+      - name: Install source-specific literary reading migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0023_text_readings.sql
+      - name: Install bounded taxon identity migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0024_taxon_identity.sql
+      - name: Install reported taxon occurrence migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0025_taxon_occurrence.sql
+      - name: Install taxon habitat-use migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0026_taxon_habitat.sql
+      - name: Install scoped stratigraphic age migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0027_stratigraphic_age.sql
+      - name: D11-e disposable observation integration rehearsal (rollback only)
+        run: |
+          (printf "SET satac.observation_rehearsal='on';\n"; cat db/tests/observation_rehearsal.sql) | docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1
+      - name: D11-f disposable observation read projection regression
+        env:
+          SATAC_ADMIN_TEST_DSN: postgresql://satac:disposable-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
+        run: python -m unittest discover -s apps/api/tests -p test_observation_projection.py -v
+      - name: D14-a disposable literary and epigraphic staging regression
+        env:
+          SATAC_ADMIN_TEST_DSN: postgresql://satac:disposable-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
+        run: python -m unittest discover -s apps/api/tests -p test_literary_epigraphic_stage.py -v
       - name: Unified exploration integration
         env:
           SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
@@ -372,11 +400,30 @@ jobs:
         env:
           SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
         run: npm test
+      - name: D14-b3 isolated combined release and real reader journeys
+        env:
+          SATAC_D14_REHEARSAL: '1'
+          SATAC_ADMIN_TEST_DSN: postgresql://satac:disposable-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac_d14_rehearsal
+          SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac_d14_rehearsal
+        run: |
+          set -euo pipefail
+          DB="${{ job.services.db.id }}"
+          docker exec "$DB" createdb -U satac -T satac satac_d14_rehearsal
+          trap 'docker exec "$DB" dropdb -U satac --force satac_d14_rehearsal' EXIT
+          python -m unittest discover -s apps/api/tests -p test_literary_combined_release.py -v
+          (cd apps/web && npx playwright test tests/literary-combined.spec.ts)
+          python -m unittest discover -s apps/api/tests -p test_literary_text_access.py -v
       - name: Checkout exact pre-optimization API for same-host comparison
         uses: actions/checkout@v4
         with:
           ref: 'bdcc4c01990c54785783f9805739727881ef2a47'
           path: .benchmark-baseline
+          persist-credentials: false
+      - name: Checkout exact preceding candidate for incremental A13 comparison
+        uses: actions/checkout@v4
+        with:
+          ref: '12d7d0f01e6a287b4a5bfba81ec59fab46befe02'
+          path: .benchmark-previous
           persist-credentials: false
       - name: Reference API performance baseline
         env:
@@ -397,8 +444,11 @@ jobs:
           trap 'docker exec "$DB" dropdb -U satac --force satac_benchmark' EXIT
           (printf "SET satac.benchmark_only='on';\n"; cat db/tests/performance_fixture.sql) | docker exec -i "$DB" psql -U satac -d satac_benchmark -v ON_ERROR_STOP=1
           python pipelines/benchmark_api.py --scale --server-root .benchmark-baseline --output benchmark-results/a13-before.json
+          python pipelines/benchmark_api.py --scale --server-root .benchmark-previous --output benchmark-results/a13-previous.json
           python pipelines/benchmark_api.py --scale --output benchmark-results/a13.json
           python pipelines/compare_performance.py benchmark-results/a13-before.json benchmark-results/a13.json benchmark-results/a13-comparison.json
+          python pipelines/compare_performance.py benchmark-results/a13-previous.json benchmark-results/a13.json benchmark-results/a13-incremental-comparison.json
+          python -m pipelines.diagnose_a13 --output benchmark-results/a13-query-plans.json
       - name: Public access revocation HTTP integration
         env:
           SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac

@@ -1,0 +1,55 @@
+{
+  "format": "satac-jeddah-maritime-concepts-v1",
+  "checked": "2026-12-07",
+  "source": {
+    "title": "Historic Jeddah, the Gate to Makkah — UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1361/",
+    "doi": null,
+    "published": "undated property description; inscription 2014",
+    "locator": "Outstanding Universal Value; Brief synthesis; criteria (ii), (iv), (vi)",
+    "access": "readable_institutional_description"
+  },
+  "entities": [
+    {
+      "key": "jeddah-roshan-tower-houses",
+      "name": "بيوت جدة البرجية ذات الرواشين",
+      "article": "jeddah",
+      "section": "الروشان والبحر",
+      "locator": "Criterion (iv); Roshan tower houses; commercial ground-floor rooms and accommodation for pilgrims",
+      "note": "يصف معيار القيمة العالمية الاستثنائية الرابع نموذج البيوت البرجية ذات الرواشين، ووظائف بعض غرفها التجارية والسكنية وإيواء الحجاج. لا يعني ذلك تطابق استعمال جميع البيوت أو تأريخ كل مبنى بعينه."
+    },
+    {
+      "key": "jeddah-pilgrim-wakala-lodging",
+      "name": "الوكالات وإيواء الحجاج في جدة",
+      "article": "jeddah",
+      "section": "ميناء الحجاج",
+      "locator": "Criterion (vi); traditional souks, Ribat(s) and Wakala(s) that hosted pilgrims",
+      "note": "يذكر معيار القيمة العالمية الاستثنائية السادس الوكالات والأربطة ضمن مرافق إيواء الحجاج في النسيج التاريخي. المقصود مفهوم وظيفي عمراني، لا كيان مؤسسة معينة أو حصر مبانٍ أو مواقعها."
+    },
+    {
+      "key": "jeddah-african-asian-pilgrim-commerce",
+      "name": "تجارة الحجاج من أفريقيا وآسيا في جدة",
+      "article": "africa",
+      "section": "التجارة المصاحبة للحج",
+      "locator": "Criterion (vi); goods brought by pilgrims from Asia and Africa and sold in the city",
+      "note": "يذكر وصف جدة لدى اليونسكو بيع الحجاج بضائع جلبوها من آسيا وأفريقيا في المدينة. يثبت الوصف سياق التبادل المصاحب للحج، لا منشأ كل سلعة أو ميناء أفريقي محدد أو مسار سفينة أو حجم التجارة."
+    },
+    {
+      "key": "jeddah-steam-navigation-suez",
+      "name": "الملاحة البخارية واتصالات جدة بعد افتتاح قناة السويس",
+      "article": "ocean",
+      "section": "من القرن التاسع عشر",
+      "locator": "Brief synthesis and criterion (iv); Suez Canal opening in 1869 and steam navigation",
+      "note": "يربط وصف اليونسكو ازدهار التجارة البحرية لجدة واتساع حركة الحج بتغيرات الملاحة بعد افتتاح قناة السويس عام 1869 وتطور النقل البخاري. لا يثبت ذلك خطًا ملاحيًا بعينه أو تاريخ أول رحلة بخارية أو تاريخًا موحدًا لجميع التحولات."
+    },
+    {
+      "key": "jeddah-java-india-scholarly-exchange",
+      "name": "اللقاءات العلمية الدينية مع علماء جاوة والهند في جدة",
+      "article": "java",
+      "section": "اللقاء في جدة",
+      "locator": "Criterion (vi); religious debates with scholars from Java and India",
+      "note": "يورد معيار القيمة العالمية الاستثنائية السادس النقاشات الدينية مع علماء من جاوة والهند ضمن مظاهر التفاعل المرتبط بالحج في جدة. لا يسمي الوصف عالمًا معينًا أو مؤلفًا أو مجلسًا أو تاريخًا محددًا، ولا نستنتج منها رحلة فردية."
+    }
+  ],
+  "scope": "Jeddah-specific cultural connections documented in UNESCO property description; no inferred country-level port links"
+}

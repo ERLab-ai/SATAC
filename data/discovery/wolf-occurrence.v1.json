@@ -1,0 +1,26 @@
+{
+  "format": "satac-wolf-occurrence-v1",
+  "checked": "2026-12-06",
+  "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12292966/",
+  "doi": "10.3390/biology14070839",
+  "source_seed": "wolf-fauna",
+  "source_key": "wolf",
+  "subject": "taxon-canis-lupus-arabs",
+  "place": {
+    "key": "wolf-study-area-tabuk-2025",
+    "name": "نطاق دراسة الذئب — شمال غرب منطقة تبوك",
+    "note": "نطاق بحث ميداني موصوف في الدراسة، لا يمثل كامل منطقة تبوك أو حدود انتشار الذئب. لم تُستورد هندسة للنطاق أو نقاط المشاهدة."
+  },
+  "occurrence": {
+    "note": "أوردت الدراسة مشاهدات وحوادث للذئب العربي في نطاقها الجبلي شمال غرب منطقة تبوك خلال الزيارات الميدانية من يناير إلى مايو 2025. الشاهد يتعلق بوجود مسجل خلال فترة الدراسة، لا بإشغال مستمر أو تعداد أو توزيع شامل أو حضور راهن. لا ينتقل الادعاء تلقائيًا إلى الوحدات التصنيفية الأخرى.",
+    "locator": "PMC12292966؛ القسم 2.2 Data Collection والقسم 3 Results؛ https://pmc.ncbi.nlm.nih.gov/articles/PMC12292966/",
+    "temporal": {
+      "year": 2025,
+      "original_text": "يناير–مايو 2025؛ فترة الزيارات التي سجلت خلالها الشواهد",
+      "calendar": "gregorian",
+      "precision_label": "سنة الرصد؛ لا وجود مستمر طوال السنة",
+      "normalization_method": "source observation interval within one Gregorian year; annual occurrence bucket"
+    }
+  },
+  "geometry_imported": false
+}

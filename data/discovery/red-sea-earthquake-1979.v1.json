@@ -1,0 +1,49 @@
+{
+  "format": "satac-red-sea-earthquake-1979-v1",
+  "checked": "2026-12-09",
+  "article": "red_sea_rift",
+  "section": "من اليابسة إلى حوض بحري",
+  "source": {
+    "title": "USGS ComCat — M 4.7 - 80 km WNW of Umluj, Saudi Arabia (usp00010vz)",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usp00010vz",
+    "event_id": "usp00010vz",
+    "locator": "Indexed event page; Origin: 1979-05-25 17:10:56 UTC; 25.203°N 36.499°E; 10.0 km; 4.7 mb; REVIEWED",
+    "access": "Indexed official event-page content read; direct event page and FDSN GeoJSON inaccessible; origin uncertainty and raw observations not retrieved"
+  },
+  "context_source": {
+    "title": "USGS — Seismicity of the Earth 1900–2010 Middle East and vicinity",
+    "url": "https://pubs.usgs.gov/publication/ofr20101083K",
+    "locator": "Institutional HTML abstract; description of Red Sea Rift separating Africa and Arabia",
+    "access": "Institutional abstract indexed; regional tectonic context only, no individual-event matching or map analysis"
+  },
+  "entity": {
+    "key": "earthquake-usgs-usp00010vz",
+    "kind": "Event",
+    "name": "زلزال غرب شمال غرب أملج في 25 مايو 1979 (usp00010vz)",
+    "note": "يسجل فهرس USGS الحدث في 25 مايو 1979 عند 17:10:56 UTC بمقدار 4.7 mb وعمق منشور 10 كم. المركز السطحي المبلغ عنه 25.203 شمالًا و36.499 شرقًا؛ لا يمثل نطاق الاهتزاز أو موضع البؤرة ثلاثية الأبعاد. لم تتوفر قيمة عدم اليقين المكاني؛ لا تستنتج الدقة من عدد الخانات. يوضح مرجع السياق الإقليمي موقع صدع البحر الأحمر بين الصفيحتين، ولا يحدد آلية هذا الحدث بعينه أو حدود الولاية المكانية. المقدار mb ليس مقياس mwc الوارد في سجل 2009؛ لا مقارنة عددية مباشرة بينهما ولا استنتاج لاتجاه الخطر أو معدل النشاط من حدثين."
+  },
+  "temporal": {
+    "start_kind": "bounded",
+    "start_low": 1979,
+    "start_high": 1979,
+    "end_kind": "bounded",
+    "end_low": 1979,
+    "end_high": 1979,
+    "original_text": "1979-05-25 17:10:56 UTC",
+    "calendar": "gregorian",
+    "precision_label": "حدث لحظي؛ المطابقة على مستوى سنة الفهرس",
+    "normalization_method": "UTC event timestamp retained; Gregorian year bucket only, not year-long duration"
+  },
+  "geometry": {
+    "role": "location",
+    "type": "Point",
+    "coordinates": [
+      36.499,
+      25.203
+    ],
+    "precision_label": "مركز سطحي تقريبي كما في الفهرس؛ عدم اليقين غير متاح",
+    "derivation": "USGS ComCat usp00010vz indexed event-page coordinates; WGS84 lon/lat; no inferred footprint",
+    "uncertainty_m": null
+  },
+  "publication_decision": null
+}
