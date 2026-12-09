@@ -66,6 +66,13 @@ def stage(conn):
     return stage_report(conn, candidate_report())
 
 
+def evidence_locator(claim):
+    """Prefer the claim-specific citation locator, without evaluating a missing default."""
+    if "locator" in claim:
+        return claim["locator"]
+    return claim["source"]["locator"]
+
+
 def stage_report(conn, report):
     """Shared deterministic staging for recorded literary/epigraphic batches."""
     from pipelines.import_genesis_places import uid
@@ -103,7 +110,7 @@ def stage_report(conn, report):
                          (sid, source["title"]))
             if conn.execute("SELECT title FROM knowledge.source_version WHERE id=%s", (sid,)).fetchone() != (source["title"],):
                 raise ValueError("source identity mismatch")
-            evidence = (vid, sid, claim.get("locator", source["locator"]), "supports")
+            evidence = (vid, sid, evidence_locator(claim), "supports")
             eid = uid("literary-evidence:" + str(vid) + ":" + str(sid))
             conn.execute("""INSERT INTO knowledge.evidence(id,version_id,source_version_id,locator,stance)
                 VALUES(%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING""", (eid, *evidence))

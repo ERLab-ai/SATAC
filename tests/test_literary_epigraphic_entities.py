@@ -1,5 +1,6 @@
 import unittest
-from pipelines.literary_epigraphic_entities import candidate_report
+from pipelines.literary_epigraphic_entities import candidate_report, evidence_locator
+from pipelines.coral_age_witnesses import report as coral_age_report
 
 
 class LiteraryCandidateTests(unittest.TestCase):
@@ -15,3 +16,19 @@ class LiteraryCandidateTests(unittest.TestCase):
         self.assertFalse(r["temporal_extent_asserted"])
         self.assertEqual(r["identity_resolution"], "not_assessed")
         self.assertIsNone(r["publication_decision"])
+
+    def test_claim_specific_locator_does_not_require_source_locator(self):
+        claims = coral_age_report()["claims"]
+        self.assertEqual(len(claims), 3)
+        for claim in claims:
+            self.assertNotIn("locator", claim["source"])
+            self.assertEqual(evidence_locator(claim), claim["locator"])
+        self.assertEqual(evidence_locator({"locator": "specific row",
+                                          "source": {"locator": "general section"}}),
+                         "specific row")
+
+    def test_locator_fallback_preserves_legacy_source_and_missing_error(self):
+        for claim in candidate_report()["claims"]:
+            self.assertEqual(evidence_locator(claim), claim["source"]["locator"])
+        with self.assertRaises(KeyError):
+            evidence_locator({"source": {}})
