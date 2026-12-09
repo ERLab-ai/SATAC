@@ -2253,3 +2253,30 @@ test('coral age witnesses distinguish pooled and individual model ages without c
  await expect(reader.locator('.article-title')).toBeVisible();
  await expect(links).toHaveCount(0);
 });
+
+
+test('Sheybarah reading distinguishes field observation from attributed criticism and regional precedent',async({page,request})=>{
+ const slug='sheybarah_stromatolites';
+ const q=await request.get('/api/v1/articles/'+slug,{params:{release,include_knowledge_entities:'true'}});
+ expect(q.ok()).toBeTruthy();const data=await q.json();
+ expect(data.knowledge_entities).toHaveLength(3);
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?release='+release+'&article='+slug);
+ const reader=page.getByRole('complementary',{name:'الموسوعة'}),links=reader.getByTestId('article-knowledge');
+ const card=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await links.getByRole('button',{name:/رصد البنيات الميكروبية في شيبارة/}).click();
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('يناير 2021');
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('ليس تاريخ نشأة البنيات');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await links.getByRole('button',{name:/اعتراض Landing وBowser/}).click();
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('لا إثبات لوجود المنخربات');
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('لم يُتحقق من النشر النهائي');
+ await card.getByText('مراجع الكيان',{exact:true}).click();
+ await expect(card).toContainText('Forum Comment');
+ await card.getByRole('button',{name:'العودة إلى قراءة المقال'}).click();
+ await links.getByRole('button',{name:/سابقة دراسة البنيات الميكروبية/}).click();
+ await expect(card.getByTestId('article-knowledge-note')).toContainText('لا إثبات تطابق البيئتين');
+ await page.goto('/?release='+base+'&article='+slug);
+ await expect(reader.locator('.article-title')).toBeVisible();
+ await expect(links).toHaveCount(0);
+});

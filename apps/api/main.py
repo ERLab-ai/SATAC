@@ -1059,6 +1059,11 @@ def h3_natural_features(cell: str, release: UUID=Query(...),
 # These are navigation references, not knowledge claims or a publication prerequisite.
 # The hashes are checked against the recorded research in the disposable D14 regression.
 _ARTICLE_ENTITY_CONTEXTS = {
+    "sheybarah_stromatolites": (
+        ("sheybarah-vahrenkamp-2024-field-observation", "Concept", "6cf4621b3db874527af36840587516267be08921f0e203a69d98ceda2c5f9cc7", "السياق", "521252de9e32a84d57e9714d6dffd17350021e4fdc77e1f409d9d67e6f2cc641"),
+        ("sheybarah-landing-bowser-2025-fabric-comment", "Concept", "40fe081b8b94a05e6c91b44453eb47d847723c0ce9034d22a5427eaa1270b09c", "البنية", "05f985a0631e0946458e7941827fe345ec3d9b53777bad70ef68cc1923a52962"),
+        ("sheybarah-paul-2021-regional-precedent", "Concept", "598d61ca4b22d0734ad3e7212b0761d9f332ba79f2a69f86c2b4a2ef1e01faaf", "الدلالة", "e2f8d42c7e36f284be217b28416c880fca9a93d120dc6e9e97cce1d35bccbc42"),
+    ),
     "raised_coral_terraces": (
         ("coral-age-manaa-2016-pooled", "Concept", "b69120e95c713bc47da2e4cab682899339837df68f4f881ab47760130acefb76", "التأريخ", "fca5d148b0f432cbc60276423d42f755e87380fc75fa3bf03c80a1f07a3602e6"),
         ("coral-age-pangaea-871477-haql-02", "Concept", "1b8c15dfefc08c3523773e4fa61a37b3ab214418275b64364ce8f4f5ae19b8da", "التأريخ", "fca5d148b0f432cbc60276423d42f755e87380fc75fa3bf03c80a1f07a3602e6"),

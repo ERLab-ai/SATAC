@@ -53,6 +53,7 @@ from pipelines.umluj_earthquake_witness import stage as stage_quake, report as q
 from pipelines.red_sea_earthquake_1979 import stage as stage_quake79, report as quake79_report, association_specs as quake79_specs
 from pipelines.al_wajh_sampling_events import stage as stage_sampling, report as sampling_report, association_specs as sampling_specs
 from pipelines.coral_age_witnesses import stage as stage_coral_age, report as coral_age_report, association_specs as coral_age_specs
+from pipelines.sheybarah_witnesses import stage as stage_sheybarah, report as sheybarah_report, association_specs as sheybarah_specs
 
 BASE = UUID("a3700000-0000-4000-8000-000000000004")
 ORIGINAL_ARCHIVE = UUID("a3700000-0000-4000-8000-000000000003")
@@ -169,8 +170,9 @@ class CombinedLiteraryRelease(unittest.TestCase):
             contexts[slug]=contexts[slug]+specs
         contexts.update(sampling_specs())
         contexts.update(coral_age_specs())
+        contexts.update(sheybarah_specs())
         self.assertEqual(contexts,{slug:_ARTICLE_ENTITY_CONTEXTS[slug] for slug in contexts})
-        self.assertEqual(sum(len(v) for v in contexts.values()),156)
+        self.assertEqual(sum(len(v) for v in contexts.values()),159)
         runs.extend({"article_id":slug,"seed_id":seed} for slug,seed,_,_ in GROUPS)
         runs.extend([{"article_id":"farasan_biosphere","seed_id":"farasan-habitats"},
                      {"article_id":"arabian_wolf_genetics","seed_id":"wolf-fauna"}])
@@ -178,8 +180,9 @@ class CombinedLiteraryRelease(unittest.TestCase):
         retained_contexts=set(biodiversity_specs()) | set(deep_history_specs()) | set(diplomatic_specs()) | set(pilgrimage_specs()) | set(station_specs()) | set(maritime_specs()) | set(sea_witness_specs()) | set(sea_archaeology_specs()) | set(commodity_specs()) | set(economic_specs()) | set(urban_oasis_specs()) | set(resource_specs()) | set(craft_specs()) | set(mining_specs()) | set(transport_specs()) | set(communication_specs()) | set(education_specs()) | set(health_specs()) | set(astronomy_specs()) | set(cartography_specs()) | set(physical_specs()) | set(watershed_specs()) | set(landscape_specs()) | set(ancient_specs()) | set(polity_specs()) | set(nathistory_specs())
         retained_contexts.update(sampling_specs())
         retained_contexts.update(coral_age_specs())
+        retained_contexts.update(sheybarah_specs())
         runs.extend({"article_id":slug,"seed_id":None} for slug in sorted(retained_contexts))
-        self.assertEqual(len({r["article_id"] for r in runs}),99)
+        self.assertEqual(len({r["article_id"] for r in runs}),100)
         with psycopg.connect(os.environ["SATAC_ADMIN_TEST_DSN"]) as conn:
             self.assertEqual(conn.execute("SELECT current_database()").fetchone()[0], DB)
             prior = conn.execute("SELECT release_id FROM knowledge.current_release").fetchone()[0]
@@ -495,6 +498,12 @@ class CombinedLiteraryRelease(unittest.TestCase):
             ids.update(coral_age["entities"])
             versions.extend(UUID(v) for v in coral_age["staged_versions"])
             self.assertEqual(len(set(versions)),185)
+            sheybarah=stage_sheybarah(conn)
+            self.assertEqual(sheybarah,stage_sheybarah(conn))
+            self.assertFalse(set(ids)&set(sheybarah["entities"]))
+            ids.update(sheybarah["entities"])
+            versions.extend(UUID(v) for v in sheybarah["staged_versions"])
+            self.assertEqual(len(set(versions)),188)
             rock=ids['rock-unit-tuwaiq-limestone']
             age=ids['geologic-age-callovian']
             for subject,obj in ((concept,age),(rock,scope),(rock,rock)):
@@ -509,7 +518,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""", (versions + list(replacements.values()),)).fetchone()[0], 0)
             members = [replacements.get(v, v) for v in base_members] + versions
-            self.assertEqual(len(set(members)), len(base_members) + 185)
+            self.assertEqual(len(set(members)), len(base_members) + 188)
             original_network=get("/api/v1/editorial-network",BASE)
             self.assertEqual(len(original_network["journeys"]),8)
             # Original archive lacks the new library and literary sections.
@@ -528,7 +537,7 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(conn.execute("""SELECT count(*) FROM public_read.release_claims
                 WHERE version_id=ANY(%s)""",(editorial_versions,)).fetchone()[0],0)
             members+=editorial_versions
-            self.assertEqual(len(set(members)),len(base_members)+189)
+            self.assertEqual(len(set(members)),len(base_members)+192)
             # Use the authorized publisher only; the entire database is dropped by CI.
             conn.execute("SET LOCAL ROLE satac_publisher")
             digest = conn.execute("SELECT knowledge.publish(%s,%s)", (RELEASE, members)).fetchone()[0]
@@ -558,10 +567,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
             for c in candidate_report()["claims"]:
                 if c["predicate"] == "NAME":
                     expected.setdefault(c["context_article"], {})[ids[c["subject"]]] = c["object"]
-            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"]+polity_report()["claims"]+nathistory_report()["claims"]+arab_age_report()["claims"]+quake_report()["claims"]+quake79_report()["claims"]+sampling_report()["claims"]+coral_age_report()["claims"] if c["predicate"]=="NAME"}
+            names_by_key={c["subject"]:c["object"] for c in multidomain_report()["claims"]+natural_report()["claims"]+taxa_report()["claims"]+biodiversity_report()["claims"]+deep_history_report()["claims"]+stratigraphic_report()["claims"]+ordovician_report()["claims"]+diplomatic_report()["claims"]+pilgrimage_report()["claims"]+station_report()["claims"]+maritime_report()["claims"]+sea_witness_report()["claims"]+sea_archaeology_report()["claims"]+commodity_report()["claims"]+economic_report()["claims"]+urban_oasis_report()["claims"]+resource_report()["claims"]+craft_report()["claims"]+mining_report()["claims"]+transport_report()["claims"]+communication_report()["claims"]+education_report()["claims"]+health_report()["claims"]+astronomy_report()["claims"]+cartography_report()["claims"]+physical_report()["claims"]+watershed_report()["claims"]+landscape_report()["claims"]+ancient_report()["claims"]+polity_report()["claims"]+nathistory_report()["claims"]+arab_age_report()["claims"]+quake_report()["claims"]+quake79_report()["claims"]+sampling_report()["claims"]+coral_age_report()["claims"]+sheybarah_report()["claims"] if c["predicate"]=="NAME"}
             for slug,specs in contexts.items():
                 expected[slug]={ids[key]:names_by_key[key] for key,*_ in specs}
-            self.assertEqual(sum(len(v) for v in expected.values()),161)
+            self.assertEqual(sum(len(v) for v in expected.values()),164)
             self.assertEqual(len(get("/api/v1/articles")["articles"]), 500)
             witness_contexts = set(physical_specs()) | set(watershed_specs()) | set(landscape_specs()) | set(ancient_specs()) | set(polity_specs()) | set(nathistory_specs())
             for slug, names in expected.items():
@@ -949,6 +958,18 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 self.assertEqual(response["article_contexts"][0]["article_id"],"raised_coral_terraces")
                 self.assertEqual(response["article_contexts"][0]["section"],"التأريخ")
                 get(claim_path,BASE,status=404)
+            for c in sheybarah_report()["claims"]:
+                eid=ids[c["subject"]]
+                n=get("/api/v1/entities/"+eid)["names"][0]
+                path="/api/v1/claims/"+n["claim_id"]
+                response=get(path,include_article_contexts="true")
+                self.assertEqual(response["claim"]["scientific_note"],c["note"])
+                self.assertEqual(response["claim"]["references"][0]["locator"],c["locator"])
+                self.assertNotIn("temporal",response["claim"])
+                self.assertNotIn("geometries",response["claim"])
+                self.assertEqual(response["article_contexts"][0]["article_id"],"sheybarah_stromatolites")
+                self.assertEqual(response["article_contexts"][0]["section"],c["section"])
+                get(path,BASE,status=404)
             delegation=ids["saudi-delegation-san-francisco-1945"]
             event=ids["san-francisco-conference-1945"]
             charter=ids["un-charter-1945"]
