@@ -769,7 +769,22 @@ class CombinedLiteraryRelease(unittest.TestCase):
             self.assertEqual(get("/api/v1/entities/"+arab_rock+"/dated-profile",as_of="2026")["records"],[])
             quake_id=ids["earthquake-usgs-usp000gxa6"]
             quake_name=get("/api/v1/entities/"+quake_id)["names"][0]
-            quake_claim=get("/api/v1/claims/"+quake_name["claim_id"])["claim"]
+            quake_response=get("/api/v1/claims/"+quake_name["claim_id"])
+            quake_claim=quake_response["claim"]
+            self.assertNotIn("article_contexts",quake_response)
+            reverse=get("/api/v1/claims/"+quake_name["claim_id"],include_article_contexts="true")
+            self.assertEqual(reverse["claim"],quake_claim)
+            self.assertEqual(reverse["article_contexts_role"],"editorial_context_only")
+            quake_article=get("/api/v1/articles/red_sea_rift",include_knowledge_entities="true")
+            self.assertEqual(reverse["article_contexts"],[{
+                "article_id":"red_sea_rift","title":quake_article["article"]["title"],
+                "section":"الحرات على الحافة العربية","entity_id":quake_id,
+                "name_version_id":quake_name["version_id"]}])
+            get("/api/v1/claims/"+quake_name["claim_id"],BASE,status=404,include_article_contexts="true")
+            # The same reader projection already enforces section and version identity.
+            # A relation is not a NAME association even when its endpoints have article context.
+            arab_relation=get("/api/v1/relations",entity_id=arab_rock,predicate="DEPOSITION_AGE")["claims"][0]
+            self.assertEqual(get("/api/v1/claims/"+arab_relation["claim_id"],include_article_contexts="true")["article_contexts"],[])
             self.assertEqual(quake_claim["scientific_note"],quake_report()["claims"][0]["note"])
             self.assertEqual({e["stance"] for e in quake_claim["references"]},{"supports","context"})
             self.assertEqual(quake_claim["temporal"]["original_text"],"2009-05-19 06:38:32 UTC")

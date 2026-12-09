@@ -2099,3 +2099,45 @@ test('reported earthquake epicenter is retrieved by dated H3 independently of ar
  await expect(points.getByRole('status').filter({hasText:'اكتمل فحص هذه الفئة'})).toBeVisible();
  await expect(row).toHaveCount(0);
 });
+
+
+test('dated H3 witness opens its exact editorial article and returns to the same spatial and temporal query',async({page,request})=>{
+ const r=await request.get('/api/v1/articles/red_sea_rift',{params:{release,include_knowledge_entities:'true'}});
+ expect(r.ok()).toBeTruthy();const article=await r.json();
+ const event=article.knowledge_entities.find((x:{kind:string})=>x.kind==='Event');
+ expect(event).toBeTruthy();
+ const q=await request.get('/api/v1/h3/point',{params:{lon:37.768,lat:25.207,resolution:5}});
+ expect(q.ok()).toBeTruthy();const {cell_id}=await q.json();
+ let lookups=0;
+ page.on('request',req=>{if(new URL(req.url()).searchParams.get('include_article_contexts')==='true')lookups++;});
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/?view=h3&release='+release+'&cell='+cell_id+'&as_of=2009&certainty=certain&lens=all');
+ const card=page.getByTestId('h3-place-card');
+ const points=card.getByTestId('h3-dated-points');
+ const row=points.getByTestId('h3-dated-record').filter({hasText:'usp000gxa6'});
+ await expect(row).toHaveCount(1);
+ expect(lookups).toBe(0);
+ await row.getByRole('button',{name:'ملف موضوع الشاهد'}).click();
+ const profile=row.getByTestId('dated-entity-profile');
+ await profile.getByRole('button',{name:'استكشف ملف الشواهد المؤرخة'}).click();
+ await expect(profile.getByTestId('dated-profile-record')).toContainText('2009-05-19');
+ expect(lookups).toBe(0);
+ const contexts=row.getByTestId('h3-witness-articles');
+ await contexts.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click();
+ await expect(contexts).toContainText('الحرات على الحافة العربية');
+ await expect(contexts).toContainText('لا يعني وجود معلمه في الخلية');
+ expect(lookups).toBe(1);
+ await contexts.getByRole('button',{name:new RegExp(article.article.title)}).click();
+ const reader=page.getByRole('complementary',{name:'الموسوعة'});
+ await expect(reader.locator('.article-title')).toHaveText(article.article.title);
+ const links=reader.getByTestId('article-knowledge');
+ await links.getByRole('button',{name:/زلزال قرب أملج/}).click();
+ const evidence=links.getByRole('region',{name:'بطاقة الكيان داخل المقال'});
+ await expect(evidence.getByRole('heading',{name:event.name,exact:true})).toBeVisible();
+ await expect(evidence.getByTestId('article-knowledge-note')).toContainText('لا موضع البؤرة');
+ await reader.getByRole('button',{name:'العودة إلى المكان'}).click();
+ await expect(card).toBeVisible();
+ await expect(row).toHaveCount(1);
+ await expect.poll(()=>{const u=new URL(page.url());return [u.searchParams.get('release'),u.searchParams.get('cell'),u.searchParams.get('as_of'),u.searchParams.get('certainty')];}).toEqual([release,cell_id,'2009','certain']);
+ await expect(card.getByLabel('عدسة معرفة H3')).toHaveValue('all');
+});

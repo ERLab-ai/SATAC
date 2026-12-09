@@ -72,7 +72,7 @@ export default function H3PlaceCard({cell,release,active,theme,onTheme,dated,tim
  {active&&release&&onJourneys&&<section aria-label="رحلات الاكتشاف من المكان"><p className="muted">تابع الرحلات والإحالات التحريرية العامة دون تغيير موضعك وزمنك. لا يعني فتح الرحلات أن جميع محطاتها تنتمي إلى هذه الخلية.</p><button className="secondary" onClick={onJourneys}>استكشف الرحلات مع حفظ المكان</button></section>}
  {active&&release&&onNavigate&&<H3Neighborhood key={[cell,release,theme,dated].join(':')} cell={cell} release={release} theme={theme} dated={dated} lens={lens} onNavigate={onNavigate}/>}
  {dated&&active&&release&&(asOf!==undefined||from!==undefined&&to!==undefined)&&<>
- <H3DatedPoints key={[cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>
+ <H3DatedPoints key={[cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty} onArticle={onArticle}/>
  <H3DatedExtents key={['extent',cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty}/>
  {onComparison&&<H3DatedComparison key={['comparison',cell,release,asOf,from,to,certainty].join(':')} cell={cell} release={release} asOf={asOf} from={from} to={to} certainty={certainty} target={comparisonTarget} onTarget={onComparison}/>}
  </>}

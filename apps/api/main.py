@@ -300,13 +300,18 @@ def releases(after: UUID | None = None, limit: int = Query(50,ge=1,le=200)):
 
 
 @app.get("/api/v1/claims/{claim_id}")
-def claim(claim_id: UUID, release: UUID | None = None):
+def claim(claim_id: UUID, release: UUID | None = None, include_article_contexts: bool=False):
     with reader() as conn:
         rid=resolve_release(conn,release)
         row=conn.execute("SELECT payload::text AS raw FROM public_read.release_claims WHERE release_id=%s AND payload->>'claim_id'=%s",(rid,str(claim_id))).fetchone()
-    if row is None:
-        raise HTTPException(404,"claim_not_found")
-    return {"release_id":str(rid),"claim":decode_payload(row["raw"])}
+        if row is None:
+            raise HTTPException(404,"claim_not_found")
+        payload=decode_payload(row["raw"])
+        result={"release_id":str(rid),"claim":payload}
+        if include_article_contexts:
+            result["article_contexts"]=_claim_article_contexts(conn,rid,payload)
+            result["article_contexts_role"]="editorial_context_only"
+        return result
 
 
 @app.get("/api/v1/export/claims")
@@ -1389,6 +1394,42 @@ _ARTICLE_ENTITY_CONTEXTS = {
 _LITERARY_NS = UUID("ec1142ca-283e-5ae9-a4df-df0d816f9244")
 
 
+def _article_context_identity(key, claim_hash):
+    entity = uuid5(_LITERARY_NS, "literary-entity:" + key)
+    claim_id = uuid5(_LITERARY_NS, "literary-claim:" + key + ":NAME:ar")
+    version = uuid5(_LITERARY_NS, "literary-version:" + str(claim_id) + ":" + claim_hash)
+    return entity, claim_id, version
+
+
+def _claim_article_contexts(conn, rid, payload):
+    """Reverse the existing exact editorial NAME association, never spatial inference.
+
+    The caller has already read this claim through the live public release view.
+    Only candidate articles are queried, and the normal forward lookup rechecks
+    section digests and public name versions in the same read transaction.
+    """
+    if payload.get("predicate") != "NAME":
+        return []
+    identity = tuple(payload.get(k) for k in ("subject_id", "claim_id", "version_id"))
+    slugs = [slug for slug, descriptors in _ARTICLE_ENTITY_CONTEXTS.items()
+             if any(tuple(map(str, _article_context_identity(key, claim_hash))) == identity
+                    for key, _, claim_hash, _, _ in descriptors)]
+    if not slugs:
+        return []
+    rows = conn.execute("""SELECT article FROM public_read.articles
+        WHERE release_id=%s AND article->>'id'=ANY(%s::text[])
+        ORDER BY article->>'id'""", (rid, slugs)).fetchall()
+    result = []
+    for row in rows:
+        article = row["article"]
+        for link in _article_knowledge_entities(conn, rid, article):
+            if (link["entity_id"], link["name_version_id"]) == (identity[0], identity[2]):
+                result.append({"article_id": article["id"], "title": article["title"],
+                               "section": link["section"], "entity_id": link["entity_id"],
+                               "name_version_id": link["name_version_id"]})
+    return result
+
+
 def _article_knowledge_entities(conn, rid, article):
     descriptors = _ARTICLE_ENTITY_CONTEXTS.get(article.get("id"), ())
     if not descriptors:
@@ -1401,9 +1442,7 @@ def _article_knowledge_entities(conn, rid, article):
     for key, kind, claim_hash, section, section_hash in descriptors:
         if section_hashes.get(section) != section_hash:
             continue
-        entity = uuid5(_LITERARY_NS, "literary-entity:" + key)
-        claim = uuid5(_LITERARY_NS, "literary-claim:" + key + ":NAME:ar")
-        version = uuid5(_LITERARY_NS, "literary-version:" + str(claim) + ":" + claim_hash)
+        entity, _, version = _article_context_identity(key, claim_hash)
         candidates.append((entity, kind, version, section))
     if not candidates:
         return []
