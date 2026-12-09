@@ -35,6 +35,6 @@ export default function Network({release,data,journey,step,onJourney,onStep,onAr
  <div className="network-endpoints"><button disabled={step===0} onClick={()=>onStep(step-1)}>المحطة السابقة</button><button disabled={step===active.record.ids.length-1} onClick={()=>onStep(step+1)}>المحطة التالية</button></div>
  <ol>{active.record.ids.map((id,i)=><li key={i}><button aria-pressed={step===i} onClick={()=>onStep(i)}>{titles.get(id)??id}</button></li>)}</ol>
  <button onClick={()=>onArticle(active.record.ids[step])}>قراءة مقال المحطة</button>
- {data?.release_id===release&&active.record.ids.join(',')==='qasim_formation_ordinal,hanadir_microfossils,jurassic_tuwaiq_fossils'&&<RockUnitComparison key={release+':'+active.ordinal} release={release} stations={active.record.ids} onRead={i=>{onStep(i);onArticle(active.record.ids[i]);}}/>}</section>}
+ {data?.release_id===release&&active.record.ids.join(',')==='qasim_formation_ordinal,hanadir_microfossils,jurassic_tuwaiq_fossils'&&<RockUnitComparison key={release+':'+active.ordinal} release={release} stations={active.record.ids} onRead={i=>{onStep(i);onArticle(active.record.ids[i]);}} onRelatedRead={onArticle}/>}</section>}
  </aside>;
 }

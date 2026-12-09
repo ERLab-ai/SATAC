@@ -1,11 +1,12 @@
 import {useState} from 'react';
 
-// Query presets from the recorded D18-b/c outer, uncertain age envelopes.
+// Query presets from the recorded D18-b/c and D20-b outer, uncertain age envelopes.
 // These are convenient filters, not a new time scale or formal stage boundaries.
 export const geologicalWindows=[
  {id:'ordovician-middle-upper',label:'الأردوفيسي الأوسط والمتأخر',older:473,younger:442},
  {id:'darriwilian',label:'الداريويلي',older:471,younger:457},
  {id:'callovian',label:'الكالوفي',older:167,younger:160},
+ {id:'kimmeridgian-tithonian',label:'الكيميريدجي والتيثوني',older:156,younger:142},
 ] as const;
 type Bounds={from:string;to:string};
 export function geologicalWindowBounds(id:string):Bounds|null{
