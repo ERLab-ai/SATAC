@@ -13,11 +13,21 @@ export type Props={claim_id:string;version_id:string;subject_id:string;name?:str
 export type Features=FeatureCollection<Geometry,Props>;
 export type TimeFilter={as_of?:string;from?:string;to?:string;certainty?:string};
 export const emptyFeatures=():Features=>({type:'FeatureCollection',features:[]});
-export async function get<T>(path:string,params:Record<string,string|undefined>={},signal?:AbortSignal):Promise<T>{
+export class GridBusyError extends Error {
+ constructor(){super('HTTP 503');this.name='GridBusyError';}
+}
+export async function get<T>(path:string,params:Record<string,string|undefined>={},signal?:AbortSignal,decodeGridBusy=false):Promise<T>{
  const query=new URLSearchParams();
  for(const [key,value] of Object.entries(params)) if(value!==undefined) query.set(key,value);
  const response=await fetch(path+(query.size?'?'+query.toString():''),{signal,cache:'no-store'});
- if(!response.ok) throw new Error('HTTP '+response.status);
+ if(!response.ok){
+  if(decodeGridBusy&&response.status===503){
+   const body=await response.json().catch(()=>null);
+   if(signal?.aborted)throw signal.reason;
+   if(body?.error?.code==='grid_busy')throw new GridBusyError();
+  }
+  throw new Error('HTTP '+response.status);
+ }
  return response.json() as Promise<T>;
 }
 export async function releases(signal:AbortSignal){

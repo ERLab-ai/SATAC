@@ -2,14 +2,15 @@ import {useEffect,useState,type FormEvent} from 'react';
 import {loadH3Comparison,loadH3Neighborhood,type H3Comparison,type H3ComparisonPage,type H3Neighbor} from './H3Display';
 import type {ComparisonTarget} from './discoveryContext';
 import {NamedClaim} from './H3DatedPoints';
+import {GridBusyError} from './api';
 import {calendarWindowBounds,timeWindows,type DiscoveryWindow} from './DiscoveryChronology';
 type Props={cell:string;release:string;asOf?:string;from?:string;to?:string;certainty:string;target?:ComparisonTarget;onTarget:(t:ComparisonTarget|undefined)=>void};
 function label(value:string){const n=BigInt(value);return n<=0n?(1n-n).toString()+' ق.م':n.toString()+' م';}
 function dateLabel(p:H3ComparisonPage){return p.as_of!==null?label(p.as_of):p.from!==null&&p.to!==null?label(p.from)+' – '+label(p.to):'';}
 function Results({cell,release,asOf,from,to,certainty,target}:Props&{target:ComparisonTarget}){
- const [data,setData]=useState<H3Comparison|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0);
+ const [data,setData]=useState<H3Comparison|null>(null),[error,setError]=useState<'busy'|'other'|null>(null),[retry,setRetry]=useState(0);
  useEffect(()=>{
-  const c=new AbortController();setData(null);setError(false);
+  const c=new AbortController();setData(null);setError(null);
   const primary={as_of:asOf,from,to,certainty};
   const second=target.compare_cell?primary:{as_of:target.compare_as_of,from:target.compare_from,to:target.compare_to,certainty};
   const extents=target.compare_kind==='extents';
@@ -21,10 +22,10 @@ function Results({cell,release,asOf,from,to,certainty,target}:Props&{target:Comp
    if(c.signal.aborted)return;
    if(r.release_id!==release||r.mode!==(target.compare_cell?'place':'time')||r.evidence_kind!==(extents?'extents':'points')||r.comparison_semantics!==(extents?'observed_extent_claim_versions_only':'observed_point_claim_versions_only')||r.historical_change_asserted!==false||r.local_presence_asserted!==false||!valid(r.left,cell,primary)||!valid(r.right,target.compare_cell??cell,second)||r.left.resolution!==r.right.resolution||r.complete!==(r.left.complete&&r.right.complete))throw Error('invalid comparison');
    setData(r);
-  }).catch(()=>{if(!c.signal.aborted)setError(true)});
+  }).catch(e=>{if(!c.signal.aborted)setError(e instanceof GridBusyError?'busy':'other')});
   return ()=>c.abort();
  },[cell,release,asOf,from,to,certainty,target,retry]);
- if(error)return <div role="alert">تعذر إجراء المقارنة. تحقق من صلاحية الخلايا والزمن والإصدار؛ نموذج النطاقات إقليمي ولا يدعم جميع الخلايا. <button onClick={()=>setRetry(n=>n+1)}>إعادة المحاولة</button></div>;
+ if(error)return <div role="alert">{error==='busy'?'خدمة المقارنة المكانية مشغولة مؤقتًا. يمكنك إعادة المحاولة دون تغيير الإصدار أو الخلايا أو الزمن.':'تعذر إجراء المقارنة. تحقق من صلاحية الخلايا والزمن والإصدار؛ نموذج النطاقات إقليمي ولا يدعم جميع الخلايا.'} <button onClick={()=>setRetry(n=>n+1)}>إعادة المحاولة</button></div>;
  if(!data)return <p role="status">جارٍ استرجاع جانبي المقارنة…</p>;
  return <>
  <p role="status" data-testid="h3-comparison-status">{data.complete?'اكتمل فحص المرشحين في هذه الفئة':'مقارنة جزئية؛ لم تُفحص جميع المرشحات'} · {data.shared_observed_version_ids.length} نسخة سجل مشتركة بين النتائج المعروضة.</p>

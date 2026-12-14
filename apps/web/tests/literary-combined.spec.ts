@@ -2162,9 +2162,30 @@ test('compare two separately catalogued Red Sea epicenters in a common period wi
  await expect(left).toContainText('4.7 mb');
  await expect(right).toContainText('4.9 mwc');
  await expect(comparison).toContainText('عدم التطابق ليس دليلًا على الغياب أو الزوال');
- await page.goto('/'+query.replace(release,base));
- await expect(comparison.getByTestId('h3-comparison-status')).toBeVisible();
- await expect(comparison.getByTestId('h3-dated-record').filter({hasText:/usp00010vz|usp000gxa6/})).toHaveCount(0);
+ // Preserve the real archived-release assertion, with response diagnostics
+ // even if it fails. Record status and fixed error codes only.
+ const archiveResponses:{status:number;code?:string}[]=[];
+ const pending:Promise<void>[]=[];
+ const observe=(r:import('@playwright/test').Response)=>{
+  const url=new URL(r.url());
+  if(url.pathname!=='/api/v1/h3/cells/'+west+'/dated-comparison'||url.searchParams.get('release')!==base)return;
+  const entry:{status:number;code?:string}={status:r.status()};archiveResponses.push(entry);
+  if(!r.ok())pending.push(r.json().then(body=>{
+   if(typeof body?.error?.code==='string'&&/^[a-z_]{1,80}$/.test(body.error.code))entry.code=body.error.code;
+  }).catch(()=>{}));
+ };
+ page.on('response',observe);
+ try{
+  await page.goto('/'+query.replace(release,base));
+  await expect(page.getByLabel('الإصدار المعرفي')).toHaveValue(base);
+  await expect(comparison.getByTestId('h3-comparison-status')).toBeVisible();
+  await expect(comparison.getByTestId('h3-dated-record').filter({hasText:/usp00010vz|usp000gxa6/})).toHaveCount(0);
+  expect(archiveResponses.some(r=>r.status===200)).toBe(true);
+ }finally{
+  page.off('response',observe);
+  await Promise.all(pending);
+  console.log('D22_ARCHIVE_COMPARISON_RESPONSES '+JSON.stringify(archiveResponses));
+ }
 });
 
 
@@ -2387,4 +2408,61 @@ test('D22 bounded API diagnostics for the exact released comparison journeys',as
  }
  await saveJourneyMetrics('api',{serial:true,warmup_controlled:false,setup_requests_excluded:true,
   timing:'client wall time through decoded body retrieval; no network-wire accounting',scenarios:results});
+});
+
+
+test('comparison retries only explicit grid busy and preserves the archived scope',async({page,request})=>{
+ const cell=async(lon:number,lat:number)=>{
+  const r=await request.get('/api/v1/h3/point',{params:{lon,lat,resolution:5}});
+  expect(r.ok()).toBeTruthy();return (await r.json()).cell_id as string;
+ };
+ const west=await cell(36.499,25.203),east=await cell(37.768,25.207);
+ const path='/api/v1/h3/cells/'+west+'/dated-comparison';
+ const params={release:base,compare_cell:east,from:'1979',to:'2009',certainty:'certain'};
+ // Obtain a real archived response before the controlled browser scenarios.
+ // This is not a substitute for the unmocked archived-navigation test.
+ const archived=await request.get(path,{params});expect(archived.ok()).toBeTruthy();
+ const payload=await archived.json();
+ expect(payload.release_id).toBe(base);expect(payload.left.cell_id).toBe(west);expect(payload.right.cell_id).toBe(east);
+ expect(payload.historical_change_asserted).toBe(false);expect(payload.local_presence_asserted).toBe(false);
+ expect(JSON.stringify(payload)).not.toMatch(/usp00010vz|usp000gxa6/);
+ const query='/?view=h3&release='+base+'&cell='+west+'&compare_cell='+east+'&from=1979&to=2009&certainty=certain';
+ const comparison=page.getByTestId('h3-dated-comparison');
+ const calls:string[]=[];
+ let mode:'recover'|'exhaust'|'invalid'|'database'|'wrong-release'='recover';
+ await page.route('**'+path+'?*',async route=>{
+  const url=new URL(route.request().url());
+  calls.push(url.pathname+'?'+url.searchParams.toString());
+  if(mode==='invalid'){await route.fulfill({status:422,json:{error:{code:'same_resolution_required'}}});return;}
+  if(mode==='database'){await route.fulfill({status:503,json:{error:{code:'database_unavailable'}}});return;}
+  if(mode==='wrong-release'){await route.fulfill({status:200,json:{...payload,release_id:release}});return;}
+  if(mode==='exhaust'||calls.length<=2){await route.fulfill({status:503,json:{error:{code:'grid_busy'}}});return;}
+  await route.fulfill({status:200,json:payload});
+ });
+ const sameScope=()=>{
+  expect(new Set(calls).size).toBe(1);
+  const actual=new URL(calls[0],'http://127.0.0.1').searchParams;
+  for(const [key,value] of Object.entries(params))expect(actual.get(key)).toBe(value);
+ };
+ const ready=()=>expect(comparison.getByTestId('h3-comparison-status')).toBeVisible();
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(query);
+ await ready();expect(calls).toHaveLength(3);sameScope();
+ await expect(comparison.getByTestId('h3-dated-record').filter({hasText:/usp00010vz|usp000gxa6/})).toHaveCount(0);
+ await expect(page.getByLabel('الإصدار المعرفي')).toHaveValue(base);
+ mode='exhaust';calls.length=0;
+ await page.reload();
+ await expect(comparison.getByRole('alert')).toContainText('مشغولة مؤقتًا');
+ expect(calls).toHaveLength(3);sameScope();
+ await expect(comparison.getByTestId('h3-comparison-status')).toHaveCount(0);
+ mode='recover'; // three busy responses already recorded; next manual read succeeds
+ await comparison.getByRole('button',{name:'إعادة المحاولة'}).click();
+ await ready();expect(calls).toHaveLength(4);sameScope();
+ for(const failure of ['invalid','database','wrong-release'] as const){
+  mode=failure;calls.length=0;
+  await page.reload();
+  await expect(comparison.getByRole('alert')).toContainText('تعذر إجراء المقارنة');
+  expect(calls).toHaveLength(1);sameScope();
+  await expect(comparison.getByTestId('h3-comparison-status')).toHaveCount(0);
+ }
 });

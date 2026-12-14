@@ -1,5 +1,5 @@
 import type {FeatureCollection,MultiLineString} from 'geojson';
-import {get} from './api';
+import {get,GridBusyError} from './api';
 export type H3Display={grid_version:string;resolution:number;candidate_count:number;drawn_count:number;complete_viewport_coverage:false;geometry_semantics:string;data:FeatureCollection<MultiLineString,{id:string;resolution:number}>};
 // A wide screen at low zoom can span more than one world even when copies are hidden.
 export function normalizeDisplayBounds(bounds:number[]){
@@ -45,6 +45,26 @@ export function loadH3Neighborhood(cell:string,release:string,era:string,include
 
 export type H3ComparisonPage=H3DatedPage|H3ExtentPage;
 export type H3Comparison={release_id:string;mode:'place'|'time';evidence_kind:'points'|'extents';left:H3ComparisonPage;right:H3ComparisonPage;shared_observed_version_ids:string[];candidate_limit_per_side:number;complete:boolean;comparison_semantics:'observed_point_claim_versions_only'|'observed_extent_claim_versions_only';historical_change_asserted:false;local_presence_asserted:false};
-export function loadH3Comparison(cell:string,release:string,time:import('./api').TimeFilter,target:import('./discoveryContext').ComparisonTarget,signal:AbortSignal){
- return get<H3Comparison>('/api/v1/h3/cells/'+encodeURIComponent(cell)+'/dated-comparison',{release,...time,...target},signal);
+// The public grid uses a nonblocking, bounded semaphore. Retry only its
+// explicit busy signal, never an invalid scope, database failure or bad payload.
+// A new selection/unmount aborts both the request and any backoff.
+function comparisonBackoff(ms:number,signal:AbortSignal):Promise<void>{
+ return new Promise((resolve,reject)=>{
+  if(signal.aborted){reject(signal.reason);return;}
+  const abort=()=>{clearTimeout(timer);signal.removeEventListener('abort',abort);reject(signal.reason);};
+  const timer=setTimeout(()=>{signal.removeEventListener('abort',abort);resolve();},ms);
+  signal.addEventListener('abort',abort,{once:true});
+ });
+}
+export async function loadH3Comparison(cell:string,release:string,time:import('./api').TimeFilter,target:import('./discoveryContext').ComparisonTarget,signal:AbortSignal){
+ const path='/api/v1/h3/cells/'+encodeURIComponent(cell)+'/dated-comparison';
+ const params={release,...time,...target};
+ for(let attempt=0;;attempt++){
+  if(signal.aborted)throw signal.reason;
+  try{return await get<H3Comparison>(path,params,signal,true);}
+  catch(e){
+   if(signal.aborted||!(e instanceof GridBusyError)||attempt>=2)throw e;
+   await comparisonBackoff(attempt===0?200:400,signal);
+  }
+ }
 }
