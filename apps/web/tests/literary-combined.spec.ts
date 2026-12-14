@@ -1,4 +1,5 @@
 import {test,expect} from '@playwright/test';
+import {measureBrowserPhase,saveJourneyMetrics,timedGet,summarizeMetrics,type APIMetric} from './d22-journey-diagnostics';
 
 const release='d1400000-0000-4000-8000-000000000003',base='a3700000-0000-4000-8000-000000000004';
 test.skip(process.env.SATAC_D14_REHEARSAL!=='1','combined release exists only in a disposable CI clone');
@@ -2179,26 +2180,40 @@ test('choose a separate dated point from the shared article without a direct com
  const query='/?view=h3&release='+release+'&cell='+west+'&from=1979&to=2009&certainty=certain';
  await page.goto(query);
  const card=page.getByTestId('h3-place-card'),row=card.getByTestId('h3-dated-points').getByTestId('h3-dated-record').filter({hasText:'usp00010vz'});
- await row.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click();
+ await expect(row).toHaveCount(1);
+ const claimId=await row.getAttribute('data-claim');expect(claimId).toBeTruthy();
+ const claimPath='/api/v1/claims/'+claimId;
  const targets=row.getByTestId('h3-witness-comparison-targets');
- await expect(targets).toBeVisible();expect(requests).toBe(0);
+ const metrics=[await measureBrowserPhase(page,'editorial_context',
+  url=>url.pathname===claimPath&&url.searchParams.get('include_article_contexts')==='true',
+  ()=>row.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click(),
+  ()=>expect(targets).toBeVisible())];
+ expect(requests).toBe(0);
  const toggle=targets.getByRole('button',{name:'استكشف شواهد المقارنة من المقال'});
- await toggle.click();
  const candidate=targets.getByRole('button',{name:/قارن مع.*usp000gxa6/});
- await expect(candidate).toBeVisible();expect(requests).toBe(1);
+ metrics.push(await measureBrowserPhase(page,'comparison_targets',
+  url=>url.pathname===claimPath&&url.searchParams.get('point_comparison_cell')===west,
+  ()=>toggle.click(),()=>expect(candidate).toBeVisible()));
+ expect(requests).toBe(1);
  await expect(targets).toContainText('الاشتراك التحريري ليس دليلًا على علاقة علمية');
- await candidate.click();
  const comparison=card.getByTestId('h3-dated-comparison');
- await expect(comparison.getByTestId('h3-comparison-left')).toContainText('usp00010vz');
- await expect(comparison.getByTestId('h3-comparison-right')).toContainText('usp000gxa6');
+ metrics.push(await measureBrowserPhase(page,'comparison',
+  url=>url.pathname==='/api/v1/h3/cells/'+west+'/dated-comparison'&&url.searchParams.get('compare_cell')===east,
+  ()=>candidate.click(),async()=>{
+   await expect(comparison.getByTestId('h3-comparison-left')).toContainText('usp00010vz');
+   await expect(comparison.getByTestId('h3-comparison-right')).toContainText('usp000gxa6');
+  }));
  await expect.poll(()=>{const u=new URL(page.url());return ['release','cell','from','to','certainty','compare_cell'].map(k=>u.searchParams.get(k));}).toEqual([release,west,'1979','2009','certain',east]);
  await page.reload();
  await expect(comparison.getByTestId('h3-comparison-right')).toContainText('usp000gxa6');
  await page.goto('/?view=h3&release='+release+'&cell='+west+'&as_of=1979&certainty=certain');
  await row.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click();
- await toggle.click();
- await expect(targets.getByRole('status')).toContainText('لا توجد شواهد مقارنة مطابقة');
+ metrics.push(await measureBrowserPhase(page,'no_matching_targets',
+  url=>url.pathname===claimPath&&url.searchParams.get('point_comparison_cell')===west&&url.searchParams.get('as_of')==='1979',
+  ()=>toggle.click(),()=>expect(targets.getByRole('status')).toContainText('لا توجد شواهد مقارنة مطابقة')));
  await expect(candidate).toHaveCount(0);
+ await saveJourneyMetrics('browser-earthquake',{release,viewport:[390,844],observations_per_phase:1,
+  initial_cell:west,comparison_cell:east,metrics});
 });
 
 
@@ -2214,19 +2229,31 @@ test('sample metadata from Al Wajh can be compared in the same recorded campaign
  const row=card.getByTestId('h3-dated-points').getByTestId('h3-dated-record').filter({hasText:'Al_Wajh_1'});
  await expect(row).toHaveCount(1);
  await expect(row).toContainText('لم تُسترجع قياسات الكربون');
- await row.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click();
+ const claimId=await row.getAttribute('data-claim');expect(claimId).toBeTruthy();
+ const claimPath='/api/v1/claims/'+claimId;
  const targets=row.getByTestId('h3-witness-comparison-targets');
- await targets.getByRole('button',{name:'استكشف شواهد المقارنة من المقال'}).click();
- await expect(targets.getByRole('button',{name:/قارن مع.*Al_Wajh_2/})).toBeVisible();
+ const metrics=[await measureBrowserPhase(page,'editorial_context',
+  url=>url.pathname===claimPath&&url.searchParams.get('include_article_contexts')==='true',
+  ()=>row.getByRole('button',{name:'استكشف مقالات هذا الشاهد'}).click(),
+  ()=>expect(targets).toBeVisible())];
+ metrics.push(await measureBrowserPhase(page,'comparison_targets',
+  url=>url.pathname===claimPath&&url.searchParams.get('point_comparison_cell')===cell_id,
+  ()=>targets.getByRole('button',{name:'استكشف شواهد المقارنة من المقال'}).click(),
+  ()=>expect(targets.getByRole('button',{name:/قارن مع.*Al_Wajh_2/})).toBeVisible()));
  await expect(targets.getByRole('button',{name:/قارن مع.*Al_Wajh_3/})).toBeVisible();
- await targets.getByRole('button',{name:/قارن مع.*Al_Wajh_2/}).click();
  const comparison=card.getByTestId('h3-dated-comparison');
- await expect(comparison.getByTestId('h3-comparison-left')).toContainText('Al_Wajh_1');
- await expect(comparison.getByTestId('h3-comparison-right')).toContainText('Al_Wajh_2');
+ metrics.push(await measureBrowserPhase(page,'comparison',
+  url=>url.pathname==='/api/v1/h3/cells/'+cell_id+'/dated-comparison'&&url.searchParams.has('compare_cell'),
+  ()=>targets.getByRole('button',{name:/قارن مع.*Al_Wajh_2/}).click(),async()=>{
+   await expect(comparison.getByTestId('h3-comparison-left')).toContainText('Al_Wajh_1');
+   await expect(comparison.getByTestId('h3-comparison-right')).toContainText('Al_Wajh_2');
+  }));
  await expect(comparison).toContainText('عدم التطابق ليس دليلًا على الغياب أو الزوال');
  await page.goto('/?view=h3&release='+base+'&cell='+cell_id+'&as_of=2019&certainty=certain');
  await expect(card.getByTestId('h3-dated-points').getByRole('status').filter({hasText:'اكتمل فحص هذه الفئة'})).toBeVisible();
  await expect(row).toHaveCount(0);
+ await saveJourneyMetrics('browser-al-wajh',{release,viewport:[390,844],observations_per_phase:1,
+  initial_cell:cell_id,metrics});
 });
 
 
@@ -2279,4 +2306,67 @@ test('Sheybarah reading distinguishes field observation from attributed criticis
  await page.goto('/?release='+base+'&article='+slug);
  await expect(reader.locator('.article-title')).toBeVisible();
  await expect(links).toHaveCount(0);
+});
+
+test('D22 bounded API diagnostics for the exact released comparison journeys',async({request})=>{
+ test.setTimeout(180000);
+ const cases=[
+  {id:'earthquake',article:'red_sea_rift',sourceLabel:'usp00010vz',targetLabel:'usp000gxa6',resolution:5,
+   source:[36.499,25.203],target:[37.768,25.207],time:{from:'1979',to:'2009'},expectedTargets:1},
+  {id:'al-wajh',article:'al_wajh_carbonate_lagoon',sourceLabel:'Al_Wajh_1',targetLabel:'Al_Wajh_2',resolution:8,
+   source:[36.718030,25.575843],target:[36.725113,25.587413],time:{as_of:'2019'},expectedTargets:2}
+ ] as const;
+ const results=[];
+ for(const spec of cases){
+  const article=await request.get('/api/v1/articles/'+spec.article,{params:{release,include_knowledge_entities:'true'}});
+  expect(article.ok()).toBeTruthy();
+  const data=await article.json();expect(data.release_id).toBe(release);
+  type Link={name:string;entity_id:string;name_version_id:string};
+  const links:Link[]=data.knowledge_entities;
+  const source=links.find(x=>x.name.includes(spec.sourceLabel)),target=links.find(x=>x.name.includes(spec.targetLabel));
+  expect(source).toBeTruthy();expect(target).toBeTruthy();
+  const entity=await request.get('/api/v1/entities/'+source!.entity_id,{params:{release}});
+  expect(entity.ok()).toBeTruthy();
+  const entityData=await entity.json();
+  const name=entityData.names.find((n:{version_id:string;claim_id:string})=>n.version_id===source!.name_version_id);
+  expect(name).toBeTruthy();
+  const cell=async(coords:readonly number[],resolution:number)=>{
+   const q=await request.get('/api/v1/h3/point',{params:{lon:coords[0],lat:coords[1],resolution}});
+   expect(q.ok()).toBeTruthy();return (await q.json()).cell_id as string;
+  };
+  const left=await cell(spec.source,spec.resolution),right=await cell(spec.target,spec.resolution);
+  expect(left).not.toBe(right);
+  const negativeCell=spec.id==='al-wajh'?await cell(spec.source,0):left;
+  const time:Record<string,string>={certainty:'certain',...(spec.id==='earthquake'?{from:'1979',to:'2009'}:{as_of:'2019'})};
+  const negativeTime:Record<string,string>=spec.id==='earthquake'?{as_of:'1979',certainty:'certain'}:time;
+  const path='/api/v1/claims/'+name.claim_id,metrics:APIMetric[]=[];
+  // Three serial repetitions; no percentile or production SLO from this small sample.
+  for(let iteration=1;iteration<=3;iteration++){
+   const context=await timedGet(request,path,{release,include_article_contexts:'true'},'editorial_context',iteration,metrics);
+   expect(context.release_id).toBe(release);expect(context.claim.version_id).toBe(source!.name_version_id);
+   expect(context.article_contexts.some((x:{article_id:string})=>x.article_id===spec.article)).toBeTruthy();
+   const candidates=await timedGet(request,path,{release,point_comparison_cell:left,...time},'comparison_targets',iteration,metrics);
+   expect(candidates.release_id).toBe(release);
+   const targets=candidates.point_comparison;
+   expect(targets.source_version_id).toBe(source!.name_version_id);
+   expect(targets.complete).toBe(true);expect(targets.targets).toHaveLength(spec.expectedTargets);
+   expect(targets.targets.some((x:{name_version_id:string;cell_id:string})=>x.name_version_id===target!.name_version_id&&x.cell_id===right)).toBeTruthy();
+   expect(targets.historical_change_asserted).toBe(false);expect(targets.local_presence_asserted).toBe(false);
+   const pair=await timedGet(request,'/api/v1/h3/cells/'+left+'/dated-comparison',{release,...time,compare_cell:right},'comparison',iteration,metrics);
+   expect(pair.release_id).toBe(release);expect(pair.complete).toBe(true);
+   expect(pair.left.cell_id).toBe(left);expect(pair.right.cell_id).toBe(right);
+   expect(pair.left.records.some((x:{version_id:string})=>x.version_id===source!.name_version_id)).toBeTruthy();
+   expect(pair.right.records.some((x:{version_id:string})=>x.version_id===target!.name_version_id)).toBeTruthy();
+   expect(pair.historical_change_asserted).toBe(false);expect(pair.local_presence_asserted).toBe(false);
+   const empty=await timedGet(request,path,{release,point_comparison_cell:negativeCell,...negativeTime},'no_matching_targets',iteration,metrics);
+   expect(empty.release_id).toBe(release);
+   expect(empty.point_comparison.complete).toBe(true);
+   expect(empty.point_comparison.targets).toEqual([]);
+  }
+  results.push({scenario:spec.id,release,source_version:source!.name_version_id,target_version:target!.name_version_id,
+   resolution:spec.resolution,source_cell:left,target_cell:right,negative_cell:negativeCell,negative_time:negativeTime,
+   repetitions:3,measured_requests:metrics.length,summary:summarizeMetrics(metrics),raw:metrics});
+ }
+ await saveJourneyMetrics('api',{serial:true,warmup_controlled:false,setup_requests_excluded:true,
+  timing:'client wall time through decoded body retrieval; no network-wire accounting',scenarios:results});
 });
