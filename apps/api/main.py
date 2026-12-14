@@ -321,12 +321,15 @@ def claim(claim_id: UUID, release: UUID | None = None, include_article_contexts:
         payload=decode_payload(row["raw"])
         result={"release_id":str(rid),"claim":payload}
         if include_article_contexts or point_comparison_cell is not None:
-            contexts=_claim_article_contexts(conn,rid,payload)
+            # Reuse only the live, exact editorial links checked in this read
+            # transaction; never cache public visibility across requests.
+            comparison_links={} if point_comparison_cell is not None else None
+            contexts=_claim_article_contexts(conn,rid,payload,comparison_links=comparison_links)
             if include_article_contexts:
                 result["article_contexts"]=contexts
                 result["article_contexts_role"]="editorial_context_only"
             if point_comparison_cell is not None:
-                result["point_comparison"]=_claim_point_comparison(conn,rid,payload,contexts,
+                result["point_comparison"]=_claim_point_comparison(conn,rid,payload,comparison_links,
                     point_comparison_cell,bounds,certainty,as_of,start,end)
         return result
 
@@ -1434,12 +1437,15 @@ def _article_context_identity(key, claim_hash):
     return entity, claim_id, version
 
 
-def _claim_article_contexts(conn, rid, payload):
+def _claim_article_contexts(conn, rid, payload, *, comparison_links=None):
     """Reverse the existing exact editorial NAME association, never spatial inference.
 
     The caller has already read this claim through the live public release view.
     Only candidate articles are queried, and the normal forward lookup rechecks
     section digests and public name versions in the same read transaction.
+    Optionally collect other exact visible NAME links from the matched articles,
+    so the comparison need not repeat the article and entity-name queries.
+    The collector is request-local and only populated for a verified source link.
     """
     if payload.get("predicate") != "NAME":
         return []
@@ -1455,15 +1461,22 @@ def _claim_article_contexts(conn, rid, payload):
     result = []
     for row in rows:
         article = row["article"]
-        for link in _article_knowledge_entities(conn, rid, article):
-            if (link["entity_id"], link["name_version_id"]) == (identity[0], identity[2]):
-                result.append({"article_id": article["id"], "title": article["title"],
-                               "section": link["section"], "entity_id": link["entity_id"],
-                               "name_version_id": link["name_version_id"]})
+        links = _article_knowledge_entities(conn, rid, article)
+        source_links = [link for link in links
+                        if (link["entity_id"], link["name_version_id"]) == (identity[0], identity[2])]
+        for link in source_links:
+            result.append({"article_id": article["id"], "title": article["title"],
+                           "section": link["section"], "entity_id": link["entity_id"],
+                           "name_version_id": link["name_version_id"]})
+        if source_links and comparison_links is not None:
+            for link in links:
+                if link["entity_id"] != identity[0]:
+                    comparison_links.setdefault(link["name_version_id"], {**link,
+                        "article_id": article["id"], "title": article["title"]})
     return result
 
 
-def _claim_point_comparison(conn,rid,payload,contexts,cell,bounds,certainty,as_of,start,end):
+def _claim_point_comparison(conn,rid,payload,links,cell,bounds,certainty,as_of,start,end):
     """Opt-in candidates from shared editorial articles and exact public NAME points.
     No article anchor, inferred local presence, or semantic equivalence. The
     actual comparison remains a separate bounded H3 query for both cells.
@@ -1481,19 +1494,8 @@ def _claim_point_comparison(conn,rid,payload,contexts,cell,bounds,certainty,as_o
               "role":"shared_editorial_context_and_dated_point_only",
               "local_presence_asserted":False,"historical_change_asserted":False,
               "complete":True,"candidate_limit":20,"targets":[]}
-    if not contexts:
+    if not links:
         return response
-    slugs=sorted({x["article_id"] for x in contexts})
-    articles=conn.execute("""SELECT article FROM public_read.articles
-        WHERE release_id=%s AND article->>'id'=ANY(%s::text[])
-        ORDER BY article->>'id'""",(rid,slugs)).fetchall()
-    links={}
-    for row in articles:
-        article=row["article"]
-        for link in _article_knowledge_entities(conn,rid,article):
-            if link["entity_id"]!=payload["subject_id"]:
-                links.setdefault(link["name_version_id"],{**link,
-                    "article_id":article["id"],"title":article["title"]})
     versions=sorted(links)
     response["complete"]=len(versions)<=response["candidate_limit"]
     versions=versions[:response["candidate_limit"]]

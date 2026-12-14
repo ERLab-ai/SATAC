@@ -2,6 +2,7 @@
 import json
 import os
 import unittest
+from unittest.mock import patch
 from uuid import UUID, uuid4
 
 import psycopg
@@ -888,7 +889,19 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 # Discovery targets are exact released names and independent points.
                 claim_path="/api/v1/claims/"+quake79_name["claim_id"]
                 params={"point_comparison_cell":west,"from":"1979","to":"2009","certainty":"certain"}
-                candidates=get(claim_path,**params)["point_comparison"]
+                # A combined request reuses the verified article/name lookup;
+                # ordinary reverse lookup and candidate-only output remain identical.
+                with patch("apps.api.main._article_knowledge_entities", wraps=_article_knowledge_entities) as forward:
+                    combined=get(claim_path,include_article_contexts="true",**params)
+                    self.assertEqual(forward.call_count,1)
+                self.assertEqual(combined["article_contexts"],q79["article_contexts"])
+                self.assertEqual(combined["article_contexts_role"],"editorial_context_only")
+                with patch("apps.api.main._article_knowledge_entities", wraps=_article_knowledge_entities) as forward:
+                    candidate_response=get(claim_path,**params)
+                    self.assertEqual(forward.call_count,1)
+                self.assertNotIn("article_contexts",candidate_response)
+                candidates=candidate_response["point_comparison"]
+                self.assertEqual(combined["point_comparison"],candidates)
                 self.assertEqual(candidates["source_version_id"],v79)
                 self.assertEqual(candidates["role"],"shared_editorial_context_and_dated_point_only")
                 self.assertFalse(candidates["local_presence_asserted"])

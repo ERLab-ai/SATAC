@@ -16,10 +16,33 @@ export async function saveJourneyMetrics(name:string,metrics:unknown){
  console.log('D22_JOURNEY_METRICS '+JSON.stringify({name,...report}));
 }
 
+// Fixed route families only: never record identifiers or raw query strings.
+function apiFamily(u:URL):string{
+ if(/^\/api\/v1\/claims\/[^/]+$/.test(u.pathname)){
+  if(u.searchParams.has('point_comparison_cell'))return 'claim_comparison_targets';
+  if(u.searchParams.get('include_article_contexts')==='true')return 'claim_editorial_context';
+  return 'claim_detail';
+ }
+ if(/^\/api\/v1\/entities\/[^/]+$/.test(u.pathname))return 'entity_detail';
+ if(/^\/api\/v1\/entities\/[^/]+\/dated-profile$/.test(u.pathname))return 'dated_profile';
+ const h3=/^\/api\/v1\/h3\/cells\/[^/]+\/(dated-comparison|dated-points|dated-extents|neighborhood|place)$/.exec(u.pathname);
+ if(h3)return 'h3_'+h3[1].replaceAll('-','_');
+ if(/^\/api\/v1\/articles\/[^/]+$/.test(u.pathname))return 'article_detail';
+ if(u.pathname==='/api/v1/map')return 'map';
+ return 'other_api';
+}
+
 export async function measureBrowserPhase(page:Page,phase:string,match:(url:URL)=>boolean,
  action:()=>Promise<unknown>,ready:()=>Promise<unknown>){
  let all=0,target=0,failed=0;
- const onRequest=(r:Request)=>{const u=new URL(r.url());if(u.pathname.startsWith('/api/v1/'))all++;if(match(u))target++;};
+ const families:Record<string,number>={};
+ const onRequest=(r:Request)=>{
+  const u=new URL(r.url());
+  if(u.pathname.startsWith('/api/v1/')){
+   all++;const family=apiFamily(u);families[family]=(families[family]??0)+1;
+  }
+  if(match(u))target++;
+ };
  const onFailed=(r:Request)=>{if(match(new URL(r.url())))failed++;};
  page.on('request',onRequest);page.on('requestfailed',onFailed);
  const start=performance.now();
@@ -28,12 +51,15 @@ export async function measureBrowserPhase(page:Page,phase:string,match:(url:URL)
   expect(response.ok()).toBeTruthy();
   await ready();
   const clickToReady=round(performance.now()-start);
-  // Count requests started in this phase, including coincident background API requests.
+  // Snapshot at observed readiness, not after the diagnostic body retrieval.
+  // Counts include coincident background API requests, not causal attribution.
+  const counts={api_requests_started:all,target_requests_started:target,target_requests_failed:failed,
+   api_request_families:Object.fromEntries(Object.entries(families).sort(([a],[b])=>a.localeCompare(b)))};
+  expect(Object.values(counts.api_request_families).reduce((sum,n)=>sum+n,0)).toBe(counts.api_requests_started);
   // The response body is the decoded payload, not bytes transferred on the wire.
   const body=await response.body();
   const timing=response.request().timing();
-  return {phase,click_to_observed_ready_ms:clickToReady,api_requests_started:all,
-   target_requests_started:target,target_requests_failed:failed,status:response.status(),
+  return {phase,click_to_observed_ready_ms:clickToReady,...counts,status:response.status(),
    decoded_response_bytes:body.byteLength,
    browser_resource_duration_ms:timing.responseEnd>=0?round(timing.responseEnd):null};
  }finally{page.off('request',onRequest);page.off('requestfailed',onFailed);}
