@@ -401,6 +401,12 @@ jobs:
         env:
           SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
         run: npm test
+      - name: Checkout exact pre-D22-b API for same-host journey comparison
+        uses: actions/checkout@v4
+        with:
+          ref: 'b250cdbb3d175d03085edb83127057d54d980e2d'
+          path: .benchmark-d22-before
+          persist-credentials: false
       - name: D14-b3 isolated combined release and real reader journeys
         env:
           SATAC_D14_REHEARSAL: '1'
@@ -413,6 +419,7 @@ jobs:
           trap 'docker exec "$DB" dropdb -U satac --force satac_d14_rehearsal' EXIT
           python -m unittest discover -s apps/api/tests -p test_literary_combined_release.py -v
           (cd apps/web && npx playwright test tests/literary-combined.spec.ts)
+          SATAC_BENCHMARK_ONLY=1 python pipelines/benchmark_d22_paired.py --baseline-root .benchmark-d22-before --output benchmark-results/d22-paired-api.json
           python -m unittest discover -s apps/api/tests -p test_literary_text_access.py -v
       - name: Checkout exact pre-optimization API for same-host comparison
         uses: actions/checkout@v4
