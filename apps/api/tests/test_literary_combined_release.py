@@ -938,14 +938,28 @@ class CombinedLiteraryRelease(unittest.TestCase):
                     self.assertEqual(sample_matches(get(path,as_of="2018",limit=100)),set())
                     self.assertEqual(sample_matches(get(path,as_of="2020",limit=100)),set())
                     self.assertEqual(sample_matches(get(path,BASE,as_of="2019",limit=100)),set())
-                # Same-cell candidates must be suppressed, distinct-cell candidates preserved.
+                # Actual cells, not distinct source identities, determine target eligibility.
                 if resolution==8:
                     self.assertEqual(len(cells),3)
+                if resolution in (5,8):
                     for c,n in samples:
-                        lon,lat=c["geometry"]["coordinates"]
-                        cell=get("/api/v1/h3/point",lon=lon,lat=lat,resolution=resolution)["cell_id"]
+                        cell=next(k for k,v in cells.items() if n["version_id"] in v)
                         q=get("/api/v1/claims/"+n["claim_id"],point_comparison_cell=cell,as_of="2019",certainty="certain")["point_comparison"]
-                        self.assertEqual({x["name_version_id"] for x in q["targets"]},sample_versions-{n["version_id"]})
+                        self.assertTrue(q["complete"])
+                        self.assertEqual({x["name_version_id"] for x in q["targets"]},sample_versions-cells[cell])
+                        self.assertTrue(all(x["cell_id"]!=cell for x in q["targets"]))
+                        self.assertFalse(q["local_presence_asserted"])
+                        self.assertFalse(q["historical_change_asserted"])
+            coarse_cells={get("/api/v1/h3/point",lon=c["geometry"]["coordinates"][0],
+                              lat=c["geometry"]["coordinates"][1],resolution=0)["cell_id"] for c,_ in samples}
+            self.assertEqual(len(coarse_cells),1)
+            coarse_cell=next(iter(coarse_cells))
+            for _,n in samples:
+                q=get("/api/v1/claims/"+n["claim_id"],point_comparison_cell=coarse_cell,as_of="2019",
+                      certainty="certain")["point_comparison"]
+                self.assertEqual(q["targets"],[])
+                self.assertTrue(q["complete"])
+            # An editorial context cannot confer point/time eligibility on a concept.
             for c in coral_age_report()["claims"]:
                 eid=ids[c["subject"]]
                 n=get("/api/v1/entities/"+eid)["names"][0]
@@ -957,6 +971,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 self.assertNotIn("geometries",response["claim"])
                 self.assertEqual(response["article_contexts"][0]["article_id"],"raised_coral_terraces")
                 self.assertEqual(response["article_contexts"][0]["section"],"التأريخ")
+                candidates=get(claim_path,point_comparison_cell=coarse_cell,as_of="2019",
+                               certainty="certain")["point_comparison"]
+                self.assertEqual(candidates["targets"],[])
+                self.assertTrue(candidates["complete"])
                 get(claim_path,BASE,status=404)
             for c in sheybarah_report()["claims"]:
                 eid=ids[c["subject"]]
@@ -969,6 +987,10 @@ class CombinedLiteraryRelease(unittest.TestCase):
                 self.assertNotIn("geometries",response["claim"])
                 self.assertEqual(response["article_contexts"][0]["article_id"],"sheybarah_stromatolites")
                 self.assertEqual(response["article_contexts"][0]["section"],c["section"])
+                candidates=get(path,point_comparison_cell=coarse_cell,as_of="2021",
+                               certainty="certain")["point_comparison"]
+                self.assertEqual(candidates["targets"],[])
+                self.assertTrue(candidates["complete"])
                 get(path,BASE,status=404)
             delegation=ids["saudi-delegation-san-francisco-1945"]
             event=ids["san-francisco-conference-1945"]
