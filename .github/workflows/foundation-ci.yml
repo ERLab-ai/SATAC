@@ -420,6 +420,7 @@ jobs:
           python -m unittest discover -s apps/api/tests -p test_literary_combined_release.py -v
           (cd apps/web && npx playwright test tests/literary-combined.spec.ts)
           SATAC_BENCHMARK_ONLY=1 python pipelines/benchmark_d22_paired.py --baseline-root .benchmark-d22-before --output benchmark-results/d22-paired-api.json
+          python -m pipelines.audit_d22_performance --directory benchmark-results --output benchmark-results/d22-audit.json
           python -m unittest discover -s apps/api/tests -p test_literary_text_access.py -v
       - name: Checkout exact pre-optimization API for same-host comparison
         uses: actions/checkout@v4
