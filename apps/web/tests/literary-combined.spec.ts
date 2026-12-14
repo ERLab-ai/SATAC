@@ -2181,6 +2181,9 @@ test('choose a separate dated point from the shared article without a direct com
  await page.goto(query);
  const card=page.getByTestId('h3-place-card'),row=card.getByTestId('h3-dated-points').getByTestId('h3-dated-record').filter({hasText:'usp00010vz'});
  await expect(row).toHaveCount(1);
+ // Finish the existing primary row's canonical-name lookup before measuring.
+ await expect(row.locator('strong').first()).not.toContainText('كيان معرفي');
+ await expect(row.getByTestId('h3-claim-attested-name')).toHaveCount(0);
  const claimId=await row.getAttribute('data-claim');expect(claimId).toBeTruthy();
  const claimPath='/api/v1/claims/'+claimId;
  const targets=row.getByTestId('h3-witness-comparison-targets');
@@ -2200,9 +2203,19 @@ test('choose a separate dated point from the shared article without a direct com
  metrics.push(await measureBrowserPhase(page,'comparison',
   url=>url.pathname==='/api/v1/h3/cells/'+west+'/dated-comparison'&&url.searchParams.get('compare_cell')===east,
   ()=>candidate.click(),async()=>{
-   await expect(comparison.getByTestId('h3-comparison-left')).toContainText('usp00010vz');
-   await expect(comparison.getByTestId('h3-comparison-right')).toContainText('usp000gxa6');
+   await expect(comparison.getByTestId('h3-comparison-left').getByTestId('h3-claim-attested-name')).toContainText('usp00010vz');
+   await expect(comparison.getByTestId('h3-comparison-right').getByTestId('h3-claim-attested-name')).toContainText('usp000gxa6');
   }));
+ const compared=metrics.find(m=>m.phase==='comparison')!;
+ expect(compared.api_request_families.entity_detail??0).toBe(0);
+ expect(compared.api_request_families.h3_dated_comparison).toBe(1);
+ const comparedRow=comparison.getByTestId('h3-comparison-right').getByTestId('h3-dated-record').filter({hasText:'usp000gxa6'});
+ await expect(comparedRow.locator('strong').first()).toContainText('الاسم المسند إلى هذا الشاهد');
+ // The optional exact dated profile remains a live, separately requested read.
+ await comparedRow.getByRole('button',{name:'ملف موضوع الشاهد'}).click();
+ const profile=comparedRow.getByTestId('dated-entity-profile');
+ await profile.getByRole('button',{name:'استكشف ملف الشواهد المؤرخة'}).click();
+ await expect(profile.getByTestId('dated-profile-record')).toContainText('2009-05-19');
  await expect.poll(()=>{const u=new URL(page.url());return ['release','cell','from','to','certainty','compare_cell'].map(k=>u.searchParams.get(k));}).toEqual([release,west,'1979','2009','certain',east]);
  await page.reload();
  await expect(comparison.getByTestId('h3-comparison-right')).toContainText('usp000gxa6');
@@ -2228,6 +2241,8 @@ test('sample metadata from Al Wajh can be compared in the same recorded campaign
  const card=page.getByTestId('h3-place-card');
  const row=card.getByTestId('h3-dated-points').getByTestId('h3-dated-record').filter({hasText:'Al_Wajh_1'});
  await expect(row).toHaveCount(1);
+ await expect(row.locator('strong').first()).not.toContainText('كيان معرفي');
+ await expect(row.getByTestId('h3-claim-attested-name')).toHaveCount(0);
  await expect(row).toContainText('لم تُسترجع قياسات الكربون');
  const claimId=await row.getAttribute('data-claim');expect(claimId).toBeTruthy();
  const claimPath='/api/v1/claims/'+claimId;
@@ -2245,9 +2260,12 @@ test('sample metadata from Al Wajh can be compared in the same recorded campaign
  metrics.push(await measureBrowserPhase(page,'comparison',
   url=>url.pathname==='/api/v1/h3/cells/'+cell_id+'/dated-comparison'&&url.searchParams.has('compare_cell'),
   ()=>targets.getByRole('button',{name:/قارن مع.*Al_Wajh_2/}).click(),async()=>{
-   await expect(comparison.getByTestId('h3-comparison-left')).toContainText('Al_Wajh_1');
-   await expect(comparison.getByTestId('h3-comparison-right')).toContainText('Al_Wajh_2');
+   await expect(comparison.getByTestId('h3-comparison-left').getByTestId('h3-claim-attested-name')).toHaveText(data.knowledge_entities.find((x:{name:string})=>x.name.includes('Al_Wajh_1')).name);
+   await expect(comparison.getByTestId('h3-comparison-right').getByTestId('h3-claim-attested-name')).toHaveText(data.knowledge_entities.find((x:{name:string})=>x.name.includes('Al_Wajh_2')).name);
   }));
+ const compared=metrics.find(m=>m.phase==='comparison')!;
+ expect(compared.api_request_families.entity_detail??0).toBe(0);
+ expect(compared.api_request_families.h3_dated_comparison).toBe(1);
  await expect(comparison).toContainText('عدم التطابق ليس دليلًا على الغياب أو الزوال');
  await page.goto('/?view=h3&release='+base+'&cell='+cell_id+'&as_of=2019&certainty=certain');
  await expect(card.getByTestId('h3-dated-points').getByRole('status').filter({hasText:'اكتمل فحص هذه الفئة'})).toBeVisible();

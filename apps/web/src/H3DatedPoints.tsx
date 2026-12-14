@@ -69,19 +69,25 @@ function ClaimArticleContext({record,release,onArticle,cell,time,onCompare}:{rec
 }
 
 const roles:Record<string,string>={location:'موضع',sovereignty:'سيادة',administration:'إدارة',influence:'نفوذ',claim:'مطالبة',trade:'تجارة',distribution:'توزع'};
-export function NamedClaim({record,release,time,onArticle,cell,onCompare}:{record:H3DatedPointRecord|H3DatedExtentRecord;release:string;time?:TimeFilter;onArticle?:(id:string)=>void;cell?:string;onCompare?:(cell:string)=>void}){
+export function NamedClaim({record,release,time,onArticle,cell,onCompare,preferPointWitnessName=false}:{record:H3DatedPointRecord|H3DatedExtentRecord;release:string;time?:TimeFilter;onArticle?:(id:string)=>void;cell?:string;onCompare?:(cell:string)=>void;preferPointWitnessName?:boolean}){
  const [profileEntity,setProfileEntity]=useState<string|null>(null);
  const [name,setName]=useState(''),[object,setObject]=useState('');
+ // The comparison shows an exact public claim version, not the current
+ // preferred name of the entity. Its literal NAME needs no second lookup.
+ // Do not apply this to relation subjects, extents or missing/invalid literals.
+ const witnessName=preferPointWitnessName&&'points' in record&&record.predicate==='NAME'&&!record.object_id&&
+  typeof record.object_text==='string'&&record.object_text.trim()?record.object_text:null;
  useEffect(()=>{
+  if(witnessName!==null)return;
   const c=new AbortController();
   const resolve=(id:string,assign:(s:string)=>void)=>get<Entity>('/api/v1/entities/'+id,{release},c.signal).then(e=>{
    if(!c.signal.aborted&&e.release_id===release&&e.entity_id===id)assign(e.names.find(n=>n.lang==='ar')?.name??e.names[0]?.name??'');
   }).catch(()=>{});
   void resolve(record.subject_id,setName);if(record.object_id)void resolve(record.object_id,setObject);
   return ()=>c.abort();
- },[record,release]);
+ },[record,release,witnessName]);
  return <li data-testid={'points' in record?'h3-dated-record':'h3-dated-extent'} data-claim={record.claim_id}>
- <strong>{name||'كيان معرفي'} · {predicates[record.predicate]??record.predicate}{object||record.object_text?' · '+(object||record.object_text):''}</strong>
+ {witnessName!==null?<strong>الاسم المسند إلى هذا الشاهد · <span dir="auto" data-testid="h3-claim-attested-name">{witnessName}</span></strong>:<strong>{name||'كيان معرفي'} · {predicates[record.predicate]??record.predicate}{object||record.object_text?' · '+(object||record.object_text):''}</strong>}
  {record.temporal?.original_text&&<p>{record.temporal.original_text} · {record.temporal.precision_label}</p>}
  {record.scientific_note&&<p>{record.scientific_note}</p>}
  {'points' in record?<ul>{record.points.map((p,i)=><li key={i}>نقطة موضع مرتبطة بالسجل · {p.precision}{p.uncertainty_m!==undefined?' · '+p.uncertainty_m+' م':''}<small dir="ltr">{p.geometry.coordinates.join(', ')}</small></li>)}</ul>:<ul>{record.extents.map((g,i)=><li key={i}>{g.geometry_type.includes('Polygon')?'نطاق مساحي':'مسار خطي'} · {roles[g.role]??g.role} · {g.precision}{g.uncertainty_m!==undefined?' · '+g.uncertainty_m+' م':''}<small>تقاطع مرجعي قد يقتصر على الحد.</small></li>)}</ul>}
