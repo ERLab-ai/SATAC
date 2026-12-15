@@ -1523,8 +1523,8 @@
           "ancient"
         ],
         "location": [
-          37.94,
-          26.8613
+          39.340281,
+          25.337581
         ],
         "summary": "نطاة خيبر موضع تذكره بعض روايات أسواق العرب الموسمية قبل الإسلام في مجال واحة خيبر.",
         "sections": [
@@ -1542,12 +1542,11 @@
         ],
         "related": [
           "khaybar_natah",
-          "stones_khaybar",
-          "hegra"
+          "stones_khaybar"
         ],
         "keywords": "سوق نطاة خيبر أقاليم وأسواق"
       },
-      "anchor": "article:hegra"
+      "anchor": "article:stones_khaybar"
     },
     {
       "article": {
@@ -2196,7 +2195,7 @@
         "id": "hatim_al_tai",
         "title": "حاتم الطائي",
         "subtitle": "السياق التاريخي والصلات المعرفية",
-        "category": "شخصيات سياسية تاريخية",
+        "category": "شعراء",
         "art": "manuscript",
         "eras": [
           "ancient"
@@ -2224,7 +2223,7 @@
           "jabal_aja",
           "region_hail"
         ],
-        "keywords": "حاتم الطائي شخصيات سياسية تاريخية"
+        "keywords": "حاتم الطائي شاعر كرم طيء"
       },
       "anchor": "article:region_hail"
     },
