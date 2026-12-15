@@ -96,7 +96,8 @@ def stage_encyclopedia_growth(conn, batch):
     batches = {"early_islam_people_events_places.v1.json": 77,
                "saudi_built_heritage.v1.json": 41,
                "saudi_local_geography.v1.json": 80,
-               "arabian_literature_learning.v1.json": 66}
+               "arabian_literature_learning.v1.json": 66,
+               "arabian_tribes_markets_polities.v1.json": 73}
     if batch not in batches:
         raise ValueError("unknown encyclopedia batch")
     prior = {a["id"] for _, _, rows in iter_catalog() for a in rows}
