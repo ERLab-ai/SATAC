@@ -400,6 +400,9 @@ jobs:
       - name: D23-d isolated spatial measurement reader prototype
         working-directory: apps/web
         run: node tests/discovery-d23d-check.mjs
+      - name: D24-d isolated archaeological dating reader prototype
+        working-directory: apps/web
+        run: node tests/discovery-d24d-check.mjs
       - name: Map startup readiness gate and diagnostics
         working-directory: apps/web
         env:
