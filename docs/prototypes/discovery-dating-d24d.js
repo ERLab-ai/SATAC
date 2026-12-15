@@ -61,7 +61,7 @@ function render(focus){
  if(s.view==='article'){
   const a=el('article',undefined,'panel');a.append(el('h2',dossier.article.title));
   for(const section of dossier.article.sections)a.append(el('h3',section.title),el('p',section.text));
-  a.append(el('p','معاينة تحريرية غير منشورة.'),button('back','العودة إلى سجل التأريخ',()=>go({...s,view:'dating'},'article-link')));main.append(a);
+  a.append(el('p','معاينة تحريرية غير منشورة؛ حُرر هذا النص قبل استرجاع صفوف التأريخ الفردية. تعرض شاشة السجلات نتائج الاسترجاع اللاحق دون تغيير النص التاريخي.','notice'),button('back','العودة إلى سجل التأريخ',()=>go({...s,view:'dating'},'article-link')));main.append(a);
  }else{
   const controls=el('div',undefined,'controls');
   add(controls,
