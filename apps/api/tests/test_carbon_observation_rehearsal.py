@@ -7,7 +7,7 @@ import json
 import os
 from pathlib import Path
 import unittest
-from uuid import uuid4
+from uuid import UUID, uuid4
 
 import psycopg
 from psycopg.rows import dict_row
@@ -101,6 +101,10 @@ class CarbonObservationRehearsalTests(unittest.TestCase):
                     (subject_ids[0], {**example,"value":"-0.01"}),
                     (subject_ids[0], {**example,"unit":"persons"}),
                     (subject_ids[0], {**example,"quantity":"reported_population_count"}),
+                    (subject_ids[0], {**example,"quantity":None}),
+                    (subject_ids[0], {**example,"method":"reported_tc_method_unresolved"}),
+                    (subject_ids[0], {**example,"method":None}),
+                    (subject_ids[0], {**example,"value":"1e-2"}),
                     (subject_ids[0], {**example,"source":"invented"}),
                     (uid("literary-entity:"+d["samples"][0]["existing_event_key"]),example),
                 ]:
@@ -146,10 +150,20 @@ class CarbonObservationRehearsalTests(unittest.TestCase):
                         self.assertEqual(query_claims(conn,release,None,25,None,"any",bbox="36,25,38,26")[1],[])
                         self.assertEqual(query_claims(conn,release,None,25,None,"any",exclude_observations=True)[1],[])
                         self.assertEqual(query_claims(conn,release,None,25,(2019,2019),"any",predicate="OBSERVATION")[1],[])
-                        rid, page, cursor = query_claims(conn,release,None,25,None,"any",predicate="OBSERVATION")
-                        self.assertEqual(rid,release)
-                        self.assertEqual(len(page),25)
-                        self.assertIsNotNone(cursor)
+                        # Walk every keyset page, not just the first 25 observations.
+                        seen = []
+                        after = None
+                        for _ in range(13):
+                            rid, page, cursor = query_claims(conn,release,after,25,None,"any",predicate="OBSERVATION")
+                            self.assertEqual(rid,release)
+                            seen.extend(str(row["version_id"]) for row in page)
+                            if cursor is None:
+                                break
+                            self.assertEqual(len(page),25)
+                            after = UUID(cursor)
+                        self.assertIsNone(cursor)
+                        self.assertEqual(seen, sorted(expected))
+                        self.assertEqual(len(seen),314)
                     finally:
                         from psycopg.rows import tuple_row
                         conn.row_factory = tuple_row

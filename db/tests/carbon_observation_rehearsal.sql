@@ -14,7 +14,6 @@ UPDATE knowledge.predicate SET domain_types=ARRAY['Community','SedimentSample']
  WHERE code='OBSERVATION' AND domain_types=ARRAY['Community'];
 CREATE FUNCTION knowledge.validate_carbon_rehearsal(a jsonb) RETURNS void
  LANGUAGE plpgsql SET search_path=pg_catalog AS $$
- DECLARE k text;
  BEGIN
  IF jsonb_typeof(a) IS DISTINCT FROM 'object'
  OR NOT (a ?& ARRAY['definition_id','definition_version','quantity','unit','scope','stratum','method','value'])
@@ -26,10 +25,13 @@ CREATE FUNCTION knowledge.validate_carbon_rehearsal(a jsonb) RETURNS void
  OR a->>'unit' IS DISTINCT FROM 'percent'
  OR a->>'scope' IS DISTINCT FROM 'reported_individual_sediment_sample'
  OR a->>'stratum' IS DISTINCT FROM 'reported_sediment_depth_zero'
- OR a->>'method' IS DISTINCT FROM CASE a->>'quantity'
-   WHEN 'total_carbon_content' THEN 'reported_tc_method_unresolved'
-   WHEN 'total_organic_carbon_content' THEN 'reported_toc_leco_cs744' END
  THEN RAISE EXCEPTION 'invalid carbon rehearsal shape' USING ERRCODE='23514'; END IF;
+ -- Keep the method check separate from the PL/pgSQL IF parser's THEN.
+ IF (a->>'quantity'='total_carbon_content'
+     AND a->>'method' IS DISTINCT FROM 'reported_tc_method_unresolved')
+ OR (a->>'quantity'='total_organic_carbon_content'
+     AND a->>'method' IS DISTINCT FROM 'reported_toc_leco_cs744')
+ THEN RAISE EXCEPTION 'invalid carbon rehearsal method' USING ERRCODE='23514'; END IF;
  IF jsonb_typeof(a->'value') IS DISTINCT FROM 'string'
  OR a->>'value' !~ '^(0|[1-9][0-9]{0,2})([.][0-9]{1,12})?$'
  THEN RAISE EXCEPTION 'invalid carbon rehearsal decimal' USING ERRCODE='23514'; END IF;
