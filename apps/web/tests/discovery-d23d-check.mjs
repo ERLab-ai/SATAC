@@ -65,6 +65,14 @@ try{
   assert.equal(await page.evaluate(()=>location.hash),hash);
   await page.goBack();await expect(page.locator('article')).toBeVisible();
   await page.goForward();await expect(page.locator('[data-sample="Al_Wajh_106"]')).toBeVisible();
+  // After a history restoration, a new selection must not leave a stale hash guard.
+  await page.locator('#metric').selectOption('total_carbon_content');
+  await expect(page.locator('[data-sample="Al_Wajh_106"] [data-value]')).toHaveAttribute('data-value',report.samples[105].observations[0].value);
+  await page.goBack();
+  await expect(page.locator('#metric')).toHaveValue('total_organic_carbon_content');
+  await expect(page.locator('[data-sample="Al_Wajh_106"] [data-value]')).toHaveAttribute('data-value',report.samples[105].observations[1].value);
+  await page.goForward();
+  await expect(page.locator('#metric')).toHaveValue('total_carbon_content');
   await expect(page.getByRole('link',{name:'سجل PANGAEA.940746'})).toHaveAttribute('href','https://doi.org/10.1594/PANGAEA.940746');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   await page.evaluate(()=>location.hash='level=99');

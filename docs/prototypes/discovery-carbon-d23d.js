@@ -3,7 +3,7 @@
 const main=document.getElementById('main');
 const labels={total_carbon_content:'الكربون الكلي TC',total_organic_carbon_content:'الكربون العضوي الكلي TOC'};
 const metrics=Object.keys(labels);
-let data,byEvent;
+let data,byEvent,lastRenderedHash;
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 const add=(node,...children)=>{node.append(...children);return node};
 const check=(ok)=>{if(!ok)throw Error('invalid reader dossier')};
@@ -95,7 +95,8 @@ function render(focus){
    button('article-link','اقرأ المنهج في الموسوعة',()=>go({...s,view:'article'})));
  }
  main.append(add(el('section',undefined,'panel'),el('h2','المصدر وحدود القراءة'),sourceLink(),el('p',data.source.citation),el('p',data.source.license),el('p','اختلاف المدى بين الملخص والجدول وعدد القياسات بين الدراسة والبيانات لم يُحسم. لا تعني نقاط المصدر تغطية المكان.')));
+ lastRenderedHash=location.hash;
  (document.getElementById(focus)||main).focus();
 }
-async function start(){try{const response=await fetch('/review-data.json',{cache:'no-store'});if(!response.ok)throw Error('unavailable');data=await response.json();byEvent=validate(data);let last;const restore=()=>{if(last!==location.hash){last=location.hash;render()}};window.addEventListener('popstate',restore);window.addEventListener('hashchange',restore);render()}catch{main.replaceChildren(el('h1','مادة المراجعة غير متاحة'),el('p','لم تُعرض قيم بديلة.','notice'))}}
+async function start(){try{const response=await fetch('/review-data.json',{cache:'no-store'});if(!response.ok)throw Error('unavailable');data=await response.json();byEvent=validate(data);const restore=()=>{if(lastRenderedHash!==location.hash)render()};window.addEventListener('popstate',restore);window.addEventListener('hashchange',restore);render()}catch{main.replaceChildren(el('h1','مادة المراجعة غير متاحة'),el('p','لم تُعرض قيم بديلة.','notice'))}}
 start();
