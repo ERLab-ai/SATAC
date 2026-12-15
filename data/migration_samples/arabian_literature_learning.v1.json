@@ -1,0 +1,2488 @@
+{
+  "collection": "arabian-literature-learning-v1",
+  "anchor_note": "إحداثيات مرجع القراءة الإقليمي الموروث وليست مواقع الميلاد أو الوفاة أو التأليف؛ الروابط الخارجية سياقية. بعض التراجم بلا مرجع مدرج؛ لا ادعاء مراجعة مستقلة.",
+  "sources": {
+    "mu": [
+      "متحف الإسلام — المعلقات",
+      "https://www.islam.museum/ar/concept/al-muallaqat/"
+    ],
+    "lit": [
+      "جرجي زيدان — تاريخ آداب اللغة العربية، أشهر شعراء الجاهلية",
+      "https://www.safahat.org/books/18683951/1.7/"
+    ],
+    "ishaq": [
+      "Digital Sira — Ibn Ishaq",
+      "https://vrr-kitab.azurewebsites.net/ibn-ishaq"
+    ],
+    "sira": [
+      "متحف الإسلام — سيرة ابن إسحاق برواية ابن هشام",
+      "https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/"
+    ],
+    "tabari": [
+      "Cambridge University Press — The Sources of al-Ṭabarī's History of the ʿAbbasid Caliphate",
+      "https://www.cambridge.org/core/books/abs/altabari/sources-of-altabaris-history-of-the-abbasid-caliphate/839071821815706182DE4CEAC3DD37F5"
+    ],
+    "hanafi": [
+      "Encyclopaedia Iranica — Abū Ḥanīfa",
+      "https://www.iranicaonline.org/articles/abu-hanifa-noman-b/"
+    ],
+    "bukhari": [
+      "University of Oxford — An intellectual biography of al-Bukhārī",
+      "https://ora.ox.ac.uk/objects/uuid%3Ae4ee70d8-9b60-4982-b382-4a96cd6f0553"
+    ],
+    "hist": [
+      "سعوديبيديا — مؤرخون ورحالة وثقوا تاريخ الدولة السعودية الأولى",
+      "https://saudipedia.com/en/list-of-historians-and-travelers-who-documented-the-history-of-the-first-saudi-state"
+    ],
+    "poetry": [
+      "سعوديبيديا — الشعر في الدولة السعودية الأولى",
+      "https://saudipedia.com/en/poetry-in-the-first-saudi-state"
+    ],
+    "jasser": [
+      "سعوديبيديا — حمد الجاسر",
+      "https://saudipedia.com/en/hamad-al-jasser"
+    ],
+    "khamis": [
+      "سعوديبيديا — عبدالله بن خميس",
+      "https://saudipedia.com/en/abdullah-bin-khamis"
+    ],
+    "gosaibi": [
+      "سعوديبيديا — غازي القصيبي",
+      "https://saudipedia.com/en/ghazi-al-gosaibi"
+    ],
+    "zam": [
+      "سعوديبيديا — طاهر زمخشري",
+      "https://saudipedia.com/en/taher-zamakhshari"
+    ],
+    "thub": [
+      "سعوديبيديا — محمد الثبيتي",
+      "https://saudipedia.com/محمد-الثبيتي"
+    ],
+    "ghaz": [
+      "سعوديبيديا — أحمد الغزاوي",
+      "https://saudipedia.com/أحمد-الغزاوي"
+    ],
+    "jaw": [
+      "سعوديبيديا — محمد جوهرجي",
+      "https://saudipedia.com/محمد-جوهرجي"
+    ],
+    "hamsat": [
+      "سعوديبيديا — ديوان همسات",
+      "https://saudipedia.com/ديوان-همسات"
+    ],
+    "saudilit": [
+      "سعوديبيديا — الأدب السعودي",
+      "https://saudipedia.com/en/saudi-literature"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "imru_al_qays",
+        "title": "امرؤ القيس",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "امرؤ القيس بن حجر الكندي من أشهر شعراء العربية قبل الإسلام، ارتبطت أخباره ببيت ملك كندة.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تتميز قصيدته في المعلقات بوصف الأطلال والرحلة والفرس والمطر، وتتيح صورها قراءة البيئة الصحراوية في المخيال الشعري."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تروي كتب الأدب أخبار تنقله طلبًا لاستعادة ملك أبيه، وتختلف في تفاصيل أسفاره ووفاته. لا يستخرج منها مسار قطعي."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "kinda_kingdom",
+          "muallaqat_poetry",
+          "region_riyadh"
+        ],
+        "keywords": "امرؤ القيس شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "tarafa_ibn_al_abd",
+        "title": "طرفة بن العبد",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "طرفة بن العبد البكري شاعر من القرن السادس الميلادي اشتهر بمعلقته.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تجمع القصيدة بين وصف الناقة والتأمل في الحياة والموت والشكوى من ذوي القربى، وتوفر معجمًا غنيًا لأدوات السفر والإبل."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تربطه الروايات ببلاط عمرو بن هند في الحيرة، وتورد قصة مقتله في سن مبكرة بصيغ مختلفة. وتظهر أخباره صلة شرق الجزيرة بالعراق."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "lakhmid_hira",
+          "muallaqat_poetry",
+          "region_eastern"
+        ],
+        "keywords": "طرفة بن العبد شعراء"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "zuhayr_ibn_abi_sulma",
+        "title": "زهير بن أبي سلمى",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "زهير بن أبي سلمى المزني شاعر جاهلي اشتهر بالحكمة والتأمل في الصلح والحرب.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تمدح معلقته مساعي الإصلاح بين عبس وذبيان بعد النزاع المنسوب إلى داحس والغبراء، وتناقش كلفة الحرب على المجتمع."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "اهتم رواة العربية بصنعة شعره، ويعد ابنه كعب من الشعراء المخضرمين. وتتفاوت تقديرات تواريخ حياته."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "muallaqat_poetry",
+          "kaab_ibn_zuhayr",
+          "region_riyadh"
+        ],
+        "keywords": "زهير بن أبي سلمى شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "labid_ibn_rabia",
+        "title": "لبيد بن ربيعة",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "لبيد بن ربيعة العامري شاعر مخضرم من أصحاب المعلقات أدرك الإسلام.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تضم معلقته وصف الديار الخالية والحيوان والكرم والفخر، وتوفر مفرداتها مادة لدراسة حياة البادية وتغير الفصول."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "استقر في الكوفة في أواخر حياته بحسب كتب التراجم. تختلف الأخبار في عمره ومدى استمراره في نظم الشعر بعد إسلامه."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "muallaqat_poetry",
+          "kufa_foundation",
+          "region_riyadh"
+        ],
+        "keywords": "لبيد بن ربيعة شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "amr_ibn_kulthum",
+        "title": "عمرو بن كلثوم",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عمرو بن كلثوم التغلبي شاعر جاهلي ارتبط بقبيلته وعلاقاتها بالحيرة.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تغلب على معلقته نبرة الاعتزاز بالجماعة والدفاع عن مكانتها، وتوضح دور الشعر في الخصومات والمفاوضات القبلية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تروي المصادر صدامه مع عمرو بن هند بطرق مختلفة. ولا تكفي القصيدة لرسم الحدود السياسية لتغلب."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "lakhmid_hira",
+          "al_harith_ibn_hilliza",
+          "region_riyadh"
+        ],
+        "keywords": "عمرو بن كلثوم شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "antarah_ibn_shaddad",
+        "title": "عنترة بن شداد",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "عنترة العبسي شاعر وفارس ارتبطت به أخبار البطولة والحب في الثقافة العربية.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تضم معلقته صورًا للمكان والرحلة والفروسية، وتحضر فيها مسائل الشرف والمكانة الاجتماعية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "توسعت سيرته في القصص الشعبية اللاحقة. وتربط الذاكرة المحلية بعض مواضع القصيم باسمه دون ثبوت كل نسبة."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "antarah_landscape",
+          "muallaqat_poetry",
+          "region_qassim"
+        ],
+        "keywords": "عنترة بن شداد شعراء"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "al_harith_ibn_hilliza",
+        "title": "الحارث بن حلزة اليشكري",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "الحارث بن حلزة اليشكري شاعر من بكر بن وائل عرف بمعلقته في سياق الخصومة مع تغلب.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تعرض القصيدة حجاجًا دفاعًا عن قومه أمام ملك الحيرة، وتظهر وظيفة الشعر في المنافسة الاجتماعية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تكشف أسماء الجماعات والمواضع عن اتصال شرق الجزيرة بالعراق. ويحتاج تحديد المواضع إلى مقارنة تاريخية ولغوية."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "lakhmid_hira",
+          "amr_ibn_kulthum",
+          "region_eastern"
+        ],
+        "keywords": "الحارث بن حلزة اليشكري شعراء"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "al_asha_maymun",
+        "title": "الأعشى ميمون بن قيس",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "الأعشى ميمون بن قيس البكري شاعر ارتبط باليمامة ورحلات إلى بلاطات عربية وفارسية.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تحضر في شعره أسماء أماكن وسلع ومظاهر ترف تعكس الاتصال بالمجتمعات المحيطة، دون اعتبار كل وصف مشاهدة مباشرة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "أدرجت قصيدته ضمن روايات المعلقات العشر، ويعكس شعره أثر المدح والرعاية في الحياة الأدبية."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "hajr_yamama",
+          "muallaqat_poetry",
+          "region_riyadh"
+        ],
+        "keywords": "الأعشى ميمون بن قيس شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "al_nabigha_dhubyani",
+        "title": "النابغة الذبياني",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "زياد بن معاوية الذبياني شاعر جاهلي عرف بالمديح والاعتذار.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "ترتبط أخباره بملوك الحيرة والغساسنة، ويكشف شعره عن أثر الرعاية السياسية في الثقافة الأدبية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تربطه الروايات بالتحكيم بين الشعراء في عكاظ، وتبقى تفاصيل تلك المجالس مجالًا لمقارنة الروايات."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "okaz_market",
+          "ghassanid_jafnid",
+          "mecca_before_islam"
+        ],
+        "keywords": "النابغة الذبياني شعراء"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "ubayd_ibn_al_abras",
+        "title": "عبيد بن الأبرص",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عبيد بن الأبرص الأسدي شاعر جاهلي أدرجت إحدى قصائده في روايات المعلقات الموسعة.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تحضر في شعره موضوعات تقلب الدهر والمطر وأحوال المنازل والحيوان، وهي مادة لدراسة معجم العربية القديم."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "ترد عنه أخبار تتصل بملوك الحيرة وبني أسد، ويجب تمييز الرواية الأدبية عن الشاهد النصي."
+          }
+        ],
+        "sources": [
+          "mu",
+          "lit"
+        ],
+        "related": [
+          "muallaqat_poetry",
+          "lakhmid_hira",
+          "region_riyadh"
+        ],
+        "keywords": "عبيد بن الأبرص شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "al_khansa",
+        "title": "الخنساء",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تماضر بنت عمرو بن الشريد السلمية شاعرة مخضرمة اشتهرت بمراثي أخويها صخر ومعاوية.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "يحتل الفقد ووصف خصال المرثي مكانة في شعرها، وتبرز تجربتها دور النساء في حفظ الذاكرة الأسرية والقبلية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "أدركت الإسلام، وتورد كتب الأدب أخبارًا عن حياتها اللاحقة لا تتساوى جميعها في درجة الثبوت."
+          }
+        ],
+        "sources": [
+          "lit"
+        ],
+        "related": [
+          "okaz_market",
+          "muallaqat_poetry",
+          "region_riyadh"
+        ],
+        "keywords": "الخنساء شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "hassan_ibn_thabit",
+        "title": "حسان بن ثابت",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "حسان بن ثابت الخزرجي شاعر من أهل المدينة أدرك الجاهلية وصدر الإسلام.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "عرف شعر البلاطات قبل الإسلام ثم أصبح من أبرز الشعراء المدافعين عن الدعوة في المجتمع المدني."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تنسب إليه قصائد في المديح والرثاء والهجاء. ويحتاج ديوانه إلى تمييز النصوص الثابتة من المنحولة."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "ansar",
+          "abdullah_ibn_rawaha",
+          "yathrib_oasis"
+        ],
+        "keywords": "حسان بن ثابت شعراء"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "kaab_ibn_zuhayr",
+        "title": "كعب بن زهير",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "كعب بن زهير بن أبي سلمى شاعر مخضرم عرف بقصيدته بانت سعاد في مدح النبي.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تستعمل القصيدة بناء القصيدة القديمة من النسيب ووصف الراحلة إلى المديح، مع تحول الموضوع في السياق الإسلامي."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "عرفت قصيدته باسم البردة، وهي غير بردة البوصيري المتأخرة. تختلف أخبار إنشادها في تفاصيلها."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "zuhayr_ibn_abi_sulma",
+          "banat_suad_poem",
+          "yathrib_oasis"
+        ],
+        "keywords": "كعب بن زهير شعراء"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "umar_ibn_abi_rabia",
+        "title": "عمر بن أبي ربيعة",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "عمر بن أبي ربيعة المخزومي شاعر أموي مكي عرف بالغزل.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تحضر في شعره مشاهد مرتبطة بمواسم الحج والحياة الاجتماعية في الحجاز، مع ما فيها من بناء تخييلي."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يمتاز غزله بالحوار والسرد وتصوير المواقف، ويمثل اتجاهًا حضريًا في الشعر الأموي."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "makkah",
+          "umayyad_early",
+          "mecca_before_islam"
+        ],
+        "keywords": "عمر بن أبي ربيعة شعراء"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "jamil_buthayna",
+        "title": "جميل بثينة",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "جميل بن معمر العذري شاعر أموي اشتهر بحبه لبثينة وارتبط بوادي القرى.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "يركز شعره على الشوق والوفاء والفراق وأصبح نموذجًا من الغزل العذري."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تحضر مواضع البادية في قصائده، ولا يلزم أن تكون كل أخبار الحب وقائع تاريخية ثابتة."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "umayyad_early",
+          "wadi_qura_late_antique_village",
+          "yathrib_oasis"
+        ],
+        "keywords": "جميل بثينة شعراء"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "qays_ibn_al_mulawwah",
+        "title": "قيس بن الملوح",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "قيس بن الملوح المعروف بمجنون ليلى شخصية شعرية تنسب إلى بني عامر في نجد في العصر الأموي.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "يدور الشعر المنسوب إليه حول الحب والفراق والديار، وأسهم في تكوين تقليد أدبي تجاوز العربية إلى آداب أخرى."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "اختلف الرواة في تفاصيل شخصيته ونسبة بعض الشعر إليه، فينبغي فصل القيمة الأدبية عن إثبات سيرته."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "aflaj_local",
+          "jamil_buthayna",
+          "region_riyadh"
+        ],
+        "keywords": "قيس بن الملوح شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "jarir_ibn_atiya",
+        "title": "جرير بن عطية",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "جرير التميمي شاعر أموي من نجد اشتهر بالهجاء والمديح والرثاء.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تبادل القصائد مع الفرزدق وغيره، فأصبحت النقائض مادة لحفظ الأنساب والأخبار والمعجم الشعري."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "ارتبط شعره ببلاطات العصر الأموي، ولا يمثل الهجاء خبرًا محايدًا عن الخصوم."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "al_farazdaq",
+          "naqaid_poetry",
+          "region_riyadh"
+        ],
+        "keywords": "جرير بن عطية شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "al_farazdaq",
+        "title": "الفرزدق",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "همام بن غالب التميمي شاعر أموي ارتبط بالبصرة وبجذوره القبلية في شرق الجزيرة.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "اشتهر بالفخر والهجاء والنقائض مع جرير، وتظهر في شعره أسماء جماعات ومواضع عربية كثيرة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تتصل قصائده بالحجاز والعراق وبلاطات الحكم الأموي وتوضح الحركة بين الأمصار ومواطن القبائل."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "jarir_ibn_atiya",
+          "basra_foundation",
+          "region_eastern"
+        ],
+        "keywords": "الفرزدق شعراء"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "ibn_ishaq",
+        "title": "محمد بن إسحاق",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "محمد بن إسحاق بن يسار عالم من المدينة جمع أخبار السيرة والمغازي في القرن الثاني الهجري.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "استفاد من رواة المدينة وأخبار الأجيال السابقة، ثم انتقلت رواياته إلى أقاليم أخرى ومنها العراق."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "لم يصل كتابه كاملًا في نسخة مستقلة، بل حفظت أجزاء كبيرة في مصنفات لاحقة وعلى رأسها تهذيب ابن هشام."
+          }
+        ],
+        "sources": [
+          "ishaq",
+          "sira"
+        ],
+        "related": [
+          "ibn_hisham",
+          "sira_ibn_hisham",
+          "yathrib_oasis"
+        ],
+        "keywords": "محمد بن إسحاق مؤرخون"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "ibn_hisham",
+        "title": "عبد الملك بن هشام",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "عبد الملك بن هشام عالم باللغة والأنساب اشتهر بتحرير مادة سيرة ابن إسحاق.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "اختار أخبارًا وحذف مواد وأضاف تعليقات لغوية ونسبية فصار نصه من أشهر المراجع في السيرة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يمثل عمله مرحلة من انتقال الروايات إلى الكتب، ولا يصح إسناد كل نصه إلى ابن إسحاق."
+          }
+        ],
+        "sources": [
+          "sira"
+        ],
+        "related": [
+          "ibn_ishaq",
+          "sira_ibn_hisham",
+          "yathrib_oasis"
+        ],
+        "keywords": "عبد الملك بن هشام مؤرخون"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "al_tabari",
+        "title": "محمد بن جرير الطبري",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "محمد بن جرير الطبري المتوفى سنة 310هـ عالم بالتفسير والتاريخ عاش في بغداد.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "جمع تاريخ الرسل والملوك أخبار الأمم والدول، وينظم جزءًا كبيرًا من التاريخ الإسلامي حسب السنين."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تحفظ مصنفاته أخبار الدعوة والهجرة والخلافة والفتوح. وتحتاج الروايات المختلفة إلى دراسة مصادرها وسياقاتها."
+          }
+        ],
+        "sources": [
+          "tabari"
+        ],
+        "related": [
+          "tarikh_al_tabari",
+          "rashidun_geography",
+          "abbasid_baghdad"
+        ],
+        "keywords": "محمد بن جرير الطبري مؤرخون"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "al_waqidi",
+        "title": "محمد بن عمر الواقدي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "الواقدي عالم بالمغازي ولد بالمدينة وانتقل إلى العراق وتوفي سنة 207هـ على المشهور.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "اشتهر بكتاب في أحداث العهد النبوي يتضمن تفاصيل عن الأزمنة والأماكن والأشخاص."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تختلف منزلة روايته في علم الحديث عن استعمال مؤلفاته في التاريخ، ومن الضروري مقارنة الأخبار بمصادر أخرى."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "ibn_ishaq",
+          "ibn_saad",
+          "yathrib_oasis"
+        ],
+        "keywords": "محمد بن عمر الواقدي مؤرخون"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "ibn_saad",
+        "title": "محمد بن سعد",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "محمد بن سعد البغدادي المعروف بكاتب الواقدي مؤرخ صاحب الطبقات الكبرى توفي سنة 230هـ.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "رتب تراجم الصحابة والتابعين بحسب أجيالهم ومراتبهم وبلدانهم، وتضمن كتابه مواد عن الرجال والنساء."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يوفر الكتاب أخبارًا عن الأسرة والعلم والهجرة مع ضرورة تمييز زمن الرواية عن زمن الشخصية."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "al_waqidi",
+          "tabaqat_ibn_saad",
+          "yathrib_oasis"
+        ],
+        "keywords": "محمد بن سعد مؤرخون"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "al_azraqi",
+        "title": "محمد بن عبد الله الأزرقي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "الأزرقي مؤرخ مكي من القرن الثالث الهجري اشتهر بكتاب أخبار مكة وما جاء فيها من الآثار.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "يتناول الكتاب المسجد الحرام والكعبة والمواضع المحيطة بها، وينقل أخبار البناء والشعائر والأسماء المحلية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يمثل تاريخ مكة المحلي مادة تختلف عن التواريخ العامة، وتفيد مقارنة الروايات في تتبع تغير المواضع."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "akhbar_makkah",
+          "makkah",
+          "mecca_before_islam"
+        ],
+        "keywords": "محمد بن عبد الله الأزرقي مؤرخون"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "al_samhudi",
+        "title": "علي بن عبد الله السمهودي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "السمهودي مؤرخ وفقيه شافعي عاش في المدينة وتوفي سنة 911هـ.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "جمع في وفاء الوفا أخبار المسجد النبوي والأحياء والآبار والطرق والمعالم."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "حفظ نقولًا من مصادر أقدم ووصف مواضع من عصره، وينبغي التمييز بين مشاهداته ونقوله."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "wafa_al_wafa",
+          "prophets_mosque_origin",
+          "yathrib_oasis"
+        ],
+        "keywords": "علي بن عبد الله السمهودي مؤرخون"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "abu_hanifa",
+        "title": "أبو حنيفة النعمان",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "فقهاء وعلماء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "النعمان بن ثابت المتوفى سنة 150هـ/767م فقيه من الكوفة ارتبطت به نشأة المذهب الحنفي.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تطورت في حلقته مناقشة مسائل العبادات والمعاملات، وانتقلت آراؤه عبر أصحابه ومنهم أبو يوسف ومحمد بن الحسن."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "اتصل العلم في العراق بالحجاز عبر الحج والرحلة والسؤال، وبرزت اختلافات في مناهج الاستدلال بين المدارس."
+          }
+        ],
+        "sources": [
+          "hanafi"
+        ],
+        "related": [
+          "kufa_foundation",
+          "malik_muwatta",
+          "abbasid_baghdad"
+        ],
+        "keywords": "أبو حنيفة النعمان فقهاء وعلماء"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "al_shafii",
+        "title": "محمد بن إدريس الشافعي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "فقهاء وعلماء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "الشافعي فقيه قرشي نشأ بمكة وتعلم في المدينة والعراق ومصر وتوفي سنة 204هـ.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "أخذ عن مالك في المدينة واتصل بفقهاء العراق ثم استقر في مصر، مما يوضح تعدد مراكز الفقه."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "من أشهر كتبه الرسالة والأم، وكان لتلاميذه أثر في نقل آرائه وتطور مذهبه."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "malik_muwatta",
+          "al_risala_shafii",
+          "mecca_before_islam"
+        ],
+        "keywords": "محمد بن إدريس الشافعي فقهاء وعلماء"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "ahmad_ibn_hanbal",
+        "title": "أحمد بن حنبل",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "فقهاء وعلماء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "أحمد بن حنبل عالم حديث وفقيه بغدادي توفي سنة 241هـ وارتبطت به نشأة المذهب الحنبلي.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "رحل إلى مراكز العلم ومنها الحجاز واليمن وجمع أحاديث كثيرة في مسنده."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "انتقلت آراؤه عبر تلاميذه ومصنفاته، وتطور المذهب في مناطق عدة ومنها نجد في عصور لاحقة."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "al_shafii",
+          "hadith_musnad_ahmad",
+          "abbasid_baghdad"
+        ],
+        "keywords": "أحمد بن حنبل فقهاء وعلماء"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "al_bukhari",
+        "title": "محمد بن إسماعيل البخاري",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "فقهاء وعلماء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "محمد بن إسماعيل البخاري من بخارى توفي سنة 256هـ/870م واشتهر بعلم الحديث.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "انتقل بين مراكز العلم ومنها الحجاز والعراق وخراسان، وأخذ عن علماء في رحلاته."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "اشتهر بالجامع الصحيح والتاريخ الكبير، وتبرز كتبه جمع الحديث ودراسة رواته وترتيب الأبواب."
+          }
+        ],
+        "sources": [
+          "bukhari"
+        ],
+        "related": [
+          "sahih_al_bukhari",
+          "bukhara_city",
+          "yathrib_oasis"
+        ],
+        "keywords": "محمد بن إسماعيل البخاري فقهاء وعلماء"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "muslim_ibn_al_hajjaj",
+        "title": "مسلم بن الحجاج",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "فقهاء وعلماء",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "مسلم بن الحجاج القشيري النيسابوري محدث من القرن الثالث الهجري توفي سنة 261هـ.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "رحل في طلب الحديث إلى الحجاز والعراق واتصل بشبكة واسعة من الرواة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "اشتهر بصحيحه الذي يجمع طرق الرواية في مواضع متقاربة، وهو من أهم مصنفات الحديث في التراث السني."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "sahih_muslim",
+          "al_bukhari",
+          "yathrib_oasis"
+        ],
+        "keywords": "مسلم بن الحجاج فقهاء وعلماء"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "ibn_bishr",
+        "title": "عثمان بن بشر",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عثمان بن عبد الله بن بشر مؤرخ نجدي من جلاجل اشتهر بعنوان المجد في تاريخ نجد.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "رتب أخبارًا عن الدولتين السعوديتين الأولى والثانية بحسب السنين وتناول أعمال الحكام والوقائع المحلية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تساعد أخباره في دراسة بلدات نجد وعلاقاتها، مع التمييز بين خبر المؤرخ وزمن الحادثة التي ينقلها."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "unwan_al_majd",
+          "first_saudi_state",
+          "region_riyadh"
+        ],
+        "keywords": "عثمان بن بشر مؤرخون"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "ibn_ghannam",
+        "title": "حسين بن غنام",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "حسين بن غنام عالم ومؤرخ من المبرز بالأحساء انتقل إلى الدرعية في عهد الدولة السعودية الأولى.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "جمع أخبار الدعوة والدولة ومواقف معاصريه، وله شعر يعبر عن بعض مظاهر الخطاب الديني والسياسي في عصره."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يمثل كتابه مصدرًا قريبًا من مرحلة التأسيس، وينبغي مراعاة موقف المؤرخ من الأحداث التي يصفها."
+          }
+        ],
+        "sources": [
+          "hist",
+          "poetry"
+        ],
+        "related": [
+          "rawdat_al_afkar",
+          "first_saudi_state",
+          "region_eastern"
+        ],
+        "keywords": "حسين بن غنام مؤرخون"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "hamad_ibn_labun",
+        "title": "حمد بن لعبون",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "حمد بن لعبون مؤرخ نجدي تولى أعمالًا مالية في سدير خلال الدولة السعودية الأولى وتوفي سنة 1255هـ.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "اشتهر بتاريخ ابن لعبون الذي يضم أخبار نجد وأنسابًا ووقائع محلية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "توضح صلته ببيوت العلم والإدارة انتقال المعرفة بين بلدات سدير والمراكز السياسية، وهو والد الشاعر محمد بن لعبون."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "muhammad_ibn_labun",
+          "majmaah_local",
+          "region_riyadh"
+        ],
+        "keywords": "حمد بن لعبون مؤرخون"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "muhammad_al_fakhiri",
+        "title": "محمد بن عمر الفاخري",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "محمد بن عمر الفاخري مؤرخ من التويم في سدير توفي سنة 1277هـ/1860م.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "دون أحداثًا مختصرة امتدت إلى مراحل سابقة لعصره وشملت وقائع نجد وأحوالها المحلية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "توفر كتاباته مادة لمقارنة مؤرخي نجد، وقد تتفاوت تفاصيل الحدث وفق الأخبار المتاحة لكل مؤرخ."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "ibn_bishr",
+          "hamad_ibn_labun",
+          "region_riyadh"
+        ],
+        "keywords": "محمد بن عمر الفاخري مؤرخون"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "abdullah_ibn_udaib",
+        "title": "عبد الله بن أحمد بن عضيب",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "عبد الله بن أحمد بن عضيب من قضاة عنيزة ينسب إليه تدوين تاريخي مبكر عن البلدة ومحيطها.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تغطي الأخبار المنسوبة إليه جزءًا من القرنين السابع عشر والثامن عشر الميلاديين، وتتخذ صورة تسجيل موجز للحوادث."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تكمن أهمية التدوين في حفظ أخبار البلدات قبل الحوليات الأوسع عن الدولة السعودية."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "unaizah_governorate",
+          "ibn_bishr",
+          "region_qassim"
+        ],
+        "keywords": "عبد الله بن أحمد بن عضيب مؤرخون"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "muhammad_ibn_labun",
+        "title": "محمد بن حمد بن لعبون",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "محمد بن حمد بن لعبون شاعر نبطي عاش بين نجد والخليج وتوفي سنة 1247هـ/1831م.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "اشتهر بالغزل والأوزان المتداولة شفهيًا وارتبط اسمه بفنون الأداء الشعبي."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "توضح سيرته اتصال مجتمعات نجد بالمراكز الساحلية وتختلف أخبار بعض تنقلاته بحسب الروايات."
+          }
+        ],
+        "sources": [
+          "poetry"
+        ],
+        "related": [
+          "hamad_ibn_labun",
+          "nabati_poetry",
+          "region_riyadh"
+        ],
+        "keywords": "محمد بن حمد بن لعبون شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "mohsen_al_hazzani",
+        "title": "محسن الهزاني",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "محسن الهزاني شاعر نبطي من الحريق في جنوب نجد عاش في القرنين الثامن عشر والتاسع عشر.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "اشتهر بالغزل والتجديد في بناء القصيدة الشعبية وتناقلت الأجيال شعره شفهيًا."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تتيح سيرته دراسة أدب بلدات نجد وصلات الشعر بالمجالس والغناء مع اختلاف نسخ بعض القصائد."
+          }
+        ],
+        "sources": [
+          "poetry"
+        ],
+        "related": [
+          "hariq_governorate",
+          "nabati_poetry",
+          "region_riyadh"
+        ],
+        "keywords": "محسن الهزاني شعراء"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "muhammad_al_qadi",
+        "title": "محمد العبد الله القاضي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "شعراء",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "محمد العبد الله القاضي شاعر نبطي من عنيزة عاش في القرن التاسع عشر.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تتصل قصائده بالحياة المحلية والكرم والبيئة، واشتهر بشعر الأنواء والنجوم."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "توفر قصائده مدخلًا إلى المعرفة الشعبية بمواسم المطر والفصول، ولا تعد سجلًا رصديًا علميًا حديثًا."
+          }
+        ],
+        "sources": [
+          "poetry"
+        ],
+        "related": [
+          "unaizah_governorate",
+          "nabati_poetry",
+          "region_qassim"
+        ],
+        "keywords": "محمد العبد الله القاضي شعراء"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "carsten_niebuhr",
+        "title": "كارستن نيبور",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "رحالة",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "كارستن نيبور مساح ورحالة ألماني شارك في بعثة علمية دنماركية إلى الجزيرة في ستينيات القرن الثامن عشر.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "سجل ملاحظات جغرافية ورسم خرائط وكتب عن مراكز التجارة ومنها جدة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تمثل أعماله مصدرًا عن مناطق محددة في زمن محدد، ولا تكفي منفردة لوصف جميع أقاليم الجزيرة."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "jeddah",
+          "ocean"
+        ],
+        "keywords": "كارستن نيبور رحالة"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "johann_ludwig_burckhardt",
+        "title": "يوهان لودفيغ بوركهارت",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "رحالة",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "بوركهارت رحالة سويسري زار الحجاز سنة 1814م واشتهر بوصف مدن الحج.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تناول مكة والمدينة وجدة والطائف وغيرها ووصف الأسواق والطرق والحياة الاجتماعية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تقدم ملاحظاته منظور زائر في أوائل القرن التاسع عشر وتفيد مقارنتها بالمصادر المحلية."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "makkah",
+          "jeddah",
+          "mecca_before_islam"
+        ],
+        "keywords": "يوهان لودفيغ بوركهارت رحالة"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "ali_bey_al_abbasi",
+        "title": "علي باي العباسي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "رحالة",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "علي باي العباسي اسم استخدمه الرحالة الإسباني دومينغو باديا، الذي زار مكة سنة 1807م.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "دون ملاحظات عن جغرافية الحجاز وعمرانه وشعائره في زمن تحولات سياسية بالجزيرة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تقرأ كتاباته مع مراعاة ظروف الرحلة وهويته والمنظور الذي قدم منه وصفه ومقارنتها بمصادر مستقلة."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "makkah",
+          "first_saudi_state",
+          "mecca_before_islam"
+        ],
+        "keywords": "علي باي العباسي رحالة"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "hamad_al_jasser",
+        "title": "حمد الجاسر",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "حمد بن محمد الجاسر (1909–2000) باحث سعودي في التاريخ والجغرافيا والأنساب ومن رواد الصحافة.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "اعتنى بأسماء الأماكن في النصوص القديمة ومقارنتها بالجغرافيا المعاصرة ودرس طرق الحج وبلدان الجزيرة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "من أعماله المعجم الجغرافي للبلاد العربية السعودية ومدينة الرياض عبر أطوار التاريخ."
+          }
+        ],
+        "sources": [
+          "jasser"
+        ],
+        "related": [
+          "saudi_geographical_gazetteer",
+          "riyadh",
+          "region_riyadh"
+        ],
+        "keywords": "حمد الجاسر مؤرخون"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "abdullah_ibn_khamis",
+        "title": "عبد الله بن خميس",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "مؤرخون",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عبد الله بن محمد بن خميس (1921–2011) أديب وباحث سعودي اهتم بتاريخ اليمامة والجغرافيا والشعر الشعبي.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "أسس صحيفة الجزيرة وأسهم في الحياة الأدبية بالرياض وعمل على إتاحة التراث المحلي للقراء والباحثين."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "من كتبه تاريخ اليمامة والأدب الشعبي في جزيرة العرب، وتجمع أعماله بين الأدب ودراسة البيئة والتاريخ."
+          }
+        ],
+        "sources": [
+          "khamis"
+        ],
+        "related": [
+          "tarikh_al_yamama",
+          "nabati_poetry",
+          "region_riyadh"
+        ],
+        "keywords": "عبد الله بن خميس مؤرخون"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "ghazi_al_gosaibi",
+        "title": "غازي القصيبي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "أدباء",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "غازي عبد الرحمن القصيبي (1940–2010) شاعر وروائي وإداري سعودي جمع النشاط الأدبي والعمل العام.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "تنوعت مؤلفاته بين الشعر والرواية والسيرة والنثر وتناولت قضايا المجتمع والتحولات الثقافية والإدارة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "ترتبط سيرته بتاريخ مؤسسات الدولة الحديثة، ومن مناصبه وزارة الصناعة والكهرباء. وتمثل أعماله مجالًا مستقلًا عن تلك المؤسسات."
+          }
+        ],
+        "sources": [
+          "gosaibi"
+        ],
+        "related": [
+          "saudi_literature_modern",
+          "saudi_development_plans",
+          "region_eastern"
+        ],
+        "keywords": "غازي القصيبي أدباء"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "tahir_zamakhshari",
+        "title": "طاهر زمخشري",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "أدباء",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "طاهر عبد الرحمن زمخشري (1914–1987) شاعر وإعلامي سعودي من رواد الأدب الحديث بالحجاز.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "صدر له أحلام الربيع في بدايات حركة نشر الدواوين السعودية وتوالت مجموعاته ومنها همسات."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "اتصل نشاطه بالإذاعة والصحافة وانتقلت بعض قصائده إلى الغناء، مما يوضح صلة الأدب بوسائطه الحديثة."
+          }
+        ],
+        "sources": [
+          "zam"
+        ],
+        "related": [
+          "hamsat_diwan",
+          "saudi_radio_history",
+          "mecca_before_islam"
+        ],
+        "keywords": "طاهر زمخشري أدباء"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "muhammad_al_thubaiti",
+        "title": "محمد الثبيتي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "أدباء",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.40566,
+          21.21629
+        ],
+        "summary": "محمد عواض الثبيتي (1952–2011) شاعر سعودي من الطائف عرف بالتجديد في قصيدة التفعيلة.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "استعمل صور الصحراء والمطر والرحلة في بناء حديث للقصيدة، وربط الذاكرة المحلية بالتجريب الفني."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "من دواوينه التضاريس وعاشقة الزمن الوردي، وتجمع أعماله بين عناصر التراث وأساليب التجديد."
+          }
+        ],
+        "sources": [
+          "thub"
+        ],
+        "related": [
+          "saudi_literature_modern",
+          "okaz_market",
+          "taif_society"
+        ],
+        "keywords": "محمد الثبيتي أدباء"
+      },
+      "anchor": "article:taif_society"
+    },
+    {
+      "article": {
+        "id": "ahmad_al_ghazzawi",
+        "title": "أحمد الغزاوي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "أدباء",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "أحمد بن إبراهيم الغزاوي (1900–1981) شاعر وأديب ومؤرخ من مكة ومن رواد النهضة الأدبية السعودية.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "احتفظ شعره ببناء القصيدة التقليدية مع تناول موضوعات تتصل بالحياة العامة والدولة الحديثة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تمثل كتاباته جانبًا من تاريخ الأدب في زمن التوحيد وبناء المؤسسات الثقافية."
+          }
+        ],
+        "sources": [
+          "ghaz"
+        ],
+        "related": [
+          "saudi_literature_modern",
+          "king_abdulaziz",
+          "mecca_before_islam"
+        ],
+        "keywords": "أحمد الغزاوي أدباء"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "muhammad_jawharji",
+        "title": "محمد جوهرجي",
+        "subtitle": "السيرة والإسهام المعرفي",
+        "category": "أدباء",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "محمد إسماعيل جوهرجي (1937–2015) شاعر ومؤلف سعودي من مكة عمل في التعليم بجدة.",
+        "sections": [
+          {
+            "title": "الإسهام",
+            "text": "نشر دواوين شعرية وشارك في الإذاعة والصحافة وأصدر سيرته قبل النسيان."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "توضح تجربته اتصال المعلمين بالمجال الثقافي خلال نمو التعليم النظامي بالمملكة."
+          }
+        ],
+        "sources": [
+          "jaw"
+        ],
+        "related": [
+          "saudi_education",
+          "saudi_literature_modern",
+          "mecca_before_islam"
+        ],
+        "keywords": "محمد جوهرجي أدباء"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "muallaqat_poetry",
+        "title": "المعلقات",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "المعلقات مجموعة من القصائد العربية الطويلة المنسوبة لشعراء الجاهلية اشتهرت روايات سبع وعشر منها.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "تختلف قوائم القصائد عند الرواة، وتجمع موضوعات النسيب والرحلة والفخر والحكمة والمديح."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تعد الشروح مصدرًا لفهم اللغة وأسماء المواضع، أما قصة تعليقها على الكعبة فخبر مختلف في ثبوته."
+          }
+        ],
+        "sources": [
+          "mu"
+        ],
+        "related": [
+          "imru_al_qays",
+          "tarafa_ibn_al_abd",
+          "mecca_before_islam"
+        ],
+        "keywords": "المعلقات مؤلفات وتراث نصي"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "banat_suad_poem",
+        "title": "قصيدة بانت سعاد",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "بانت سعاد قصيدة لكعب بن زهير اشتهرت بمدح النبي محمد وعرفت باسم بردة كعب.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "تتدرج من النسيب ووصف الراحلة إلى المديح وتظهر استمرار تقاليد القصيدة الطويلة في سياق جديد."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "حظيت بالشروح عبر القرون، ولا ينبغي الخلط بينها وبين بردة البوصيري المتأخرة."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "kaab_ibn_zuhayr",
+          "muallaqat_poetry",
+          "yathrib_oasis"
+        ],
+        "keywords": "قصيدة بانت سعاد مؤلفات وتراث نصي"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "naqaid_poetry",
+        "title": "نقائض جرير والفرزدق",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "النقائض قصائد متبادلة ينقض فيها شاعر قول خصمه باستعمال وزن وقافية القصيدة المقابلة.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "تمثل قصائد جرير والفرزدق نموذجًا لهذا الفن، وتحتوي على فخر وهجاء يستدعيان الأنساب والأخبار."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "حفظ الرواة القصائد وشروحها، وهي مادة لدراسة العربية والعلاقات الاجتماعية مع مراعاة السياق التنافسي."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "jarir_ibn_atiya",
+          "al_farazdaq",
+          "region_riyadh"
+        ],
+        "keywords": "نقائض جرير والفرزدق مؤلفات وتراث نصي"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "sira_ibn_hisham",
+        "title": "السيرة النبوية لابن هشام",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "كتاب في سيرة النبي محمد حرره عبد الملك بن هشام اعتمادًا على مادة ابن إسحاق المنقولة إليه.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يتناول ما قبل البعثة والدعوة والهجرة والمغازي ويضم شعرًا وأخبارًا وأنسابًا."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تسمح مقارنة مواده بنقول الطبري بدراسة اختلاف صيغ الأخبار، وهو ليس النسخة الأصلية الكاملة من كتاب ابن إسحاق."
+          }
+        ],
+        "sources": [
+          "sira",
+          "ishaq"
+        ],
+        "related": [
+          "ibn_ishaq",
+          "ibn_hisham",
+          "yathrib_oasis"
+        ],
+        "keywords": "السيرة النبوية لابن هشام مؤلفات وتراث نصي"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "tarikh_al_tabari",
+        "title": "تاريخ الرسل والملوك",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "تاريخ الطبري كتاب جامع لأخبار الأمم والتاريخ الإسلامي حتى أوائل القرن الرابع الهجري.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "ينتظم جانب من مادته في حوليات وينقل روايات متعددة للحدث نفسه أحيانًا مع طرق النقل."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يحتوي أخبار مكة والمدينة والردة والفتوح وتفيد مقارنتها بالسيرة والتاريخ المحلي لفهم اختلاف الروايات."
+          }
+        ],
+        "sources": [
+          "tabari"
+        ],
+        "related": [
+          "al_tabari",
+          "rashidun_geography",
+          "abbasid_baghdad"
+        ],
+        "keywords": "تاريخ الرسل والملوك مؤلفات وتراث نصي"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "tabaqat_ibn_saad",
+        "title": "الطبقات الكبرى",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "الطبقات الكبرى كتاب محمد بن سعد في السيرة وتراجم الصحابة والتابعين ومن بعدهم.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يضم تراجم بحسب الطبقات والأقاليم، ومن مواده قسم عن النساء يحفظ أخبار الأسرة والهجرة والتعليم."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "توفر التراجم مادة لتتبع علاقات الشيوخ والتلاميذ والتنقل بين المدن، ولا تغني عن نقد الأخبار."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "ibn_saad",
+          "al_waqidi",
+          "yathrib_oasis"
+        ],
+        "keywords": "الطبقات الكبرى مؤلفات وتراث نصي"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "akhbar_makkah",
+        "title": "أخبار مكة للأزرقي",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "أخبار مكة وما جاء فيها من الآثار كتاب للأزرقي يتناول تاريخ مكة ومعالمها.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يجمع أخبار الكعبة وعمارتها والشعائر وأسماء المواضع والطرق ويتيح قراءة التاريخ من خلال المكان."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يمكن مقارنته بأخبار مكة للفاكهي لتتبع تغير أسماء المعالم مع فصل الروايات عن الشواهد المادية."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "al_azraqi",
+          "makkah",
+          "mecca_before_islam"
+        ],
+        "keywords": "أخبار مكة للأزرقي مؤلفات وتراث نصي"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "wafa_al_wafa",
+        "title": "وفاء الوفا بأخبار دار المصطفى",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "وفاء الوفا كتاب للسمهودي في تاريخ المدينة ومعالمها يجمع أخبار السيرة ووصف المواضع.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يتناول المسجد النبوي وتوسعاته والمساجد والآبار والمقابر ويستفيد من كتب المدينة السابقة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يحتفظ بنقول مهمة ويساعد في دراسة تغير عمران المدينة مع تمييز زمن المؤلف عن الأزمنة التي ينقل عنها."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "al_samhudi",
+          "yathrib_oasis"
+        ],
+        "keywords": "وفاء الوفا بأخبار دار المصطفى مؤلفات وتراث نصي"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "al_risala_shafii",
+        "title": "الرسالة للشافعي",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "الرسالة مصنف للشافعي في طرائق الاستدلال الفقهي.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يناقش البيان ودلالة النصوص وحجية السنة وعلاقة الإجماع والقياس بالاستنباط."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تمثل الرسالة مرحلة في تطور أصول الفقه وتدرس في ضوء انتقال المؤلف بين الحجاز والعراق ومصر."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "al_shafii",
+          "malik_muwatta",
+          "mecca_before_islam"
+        ],
+        "keywords": "الرسالة للشافعي مؤلفات وتراث نصي"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "hadith_musnad_ahmad",
+        "title": "مسند أحمد بن حنبل",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          44.35693,
+          33.35932
+        ],
+        "summary": "مسند أحمد مجموعة حديثية كبيرة ارتبط جمعها بأحمد بن حنبل وانتقلت عبر رواية ابنه عبد الله وغيره.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يرتب كثيرًا من مادته بحسب أسماء الصحابة الذين تنسب إليهم الروايات لا على الأبواب الفقهية وحدها."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تمثل المجموعة مصدرًا لدراسة طرق الرواية وشبكات العلم، ولا يفيد وجود الحديث فيها حكمًا واحدًا على صحة كل الروايات."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "ahmad_ibn_hanbal",
+          "al_bukhari",
+          "abbasid_baghdad"
+        ],
+        "keywords": "مسند أحمد بن حنبل مؤلفات وتراث نصي"
+      },
+      "anchor": "article:abbasid_baghdad"
+    },
+    {
+      "article": {
+        "id": "sahih_al_bukhari",
+        "title": "صحيح البخاري",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "الجامع الصحيح لمحمد بن إسماعيل البخاري من أشهر مصنفات الحديث في التراث السني.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يقسم الكتاب إلى كتب وأبواب موضوعية، وتظهر في عناوينها اختيارات المؤلف الفقهية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تكونت مادته عبر الجمع والتصنيف وتداولها العلماء بالقراءة والشرح. يختلف تاريخ التصنيف عن تواريخ المخطوطات والطبعات."
+          }
+        ],
+        "sources": [
+          "bukhari"
+        ],
+        "related": [
+          "al_bukhari",
+          "sahih_muslim",
+          "yathrib_oasis"
+        ],
+        "keywords": "صحيح البخاري مؤلفات وتراث نصي"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "sahih_muslim",
+        "title": "صحيح مسلم",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "صحيح مسلم مصنف حديثي لمسلم بن الحجاج النيسابوري ومن أشهر كتب الحديث عند أهل السنة.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يضم أبوابًا موضوعية ويجمع في مواضع متعددة طرق الحديث وألفاظه مما يساعد على مقارنة الروايات."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تداول العلماء الكتاب في الحجاز وخارجه بالقراءة والتدريس وظهرت عليه شروح متعددة."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "muslim_ibn_al_hajjaj",
+          "sahih_al_bukhari",
+          "yathrib_oasis"
+        ],
+        "keywords": "صحيح مسلم مؤلفات وتراث نصي"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "unwan_al_majd",
+        "title": "عنوان المجد في تاريخ نجد",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عنوان المجد مؤلف عثمان بن بشر ومن مصادر التاريخ المحلي للدولتين السعوديتين الأولى والثانية.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "ينظم المؤلف كثيرًا من الأخبار حسب السنين ويتناول تغير الحكم والوقائع والأحوال المحلية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تتيح الحوليات تتبع الأحداث ومقارنتها بكتب المؤرخين الآخرين دون اعتبار جميع الأخبار مشاهدات مباشرة."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "ibn_bishr",
+          "second_saudi_state",
+          "region_riyadh"
+        ],
+        "keywords": "عنوان المجد في تاريخ نجد مؤلفات وتراث نصي"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "rawdat_al_afkar",
+        "title": "روضة الأفكار والأفهام",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "روضة الأفكار والأفهام لمرتاد حال الإمام كتاب لحسين بن غنام ارتبط بتدوين تاريخ الدعوة والدولة السعودية الأولى.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "نشأ المؤلف في الأحساء وكتب في الدرعية ويعبر عن منظور علمي وديني من داخل المرحلة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تظهر مادته سياق التأسيس والأفكار والوقائع ويجب مراعاة موقف المؤلف ومقارنة الأخبار بالمصادر الأخرى."
+          }
+        ],
+        "sources": [
+          "hist"
+        ],
+        "related": [
+          "ibn_ghannam",
+          "first_saudi_state",
+          "region_riyadh"
+        ],
+        "keywords": "روضة الأفكار والأفهام مؤلفات وتراث نصي"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "saudi_geographical_gazetteer",
+        "title": "المعجم الجغرافي للبلاد العربية السعودية",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عمل معجمي ارتبط بحمد الجاسر وجمع أسماء المواضع في السعودية مع معلومات جغرافية وتاريخية.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يستعين المعجم بالنصوص القديمة والأسماء المتداولة والبحث في المواضع مما يساعد على تمييز الأسماء المتشابهة."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "يعد مرجعًا للجغرافيا التاريخية ولا تنقل التحديدات منه إلى إحداثيات معاصرة دون التحقق من دلالاتها."
+          }
+        ],
+        "sources": [
+          "jasser"
+        ],
+        "related": [
+          "hamad_al_jasser",
+          "region_riyadh"
+        ],
+        "keywords": "المعجم الجغرافي للبلاد العربية السعودية مؤلفات وتراث نصي"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "tarikh_al_yamama",
+        "title": "تاريخ اليمامة",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تاريخ اليمامة كتاب لعبد الله بن خميس يتناول تاريخ الإقليم في وسط الجزيرة.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يعالج تاريخ المواضع والبلدات والأخبار مستفيدًا من التراث الأدبي والمعرفة الجغرافية المحلية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تساعد مادته في تتبع الأسماء وتحول العمران، مع تمييز اليمامة التاريخية عن التقسيمات المعاصرة."
+          }
+        ],
+        "sources": [
+          "khamis"
+        ],
+        "related": [
+          "abdullah_ibn_khamis",
+          "hajr_yamama",
+          "region_riyadh"
+        ],
+        "keywords": "تاريخ اليمامة مؤلفات وتراث نصي"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "hamsat_diwan",
+        "title": "ديوان همسات",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "همسات مجموعة شعرية لطاهر زمخشري طبعت في القاهرة سنة 1953م.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "يتوزع الديوان على أربعة أقسام تتناول حالات وجدانية وتأملات وموضوعات دينية ووطنية."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تعكس طباعته خارج المملكة صلات النشر بين الحجاز ومصر في تلك المرحلة من الأدب السعودي."
+          }
+        ],
+        "sources": [
+          "hamsat"
+        ],
+        "related": [
+          "tahir_zamakhshari",
+          "hejaz_printing_press",
+          "mecca_before_islam"
+        ],
+        "keywords": "ديوان همسات مؤلفات وتراث نصي"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "saudi_literature_modern",
+        "title": "الأدب السعودي الحديث",
+        "subtitle": "المحتوى والسياق التاريخي",
+        "category": "مؤلفات وتراث نصي",
+        "art": "manuscript",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "الأدب السعودي الحديث يشمل الشعر والرواية والقصة والمقالة والمسرح والنقد في سياق نشوء المؤسسات الثقافية الحديثة.",
+        "sections": [
+          {
+            "title": "المحتوى",
+            "text": "أدى التعليم والصحافة والطباعة والإذاعة إلى اتساع جمهور الأدب وتغير طرق نشره وتلقيه."
+          },
+          {
+            "title": "السياق والأثر",
+            "text": "تتجاور القصيدة العمودية والتفعيلة وأشكال التجريب مع الرواية والنثر، وتتباين التجارب بين الأجيال والأقاليم."
+          }
+        ],
+        "sources": [
+          "saudilit"
+        ],
+        "related": [
+          "tahir_zamakhshari",
+          "ghazi_al_gosaibi",
+          "region_riyadh"
+        ],
+        "keywords": "الأدب السعودي الحديث مؤلفات وتراث نصي"
+      },
+      "anchor": "article:region_riyadh"
+    }
+  ]
+}
