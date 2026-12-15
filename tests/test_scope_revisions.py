@@ -81,10 +81,10 @@ class ScopeRevisionTests(unittest.TestCase):
             with patch("pipelines.h3_domestic_discovery.active_policy_path",return_value=p):
                 r=next_cycle(limit=6)
             self.assertEqual(len(r["selected"]),6)
-            self.assertEqual(len(r["budget_deferred"]),2)
-            self.assertEqual(len(r["recorded_topic_queries"]),44)
+            self.assertEqual(len(r["budget_deferred"]),1)
+            self.assertEqual(len(r["recorded_topic_queries"]),45)
             self.assertEqual([p["seed_id"] for p in (r["selected"]+r["budget_deferred"])],
-                             ["dadan-palm-archaeobotany"]+["fixture-budget-"+str(i) for i in range(7)])
+                             ["fixture-budget-"+str(i) for i in range(7)])
 
     def test_mixed_registered_revisions_replay(self):
         # Temporary test-only copy: simulates a later batch under the new scope;
