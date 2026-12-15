@@ -1,5 +1,7 @@
 import unittest
-from pipelines.literary_epigraphic_entities import candidate_report, evidence_locator
+from pipelines.literary_epigraphic_entities import candidate_report, evidence_locator, MANIFEST, BLOB
+from pipelines.scope_revisions import git_blob
+from pipelines.h3_domestic_discovery import MANIFESTS
 from pipelines.coral_age_witnesses import report as coral_age_report
 
 
@@ -32,3 +34,10 @@ class LiteraryCandidateTests(unittest.TestCase):
             self.assertEqual(evidence_locator(claim), claim["source"]["locator"])
         with self.assertRaises(KeyError):
             evidence_locator({"source": {}})
+
+    def test_pinned_literary_manifest_survives_newer_discovery_batches(self):
+        self.assertEqual(MANIFEST.name,"h3-domestic-asha-abraha-jazm.v1.json")
+        self.assertIn(MANIFEST,MANIFESTS)
+        self.assertNotEqual(MANIFEST,MANIFESTS[-1])
+        self.assertEqual(git_blob(MANIFEST),BLOB)
+        self.assertEqual(candidate_report()["manifest_blob"],BLOB)

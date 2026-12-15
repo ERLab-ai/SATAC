@@ -7,11 +7,11 @@ import json
 import os
 from pathlib import Path
 
-from pipelines.h3_domestic_discovery import MANIFESTS, replay
+from pipelines.h3_domestic_discovery import MANIFEST as DOMESTIC_MANIFEST, replay
 from pipelines.h3_growth import digest
 from pipelines.scope_revisions import git_blob
 
-MANIFEST = MANIFESTS[-1]
+MANIFEST = DOMESTIC_MANIFEST.with_name("h3-domestic-asha-abraha-jazm.v1.json")
 BLOB = "1f8936a961892247e013ff5cec5345609a4e2310"
 # A distinct identity namespace, not the editorial article-work namespace.
 ENTITIES = (
