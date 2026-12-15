@@ -34,7 +34,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
     def test_active_cycle_does_not_repeat_recorded_seed_queries(self):
         r=next_cycle()
         self.assertEqual(r,active_report())
-        self.assertEqual(r["selected"],[])
+        self.assertEqual([p["seed_id"] for p in r["selected"]],["saudi-freshwater-fish-distribution"])
         self.assertEqual(r["recorded_external_runs"],2)
         self.assertEqual(r["recorded_external_query_texts"],2)
         self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade","asir-juniper-change","shamal-weather","shield-earth-history","wajid-palaeolandscape","habawnah-watercourses","jazan-tectonics","qassim-rock-units","falah-education","hejaz-manuscripts","wolf-fauna","falconry-living-heritage","sadu-crafts","baljurashi-settlement","census-population","hejaz-migration","khawlani-agriculture","tabuk-landforms","wajh-maritime","kufa-pilgrimage","san-francisco-diplomacy","yamama-asha-work","najran-abraha-attestations","north-arabia-jazm-writing","dadan-palm-archaeobotany"})
@@ -42,7 +42,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(r["recorded_domestic_runs"],43)
         self.assertEqual(len(r["budget_deferred"]),0)
         self.assertEqual([p["seed_id"] for p in r["recorded_topic_queries"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
-        self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),45)
+        self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),46)
         self.assertEqual(r["new_searches_executed"],0)
         self.assertEqual(next_cycle(limit=2)["selected"],r["selected"][:2])
         self.assertEqual([p["seed_id"] for p in next_cycle(resolution=15)["selected"]],
@@ -347,7 +347,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(r["canonical_writes"],0)
         self.assertEqual(r["local_tasks_completed"],0)
         queue=next_cycle()
-        self.assertEqual(queue["selected"],[])
+        self.assertEqual([p["seed_id"] for p in queue["selected"]],["saudi-freshwater-fish-distribution"])
         self.assertEqual(queue["budget_deferred"],[])
 
     def test_v4_literary_epigraphic_batch(self):
@@ -392,4 +392,20 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(result["regional_coverage"]["status"],"partial")
         self.assertIsNone(result["publication_decision"])
         self.assertEqual(r["canonical_writes"],0)
-        self.assertEqual(next_cycle()["selected"],[])
+        self.assertNotIn("dadan-palm-archaeobotany",[p["seed_id"] for p in next_cycle()["selected"]])
+
+    def test_d25_freshwater_fish_scope_does_not_assert_presence(self):
+        from pipelines.h3_scoped_growth import authorize
+        r=next_cycle()
+        p,=r["selected"]
+        self.assertEqual(p["anchor_article_id"],"saudi_freshwater_fish")
+        self.assertEqual(p["plan"]["definition_id"],"fauna")
+        self.assertEqual(p["scope"],"domestic")
+        self.assertEqual(p["path"],[])
+        self.assertEqual(p["plan"]["coverage"]["status"],"not_explored")
+        self.assertFalse(p["executed"])
+        self.assertFalse(p["local_presence_asserted"])
+        self.assertFalse(p["temporal_extent_asserted"])
+        self.assertIsNone(p["publication_decision"])
+        self.assertEqual(authorize(p),p["scope_authorization_id"])
+        self.assertEqual(r["new_searches_executed"],0)
