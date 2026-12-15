@@ -22,8 +22,11 @@
       "file": "data_v.1.1_C14.csv",
       "file_id": 46442,
       "url": "https://dataverse.ird.fr/api/access/datafile/46442",
-      "license": null,
-      "reported_file_md5": null
+      "license": "CC BY 4.0",
+      "reported_file_md5": "044e8f25588310d8adce27a19a95e2da",
+      "metadata_url": "https://dataverse.ird.fr/file.xhtml?fileId=46442&version=2.0",
+      "license_checked": "2026-12-15",
+      "license_scope_note": "Repository file terms CC BY 4.0; DateBack article notes table contents follow original datasource or CC BY. Original study reuse terms not independently verified."
     }
   },
   "acquisition": "Text extracted from the two direct CSV endpoints via TinyFish; exact matching site label, selected fields only; no original file bytes or MD5 verification; original study not independently checked. Coordinates deliberately omitted.",
