@@ -221,6 +221,11 @@ jobs:
         env:
           SATAC_ADMIN_TEST_DSN: postgresql://satac:disposable-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
         run: python -m unittest discover -s apps/api/tests -p test_observation_projection.py -v
+      - name: D23-e disposable carbon observation publication rehearsal
+        env:
+          SATAC_D23_REHEARSAL: '1'
+          SATAC_ADMIN_TEST_DSN: postgresql://satac:disposable-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
+        run: python -m unittest discover -s apps/api/tests -p test_carbon_observation_rehearsal.py -v
       - name: D14-a disposable literary and epigraphic staging regression
         env:
           SATAC_ADMIN_TEST_DSN: postgresql://satac:disposable-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
