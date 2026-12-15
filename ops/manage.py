@@ -94,7 +94,8 @@ def stage_encyclopedia_growth(conn, batch):
     from pipelines.article_catalog import ROOT as ARTICLE_ROOT, iter_catalog
     from pipelines.import_natural_history import load_collection, stage_collection
     batches = {"early_islam_people_events_places.v1.json": 77,
-               "saudi_built_heritage.v1.json": 41}
+               "saudi_built_heritage.v1.json": 41,
+               "saudi_local_geography.v1.json": 80}
     if batch not in batches:
         raise ValueError("unknown encyclopedia batch")
     prior = {a["id"] for _, _, rows in iter_catalog() for a in rows}
