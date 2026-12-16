@@ -117,7 +117,8 @@ def stage_encyclopedia_growth(conn, batch):
                "satac_multilane_013_010.v1.json": 52,
                "satac_multilane_013_011.v1.json": 24,
                "satac_multilane_013_012.v1.json": 10,
-               "satac_multilane_013_013.v1.json": 17}
+               "satac_multilane_013_013.v1.json": 17,
+               "satac_multilane_013_014.v1.json": 12}
     if batch not in batches:
         raise ValueError("unknown encyclopedia batch")
     prior = {a["id"] for _, _, rows in iter_catalog() for a in rows}
