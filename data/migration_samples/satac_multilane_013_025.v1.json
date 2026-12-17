@@ -1,0 +1,571 @@
+{
+  "anchor_note": "علامات الخريطة معالم عامة للسياق وليست مواضع أخذ العينات أو محطات القياس أو مباني المنشآت.",
+  "articles": [
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "الحياة الفطرية، الثدييات",
+        "eras": [
+          "modern"
+        ],
+        "id": "fauna_asir_mammal_camera_activity",
+        "keywords": "أنماط نشاط الثدييات في رصد الكاميرات بجبال عسير",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وحللت الدراسة، المنشورة في عدد يناير 2026، السجلات التي تنتمي إلى 15 نوعًا من الثدييات البرية. غلب النشاط الليلي على معظم الأنواع المرصودة، وازداد النشاط عند الشفق في فصلي الخريف والشتاء الأبرد. ينبني هذا الاستنتاج على توقيت التسجيلات التي التقطتها الكاميرات، لا على تتبع جميع أفراد كل نوع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "fauna_asir_mammal_camera_activity_ref"
+        ],
+        "subtitle": "الحياة الفطرية، الثدييات",
+        "summary": "استخدم باحثون 36 كاميرا ميدانية في جبال عسير بين مايو 2023 وأكتوبر 2024.",
+        "title": "أنماط نشاط الثدييات في رصد الكاميرات بجبال عسير"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الحياة الفطرية، الزواحف",
+        "eras": [
+          "modern"
+        ],
+        "id": "fauna_king_abdulaziz_reserve_reptile_inventory",
+        "keywords": "جرد الزواحف في محمية الملك عبدالعزيز الملكية",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh",
+          "reserve_king_abdulaziz"
+        ],
+        "sections": [
+          {
+            "text": "أسفر الرصد الميداني عن 1551 مشاهدة و31 نوعًا: 25 من السحالي وستة من الثعابين. وأضافت مراجعة السجلات السابقة ثلاثة أنواع، فأصبح عدد الأنواع الموثقة في نطاق الدراسة 34. هذا العدد يجمع الرصد الميداني والسجلات السابقة؛ ولا يعني أن جميع الأنواع شوهدت خلال الحملة نفسها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "fauna_king_abdulaziz_reserve_reptile_inventory_ref"
+        ],
+        "subtitle": "الحياة الفطرية، الزواحف",
+        "summary": "قدّم مسح منشور عام 2024 قائمة للزواحف في نطاق محمية الملك عبدالعزيز الملكية والمناطق المحيطة بحدودها.",
+        "title": "جرد الزواحف في محمية الملك عبدالعزيز الملكية"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "الحياة الفطرية، الثدييات",
+        "eras": [
+          "modern"
+        ],
+        "id": "fauna_madinah_carnivore_monitoring_2024",
+        "keywords": "توثيق الثدييات اللاحمة في منطقة المدينة المنورة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "شملت السجلات مشاهدات مباشرة وصورًا متداولة وصور كاميرات ميدانية بلغ مجموع تشغيلها 415 ليلة رصد. وثّقت الدراسة عشرة أنواع من ست فصائل، وكان الثعلب الأحمر الأكثر ورودًا في السجلات، يليه الذئب الرمادي. يعكس هذا الترتيب حصيلة مصادر الرصد المختلفة، ولا يقدّر أعداد الحيوانات في المنطقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "fauna_madinah_carnivore_monitoring_2024_ref"
+        ],
+        "subtitle": "الحياة الفطرية، الثدييات",
+        "summary": "جمعت دراسة منشورة عام 2024 سجلات الثدييات اللاحمة في منطقة المدينة المنورة من 2016 إلى 2024.",
+        "title": "توثيق الثدييات اللاحمة في منطقة المدينة المنورة"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الحياة الفطرية، الثدييات",
+        "eras": [
+          "modern"
+        ],
+        "id": "fauna_riyadh_commensal_rodent_sample_1993",
+        "keywords": "القوارض المرتبطة بالعمران في دراسة الرياض المنشورة عام 1993",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ووفق تصنيف الدراسة آنذاك، شكّلت المجموعة التي نسبها الباحث إلى أحد أشكال الجرذ الأسود 43٪ من العينة، وكانت الأكثر ظهورًا في المناطق التسع المختارة. وسجّل الجرذ البني نسبة 9٪ من المصيد. تصف هذه النسب تركيب عينة تاريخية، وليست تعدادًا لقوارض المدينة اليوم أو تأكيدًا للتصنيف الحديث للأشكال الواردة في الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "fauna_riyadh_commensal_rodent_sample_1993_ref"
+        ],
+        "subtitle": "الحياة الفطرية، الثدييات",
+        "summary": "استخدمت دراسة منشورة عام 1993 الاصطياد الميداني لرصد القوارض المرتبطة بالبيئة البشرية في نطاق مدينة الرياض.",
+        "title": "القوارض المرتبطة بالعمران في دراسة الرياض المنشورة عام 1993"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "dune",
+        "category": "تأريخ الرواسب الصحراوية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_buraydah_nafud_cemented_dune_osl",
+        "keywords": "تأريخ رمال متماسكة في نفود بريدة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "أعطى تأريخ الكوارتز بالتحفيز الضوئي تقديرًا يقارب 99.5 ألف سنة لإحدى الوحدات المدروسة. ونبّه الباحثون إلى قرب الإشارة من التشبع، فلا يحدد التقدير بدقة بداية تكوّن نفود بريدة كله.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_buraydah_nafud_cemented_dune_osl_ref"
+        ],
+        "subtitle": "تأريخ الرواسب الصحراوية",
+        "summary": "وصفت دراسة طبقة من رمال ريحية دقيقة متماسكة بالكربونات غرب بريدة، حفظت آثار جذور، وتعلوها رمال ريحية رخوة ومتطبقة.",
+        "title": "تأريخ رمال متماسكة في نفود بريدة"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "oasis",
+        "category": "كيمياء تربة السبخات",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_ghuwaymid_sabkha_soil_organic_carbon_2025",
+        "keywords": "قياس الكربون العضوي في تربة سبخة غويمض",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وقدّروا المادة العضوية بفقدان الكتلة عند الحرق ثم حوّلوا الناتج إلى تركيز الكربون العضوي. بلغ متوسط التركيز 21.47 غرام كربون لكل كيلوغرام من التربة، بخطأ معياري قدره 2.07 غرام لكل كيلوغرام. التركيز في العينات لا يساوي كمية الكربون في السبخة كلها أو معدل تراكمه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_ghuwaymid_sabkha_soil_organic_carbon_2025_ref"
+        ],
+        "subtitle": "كيمياء تربة السبخات",
+        "summary": "أخذ باحثون عينات من تربة أربع وحدات رصد في سبخة غويمض الداخلية بالقصيم إلى عمق 25 سم، وقسّموها إلى طبقات كل خمس سنتيمترات.",
+        "title": "قياس الكربون العضوي في تربة سبخة غويمض"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "dune",
+        "category": "جيولوجيا الرواسب الصحراوية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_najran_dune_mineral_provenance_2015",
+        "keywords": "معادن رمال الكثبان في عينات من نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "كان الكوارتز المعدن الغالب في الدراسة، لكن الباحثين سجلوا وجودًا ملحوظًا للفلسبار والميكا في عينات نجران. وصنّفوا رمال أحد مواقع نجران المرتبطة بصخور القاعدة بأنها دون النضج المعدني الكامل. يساعد التركيب في فهم مصدر الرمل، ولا يقيس سرعة تحرك الكثبان أو يصف كل رمال المنطقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_najran_dune_mineral_provenance_2015_ref"
+        ],
+        "subtitle": "جيولوجيا الرواسب الصحراوية",
+        "summary": "قارنت دراسة منشورة في 2015 سبعًا وستين عينة رمل من عشرة مواقع في السعودية، بينها مواقع في نجران.",
+        "title": "معادن رمال الكثبان في عينات من نجران"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "dune",
+        "category": "جيولوجيا الرواسب الصحراوية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_qassim_rummah_dune_sand_colour_mixing",
+        "keywords": "لون الرمال واختلاط مصادرها قرب وادي الرمة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وكانت الرمال الأشد احمرارًا غنية بحبيبات الكوارتز المنقول بالرياح، وتحمل حبيباتها أغلفة من أكاسيد الحديد. أما الرمال الأفتح فكانت خليطًا تدخل فيه رواسب من الصخور الكربوناتية والحجر الرملي، نقلها وادي الرمة ومسارات تصريف محلية. يشير اللون هنا إلى اختلاط المصادر، وليس مقياسًا منفردًا لعمر الرمل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_qassim_rummah_dune_sand_colour_mixing_ref"
+        ],
+        "subtitle": "جيولوجيا الرواسب الصحراوية",
+        "summary": "جمع باحثون عينات من السنتيمتر السطحي للرمال في وسط السعودية، وقارنوا خصائص الحبيبات ومؤشر الاحمرار المستخرج من صورة لاندسات مؤرخة في 24 أبريل 2002.",
+        "title": "لون الرمال واختلاط مصادرها قرب وادي الرمة"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيوفيزياء المائية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_riyadh_northwest_ert_limestone_2022",
+        "keywords": "التصوير الكهربائي للحجر الجيري شمال غربي الرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وفي النماذج الناتجة ارتبطت مناطق من الحجر الجيري المتماسك بمقاومة تتجاوز 1000 أوم·متر، وأُوّلت بعض الجيوب الأقل مقاومة، التي كانت غالبًا دون 100 أوم·متر، بوصفها نطاقات محتملة لوجود المياه. لا تؤكد قراءة المقاومة وحدها وجود بئر منتجة أو جودة الماء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_riyadh_northwest_ert_limestone_2022_ref"
+        ],
+        "subtitle": "الجيوفيزياء المائية",
+        "summary": "حللت دراسة ستة مقاطع تصوير كهربائي ثنائي الأبعاد شمال غربي الرياض باستخدام ترتيب ثنائي القطب.",
+        "title": "التصوير الكهربائي للحجر الجيري شمال غربي الرياض"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "industry",
+        "category": "التاريخ العلمي والمؤسسي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_abu_arish_jazan_agricultural_research_center",
+        "keywords": "مركز الأبحاث الزراعية في أبي عريش",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan",
+          "jazan_crop_genebank"
+        ],
+        "sections": [
+          {
+            "text": "وأجرى المركز تجارب على محاصيل حقلية وخضراوات، وتناول أصنافًا من الفاكهة الاستوائية وشبه الاستوائية لدراسة ملاءمتها للزراعة في المنطقة. ويتعلق هذا التاريخ بقيام المركز المنظم للتجارب، لا ببداية الزراعة في جازان.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_abu_arish_jazan_agricultural_research_center_ref"
+        ],
+        "subtitle": "التاريخ العلمي والمؤسسي",
+        "summary": "أُنشئ مركز الأبحاث الزراعية بمنطقة جازان في محافظة أبي عريش، وتؤرخ وكالة الأنباء السعودية إنشاءه بعام 1393هـ.",
+        "title": "مركز الأبحاث الزراعية في أبي عريش"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصناعية والتجارية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_dammam_first_industrial_city_1973",
+        "keywords": "المدينة الصناعية الأولى بالدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "ويسجل الجدول للمدينة 2.44 مليون متر مربع من المساحة المطورة ونحو 2.06 مليون متر مربع من المساحة المخصصة، و25 كيلومترًا من الطرق. هذه الأرقام تخص جرد التقرير، وليست وصفًا لمساحة المدينة وشبكتها عند الإنشاء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dammam_first_industrial_city_1973_ref"
+        ],
+        "subtitle": "البنية الصناعية والتجارية",
+        "summary": "أُنشئت المدينة الصناعية الأولى بالدمام عام 1973، بحسب جدول المدن الصناعية في تقرير مدن السنوي لعام 2022.",
+        "title": "المدينة الصناعية الأولى بالدمام"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "industry",
+        "category": "التاريخ العلمي والمؤسسي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_estidamah_agricultural_research_riyadh",
+        "keywords": "مركز استدامة وأبحاث الزراعة التطبيقية في الرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh",
+          "king_saud_university"
+        ],
+        "sections": [
+          {
+            "text": "وفي 2013م اتفقت الوزارة مع سابك على تصميم المركز وإنشائه، ثم اتفقت معها في 2016م على تشغيله مدة خمس سنوات. ويميز هذا التسلسل بين تخصيص المكان، وإعداد المنشأة، والاتفاق على تشغيلها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_estidamah_agricultural_research_riyadh_ref"
+        ],
+        "subtitle": "التاريخ العلمي والمؤسسي",
+        "summary": "ترجع انطلاقة المركز الوطني لأبحاث وتطوير الزراعة المستدامة إلى اتفاق أبرمته الوزارة وجامعة الملك سعود سنة 2011م خصصت بموجبه الجامعة موقعًا للمركز في وادي الرياض للتقنية، بحسب تقرير المركز.",
+        "title": "مركز استدامة وأبحاث الزراعة التطبيقية في الرياض"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "industry",
+        "category": "التاريخ العلمي والمؤسسي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_fisheries_research_center_1982",
+        "keywords": "مركز المزارع السمكية في جدة: بدايات البحث التطبيقي للاستزراع",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "درس المركز الأنواع المحلية الملائمة للاستزراع، وارتبط عمله بتجارب التفريخ وتدريب الكوادر. ويؤرخ عام 1982 لخطوات إنشاء هذا المركز البحثي، لا لبداية الصيد في جدة أو لبدء كل نشاط استزراع في المملكة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_fisheries_research_center_1982_ref"
+        ],
+        "subtitle": "التاريخ العلمي والمؤسسي",
+        "summary": "تذكر وزارة البيئة والمياه والزراعة أن خطوات التعاون مع منظمة الأغذية والزراعة للأمم المتحدة لإنشاء مركز المزارع السمكية في جدة بدأت عام 1982م.",
+        "title": "مركز المزارع السمكية في جدة: بدايات البحث التطبيقي للاستزراع"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "industry",
+        "category": "التاريخ العلمي والمؤسسي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_kfu_date_palm_research_center_1983",
+        "keywords": "مركز أبحاث النخيل والتمور في الأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وفي نهاية عام 1428هـ (2007م) وافقت وزارة التعليم العالي على اعتماد اسم مركز التميز البحثي في النخيل والتمور ودعمه ماليًا. ويتعلق التاريخ الأول بنشأة المركز، أما الثاني فيتعلق بتطوير صفته البحثية، لا ببداية زراعة النخيل في الأحساء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_kfu_date_palm_research_center_1983_ref"
+        ],
+        "subtitle": "التاريخ العلمي والمؤسسي",
+        "summary": "أنشأت جامعة الملك فيصل مركز أبحاث النخيل والتمور عام 1403هـ (1983م)، استجابة لتوصية من الندوة العالمية الأولى للنخيل التي استضافتها الجامعة في العام نفسه.",
+        "title": "مركز أبحاث النخيل والتمور في الأحساء"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "industry",
+        "category": "المؤسسات التجارية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_chamber_foundation_1381",
+        "keywords": "تأسيس الغرفة التجارية الصناعية بالرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويصف تقرير الغرفة السنوي نشاطها بأنه غير هادف للربح. ويعرض التقرير المرسوم الملكي م/6 لعام 1400هـ بوصفه متعلقًا بنظام الغرف التجارية والصناعية على نطاق المملكة، لا بإنشاء غرفة الرياض نفسها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_chamber_foundation_1381_ref"
+        ],
+        "subtitle": "المؤسسات التجارية",
+        "summary": "يؤرخ سجل غرفة الرياض قرار تأسيس الغرفة التجارية الصناعية بالرياض بعام 1381هـ ويحمل القرار رقم 239.",
+        "title": "تأسيس الغرفة التجارية الصناعية بالرياض"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "industry",
+        "category": "التاريخ العلمي والمؤسسي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_saudi_geological_survey_foundation_1420",
+        "keywords": "إنشاء هيئة المساحة الجيولوجية السعودية",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "تسجل تقارير الهيئة أعمالًا في علوم الأرض، منها الدراسات الهيدرولوجية والطبوغرافية. ويؤرخ القرار لإنشاء الهيئة بصفتها المؤسسية، لا لبداية جميع أعمال المسح الجيولوجي في البلاد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_saudi_geological_survey_foundation_1420_ref"
+        ],
+        "subtitle": "التاريخ العلمي والمؤسسي",
+        "summary": "أُنشئت هيئة المساحة الجيولوجية السعودية بقرار مجلس الوزراء رقم 115 في 16 رجب 1420هـ، واتخذت من محافظة جدة مقرًا لها.",
+        "title": "إنشاء هيئة المساحة الجيولوجية السعودية"
+      }
+    }
+  ],
+  "collection": "دراسات ميدانية وتاريخ المؤسسات السعودية",
+  "sources": {
+    "fauna_asir_mammal_camera_activity_ref": [
+      "دراسة نشاط الثدييات في جبال عسير، عدد يناير 2026",
+      "https://www.sciencedirect.com/science/article/pii/S2351989425006444"
+    ],
+    "fauna_king_abdulaziz_reserve_reptile_inventory_ref": [
+      "دراسة جرد الزواحف في محمية الملك عبدالعزيز الملكية، ص94",
+      "https://amphibian-reptile-conservation.org/pdfs/Volume/Vol_18_nos_1-2/ARC_18_1-2_91-106_e335.pdf#page=4"
+    ],
+    "fauna_madinah_carnivore_monitoring_2024_ref": [
+      "دراسة الثدييات اللاحمة في منطقة المدينة المنورة، Lynx",
+      "https://www.nm.cz/en/periodicals/lynx-new-series/55-1/carnivores-of-the-madinah-province-saudi-arabia-distribution-and-threats-carnivora"
+    ],
+    "fauna_riyadh_commensal_rodent_sample_1993_ref": [
+      "ملخص الدراسة الأصلية لمسح قوارض الرياض، 1993",
+      "https://pubmed.ncbi.nlm.nih.gov/8376873/"
+    ],
+    "geo_buraydah_nafud_cemented_dune_osl_ref": [
+      "دراسة الرواسب الريحية المتماسكة في نفود بريدة، ص15–17",
+      "https://bfalex.journals.ekb.eg/article_151306_5b072ff98584a66a55b7b9b8c71d9038.pdf#page=15"
+    ],
+    "geo_ghuwaymid_sabkha_soil_organic_carbon_2025_ref": [
+      "الدراسة الأصلية لكربون تربة السبخات، الجدول 3",
+      "https://jksus.org/blue-carbon-storage-variability-in-a-hyper-arid-evaporitic-environment-a-comparative-study-of-inland-and-coastal-sabkhas-ecosystems/"
+    ],
+    "geo_najran_dune_mineral_provenance_2015_ref": [
+      "دراسة الخصائص المعدنية والجيوكيميائية لرمال الكثبان",
+      "https://link.springer.com/article/10.1007/s12517-015-1970-9"
+    ],
+    "geo_qassim_rummah_dune_sand_colour_mixing_ref": [
+      "الدراسة الأصلية عن لون الرمال وعمليات نقل الرواسب وسط السعودية",
+      "https://fileserver-az.core.ac.uk/download/pdf/159074696.pdf#page=2"
+    ],
+    "geo_riyadh_northwest_ert_limestone_2022_ref": [
+      "دراسة التصوير الكهربائي للرواسب والحجر الجيري شمال غربي الرياض",
+      "https://jksus.org/use-of-geoelectrical-resistivity-method-for-detecting-near-surface-groundwater-potential-zones-at-riyadh-city-saudi-arabia/"
+    ],
+    "hist_abu_arish_jazan_agricultural_research_center_ref": [
+      "وكالة الأنباء السعودية: مقومات أبي عريش الزراعية وتاريخ المركز",
+      "https://www.spa.gov.sa/fr/N1979787"
+    ],
+    "hist_dammam_first_industrial_city_1973_ref": [
+      "مدن، التقرير السنوي 2022، جدول المدن الصناعية، صف 3",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/MDN-Annual2022-v1.8%20Public%20Preview.pdf#page=74"
+    ],
+    "hist_estidamah_agricultural_research_riyadh_ref": [
+      "التقرير السنوي لمركز استدامة 2022، صفحة الملف 28",
+      "https://estidamah.gov.sa/ar/media-center/publications/Documents/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A%202022.pdf#page=28"
+    ],
+    "hist_jeddah_fisheries_research_center_1982_ref": [
+      "وزارة البيئة والمياه والزراعة: الاستزراع المائي في المملكة",
+      "https://www.mewa.gov.sa/ar/Ministry/Agencies/AgencyFisheries/Topics/Pages/default.aspx"
+    ],
+    "hist_kfu_date_palm_research_center_1983_ref": [
+      "جامعة الملك فيصل: لمحة عن مركز التميز البحثي في النخيل والتمور",
+      "https://www.kfu.edu.sa/ar/Centers/palms/Documents/%D8%A8%D8%B1%D9%88%D9%81%D8%A7%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2.pdf#page=8"
+    ],
+    "hist_riyadh_chamber_foundation_1381_ref": [
+      "تقرير غرفة الرياض 2019، إيضاحات القوائم المالية، صفحة الملف 108",
+      "https://chamber.sa/Home/AboutUs/Documents/ANNUAL%20REPORT%20F%202019%20%281%29.pdf#page=108"
+    ],
+    "hist_saudi_geological_survey_foundation_1420_ref": [
+      "هيئة المساحة الجيولوجية السعودية: التقرير السنوي 2017، صفحة الملف 27",
+      "https://sgs.gov.sa/storage/media/5113/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A---2017_compressed.pdf#page=27"
+    ]
+  }
+}
