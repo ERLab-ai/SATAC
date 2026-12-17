@@ -1,0 +1,311 @@
+{
+  "anchor_note": "علامات الخريطة مراجع مكانية عامة للسياق، وليست نقاط محطات الرصد أو أخذ العينات.",
+  "articles": [
+    {
+      "anchor": "article:al_qunfudhah_local",
+      "article": {
+        "art": "port",
+        "category": "كيمياء المياه الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_al_qunfudhah_coastal_trace_elements",
+        "keywords": "القنفذة مياه البحر الأحمر العناصر النزرة كيمياء الماء عينات سطحية المؤشر التجميعي",
+        "location": [
+          41.0906,
+          19.1272
+        ],
+        "related": [
+          "region_makkah",
+          "al_qunfudhah_local",
+          "geo_al_qunfudhah_urban_shoreline_change",
+          "geo_qunfudhah_groundwater_salinization"
+        ],
+        "sections": [
+          {
+            "text": "صنّف أحد المقاييس المرجعية المتوسطات ضمن الفئة المنخفضة، لكن مؤشرًا حسابيًا يجمع قراءات المعادن وزّع العينات على فئات مختلفة. وترافقت تراكيز الزرنيخ والكوبالت والنيكل إحصائيًا، بينما كان الكادميوم أقل ارتباطًا بها عمومًا. وهذا الاقتران يوضح كيف تغيّرت القراءات معًا في العينات، لا من أين جاء كل عنصر.",
+            "title": "متوسط منخفض لا يلغي اختلاف العينات"
+          },
+          {
+            "text": "طرح الفريق احتمال مساهمة تفكك الصخور أو أنشطة بشرية، من دون أن يثبت مسارًا واحدًا. وتناولت دراسة أخرى نُشرت في العام نفسه العناصر في رمال ثلاثة شواطئ منها القنفذة. ولأن الماء والرمال وسطَان مختلفان وتختلف وحدات القياس فيهما، فلا تكوّن القراءتان سلسلة زمنية واحدة.",
+            "title": "مياه البحر ليست رمال الشاطئ"
+          }
+        ],
+        "sources": [
+          "qu_ksu24",
+          "qu_plos24"
+        ],
+        "subtitle": "عينات من يناير 2024 تبيّن الفرق بين المتوسط والقراءات الفردية",
+        "summary": "جمع باحثون 29 عينة سطحية من مياه البحر في نطاق المد والجزر بالقنفذة في يناير 2024. وبلغ متوسط الزرنيخ في تلك الحملة 5.83 ميكروغرام لكل لتر، ومتوسط النيكل 0.99 ميكروغرام لكل لتر، وكلاهما أعلى من متوسطَي الكوبالت والكادميوم. وهي قياسات لحملة واحدة، لا تتبّع لتغير المياه عبر الفصول.",
+        "title": "العناصر النزرة في مياه القنفذة الساحلية: لماذا لا يكفي المتوسط؟"
+      }
+    },
+    {
+      "anchor": "article:al_wajh_local",
+      "article": {
+        "art": "dune",
+        "category": "ترسّب الغبار في المياه الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_al_wajh_modern_aeolian_dust_flux",
+        "keywords": "الوجه البحر الأحمر الغبار المحمول جوًا السيليكات ترسب الغبار حجم الحبيبات",
+        "location": [
+          36.473,
+          26.2402
+        ],
+        "related": [
+          "region_tabuk",
+          "al_wajh_local",
+          "redsea_dust_deposition",
+          "al_wajh_carbonate_lagoon"
+        ],
+        "sections": [
+          {
+            "text": "بلغ المتوسط نحو 3.3 غرامات لكل متر مربع شهريًا بين مايو وأغسطس 2021، ونحو 4 في أبريل ومايو 2022، مقابل نحو 1.3 في تجميع نوفمبر إلى فبراير. ومع الابتعاد عن الساحل تناقص حجم الحبيبات الأكثر شيوعًا من نحو 30 ميكرومترًا إلى نحو 15، من دون أن تتطابق كل العينات.",
+            "title": "متى ازداد الترسب؟"
+          },
+          {
+            "text": "غلبت على الجزء المدروس معادن الفلسبار والكوارتز والطين، وزادت حصة الطين نسبيًا في المواقع الأبعد بحرًا. واستعان الفريق بصور الأقمار واتجاهات الرياح لترجيح مصادر من الساحل العربي، وشمال البحر الأحمر قرب سيناء، والساحل الإفريقي الصحراوي. وهذه قرائن على مساهمات محتملة، لا تحديد لمصدر كل حبيبة.",
+            "title": "ماذا تقول المعادن عن مصادر الغبار؟"
+          }
+        ],
+        "sources": [
+          "aw_dust26"
+        ],
+        "subtitle": "قياس للجزء المعدني من الغبار الساقط في البحر",
+        "summary": "رصد بحث منشور عام 2026 تساقط الغبار فوق مياه منصة الوجه شهريًا من أبريل 2021 إلى مايو 2022. وحسب الفريق معدل تراكم الجزء السيليكاتي بعدما استبعد الكربونات، فبلغ نحو 2.6 غرام لكل متر مربع في الشهر. ولا يعبّر الرقم عن كامل الغبار المتساقط أو عن رواسب القاع.",
+        "title": "غبار الرياح قبالة الوجه: كيف يتغيّر ترسّبه عبر الموسم والمسافة؟"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "globe",
+        "category": "الجغرافيا الطبيعية والمياه في السعودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_dammam_bottom_sediment_foraminifera_2014",
+        "keywords": "رواسب قاع ساحل الدمام: ماذا أظهر جرد المنخربات عام 2014؟، عينات من القاع في أبريل، لا مسح لكل الساحل",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "كان جنسا Peneroplis وQuinqueloculina الأكثر حضورًا في التجمع الذي فحصه الفريق. ويخص هذا الوصف المنخربات المرصودة في عينات الدراسة، ولا يصف مجموع الأحياء البحرية في الدمام أو الخليج.",
+            "title": "توزع الأصداف في العينات"
+          },
+          {
+            "text": "لاحظ الباحثون أشكالًا غير مألوفة في بعض الأصداف، وناقشوا احتمال ارتباطها بضغط بيئي. ولا تحسم تلك الأشكال وحدها سبب الضغط أو شدته، كما لا تصف عينة من شهر واحد حالة الرواسب اليوم.",
+            "title": "حدود تفسير الأشكال غير المألوفة"
+          }
+        ],
+        "sources": [
+          "dammam_foram_2015"
+        ],
+        "subtitle": "عينات من القاع في أبريل، لا مسح لكل الساحل",
+        "summary": "في أبريل 2014 جمع باحثون 17 عينة من رواسب قاع البحر على ساحل الدمام. ونشروا نتائج التحليل في 2015 بعد فحص بعض المعادن والأصداف الدقيقة للمنخربات القاعية. وسجّل التصنيف 29 نوعًا تتوزع على 12 جنسًا؛ فعدد الأنواع ليس عدد العينات.",
+        "title": "رواسب قاع ساحل الدمام: ماذا أظهر جرد المنخربات عام 2014؟"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "port",
+        "category": "الطاقة الحرارية في المياه الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jeddah_coastal_air_sea_heat_budget",
+        "keywords": "جدة البحر الأحمر تدفق الحرارة حرارة سطح البحر التبخر ميزانية الطاقة واط لكل متر مربع",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "region_makkah",
+          "jeddah",
+          "red_sea_water_circulation"
+        ],
+        "sections": [
+          {
+            "text": "بلغ متوسط الكسب الصافي بين أبريل وأكتوبر نحو 14 واطًا لكل متر مربع، وبلغ متوسط الفقد بين نوفمبر ومارس نحو 79 واطًا لكل متر مربع. وكان صافي السنة فقدًا قدره نحو 25 واطًا لكل متر مربع. وفاقد التبخر أكبر من هذا الصافي، نحو 168 واطًا لكل متر مربع، لأن بنودًا أخرى عوّضت جانبًا منه.",
+            "title": "كسب في فترة وفقد في أخرى"
+          },
+          {
+            "text": "في دراسة منشورة عام 2008، قارن الباحثان صورًا لحرارة سطح البحر بأرصاد جوية من 1996 إلى 2003 شملت جدة. وحسبا فاقد التبخر من حرارة الماء والهواء والرياح والرطوبة؛ فالأقمار لم تقس هذا الفاقد مباشرة. وربط النموذج الإحصائي حرارة السطح بهذه العوامل على نطاق أوسع من المدينة، من دون تحديد أثر سببي لكل عامل قربها.",
+            "title": "ما الذي قاسه البحث اللاحق؟"
+          }
+        ],
+        "sources": [
+          "jh_atmo89",
+          "jh_kau08"
+        ],
+        "subtitle": "الصافي الحراري يجمع ما يكسبه السطح وما يفقده",
+        "summary": "قدّرت دراسة منشورة عام 1989 ميزانية حرارة سطح البحر قرب جدة بالاستعانة بأرصاد جوية من 1970 إلى 1985 وسجلات أخرى لحرارة سطح الماء. وشمل الحساب الإشعاع الشمسي والحراري وتبادل الحرارة مباشرة بين الهواء والماء وفقدها بالتبخر. لذلك كان الصافي تقديرًا من عدة مدخلات، لا قياسًا متصلًا أو مقدار التبخر وحده.",
+        "title": "تبادل الحرارة بين الهواء والبحر قرب جدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "port",
+        "category": "الدورات الموسمية في المياه الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jeddah_coastal_phytoplankton_seasonality",
+        "keywords": "جدة البحر الأحمر العوالق النباتية الكلوروفيل الكثافة الخلوية الدياتومات",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "region_makkah",
+          "jeddah",
+          "geo_jeddah_al_salam_lagoon_sediment_history"
+        ],
+        "sections": [
+          {
+            "text": "في القطاع الأوسط، بلغ تركيز الكلوروفيل «أ» ذروته في أكتوبر عند 1.54 مليغرام للمتر المكعب، بينما بلغ عدد الخلايا ذروته في يوليو عند نحو 43.4 مليون خلية للمتر المكعب. الأول يقيس تركيز صبغة، والثاني يعدّ الخلايا. كما تبدّل تركيب العوالق على مدى السنة؛ فبرزت الدياتومات المركزية في الصيف بينما زادت وفرة الدينوفلاجيلات في يونيو.",
+            "title": "لكل مقياس شهر ذروة مختلف"
+          },
+          {
+            "text": "ركّز المسح الشهري على العوالق الدقيقة ولم تمثل عيناته الأشكال الأصغر بالقدر نفسه. وفي مسح ميداني منفصل عام 2017، وجد الباحثون فروقًا بين المياه البحيرية ومياه ساحلية أخرى، ولاحظوا ارتباطًا بين الكتلة المقدّرة للعوالق والمغذيات غير العضوية المقاسة. ولا تجعل هذه المقارنة المسحين سلسلة رصد واحدة.",
+            "title": "حدود ما تمثله العيّنة"
+          }
+        ],
+        "sources": [
+          "jp_ocean26",
+          "jp_ohs20"
+        ],
+        "subtitle": "تركيز صبغة لا يساوي عدد الخلايا",
+        "summary": "في بحث نُشر عام 2026، رصد فريق العوالق النباتية الدقيقة في مياه جدة مرة كل شهر على مدى دورة سنوية. وفي تلك الدورة ارتفع متوسط حرارة السطح من نحو 26.2 درجة مئوية في فبراير إلى 33.4 في أغسطس. وظهرت في القطاع الأوسط مستويات أعلى من النترات والسيليكات والدقائق العالقة مقارنة بالقطاعات الأخرى المدروسة.",
+        "title": "العوالق النباتية قرب جدة: لماذا تختلف ذروة الكلوروفيل عن ذروة عدد الخلايا؟"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "globe",
+        "category": "الجغرافيا الطبيعية والمياه في السعودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jubail_sediment_grain_size_metal_reading",
+        "keywords": "رواسب ساحل الجبيل: لماذا يتغيّر تفسير المعادن باختلاف حجم الحبيبات؟، فصل قياس حجم الحبيبات عن تفسير تراكيز المعادن",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "أشار الباحثون إلى أن ارتفاع بعض التراكيز قد يتوافق مع تراكم الغرين والطين. وقد تتغير قراءة توزيع المعادن من موضع إلى آخر مع اختلاف نسبة الحبيبات الدقيقة؛ ولا يثبت هذا الارتباط وحده وجود إدخال صناعي جديد.",
+            "title": "ماذا تضيف معرفة حجم الحبيبات؟"
+          },
+          {
+            "text": "فرقت ورقة مستقلة نُشرت عام 2026 بين الرمل والغرين والطين في عينات جُمعت قرب الجبيل في ديسمبر 2023. ويخص هذا التاريخ العينات الثانية وحدها. وتوضح الدراستان دور تصنيف الحبيبات في قراءة الرواسب، لكنهما لا تثبتان معًا تغيرًا على مر الزمن.",
+            "title": "عينات أخرى وليست متابعة زمنية"
+          }
+        ],
+        "sources": [
+          "jubail_texture_original",
+          "jubail_geochem_2026"
+        ],
+        "subtitle": "فصل قياس حجم الحبيبات عن تفسير تراكيز المعادن",
+        "summary": "صنّف باحثون 60 عينة من رواسب سطح القاع في القطاع الساحلي للجبيل حسب حجم الحبيبات، وحلّلوا المعادن في رواسب مجموعة فرعية من 49 محطة ضمن نطاق المسح. ويخص العدد الأول عينات توصيف الحبيبات، بينما يخص الثاني محطات التحليل المعدني، لا عدد العينات فيه.",
+        "title": "رواسب ساحل الجبيل: لماذا يتغيّر تفسير المعادن باختلاف حجم الحبيبات؟"
+      }
+    },
+    {
+      "anchor": "article:qatif_tarout",
+      "article": {
+        "art": "globe",
+        "category": "الجغرافيا الطبيعية والمياه في السعودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_tarut_bay_water_groups_2014_2016",
+        "keywords": "مياه خليج تاروت: ما الفرق بين عينات الساحل وداخل الخليج؟، مقارنة الأكسجين والكلوروفيل بين مجموعات الماء",
+        "location": [
+          49.96159,
+          26.53966
+        ],
+        "related": [
+          "qatif_tarout"
+        ],
+        "sections": [
+          {
+            "text": "كان متوسط الأكسجين الذائب في عينات الساحل أعلى من المجموعتين الأخريين عند جمع قراءات الدراسة. لكن ترتيب المجموعات لم يبقَ ثابتًا في كل فصل؛ ففي الخريف سجلت عينات داخل الخليج أعلى متوسط بين المجموعات الثلاث.",
+            "title": "متوسط الأكسجين لا يصف كل فصل"
+          },
+          {
+            "text": "تباينت المتوسطات العددية للكلوروفيل-أ، لكن البحث لم يجد لهذا المؤشر فرقًا ذا دلالة إحصائية بين المجموعات أو بين الفصول. وتخص النتيجة العينات وفترة الزيارات، فلا تصلح وحدها للحكم على حالة مياه الخليج اليوم.",
+            "title": "فرق عددي لا يعني فرقًا دالًا"
+          }
+        ],
+        "sources": [
+          "tarut_gammal_2016"
+        ],
+        "subtitle": "مقارنة الأكسجين والكلوروفيل بين مجموعات الماء",
+        "summary": "قارن بحث منشور عام 2016 عينات مياه خليج تاروت في الخليج العربي. وسجل منهجه زيارات شهرية من ديسمبر 2014 حتى يناير 2016، وميّز بين عينات من الساحل، وعينات من مياه الصرف المدروسة، وعينات من داخل الخليج.",
+        "title": "مياه خليج تاروت: ما الفرق بين عينات الساحل وداخل الخليج؟"
+      }
+    }
+  ],
+  "collection": "موضوعات سعودية موثقة: دراسات ميدانية على الساحلين",
+  "sources": {
+    "aw_dust26": [
+      "Seasonal, spatial, and compositional variability of aeolian dust deposition across the northeastern Red Sea",
+      "https://www.sciencedirect.com/science/article/pii/S1875963726000510"
+    ],
+    "dammam_foram_2015": [
+      "Geochemical and foraminiferal analyses of the bottom sediments of Dammam coast, Arabian Gulf, Saudi Arabia",
+      "https://faculty.ksu.edu.sa/sites/default/files/bhth_fwrmnfr_ldmm.pdf#page=1"
+    ],
+    "jh_atmo89": [
+      "Monthly Variations of Net Heat Flux at the Air-Sea Interface in Coastal Waters Near Jeddah, Red Sea",
+      "https://doi.org/10.1080/07055900.1989.9649343"
+    ],
+    "jh_kau08": [
+      "Temporal and Spatial Variations of Remotely Sensed Sea Surface Temperature in the Northern Red Sea",
+      "https://www.kau.edu.sa/Files/320/Researches/51956_22088.pdf"
+    ],
+    "jp_ocean26": [
+      "The influence of seasonal hydrography and nutrient regimes on micro-phytoplankton assemblages in the coastal waters of Jeddah, central Red Sea",
+      "https://oceanologia.eu/library/68_2/PDF/El-Sherbiny.pdf"
+    ],
+    "jp_ohs20": [
+      "Distribution and community structure of microphytoplankton in relation to increasing anthropogenic impact along coastal waters of Jeddah, the central Red Sea",
+      "https://reference-global.com/article/10.1515/ohs-2020-0018"
+    ],
+    "jubail_geochem_2026": [
+      "Ecological risk and pollution assessment of heavy metals in Jubail coastal sediments, Arabian Gulf: A multiscale assessment",
+      "https://jksus.org/ecological-risk-and-pollution-assessment-of-heavy-metals-in-jubail-coastal-sediments-arabian-gulf-a-multiscale-assessment/"
+    ],
+    "jubail_texture_original": [
+      "Texture-controlled distribution and heavy metals assessment of Jubail coastal seabed sediments, Arabian Gulf",
+      "https://jksus.org/texture-controlled-distribution-and-heavy-metals-assessment-of-jubail-coastal-seabed-sediments-arabian-gulf/"
+    ],
+    "qu_ksu24": [
+      "Ecological risk assessment and potential source of As, Cd, Co, and Ni in Al Qunfudhah seawater, Red Sea coast, Saudi Arabia",
+      "https://jksus.org/ecological-risk-assessment-and-potential-source-of-as-cd-co-and-ni-in-al-qunfudhah-seawater-red-sea-coast-saudi-arabia/"
+    ],
+    "qu_plos24": [
+      "Pollution and health risk assessments related to heavy metals on three prominent beaches in Makkah Province, Kingdom of Saudi Arabia: Concerning levels of cadmium pollution",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11493290/"
+    ],
+    "tarut_gammal_2016": [
+      "The Effect of Drainage Water in Water Quality of Tarut Bay, Arabian Gulf Saudi Arabia",
+      "https://epe.lac-bac.gc.ca/100/201/300/intl_journal_marine_science/2016/IJMS-2016v6n38.pdf?nodisclaimer=1#page=3"
+    ]
+  }
+}
