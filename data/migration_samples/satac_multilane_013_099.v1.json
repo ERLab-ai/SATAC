@@ -1,0 +1,2878 @@
+{
+  "anchor_note": "علامات الخريطة للسياق العام، لا لمواقع أخذ العينات أو مباني المنشآت.",
+  "articles": [
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_acoustic_lenses",
+        "keywords": "عدسات صوتية بأسطح مصممة للهواء والماء",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "بيّنت محاكاة العناصر المحدودة إمكان تركيز الصوت في الماء والهواء باستخدام تصميم مختلف لكل وسط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_acoustic_lenses_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "صمّم باحثو كاوست عدستين صوتيتين باستخدام أسطح مصممة لتوجيه الموجات.",
+        "title": "عدسات صوتية بأسطح مصممة للهواء والماء"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_battery_health_estimation",
+        "keywords": "نموذج لتقدير حالة بطاريات المركبات الكهربائية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "تناول النموذج تقدير الشحنة والصحة والعمر المتبقي، ونال جائزة البحث للدراسات العليا في المعرض الجامعي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_battery_health_estimation_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "عرض باحث في جامعة الملك فهد للبترول والمعادن نموذجًا يستخدم الذكاء الاصطناعي لتقدير حالة بطارية المركبة الكهربائية.",
+        "title": "نموذج لتقدير حالة بطاريات المركبات الكهربائية"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_bessel_fiber",
+        "keywords": "ليف بصري مصمم لإنتاج حزم بيسل",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "استخدم الفريق الطباعة الضوئية ثنائية الفوتون في صنع البنية التي تشكّل الحزمة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_bessel_fiber_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "صمم باحثو كاوست ليفًا بصريًا معدّلًا لتوليد حزم بيسل.",
+        "title": "ليف بصري مصمم لإنتاج حزم بيسل"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_cement_epoxy",
+        "keywords": "دراسة التصاق الإسمنت بالإيبوكسي باستخدام مواد من الغرافين",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "تناول المشروع استخدام مواد نانوية قائمة على الغرافين عند السطح الفاصل بين المادتين.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_cement_epoxy_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "وثّقت جامعة الملك فهد للبترول والمعادن مشروعًا لتحسين خصائص الالتصاق بين الإسمنت والإيبوكسي.",
+        "title": "دراسة التصاق الإسمنت بالإيبوكسي باستخدام مواد من الغرافين"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_epoxy_induction",
+        "keywords": "عرض مشروع راتنج إيبوكسي للتصنيع بالحث",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "عرضت المبادرة فكرة راتنج إيبوكسي يعالج بالحث الكهرومغناطيسي بهدف تسريع التصنيع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_epoxy_induction_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "شاركت مبادرة إي إم فور إن إم في معسكر مشاريع التقنية العميقة الذي نظمته جامعة الملك فهد للبترول والمعادن عبر وادي الظهران للتقنية.",
+        "title": "عرض مشروع راتنج إيبوكسي للتصنيع بالحث"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_flow_battery",
+        "keywords": "برنامج بحثي لتطوير بطاريات التدفق لتخزين الطاقة",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "يركز المشروع على التخزين طويل المدة؛ وهو مسار بحثي لا إعلان عن محطة عاملة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_flow_battery_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "عرضت جامعة الملك فهد للبترول والمعادن مشروعًا لتطوير بطاريات التدفق القائمة على تفاعلات الأكسدة والاختزال.",
+        "title": "برنامج بحثي لتطوير بطاريات التدفق لتخزين الطاقة"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_motion_bracelet",
+        "keywords": "سوار تجريبي يخزن طاقة الحركة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "جمع النموذج بين تحويل حركة الجسم إلى كهرباء وتخزينها في جهاز قابل للارتداء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_motion_bracelet_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "اختبر باحثون في كاوست سوارًا يجمع مولدًا ميكانيكيًا صغيرًا مع مكثفات دقيقة لتخزين الطاقة.",
+        "title": "سوار تجريبي يخزن طاقة الحركة"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_origami_generator",
+        "keywords": "مولد مرن مستوحى من طي الورق",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "جمع هيكلًا مطويًا من الورق وأغشية التفلون للاستفادة من الحركة الميكانيكية في توليد الكهرباء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_origami_generator_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "استلهم فريق كاوست تقنيات طي الورق لبناء مولد كهربائي مرن.",
+        "title": "مولد مرن مستوحى من طي الورق"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_rock_stylolite_acoustics",
+        "keywords": "أثر دروز الإذابة في انتقال الصوت بالصخور الرسوبية",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "أظهرت الدراسة المختبرية أن هذه البنى تؤثر في انتشار الصوت وفي تفسير قياسات التصوير الصوتي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_rock_stylolite_acoustics_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "اختبر باحثو كاوست أثر دروز الإذابة الطبيعية في عينات صخرية رسوبية.",
+        "title": "أثر دروز الإذابة في انتقال الصوت بالصخور الرسوبية"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_self_repair_printer",
+        "keywords": "اختبار إعادة ضبط دعامة طابعة ثلاثية الأبعاد بذراع روبوتية",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "درسوا متى تؤثر إزاحة الدعامة في جودة الطباعة للتحقق من حدود الإصلاح الذاتي الجزئي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_self_repair_printer_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "اختبر باحثون من كاوست نموذجًا تتولى فيه ذراع روبوتية إعادة ضبط دعامة لطابعة ثلاثية الأبعاد.",
+        "title": "اختبار إعادة ضبط دعامة طابعة ثلاثية الأبعاد بذراع روبوتية"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_spin_sound",
+        "keywords": "تفاعل الصوت مع جسم دوّار",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "ناقش الباحثون إمكان استخدام أثر الدوران للتحكم في انتشار الصوت، لا بوصفه أداة صناعية مكتملة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_spin_sound_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "درس فريق تقوده كاوست كيفية تفاعل موجات الصوت مع جسم دوّار.",
+        "title": "تفاعل الصوت مع جسم دوّار"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_strain_skin",
+        "keywords": "جلد إلكتروني مرن يرصد التشوه",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "اختبر الفريق المادة ضمن طبقة بوليمرية قابلة للتمدد بوصفها جلدًا إلكترونيًا مرنًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_strain_skin_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "دمجت دراسة في كاوست التوصيل الكهربائي واستشعار التشوه في مادة واحدة.",
+        "title": "جلد إلكتروني مرن يرصد التشوه"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_touch_threads",
+        "keywords": "خيوط تستشعر الضغط لواجهات الروبوت",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "طرحت الدراسة إمكان استخدام النسيج جلدًا إلكترونيًا للأجهزة التي تحتاج إلى الإحساس باللمس.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_touch_threads_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "طوّر باحثو كاوست خيوطًا حساسة للضغط يمكن نسجها في نسيج.",
+        "title": "خيوط تستشعر الضغط لواجهات الروبوت"
+      }
+    },
+    {
+      "anchor": "article:kaust_research",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_eng_vapor_gripper",
+        "keywords": "أصابع روبوتية لينة تستجيب للبخار",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "kaust_research"
+        ],
+        "sections": [
+          {
+            "text": "استخدم مادة حساسة للبخار لبناء نموذج أصابع لينة تمسك بالأشياء وتطلقها عند تغيّر المؤثر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_eng_vapor_gripper_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "درس فريق كاوست مواد تتغير استجابةً لمؤثرات في بيئتها.",
+        "title": "أصابع روبوتية لينة تستجيب للبخار"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_al_lith_rain_idf_spatial",
+        "keywords": "التباين المكاني لمنحنيات شدة المطر ومدته في وادي الليث",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "يتناول البحث خصائص الهطول المقدرة؛ ولا يساوي بين منحنى المطر وخريطة الغمر الناتج عن السيل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_al_lith_rain_idf_spatial_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "درست ورقة تفاوت منحنيات شدة المطر ومدته وفترة تكراره عبر حوض وادي الليث.",
+        "title": "التباين المكاني لمنحنيات شدة المطر ومدته في وادي الليث"
+      }
+    },
+    {
+      "anchor": "article:mine_al_baitha",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_baitha_bauxite_spectral_grade",
+        "keywords": "التمييز الطيفي بين درجات بوكسيت البعيثة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "mine_al_baitha"
+        ],
+        "sections": [
+          {
+            "text": "قارنت الخصائص المعدنية والكيميائية والطيفية لتمييز العينات بدل اعتبار كامل الرواسب درجة واحدة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_baitha_bauxite_spectral_grade_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "درست مجموعة بحثية عينات من درجات مختلفة من البوكسيت في النطاق الجنوبي لمنجم البعيثة.",
+        "title": "التمييز الطيفي بين درجات بوكسيت البعيثة"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_central_solar_village_optical_periods",
+        "keywords": "اختلاف الحمل الجوي للجسيمات بين فترتين في القرية الشمسية",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ارتفع عدد الجسيمات الخشنة في الربيع والصيف خلال الجزء الثاني من السجل مقارنة بالجزء الأول وفق قياسات المحطة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_central_solar_village_optical_periods_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "حللت دراسة القياسات البصرية في محطة القرية الشمسية بوسط السعودية من ديسمبر 1999 إلى يناير 2013.",
+        "title": "اختلاف الحمل الجوي للجسيمات بين فترتين في القرية الشمسية"
+      }
+    },
+    {
+      "anchor": "article:frankincense_dhofar",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_dhofar_late_holocene_midden_vegetation",
+        "keywords": "تحولات الغطاء النباتي في ظفار من رواسب الوبر الصخري",
+        "location": [
+          55.43,
+          17.04
+        ],
+        "related": [
+          "frankincense_dhofar"
+        ],
+        "sections": [
+          {
+            "text": "تشير حبوب اللقاح إلى انتشار مساحات من الأحراج شبه الجافة أكثر اتساعًا من نظيرتها اليوم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_dhofar_late_holocene_midden_vegetation_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "أعاد باحثون بناء تغير الغطاء النباتي في ظفار منذ أواخر الهولوسين بالاستعانة بتراكمات الوبر الصخري المتحجرة.",
+        "title": "تحولات الغطاء النباتي في ظفار من رواسب الوبر الصخري"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_hith_arab_core_dolomite_evaporites",
+        "keywords": "طبقات الدولوميت الرقيقة بين متبخرات الهيث والعرب",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وجدت طبقات رقيقة من الدولوميت تفصل بين طبقات الأنهيدريت أو الجبس؛ العلامة سياقية ولا تعيّن موضع أخذ اللباب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_hith_arab_core_dolomite_evaporites_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "حلّل بحث أولي منشور في ملخص مؤتمر لبابًا صخريًا من متبخرات تكويني الهيث والعرب لتصنيف السحنات وخواص الصخور.",
+        "title": "طبقات الدولوميت الرقيقة بين متبخرات الهيث والعرب"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jazan_ataya_uniform_rain_limit",
+        "keywords": "افتراض تجانس المطر في نمذجة حوض العطايا في جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "قارنت طريقتين للتصنيف باستخدام 15 مقياسًا شكليًا في 24 حوضًا فرعيًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jazan_ataya_uniform_rain_limit_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "صنفت دراسة قابلية حوض العطايا على ساحل البحر الأحمر الجنوبي للسيول بالاستناد إلى شكل الحوض وشبكة تصريفه.",
+        "title": "افتراض تجانس المطر في نمذجة حوض العطايا في جازان"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jeddah_seasonal_chem_aerosol_model",
+        "keywords": "محاكاة المكونات الموسمية للهباء الجوي فوق جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "قدّر النموذج أعلى قيم شهرية للعمق البصري في يوليو وأدناها في يناير ضمن المجال المدروس.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jeddah_seasonal_chem_aerosol_model_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "استخدمت دراسة نموذجًا جويًا لمقارنة تغير الهباء والغبار موسميًا في الشرق الأوسط خلال 2012، وشملت المقارنة جدة.",
+        "title": "محاكاة المكونات الموسمية للهباء الجوي فوق جدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jeddah_trmm_flood_storm",
+        "keywords": "تحليل أمطار سيول جدة من قياسات تريم",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "قارنوا مؤشرات محسوبة من الهطول بأيام التأثر الفعلية؛ لم يكن المنهج مسحًا مباشرًا لمدى الغمر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jeddah_trmm_flood_storm_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "استخدم باحثون بيانات أمطار بعثة تريم متعددة الأقمار لتقدير أيام التأثر بالسيول في جدة بين 2000 و2014.",
+        "title": "تحليل أمطار سيول جدة من قياسات تريم"
+      }
+    },
+    {
+      "anchor": "article:khulays_heritage",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_khulays_bentonite_xrd_identification",
+        "keywords": "التعرف على بنتونيت خليص بحيود الأشعة السينية",
+        "location": [
+          39.4181,
+          22.1056
+        ],
+        "related": [
+          "khulays_heritage"
+        ],
+        "sections": [
+          {
+            "text": "أظهر تقارب قمم الحيود أن الطين المدروس بنتونيت، ولا يعني تطابقًا في كل خواص الأداء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_khulays_bentonite_xrd_identification_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "قارن باحثون نمط حيود الأشعة السينية لطين خليص بعينة بنتونيت مستورد.",
+        "title": "التعرف على بنتونيت خليص بحيود الأشعة السينية"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_makkah_dem_catchment_response",
+        "keywords": "تمثيل استجابة أودية مكة ببيانات الارتفاعات الرقمية",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "ركزت على الاستجابة الهيدرولوجية للأودية داخل دراسة مكانية للمدينة وليس على توثيق سيل مفرد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_makkah_dem_catchment_response_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "حللت دراسة أحواض التصريف في مدينة مكة باستخدام بيانات الارتفاع الرقمي.",
+        "title": "تمثيل استجابة أودية مكة ببيانات الارتفاعات الرقمية"
+      }
+    },
+    {
+      "anchor": "article:oman_aflaj_irrigation",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_hoti_interglacial_rainfall_record",
+        "keywords": "مقارنة رطوبة فترتين دافئتين في سجل ترسيب شمال عُمان",
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "related": [
+          "oman_aflaj_irrigation"
+        ],
+        "sections": [
+          {
+            "text": "أشار السجل إلى رطوبة في آخر فترة بين جليدية أكبر من نظيرتها خلال الهولوسين المبكر؛ موضع الخريطة سياقي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_hoti_interglacial_rainfall_record_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "حللت دراسة أعمار رواسب كهفية ونظائرها بشمال عُمان واستعادت شواهد مناخية تمتد إلى نحو 125 ألف سنة.",
+        "title": "مقارنة رطوبة فترتين دافئتين في سجل ترسيب شمال عُمان"
+      }
+    },
+    {
+      "anchor": "article:frankincense_dhofar",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_qunf_isotopic_transport_holocene",
+        "keywords": "رطوبة الهولوسين في ظفار من نظائر رواسب كهفية ونمذجة المناخ",
+        "location": [
+          55.43,
+          17.04
+        ],
+        "related": [
+          "frankincense_dhofar"
+        ],
+        "sections": [
+          {
+            "text": "خلصوا إلى أن مؤشر الأكسجين يعكس تغيرات تمر بها الرطوبة على امتداد مسار انتقالها لا كمية المطر المحلي وحدها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_qunf_isotopic_transport_holocene_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "جمع باحثون نظائر في رواسب كهفية من جنوب عُمان ومحاكاة مناخية لفهم تغير الرطوبة خلال الهولوسين.",
+        "title": "رطوبة الهولوسين في ظفار من نظائر رواسب كهفية ونمذجة المناخ"
+      }
+    },
+    {
+      "anchor": "article:oman_aflaj_irrigation",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_wahiba_glacial_shelf_bioclastic_sand",
+        "keywords": "أثر انخفاض البحر في حبيبات رمال الشرقية القديمة بعُمان",
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "related": [
+          "oman_aflaj_irrigation"
+        ],
+        "sections": [
+          {
+            "text": "رافق انخفاض البحر في الفترات الجليدية ازدياد الحبيبات الحيوية المنشأ بما يتسق مع مساهمة الرف البحري المنكشف في تغذية الرمال؛ العلامة لعُمان إجمالًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_wahiba_glacial_shelf_bioclastic_sand_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "ربط بحث تعاقب الرواسب في رمال الشرقية العُمانية بتغير المناخ ومستوى البحر على مدى نحو 160 ألف عام.",
+        "title": "أثر انخفاض البحر في حبيبات رمال الشرقية القديمة بعُمان"
+      }
+    },
+    {
+      "anchor": "article:oman_aflaj_irrigation",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_wahiba_interdune_invertebrate_fossils",
+        "keywords": "أحافير اللافقاريات في منخفضات رمال الشرقية الرطبة قديمًا",
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "related": [
+          "oman_aflaj_irrigation"
+        ],
+        "sections": [
+          {
+            "text": "سجّلت التجمعات تبدلات بيئية مرتبطة بالأمطار الموسمية خلال زمن الرطوبة في الهولوسين المبكر؛ العلامة لعُمان إجمالًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_wahiba_interdune_invertebrate_fossils_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "وثّق باحثون تجمعات من اللافقاريات وآثارها الأحفورية ضمن رواسب منخفضات بين كثبان رمال الشرقية في عُمان.",
+        "title": "أحافير اللافقاريات في منخفضات رمال الشرقية الرطبة قديمًا"
+      }
+    },
+    {
+      "anchor": "article:oman_aflaj_irrigation",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_wahiba_wadi_avulsion_beneath_dunes",
+        "keywords": "أثر الكثبان في حفظ رواسب تبدّل مجاري الأودية برمال الشرقية",
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "related": [
+          "oman_aflaj_irrigation"
+        ],
+        "sections": [
+          {
+            "text": "تناول البحث التفاعل بين الأودية والكثبان بوصفه جزءًا من تفسير هندسة الطبقات المحفوظة؛ العلامة لعُمان إجمالًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_wahiba_wadi_avulsion_beneath_dunes_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "فحصت دراسة طبقات الهولوسين في رمال الشرقية لفهم حفظ رواسب مجارٍ غيّرت مساراتها.",
+        "title": "أثر الكثبان في حفظ رواسب تبدّل مجاري الأودية برمال الشرقية"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_peninsula_short_rain_return",
+        "keywords": "شدة الأمطار القصيرة بحسب فترة التكرار في مدن الجزيرة",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "فحص الباحثون شدة هطول الأمطار القصيرة ومدتها ضمن تحليل إحصائي للحالات المتطرفة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_peninsula_short_rain_return_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "قارنت دراسة مناخية نمذجة الهطول في الجزيرة العربية خلال 1986–2015.",
+        "title": "شدة الأمطار القصيرة بحسب فترة التكرار في مدن الجزيرة"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_riyadh_hith_wave_ripple_facies",
+        "keywords": "تموجات الموج في طبقات الدولوميت بتكوين الهيث",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "فسّر الباحثون تموجات الموج قرينة على ترسيب مغمور ضحل في فترات غمر، لا برهانًا على جميع امتدادات التكوين تحت السطح.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_riyadh_hith_wave_ripple_facies_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "ميّز تحليل رسوبي لمكشف تكوين الهيث في نطاق الرياض طبقات دولوميت تعلو أنهيدريت مصفحًا.",
+        "title": "تموجات الموج في طبقات الدولوميت بتكوين الهيث"
+      }
+    },
+    {
+      "anchor": "article:rub_al_khali",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_rub_khali_midas_dust_column",
+        "keywords": "العمق البصري للغبار فوق الربع الخالي في سجل ميداس",
+        "location": [
+          50,
+          19.5
+        ],
+        "related": [
+          "rub_al_khali"
+        ],
+        "sections": [
+          {
+            "text": "قارنت الدراسة توزيع هذا المؤشر على نطاقات مكانية وزمنية متعددة؛ لا يعني المؤشر وحده تركيز الغبار على سطح الأرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_rub_khali_midas_dust_column_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "حللت دراسة سجل ميداس العالمي خلال 2003–2017 لتوصيف تباين العمق البصري للغبار.",
+        "title": "العمق البصري للغبار فوق الربع الخالي في سجل ميداس"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_saudi_dust_rain_event_controls",
+        "keywords": "مقارنة الهطول قبل سبع موجات غبار شديدة في السعودية وأثناءها",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ارتفع العمق البصري للهباء أثناء العواصف في العينة، لكن الهطول لم يتغير في اتجاه واحد على نحو متسق.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_saudi_dust_rain_event_controls_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "قارنت دراسة أحداث غبار شديدة باستخدام بيانات للأمطار والهباء الجوي من الأقمار الصناعية.",
+        "title": "مقارنة الهطول قبل سبع موجات غبار شديدة في السعودية وأثناءها"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_saudi_dust_source_recurrence",
+        "keywords": "نمذجة مناطق مصادر الغبار المحتملة في السعودية من بيانات 2000–2021",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "جمعت الخريطة معايير متعددة تشمل قابلية التربة للتعرية وسرعة الرياح، وليست سجلًا لتكرار مشاهدة أعمدة الغبار.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_saudi_dust_source_recurrence_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "رسم باحثون خريطة لمناطق مصادر الغبار المحتملة في السعودية من بيانات للفترة 2000–2021.",
+        "title": "نمذجة مناطق مصادر الغبار المحتملة في السعودية من بيانات 2000–2021"
+      }
+    },
+    {
+      "anchor": "article:wadi_sirhan_channel",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_saudi_north_phosphorite_ree_comparison",
+        "keywords": "مقارنة العناصر الأرضية النادرة في فوسفوريت شمال السعودية",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "wadi_sirhan_channel"
+        ],
+        "sections": [
+          {
+            "text": "كانت عينات أم وعال المدروسة أغنى بالعناصر النزرة والأرضية النادرة من عينات حزم الجلاميد؛ ولا يثبت ذلك جدوى استخراجها إنتاجيًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_saudi_north_phosphorite_ree_comparison_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "قيّم باحثون عينات فوسفوريت من شمال السعودية جيولوجيًا وجيوكيميائيًا في سياق دراسة العناصر النزرة والأرضية النادرة.",
+        "title": "مقارنة العناصر الأرضية النادرة في فوسفوريت شمال السعودية"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_saudi_rain_gauge_gap_iso",
+        "keywords": "ملء فجوات مقاييس المطر ورسم خطوط المطر المتساوي في السعودية",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "استُخدمت السجلات المعالجة لتوليد خرائط خطوط المطر المتساوي لفترات تكرار متعددة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_saudi_rain_gauge_gap_iso_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "قارنت دراسة أدوات الاستشعار عن بعد والأساليب الإحصائية المكانية لملء الفراغات في سجلات مقاييس المطر.",
+        "title": "ملء فجوات مقاييس المطر ورسم خطوط المطر المتساوي في السعودية"
+      }
+    },
+    {
+      "anchor": "article:hist_thuwal_kaust_research_vessel_2013",
+      "article": {
+        "art": "globe",
+        "category": "المناخ والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_thuwal_lidar_breezes",
+        "keywords": "تفاعل نسيم البحر والبر مع طبقات الغبار فوق ثول",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "hist_thuwal_kaust_research_vessel_2013"
+        ],
+        "sections": [
+          {
+            "text": "اختبر الباحثون كيفية تفاعل توزيع الجسيمات عموديًا مع نسيم البر والبحر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_thuwal_lidar_breezes_ref"
+        ],
+        "subtitle": "المناخ والبيئة",
+        "summary": "قارنت دراسة ساحلية في ثول قياسات الليدار ومحاكاة جوية عالية الدقة لتتبع الغبار على الارتفاعات المختلفة.",
+        "title": "تفاعل نسيم البحر والبر مع طبقات الغبار فوق ثول"
+      }
+    },
+    {
+      "anchor": "article:yemeni_hajj",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_yemen_mukalla_interglacial_speleothems",
+        "keywords": "تقطع نمو الرواسب الكهفية في سجل المكلا المناخي",
+        "location": [
+          42.62594,
+          19.93935
+        ],
+        "related": [
+          "yemeni_hajj"
+        ],
+        "sections": [
+          {
+            "text": "تركز النمو المحفوظ في ذرى عدة فترات دافئة بين العصور الجليدية؛ موضع الخريطة لليمن إجمالًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_yemen_mukalla_interglacial_speleothems_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "أرّخ باحثون رواسب كهفية من نطاق المكلا وقارنوها بسجل من شمال عُمان لاستقصاء فترات الرطوبة القديمة.",
+        "title": "تقطع نمو الرواسب الكهفية في سجل المكلا المناخي"
+      }
+    },
+    {
+      "anchor": "article:saba_kingdom",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_yemen_ramlat_sabatayn_alhawa_pollen",
+        "keywords": "بيئة بحيرة الحواء القديمة من رواسب رملة السبعتين",
+        "location": [
+          45.34,
+          15.43
+        ],
+        "related": [
+          "saba_kingdom"
+        ],
+        "sections": [
+          {
+            "text": "دلّت مقارنة حبوب اللقاح بالترسيب الحديث على طابع صحراوي للغطاء الإقليمي مرتبط بالرياح التجارية الموسمية القوية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_yemen_ramlat_sabatayn_alhawa_pollen_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "جمع بحث بين تحليل الرواسب والمعادن ونظائر الكربونات وحبوب اللقاح من منخفض الحواء في اليمن.",
+        "title": "بيئة بحيرة الحواء القديمة من رواسب رملة السبعتين"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_jeddah_situation_reports_1924",
+        "keywords": "ملف تقارير الحالة في جدة من 1924 إلى 1930",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "تتضمن الورقة 280 ظهرًا مقتطفًا من العدد 60 لجريدة أم القرى في مكة؛ ومرجع الملف هو IOR/L/PS/10/1115.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_jeddah_situation_reports_1924_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تضم سجلات مكتب الهند ملفًا لتقارير الحالة في جدة للفترة بين 1924م و1930م.",
+        "title": "ملف تقارير الحالة في جدة من 1924 إلى 1930"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_map_arabia_1720_triple",
+        "keywords": "أقسام الجزيرة العربية في خريطة منشورة عام 1720",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "تسجل الورقة اصطلاحًا خرائطيًا تاريخيًا ولا تثبت حدودًا سياسية حديثة؛ والمرساة جغرافية عامة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_map_arabia_1720_triple_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تعرض خريطة للجزيرة العربية منشورة عام 1720م ثلاثة أقسام بالأسماء اللاتينية التقليدية.",
+        "title": "أقسام الجزيرة العربية في خريطة منشورة عام 1720"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_map_arabia_1856_inland",
+        "keywords": "تصور داخل الجزيرة العربية على خريطة أطلس 1856",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "تصوّر العبارة داخل الجزيرة على الأرجح سهلًا مرتفعًا ينحدر نحو الخليج؛ فهذا وصف تاريخي بصيغة الترجيح، وعلامة الرياض سياقية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_map_arabia_1856_inland_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "نشرت طبعة أطلس عالمية في 1856م خريطة للجزيرة العربية عليها تعليق عن شكل داخلها.",
+        "title": "تصور داخل الجزيرة العربية على خريطة أطلس 1856"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_map_arabia_seas_12885",
+        "keywords": "مسالك القوافل على خريطة الجزيرة والبحر الأحمر والخليج",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "نُشرت الخريطة في غلاسكو عام 1859 بوصفها اللوحة 48 من أطلس إمبريال، وأعيد إصدارها في 1860؛ وعلامة الرياض للسياق الجغرافي العام.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_map_arabia_seas_12885_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تُظهر الورقة المعنونة بالجزيرة العربية والبحر الأحمر والخليج خطوط طرق القوافل.",
+        "title": "مسالك القوافل على خريطة الجزيرة والبحر الأحمر والخليج"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_map_blaeu_arabia_1662",
+        "keywords": "نسخة بلاو اللاتينية لخريطة الجزيرة العربية عام 1662",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يعرّف الفهرس الورقة بأنها نسخة من خريطة أقدم لفيليم يانسزون بلاو؛ والمرساة جغرافية عامة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_map_blaeu_arabia_1662_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تحفظ مكتبة قطر الوطنية خريطة لاتينية مؤرخة بعام 1662م للجزيرة العربية.",
+        "title": "نسخة بلاو اللاتينية لخريطة الجزيرة العربية عام 1662"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_map_dunn_1794_qatar",
+        "keywords": "قطر ومغاصات اللؤلؤ على خريطة صمويل دن",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ينسب الفهرس إعداد الخريطة ورسمها إلى صمويل دن؛ وعلامة الرياض للسياق العام للجزيرة لا لموضع قطر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_map_dunn_1794_qatar_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تظهر قطر باسم كاتورا على خريطة صمويل دن المطبوعة في 1794م، مع مواضع مغاصات اللؤلؤ الساحلية.",
+        "title": "قطر ومغاصات اللؤلؤ على خريطة صمويل دن"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_map_hondius_arabia_reprint",
+        "keywords": "خريطة الجزيرة العربية في طبعة هنديوس لعام 1616",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يربط الفهرس هذه الطبعة بعمل يودوكس هنديوس المنشور أصلًا عام 1598م؛ والمرساة جغرافية عامة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_map_hondius_arabia_reprint_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "يسجل الفهرس خريطة لاتينية للجزيرة العربية في طبعة 1616م.",
+        "title": "خريطة الجزيرة العربية في طبعة هنديوس لعام 1616"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_mirza_bab_anbari",
+        "keywords": "طبعة ميرزا الفوتوغرافية لباب العنبرية",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "يصف الفهرس حاملها الورقي الأزرق وطباعة الصورة بطريقة جيلاتين الفضة؛ والمرساة للمدينة المنورة عمومًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_mirza_bab_anbari_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تسجل المجموعة البريطانية طبعة منسوبة إلى ميرزا وأبنائه بعنوان صورة باب العنبرية.",
+        "title": "طبعة ميرزا الفوتوغرافية لباب العنبرية"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_mirza_baqi",
+        "keywords": "طبعة ميرزا الفوتوغرافية لمقبرة البقيع",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "يذكر وصف الفهرس ظهور النخيل في الخلفية وعدم ظهور المسجد النبوي في الصورة؛ والمرساة للمدينة عمومًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_mirza_baqi_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تضم مجموعة ميرزا طبعة مصورة لمقبرة البقيع.",
+        "title": "طبعة ميرزا الفوتوغرافية لمقبرة البقيع"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_mirza_mecca_east",
+        "keywords": "صورة ميرزا الموثقة لمكة من الجهة الشرقية",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "يثبت الفهرس أن الطبعة بالأبيض والأسود، داخل حاملة زرقاء ذات نافذة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_mirza_mecca_east_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تحفظ المكتبة البريطانية طبعة فوتوغرافية منسوبة لاستوديو ميرزا وأبنائه تصور الكعبة والحرم من مرتفع إلى الشرق.",
+        "title": "صورة ميرزا الموثقة لمكة من الجهة الشرقية"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_mirza_mecca_inside",
+        "keywords": "صورة ميرزا للكعبة من داخل المسجد الحرام",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "يحدد وصف الفهرس اتجاه الالتقاط من الغرب إلى الجنوب الغربي من الكعبة، لا من المرتفع الشرقي الظاهر في طبعة أخرى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_mirza_mecca_inside_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تُظهر طبعة من مجموعة ميرزا الكعبة من موضع داخل المسجد الحرام.",
+        "title": "صورة ميرزا للكعبة من داخل المسجد الحرام"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_mirza_medina_city",
+        "keywords": "صورة مدينة طيبة ونصها المرافق في ألبوم ميرزا",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "يشير وصف الفهرس إلى أن النثر والشعر المصاحبين يستحضران تاريخ المدينة قبل الإسلام؛ والمرساة للمدينة عمومًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_mirza_medina_city_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "تحفظ المكتبة البريطانية صفحة مصوّرة لمدينة طيبة من عمل الاستوديو المنسوب إلى ميرزا وأبنائه.",
+        "title": "صورة مدينة طيبة ونصها المرافق في ألبوم ميرزا"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_mirza_mina_khaif",
+        "keywords": "صورة مسجد الخيف ومنى من موضع مرتفع",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "يذكر الفهرس عنوانًا سابقًا مختلف القراءة، والمرساة لنطاق مكة لا موضع آلة التصوير.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_mirza_mina_khaif_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "التقطت صورة مسجد الخيف ومنى المنسوبة إلى استوديو ميرزا من موضع مرتفع إلى الشمال الشرقي من المسجد.",
+        "title": "صورة مسجد الخيف ومنى من موضع مرتفع"
+      }
+    },
+    {
+      "anchor": "article:quba_mosque_origin",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_mirza_quba",
+        "keywords": "صورة مسجد قباء المنسوبة إلى استوديو ميرزا",
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "related": [
+          "quba_mosque_origin"
+        ],
+        "sections": [
+          {
+            "text": "يوثّق وصف الأرشيف أن التسمية السابقة للطبعة تضمنت ترددًا في تحديد المدينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_mirza_quba_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "يفهرس الأرشيف إحدى طبعات استوديو ميرزا وأبنائه باسم مسجد قباء.",
+        "title": "صورة مسجد قباء المنسوبة إلى استوديو ميرزا"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_archive_saudi_field_notes_1935",
+        "keywords": "دفتر ملاحظات عن السعودية عام 1935 وخرائط المدن",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يسرد الفهرس مواضع هذه المخططات داخل الدفتر، والمرساة لإحدى المدن المذكورة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_archive_saudi_field_notes_1935_ref"
+        ],
+        "subtitle": "التاريخ والتراث",
+        "summary": "يتضمن دفتر ملاحظات السعودية لعام 1935م مخططات لخمس مدن، هي جدة ومكة والمدينة والرياض والطائف.",
+        "title": "دفتر ملاحظات عن السعودية عام 1935 وخرائط المدن"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_dammam_industrial_land_approval",
+        "keywords": "اعتماد مشروع مخطط صناعي جديد في الدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "حُددت مساحة المشروع بمليون ونصف مليون متر مربع، وكان الإجراء اعتمادًا للمشروع لا افتتاحًا له.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_dammam_industrial_land_approval_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "اعتمد وزير البلديات والإسكان في ديسمبر 2024 مشروعًا استثماريًا لتطوير خدمات المخطط الصناعي وإنشاء مدينة صناعية في الدمام.",
+        "title": "اعتماد مشروع مخطط صناعي جديد في الدمام"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_dammam_jac_turbine",
+        "keywords": "تدشين توربين ميتسوبيشي المجمع محليًا في الدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "وذكرت الشركة أن التوربين مخصص لمحطة أميرال للتوليد المشترك في الجبيل، لا أنه دخل الخدمة فيها يوم التدشين.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_dammam_jac_turbine_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "دُشّن في الدمام في أكتوبر 2025 أول توربين من فئة جيه إيه سي جمعته شركة ميتسوبيشي باور محليًا.",
+        "title": "تدشين توربين ميتسوبيشي المجمع محليًا في الدمام"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_dammam_multistorey",
+        "keywords": "تدشين مجمع المصانع متعددة الطوابق في الدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "يضم مبناه ثمانية طوابق و78 وحدة صناعية موجهة لأصحاب المشروعات الصغيرة والمتوسطة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_dammam_multistorey_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "دُشّن مشروع المصانع متعددة الطوابق في المدينة الصناعية الأولى بالدمام في يوليو 2025.",
+        "title": "تدشين مجمع المصانع متعددة الطوابق في الدمام"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_dammam_pepsico_expansion",
+        "keywords": "افتتاح توسعة مصنع بيبسيكو في الدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "وثّق إعلان الافتتاح استثمارًا خصصته الشركة لتوسعة المنشأة وتحديثها في 2023 قيمته 300 مليون ريال.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_dammam_pepsico_expansion_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "افتتح وزير الصناعة والثروة المعدنية توسعة مصنع بيبسيكو في المدينة الصناعية الثانية بالدمام في يوليو 2025.",
+        "title": "افتتاح توسعة مصنع بيبسيكو في الدمام"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_dammam_toray_membranes",
+        "keywords": "افتتاح مصنع أغشية التحلية في الدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "جاء المصنع من شراكة بين توراي ومجموعة أبونيان، وأعلنت واس طاقة إنتاجية قدرها 300 ألف غشاء سنويًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_dammam_toray_membranes_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "افتتح أمير المنطقة الشرقية مصنع توراي للأغشية في المدينة الصناعية الثالثة بالدمام في نوفمبر 2025.",
+        "title": "افتتاح مصنع أغشية التحلية في الدمام"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_amiral_contracts",
+        "keywords": "ترسية عقود مجمع أميرال في الجبيل",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "يربط المشروع التوسعة بمصفاة ساتورب القائمة في الجبيل؛ والترسية خطوة تنفيذية لا بدء الإنتاج.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_amiral_contracts_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "أعلنت أرامكو وتوتال إنرجيز في يونيو 2023 ترسية عقود مجمع أميرال للبتروكيماويات.",
+        "title": "ترسية عقود مجمع أميرال في الجبيل"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_daelim_pib_agreement",
+        "keywords": "اتفاق دراسة منشأة البولي إيزوبيوتيلين في الجبيل",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "تضمّن الإعلان برنامج بدء التصميم الهندسي الأولي وربط المشروع المقترح بمجّمع أميرال في الجبيل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_daelim_pib_agreement_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "أعلنت أرامكو وتوتال اتفاقًا مع دايلم في يناير 2019 لدراسة إنشاء منشأة للبولي إيزوبيوتيلين.",
+        "title": "اتفاق دراسة منشأة البولي إيزوبيوتيلين في الجبيل"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_halliburton_groundbreaking",
+        "keywords": "بدء أعمال مصنع هاليبرتون المتخصص في الجبيل",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "توثق أرامكو بدء المشروع وموقعه ضمن سلسلة الصناعات التحويلية، لا تاريخ دخوله الخدمة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_halliburton_groundbreaking_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "اجتمع ممثلو الجهات المشاركة في فبراير 2019 لإعلان بدء أعمال إنشاء منشأة تصنيع لهاليبرتون في مجمع بلاسكيم بالجبيل الصناعية الثانية.",
+        "title": "بدء أعمال مصنع هاليبرتون المتخصص في الجبيل"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_jazlah_solar_commissioning",
+        "keywords": "تدشين محطة جزلة للتحلية المدمجة بالطاقة الشمسية",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "تجمع المحطة بين تحلية مياه البحر وتوليد شمسي داخل المشروع، وهو ما يميز هذا السجل عن تاريخ التحلية العام بالجبيل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_jazlah_solar_commissioning_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "افتتحت أكوا باور وشركاؤها محطة الجبيل 3 أ في يونيو 2023 إثر الحصول على شهادة التشغيل التجاري.",
+        "title": "تدشين محطة جزلة للتحلية المدمجة بالطاقة الشمسية"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_marafiq_commercial_start",
+        "keywords": "بدء التشغيل التجاري لمحطة مرافق للكهرباء والمياه في الجبيل",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "يجمع المشروع بين إنتاج الكهرباء وتحلية مياه البحر، ويميز التاريخ بين مرحلة الاختبارات السابقة والتشغيل التجاري الكامل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_marafiq_commercial_start_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "سجلت نشرة أكوا باور تاريخ التشغيل التجاري الكامل لمشروع مرافق في الجبيل في 28 أكتوبر 2010.",
+        "title": "بدء التشغيل التجاري لمحطة مرافق للكهرباء والمياه في الجبيل"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_sadara_inauguration",
+        "keywords": "تدشين مجمع صدارة الصناعي في الجبيل",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "وثق إعلان أرامكو أن صدارة مشروع مشترك بينها وبين داو للصناعات الكيميائية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_sadara_inauguration_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "دشّن الملك سلمان مجمع صدارة في الجبيل الصناعية في نوفمبر 2016.",
+        "title": "تدشين مجمع صدارة الصناعي في الجبيل"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_sasref_low_sulfur_diesel",
+        "keywords": "تشغيل وحدة الديزل فائق الانخفاض في الكبريت في ساسرف",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "وثق الخبر إتمام مشروع للمصفاة التي كانت آنذاك مشروعًا مشتركًا مناصفةً بين أرامكو وشل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_sasref_low_sulfur_diesel_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "أعلنت مصفاة ساسرف في الجبيل تشغيل وحدة إنتاج الديزل فائق الانخفاض في الكبريت.",
+        "title": "تشغيل وحدة الديزل فائق الانخفاض في الكبريت في ساسرف"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_satorp_recycled_plastic_trial",
+        "keywords": "معالجة زيت من النفايات البلاستيكية في ساتورب",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "شاركت منشآت صناعية أخرى في السلسلة لتوثيق مسار المادة حتى المنتجات البوليمرية المعتمدة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_satorp_recycled_plastic_trial_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "أعلنت أرامكو وتوتال إنرجيز وسابك في 2023 إكمال تجربة صناعية لمعالجة زيت مشتق من النفايات البلاستيكية في مصفاة ساتورب بالجبيل.",
+        "title": "معالجة زيت من النفايات البلاستيكية في ساتورب"
+      }
+    },
+    {
+      "anchor": "article:jubail_industry",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_jubail_socc_start",
+        "keywords": "بدء تشغيل منشأة الشركة السعودية للكيماويات العضوية المعدنية",
+        "location": [
+          49.6705,
+          26.9992
+        ],
+        "related": [
+          "jubail_industry"
+        ],
+        "sections": [
+          {
+            "text": "كان المشروع شراكة مناصفةً بين شركة تابعة لسابك وألبمارل في هولندا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_jubail_socc_start_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "أعلنت وكالة الأنباء السعودية في يوليو 2013 بدء تشغيل منشأة الشركة السعودية للكيماويات العضوية المعدنية في الجبيل.",
+        "title": "بدء تشغيل منشأة الشركة السعودية للكيماويات العضوية المعدنية"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_ras_khair_aluminum_first_plates",
+        "keywords": "بداية إنتاج ألواح الألمنيوم الصناعية في رأس الخير",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "هذا حدث إنتاج في منشأة الدرفلة لا بدء التعدين أو صهر الألمنيوم، وعلامة الخريطة للسياق الإقليمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_ras_khair_aluminum_first_plates_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "أعلنت معادن بدء إنتاج ألواح الألمنيوم ذات الجودة الصناعية من مصنع الدرفلة في رأس الخير.",
+        "title": "بداية إنتاج ألواح الألمنيوم الصناعية في رأس الخير"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "industry",
+        "category": "الاقتصاد والصناعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ind_ras_khair_arm_board",
+        "keywords": "أول اجتماع لمجلس العربية لصناعة الحفارات",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "كان مخطط المشروع إنشاء منشأة لمعدات الحفر البرية وخدماتها في رأس الخير، وعلامة الخريطة للمنطقة الشرقية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ind_ras_khair_arm_board_ref"
+        ],
+        "subtitle": "الاقتصاد والصناعة",
+        "summary": "وثقت أرامكو في فبراير 2019 الاجتماع الأول لمجلس مديري مشروع العربية لصناعة الحفارات المشترك مع ناشيونال أويل ويل فاركو.",
+        "title": "أول اجتماع لمجلس العربية لصناعة الحفارات"
+      }
+    },
+    {
+      "anchor": "article:abha_local",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_abha_bishah_green_space_spatial_comparison",
+        "keywords": "مقارنة التوزيع المكاني للمساحات الخضراء في أبها وبيشة",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "abha_local"
+        ],
+        "sections": [
+          {
+            "text": "ومن المقاييس التي استخدمتها المسافة المعيارية، وهي تلخص تشتت المواقع حول مركزها المكاني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_abha_bishah_green_space_spatial_comparison_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "طبقت دراسة تحليلًا مكانيًا وإحصائيًا على المساحات الخضراء في أبها وبيشة.",
+        "title": "مقارنة التوزيع المكاني للمساحات الخضراء في أبها وبيشة"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_ahsa_parks_recycled_material_design",
+        "keywords": "المواد المعاد استخدامها في تصميم مناظر حدائق الأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "ناقشت إدخال أعمال فنية من هذه المواد في الفضاءات العامة، لا نتيجة تنفيذ تجربة إعادة تدوير ميدانية في الحدائق.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_ahsa_parks_recycled_material_design_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "درست ورقة إمكان استعمال المواد المعاد استخدامها في تصميم حدائق بالأحساء.",
+        "title": "المواد المعاد استخدامها في تصميم مناظر حدائق الأحساء"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_ahsa_vegetation_index_resilience_timeseries",
+        "keywords": "سلسلة مؤشرات الغطاء النباتي في الأحساء من 1985 إلى 2025",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "ربط التحليل بين تغير الخضرة والمتغيرات المناخية ومسارات تغير استعمال الأرض لتقييم استمرارية الغطاء النباتي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_ahsa_vegetation_index_resilience_timeseries_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "حللت ورقة مؤشرات الغطاء النباتي في واحة الأحساء على امتداد 41 عامًا من 1985 إلى 2025.",
+        "title": "سلسلة مؤشرات الغطاء النباتي في الأحساء من 1985 إلى 2025"
+      }
+    },
+    {
+      "anchor": "article:buraydah_city",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_buraydah_park_traffic_noise_measurement",
+        "keywords": "قياس ضوضاء المرور في حديقة العقيلات ببريدة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "buraydah_city"
+        ],
+        "sections": [
+          {
+            "text": "جمعت الدراسة بين قياسات ميدانية وآراء الزوار لتمييز شدة الصوت المقاسة من تجربة مرتادي الحديقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_buraydah_park_traffic_noise_measurement_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "درست ورقة الضوضاء في حديقة العقيلات بمدينة بريدة المجاورة لطريق رئيسي.",
+        "title": "قياس ضوضاء المرور في حديقة العقيلات ببريدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jeddah_landsat_land_cover_surface_heat",
+        "keywords": "رصد حرارة السطح وتغير استعمال الأرض في جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "استُخدم النطاق الحراري لتقدير حرارة السطح، بينما استُخرجت مؤشرات النبات والبناء من نطاقات أخرى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jeddah_landsat_land_cover_surface_heat_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "درست ورقة تغير استعمالات الأرض وغطائها في جدة بين 2013 و2022 باستخدام لاندسات.",
+        "title": "رصد حرارة السطح وتغير استعمال الأرض في جدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jeddah_yamamah_shade_corridor_model",
+        "keywords": "محاكاة الظل الحراري في ممشى اليمامة بجدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "استخدم الباحثون مؤشر المناخ الحراري الشامل لتقدير ظروف المشاة صيفًا، لا لقياس حرارة الهواء مباشرة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jeddah_yamamah_shade_corridor_model_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "أعادت دراسة بناء ترتيب الأشجار في ممشى اليمامة عبر مراحل زمنية لتقييم أثر تغير الغطاء الشجري.",
+        "title": "محاكاة الظل الحراري في ممشى اليمامة بجدة"
+      }
+    },
+    {
+      "anchor": "article:khobar_governorate",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_khobar_neighborhood_park_accessibility",
+        "keywords": "تفاوت الوصول إلى حدائق الأحياء في الخبر",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "khobar_governorate"
+        ],
+        "sections": [
+          {
+            "text": "وجمعوا ذلك مع استبيان شمل ثلاثمئة مشارك حول استعمال الحدائق والرضا عن خصائصها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_khobar_neighborhood_park_accessibility_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قيّم باحثون توزيع حدائق الأحياء في مدينة الخبر باستخدام خرائط الوصول ومؤشرات المساحة الخضراء.",
+        "title": "تفاوت الوصول إلى حدائق الأحياء في الخبر"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_makkah_holy_sites_surface_temperature",
+        "keywords": "مقارنة حرارة سطح المشاعر المقدسة بصور الأقمار",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وجدت الدراسة في مزدلفة ارتباطًا موجبًا ضعيفًا بين حرارة السطح ومؤشر الغطاء النباتي؛ وهو ارتباط لا يثبت علاقة سببية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_makkah_holy_sites_surface_temperature_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قارنت دراسة جغرافية حرارة السطح مع مؤشرات الغطاء النباتي والعمران في المشاعر المقدسة بمكة.",
+        "title": "مقارنة حرارة سطح المشاعر المقدسة بصور الأقمار"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_park_parametric_recreation",
+        "keywords": "محاكاة الراحة الخارجية في حديقة الحصناء بالرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "قارن الباحثون قياسات ميدانية بنتائج المحاكاة للتحقق من نموذج الحالة الأساسية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_park_parametric_recreation_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "استعملت دراسة حديقة الحصناء حالة لفحص بدائل تصميم فضاء ترفيهي خارجي بالرياض.",
+        "title": "محاكاة الراحة الخارجية في حديقة الحصناء بالرياض"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_tree_canopy_satellite_detection",
+        "keywords": "رصد توزع أشجار الرياض بالصور الفضائية عالية الدقة",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "واستُخدمت صور سنتينل-2 ومؤشر الغطاء النباتي في مسار منفصل لتقييم توزيع الخضرة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_tree_canopy_satellite_detection_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "استخدمت دراسة صورًا فضائية عالية الدقة ونموذج كشف لتقدير عدد الأشجار وانتشارها في الرياض.",
+        "title": "رصد توزع أشجار الرياض بالصور الفضائية عالية الدقة"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_urban_greening_irrigation_demand_model",
+        "keywords": "نمذجة الطلب المائي لري المساحات الخضراء في الرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "استخدم الباحثون مخططًا مطابقًا للتنفيذ في موقع مختار وبيانات مؤشرات نباتية من صور الأقمار الصناعية لتقدير معاملات الطلب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_urban_greening_irrigation_demand_model_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "طبقت دراسة نموذجًا لإدارة الطلب على مياه الري في سياق برنامج الرياض الخضراء.",
+        "title": "نمذجة الطلب المائي لري المساحات الخضراء في الرياض"
+      }
+    },
+    {
+      "anchor": "article:taif_society",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_taif_green_infrastructure_suitability_model",
+        "keywords": "خريطة ملاءمة مواقع البنية الخضراء في الطائف",
+        "location": [
+          40.40566,
+          21.21629
+        ],
+        "related": [
+          "taif_society"
+        ],
+        "sections": [
+          {
+            "text": "بُنيت خريطة الملاءمة من عوامل مكانية متعددة، منها الغطاء الأرضي والتضاريس.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_taif_green_infrastructure_suitability_model_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "استعملت دراسة نظم المعلومات الجغرافية والتحليل متعدد المعايير لتقدير ملاءمة المواقع للبنية الخضراء في الطائف.",
+        "title": "خريطة ملاءمة مواقع البنية الخضراء في الطائف"
+      }
+    }
+  ],
+  "collection": "دراسات الجزيرة العربية في البيئة والتاريخ والثقافة",
+  "sources": {
+    "edu_eng_acoustic_lenses_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://doi.org/10.1063/1.4939932"
+    ],
+    "edu_eng_battery_health_estimation_ref": [
+      "جامعة الملك فهد للبترول والمعادن",
+      "https://news.kfupm.edu.sa/news/when-engineering-comes-to-life-at-the-cie-expo/385/"
+    ],
+    "edu_eng_bessel_fiber_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://discovery.kaust.edu.sa/en/article/6619/customized-fiber-generates-bessel-beams/"
+    ],
+    "edu_eng_cement_epoxy_ref": [
+      "جامعة الملك فهد للبترول والمعادن",
+      "https://news.kfupm.edu.sa/news/kfupm-faculty-recognized-for-excellence-in-civil-engineering/54/"
+    ],
+    "edu_eng_epoxy_induction_ref": [
+      "جامعة الملك فهد للبترول والمعادن",
+      "https://news.kfupm.edu.sa/news/champion-innovation-through-deep-tech-ventures-bootcamp/212/"
+    ],
+    "edu_eng_flow_battery_ref": [
+      "جامعة الملك فهد للبترول والمعادن",
+      "https://news.kfupm.edu.sa/news/kfupm-research-aims-to-store-renewable-power-longer-for-less/353/"
+    ],
+    "edu_eng_motion_bracelet_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://discovery.kaust.edu.sa/en/article/5882/the-raw-power-of-human-motion/"
+    ],
+    "edu_eng_origami_generator_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://discovery.kaust.edu.sa/en/article/5507/an-origami-slinky-that-harvests-incidental-energy/"
+    ],
+    "edu_eng_rock_stylolite_acoustics_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://discovery.kaust.edu.sa/en/article/25874/stylolites-complicate-sound-wave-propagation-in-sedimentary-rock-samples/"
+    ],
+    "edu_eng_self_repair_printer_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://repository.kaust.edu.sa/server/api/core/bitstreams/44df5446-89a2-4589-ab00-b15d00f8d20d/content#page=2"
+    ],
+    "edu_eng_spin_sound_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://discovery.kaust.edu.sa/en/article/6673/a-new-spin-on-bouncing-sound-waves/"
+    ],
+    "edu_eng_strain_skin_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://discovery.kaust.edu.sa/en/article/6159/sensitive-robots-feel-the-strain/"
+    ],
+    "edu_eng_touch_threads_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://discovery.kaust.edu.sa/en/article/5626/threading-the-way-to-touch-sensitive-robots/"
+    ],
+    "edu_eng_vapor_gripper_ref": [
+      "جامعة الملك عبدالله للعلوم والتقنية",
+      "https://pse.kaust.edu.sa/news/2025/08/25/disruptive-smart-materials-flex-with-real-world-potential"
+    ],
+    "geo_al_lith_rain_idf_spatial_ref": [
+      "دراسة منشورة: التباين المكاني لمنحنيات شدة المطر ومدته في وادي الليث",
+      "https://www.mdpi.com/2306-5338/9/1/6"
+    ],
+    "geo_baitha_bauxite_spectral_grade_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: التمييز الطيفي بين درجات بوكسيت البعيثة",
+      "https://faculty.ksu.edu.sa/en/emohamed/publication/421198"
+    ],
+    "geo_central_solar_village_optical_periods_ref": [
+      "دراسة منشورة: اختلاف الحمل الجوي للجسيمات بين فترتين في القرية الشمسية",
+      "https://www.mdpi.com/2073-4433/10/12/752"
+    ],
+    "geo_dhofar_late_holocene_midden_vegetation_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: تحولات الغطاء النباتي في ظفار من رواسب الوبر الصخري",
+      "https://www.cambridge.org/core/journals/quaternary-research/article/vegetation-dynamics-in-dhofar-oman-from-the-late-holocene-to-present-inferred-from-rock-hyrax-middens/9EBF094B1F4FBC10D6D8B876B8BFC81F"
+    ],
+    "geo_hith_arab_core_dolomite_evaporites_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: طبقات الدولوميت الرقيقة بين متبخرات الهيث والعرب",
+      "https://seastar.kaust.edu.sa/publications/team-publications/frans-van-buchem/an-integrated-sedimentological-geochemical-and-rock-mechanical-facies-classification-for-the-evaporite-facies-of-the-hith-and-arab-formation-%28saudi-arabia%29---implications-for-seal-integrity"
+    ],
+    "geo_jazan_ataya_uniform_rain_limit_ref": [
+      "دراسة منشورة: افتراض تجانس المطر في نمذجة حوض العطايا في جازان",
+      "https://www.mdpi.com/2073-4441/18/13/1606"
+    ],
+    "geo_jeddah_seasonal_chem_aerosol_model_ref": [
+      "دراسة منشورة: محاكاة المكونات الموسمية للهباء الجوي فوق جدة",
+      "https://www.mdpi.com/2072-4292/13/11/2112"
+    ],
+    "geo_jeddah_trmm_flood_storm_ref": [
+      "دراسة منشورة: تحليل أمطار سيول جدة من قياسات تريم",
+      "https://www.mdpi.com/2073-4441/9/8/612"
+    ],
+    "geo_khulays_bentonite_xrd_identification_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: التعرف على بنتونيت خليص بحيود الأشعة السينية",
+      "https://link.springer.com/article/10.1016/S1018-3639%2818%2930522-1"
+    ],
+    "geo_makkah_dem_catchment_response_ref": [
+      "دراسة منشورة: تمثيل استجابة أودية مكة ببيانات الارتفاعات الرقمية",
+      "https://www.mdpi.com/2071-1050/14/20/13369"
+    ],
+    "geo_oman_hoti_interglacial_rainfall_record_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: مقارنة رطوبة فترتين دافئتين في سجل ترسيب شمال عُمان",
+      "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/26/6/499/206854/Speleothem-based-paleoclimate-record-from-northern?redirectedFrom=PDF"
+    ],
+    "geo_oman_qunf_isotopic_transport_holocene_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: رطوبة الهولوسين في ظفار من نظائر رواسب كهفية ونمذجة المناخ",
+      "https://www.nature.com/articles/s41467-023-40454-z"
+    ],
+    "geo_oman_wahiba_glacial_shelf_bioclastic_sand_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: أثر انخفاض البحر في حبيبات رمال الشرقية القديمة بعُمان",
+      "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-3091.2004.00678.x"
+    ],
+    "geo_oman_wahiba_interdune_invertebrate_fossils_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: أحافير اللافقاريات في منخفضات رمال الشرقية الرطبة قديمًا",
+      "https://doi.org/10.1016/j.jaridenv.2004.09.021"
+    ],
+    "geo_oman_wahiba_wadi_avulsion_beneath_dunes_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: أثر الكثبان في حفظ رواسب تبدّل مجاري الأودية برمال الشرقية",
+      "https://www.sciencedirect.com/science/article/pii/S0037073820300257"
+    ],
+    "geo_peninsula_short_rain_return_ref": [
+      "دراسة منشورة: شدة الأمطار القصيرة بحسب فترة التكرار في مدن الجزيرة",
+      "https://www.mdpi.com/2225-1154/9/7/103"
+    ],
+    "geo_riyadh_hith_wave_ripple_facies_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: تموجات الموج في طبقات الدولوميت بتكوين الهيث",
+      "https://link.springer.com/article/10.1007/s12517-024-11911-w"
+    ],
+    "geo_rub_khali_midas_dust_column_ref": [
+      "دراسة منشورة: العمق البصري للغبار فوق الربع الخالي في سجل ميداس",
+      "https://acp.copernicus.org/articles/22/3553/2022/index.html"
+    ],
+    "geo_saudi_dust_rain_event_controls_ref": [
+      "دراسة منشورة: مقارنة الهطول قبل سبع موجات غبار شديدة في السعودية وأثناءها",
+      "https://www.mdpi.com/2073-4433/17/11/1090"
+    ],
+    "geo_saudi_dust_source_recurrence_ref": [
+      "دراسة منشورة: تكرار المناطق القابلة لإثارة الغبار في السعودية خلال 2000–2021",
+      "https://www.mdpi.com/2072-4292/14/22/5701"
+    ],
+    "geo_saudi_north_phosphorite_ree_comparison_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: مقارنة العناصر الأرضية النادرة في فوسفوريت شمال السعودية",
+      "https://www.sciencedirect.com/science/article/pii/S0169136822001627"
+    ],
+    "geo_saudi_rain_gauge_gap_iso_ref": [
+      "دراسة منشورة: ملء فجوات مقاييس المطر ورسم خطوط المطر المتساوي في السعودية",
+      "https://www.mdpi.com/2073-4441/16/7/925"
+    ],
+    "geo_thuwal_lidar_breezes_ref": [
+      "دراسة منشورة: تفاعل نسيم البحر والبر مع طبقات الغبار فوق ثول",
+      "https://acp.copernicus.org/articles/20/16089/2020/"
+    ],
+    "geo_yemen_mukalla_interglacial_speleothems_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: تقطع نمو الرواسب الكهفية في سجل المكلا المناخي",
+      "https://www.sciencedirect.com/science/article/pii/S0277379111000199"
+    ],
+    "geo_yemen_ramlat_sabatayn_alhawa_pollen_ref": [
+      "الدراسة الأصلية أو سجل المؤلف: بيئة بحيرة الحواء القديمة من رواسب رملة السبعتين",
+      "https://www.cambridge.org/core/journals/quaternary-research/article/abs/holocene-lakes-from-ramlat-assabatayn-yemen-illustrate-the-impact-of-monsoon-activity-in-southern-arabia/384056F8C29D3F23185020204EA041A3"
+    ],
+    "hist_archive_jeddah_situation_reports_1924_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://qdl.qa/en/archive/81055/vdc_100084998361.0x0000a6"
+    ],
+    "hist_archive_map_arabia_1720_triple_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/qnlhc/2923.1"
+    ],
+    "hist_archive_map_arabia_1856_inland_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/qnlhc/12895.1"
+    ],
+    "hist_archive_map_arabia_seas_12885_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/qnlhc/12885.1"
+    ],
+    "hist_archive_map_blaeu_arabia_1662_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/qnlhc/2919"
+    ],
+    "hist_archive_map_dunn_1794_qatar_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/qnlhc/12893"
+    ],
+    "hist_archive_map_hondius_arabia_reprint_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/qnlhc/2921"
+    ],
+    "hist_archive_mirza_bab_anbari_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://qdl.qa/en/archive/81055/vdc_100023493445.0x000008"
+    ],
+    "hist_archive_mirza_baqi_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://qdl.qa/en/archive/81055/vdc_100023493445.0x00000c"
+    ],
+    "hist_archive_mirza_mecca_east_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/81055/vdc_100023493445.0x000003"
+    ],
+    "hist_archive_mirza_mecca_inside_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://qdl.qa/en/archive/81055/vdc_100023493445.0x000005"
+    ],
+    "hist_archive_mirza_medina_city_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/81055/vdc_100023483748.0x000019"
+    ],
+    "hist_archive_mirza_mina_khaif_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://qdl.qa/en/archive/81055/vdc_100023483748.0x00001d"
+    ],
+    "hist_archive_mirza_quba_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://qdl.qa/en/archive/81055/vdc_100023493445.0x00000d"
+    ],
+    "hist_archive_saudi_field_notes_1935_ref": [
+      "السجل الرقمي المباشر لمكتبة قطر الرقمية",
+      "https://www.qdl.qa/en/archive/81055/vdc_100049274806.0x000016"
+    ],
+    "hist_ind_dammam_industrial_land_approval_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2221796"
+    ],
+    "hist_ind_dammam_jac_turbine_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/en/N2417644"
+    ],
+    "hist_ind_dammam_multistorey_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/fa/N2371283"
+    ],
+    "hist_ind_dammam_pepsico_expansion_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/fa/N2371195"
+    ],
+    "hist_ind_dammam_toray_membranes_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/en/N2442186"
+    ],
+    "hist_ind_jubail_amiral_contracts_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.aramco.com/en/news-media/news/2023/aramco-and-totalenergies-award-contracts-for-%2411-billion-amiral-project"
+    ],
+    "hist_ind_jubail_daelim_pib_agreement_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://korea.aramco.com/en/news-media/news/2019/aramco-total-agreement-with-daelim-to-build-polyisobutylene"
+    ],
+    "hist_ind_jubail_halliburton_groundbreaking_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.aramco.com/en/news-media/news/2019/first-specialty-oil-field-chemicals-manufacturing-reaction-plant-in-saudi-arabia"
+    ],
+    "hist_ind_jubail_jazlah_solar_commissioning_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://acwapower.com/en/media-center/latest-news/acwa-power-inaugurates-jubail-3a-iwp-jazlah-water-desalination-company-the-first-large-scale-integrated-water-desalination-solar-pv-project-in-saudi-arabia"
+    ],
+    "hist_ind_jubail_marafiq_commercial_start_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://acwapower.com/media/0fgd0yyi/acwa-power_english-prospectus_05102021-1.pdf#page=263"
+    ],
+    "hist_ind_jubail_sadara_inauguration_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.aramco.com/en/news-media/news/2016/jubail-inauguration"
+    ],
+    "hist_ind_jubail_sasref_low_sulfur_diesel_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/ad75b755bb"
+    ],
+    "hist_ind_jubail_satorp_recycled_plastic_trial_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/w1937095"
+    ],
+    "hist_ind_jubail_socc_start_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1128150?lang=ar&newsid=1128150"
+    ],
+    "hist_ind_ras_khair_aluminum_first_plates_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1247307"
+    ],
+    "hist_ind_ras_khair_arm_board_ref": [
+      "الجهة المشغلة أو وكالة الأنباء السعودية",
+      "https://www.aramco.com/en/news-media/news/2019/aramco-commences-operations-at-arabian-rig-manufacturing"
+    ],
+    "nat_abha_bishah_green_space_spatial_comparison_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2220-9964/12/8/333"
+    ],
+    "nat_ahsa_parks_recycled_material_design_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2071-1050/15/15/11705"
+    ],
+    "nat_ahsa_vegetation_index_resilience_timeseries_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2073-445X/15/9/1758"
+    ],
+    "nat_buraydah_park_traffic_noise_measurement_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2071-1050/15/13/9977"
+    ],
+    "nat_jeddah_landsat_land_cover_surface_heat_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2071-1050/15/21/15316"
+    ],
+    "nat_jeddah_yamamah_shade_corridor_model_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2673-8945/6/4/196"
+    ],
+    "nat_khobar_neighborhood_park_accessibility_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2624-6511/8/6/205"
+    ],
+    "nat_makkah_holy_sites_surface_temperature_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2071-1050/15/18/13355"
+    ],
+    "nat_riyadh_park_parametric_recreation_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2075-5309/15/9/1527"
+    ],
+    "nat_riyadh_tree_canopy_satellite_detection_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2071-1050/17/13/6118"
+    ],
+    "nat_riyadh_urban_greening_irrigation_demand_model_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2073-4441/16/24/3559"
+    ],
+    "nat_taif_green_infrastructure_suitability_model_ref": [
+      "الدراسة الأصلية المنشورة",
+      "https://www.mdpi.com/2073-4441/15/17/3031"
+    ]
+  }
+}
