@@ -1,0 +1,2843 @@
+{
+  "anchor_note": "علامات الخريطة للسياق العام، لا لمواقع أخذ العينات أو مباني المنشآت.",
+  "articles": [
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_ahsa_tamar_quality_norms",
+        "keywords": "مقارنة الخصائص التجارية لثمار الخلاص والشيشي والرزيز في الأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "سجلت عينات الخلاص أدنى رطوبة بين الأصناف الثلاثة المدروسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_ahsa_tamar_quality_norms_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "قاس مركز أبحاث النخيل في الأحساء الوزن واللون والرطوبة والقوام لأصناف الخلاص والشيشي والرزيز في مرحلة التمر.",
+        "title": "مقارنة الخصائص التجارية لثمار الخلاص والشيشي والرزيز في الأحساء"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_coffee_highlands_economics",
+        "keywords": "اقتصاد مزارع البن في المرتفعات الجنوبية الغربية",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "تناول التحليل ربحية المزرعة وتكاليفها، لا توصيف مراحل سلسلة التسويق وحدها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_coffee_highlands_economics_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "قاس البحث الجدوى الاقتصادية لزراعة البن في جازان وعسير والباحة اعتمادًا على مسح للأسر الزراعية.",
+        "title": "اقتصاد مزارع البن في المرتفعات الجنوبية الغربية"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_coffee_highlands_market_chain",
+        "keywords": "عوائق سلسلة القيمة لدى صغار مزارعي البن",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "استند الاستقصاء الرئيس إلى مقابلات في جازان وعسير والباحة في سنة 2023.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_coffee_highlands_market_chain_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "درس مسحٌ ميداني قيود سلسلة القيمة التي تواجه صغار مزارعي البن العربي في جنوب غرب المملكة.",
+        "title": "عوائق سلسلة القيمة لدى صغار مزارعي البن"
+      }
+    },
+    {
+      "anchor": "article:jabal_fayfa",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_fayfa_coffee_leaf_minerals",
+        "keywords": "استجابة العناصر المعدنية في أوراق البن للتسميد في فيفاء",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "jabal_fayfa"
+        ],
+        "sections": [
+          {
+            "text": "أظهر فحص أوراق يونيو 2022 زيادة تركيز النيتروجين والفوسفور والمنغنيز مع التسميد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_fayfa_coffee_leaf_minerals_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "اختبر باحثون مستويات مختلفة من التسميد في مزرعة تجريبية بجبل فيفاء.",
+        "title": "استجابة العناصر المعدنية في أوراق البن للتسميد في فيفاء"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_jawf_olive_byproducts_assessment",
+        "keywords": "تقييم منافع النواتج الثانوية لعصر الزيتون في الجوف",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "وضعت المقارنة استخدامات الطاقة والتربة ضمن نطاق التقييم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_jawf_olive_byproducts_assessment_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "درست ورقة بحثية النواتج الثانوية للزيتون في الجوف في سياق الإدارة المستدامة.",
+        "title": "تقييم منافع النواتج الثانوية لعصر الزيتون في الجوف"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_jazan_estidamah_agricultural_trials",
+        "keywords": "الحقل التجريبي لأبحاث الزراعة المستدامة في جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "ذكرت الوكالة حقلًا مساحته أربعون هكتارًا يضم أصنافًا متعددة من المحاصيل البستانية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_jazan_estidamah_agricultural_trials_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "وثقت وكالة الأنباء السعودية نشاط فرع استدامة في جازان الذي يعود تأسيسه إلى عام 1972.",
+        "title": "الحقل التجريبي لأبحاث الزراعة المستدامة في جازان"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_northern_picual_oil_comparison",
+        "keywords": "مقارنة إنتاجية وجودة زيت البيكوال في بساتين شمال المملكة",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "شملت المقارنة إنتاج الأشجار وصفات الزيت وتباين خصائص التربة بين البساتين.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_northern_picual_oil_comparison_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "قارنت دراسة أشجار الزيتون من صنف البيكوال في بساتين الجوف والقريات وحائل وتبوك.",
+        "title": "مقارنة إنتاجية وجودة زيت البيكوال في بساتين شمال المملكة"
+      }
+    },
+    {
+      "anchor": "article:al_kharj_local",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_riyadh_crop_soil_residue_survey",
+        "keywords": "مسح بقايا المدخلات الزراعية في تربة حقول الخضار بمنطقة الرياض",
+        "location": [
+          47.327,
+          24.1587
+        ],
+        "related": [
+          "al_kharj_local"
+        ],
+        "sections": [
+          {
+            "text": "استخدمت الدراسة الرصد لتقدير المخاطر الصحية المحتملة من التعرض غير الغذائي لبقايا المبيدات في التربة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_riyadh_crop_soil_residue_survey_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "قاس باحثون بقايا مبيدات في عينات تربة من مناطق زراعة الخضار في منطقة الرياض.",
+        "title": "مسح بقايا المدخلات الزراعية في تربة حقول الخضار بمنطقة الرياض"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_riyadh_greenhouse_biochar_soil",
+        "keywords": "تغير الخصائص المائية لتربة بيت محمي رملي بعد إضافة الفحم الحيوي",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "تناولت القياسات خصائص التربة المائية بالتوازي مع تجربة زراعة الطماطم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_riyadh_greenhouse_biochar_soil_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "اختبر باحثون الفحم الحيوي في تربة رملية ببيت محمي شمال غرب الرياض.",
+        "title": "تغير الخصائص المائية لتربة بيت محمي رملي بعد إضافة الفحم الحيوي"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_saudi_date_maturity_losses",
+        "keywords": "قياس فاقد ثمار النخيل خلال الحصاد في ثلاث مناطق سعودية",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "فصل رصد الحصاد بين الثمار السليمة وفئات الفاقد ومنها السقوط والتلف الظاهر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_saudi_date_maturity_losses_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "قارن باحثون الفاقد في بساتين نخيل بالأحساء والقصيم والمدينة المنورة والرياض.",
+        "title": "قياس فاقد ثمار النخيل خلال الحصاد في ثلاث مناطق سعودية"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_southwest_agroclimate_cropping",
+        "keywords": "تصنيف نظم المحاصيل بحسب المناطق الزراعية المناخية في جنوب غرب المملكة",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "قارنت النظم الزراعية التقليدية والحديثة باختلاف المناخ المحلي وأنواع المحاصيل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_southwest_agroclimate_cropping_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "حللت دراسة بيانات البيئة والمحاصيل في 58 محافظة عبر أربع مناطق سعودية جنوبية غربية.",
+        "title": "تصنيف نظم المحاصيل بحسب المناطق الزراعية المناخية في جنوب غرب المملكة"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "agri_unayzah_date_compression",
+        "keywords": "قياس صلابة ثمار التمر عبر مراحل النضج في عنيزة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "قارنوا بين مراحل الخلال والرطب والتمر لخدمة تصميم معدات التداول بعد الحصاد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "agri_unayzah_date_compression_ref"
+        ],
+        "subtitle": "الزراعة",
+        "summary": "فحص باحثون الخواص الفيزيائية والميكانيكية لثمار ثلاثة أصناف من نخيل التمر من مزرعة في عنيزة.",
+        "title": "قياس صلابة ثمار التمر عبر مراحل النضج في عنيزة"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kacst_arc_first_cohort",
+        "keywords": "تخريج الدفعة الأولى من برنامج كاكست من البحث إلى السوق",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ذكر إعلان الجهة اختيار اثني عشر مشروعًا من ست جهات وطنية بمستويات نضج مختلفة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kacst_arc_first_cohort_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "احتفت كاكست وشركاؤها بتخريج الدفعة الأولى من برنامج تسريع الابتكار من البحث إلى السوق.",
+        "title": "تخريج الدفعة الأولى من برنامج كاكست من البحث إلى السوق"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kacst_ceer_graphene",
+        "keywords": "تعاون بحثي لتقييم الجرافين المحلي في البطاريات",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يهدف التعاون إلى تطوير تطبيقات مستقبلية للمواد في البطاريات ولا يثبت طرح بطارية تجارية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kacst_ceer_graphene_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "أعلنت كاكست وسير وبرنامج استدامة الطلب على البترول تعاونًا حول تحويل الفحم البترولي إلى جرافين.",
+        "title": "تعاون بحثي لتقييم الجرافين المحلي في البطاريات"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kacst_chip_fabrication",
+        "keywords": "تصنيع دفعة بحثية من الرقاقات الإلكترونية في كاكست",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "نفذ الفريق العمل في مختبرات الغرف النقية التابعة للمدينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kacst_chip_fabrication_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "أعلنت كاكست تصنيع 25 رقاقة صممت لأغراض البحث والتطوير والتدريب.",
+        "title": "تصنيع دفعة بحثية من الرقاقات الإلكترونية في كاكست"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kacst_green_hydrogen",
+        "keywords": "نظام كاكست لإنتاج الهيدروجين الأخضر مباشرة من مياه البحر",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "نال الابتكار جائزة القصيم للتميز والإبداع في فرع البحث العلمي والابتكار.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kacst_green_hydrogen_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "أعلنت كاكست تطوير نظام بحثي لإنتاج الهيدروجين مباشرة من مياه البحر دون خطوة تحلية مسبقة.",
+        "title": "نظام كاكست لإنتاج الهيدروجين الأخضر مباشرة من مياه البحر"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kacst_solar_reliability",
+        "keywords": "مختبر كاكست لموثوقية الألواح الشمسية",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "تشمل خدماته اختبارات التحمل البيئي والكفاءة والسلامة ودراسة أثر العواصف الرملية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kacst_solar_reliability_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "خصصت كاكست مختبرًا لتقييم موثوقية الألواح الشمسية.",
+        "title": "مختبر كاكست لموثوقية الألواح الشمسية"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kacst_water_community",
+        "keywords": "افتتاح مجتمع أبحاث المياه ومشاركة كاكست",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "اشتملت الفعالية على ورش عن الاستدامة والمواد المتقدمة وهندسة المواد لأبحاث المياه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kacst_water_community_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "شارك باحثو كاكست في معرض افتتاح مجتمع أبحاث المياه بخمسة عشر ملصقًا علميًا.",
+        "title": "افتتاح مجتمع أبحاث المياه ومشاركة كاكست"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kfupm_neom_uhpc",
+        "keywords": "اختبار خرسانة عالية الأداء بمواد محلية لمشاريع نيوم",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "يذكر التقرير انخفاض النفاذية أمام الماء والكلوريدات؛ وعلامة الخريطة للجامعة لا لموقع إنشاءات نيوم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kfupm_neom_uhpc_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "طور فريق جامعة الملك فهد للبترول والمعادن خلطات خرسانية تجريبية باستعمال رمال كثبان وركام بازلتي محلي.",
+        "title": "اختبار خرسانة عالية الأداء بمواد محلية لمشاريع نيوم"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kfupm_novuscrete_aci",
+        "keywords": "عرض خرسانة مياه البحر السعودية في مؤتمر الخرسانة 2026",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "وثقت الجامعة حصول التحالف على المركز الأول لفئة الأعمال الخرسانية المسطحة في جوائز المعهد الأمريكي للخرسانة عام 2026.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kfupm_novuscrete_aci_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "شارك مركز مواد البناء في جامعة الملك فهد ضمن تحالف نوفوسكريت لتطوير خرسانة إنشائية بمياه البحر ومواد محلية.",
+        "title": "عرض خرسانة مياه البحر السعودية في مؤتمر الخرسانة 2026"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kfupm_passive_water_sampler",
+        "keywords": "تصميم عينات سلبية لرصد جودة المياه لفترات ممتدة",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "يختلف أخذ العينة الممتدة عن التقاط عينة لحظية لأنه يغطي فترة تعرض أطول.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kfupm_passive_water_sampler_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "عرض مركز القياس والمعايير في جامعة الملك فهد للبترول والمعادن عينات رصد غير نشطة تعتمد على أغشية لتتبع الملوثات في المياه.",
+        "title": "تصميم عينات سلبية لرصد جودة المياه لفترات ممتدة"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kfupm_solar_cooling_desal",
+        "keywords": "بناء منصة تجريبية للتبريد والتحلية بالطاقة الشمسية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "أورد الإعلان نتائج أولية في قدرة التبريد وإنتاج مياه الشرب دون إعلان التشغيل التجاري.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kfupm_solar_cooling_desal_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "أعلن مركز الطاقة المستدامة في جامعة الملك فهد للبترول والمعادن بناء منصة بحثية تجمع التبريد وتحلية المياه بالطاقة الشمسية.",
+        "title": "بناء منصة تجريبية للتبريد والتحلية بالطاقة الشمسية"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_kfupm_waste_block",
+        "keywords": "تحويل مخلفات صناعية إلى كتل بناء خفيفة",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "عرضت الجامعة انخفاض وزن العينات مقارنة بالكتل الخرسانية التقليدية التي استخدمتها للمقارنة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_kfupm_waste_block_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "طور باحثون في جامعة الملك فهد للبترول والمعادن كتل بناء تجريبية باستعمال مخلفات صناعية.",
+        "title": "تحويل مخلفات صناعية إلى كتل بناء خفيفة"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_ksu_freeze_desalination",
+        "keywords": "نظام تحلية بالتجميد في معرض جنيف للاختراعات",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يستخدم الاختراع مبردات كهروحرارية بحسب وصف الجامعة، ولا يكفي عرضه لإثبات تشغيل محطة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_ksu_freeze_desalination_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "أدرجت جامعة الملك سعود نظامًا لتحلية المياه بالتجميد ضمن مشاركتها في معرض جنيف للاختراعات عام 2025.",
+        "title": "نظام تحلية بالتجميد في معرض جنيف للاختراعات"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_ksu_membrane_distillation_prototype",
+        "keywords": "عرض نموذج تقطير غشائي في جامعة الملك سعود",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يحدد إعلان الباحث أن العرض نموذج لتقنية معالجة مياه مصممة لترشيد الطاقة وليس منشأة تجارية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_ksu_membrane_distillation_prototype_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "عرض فريق هندسي في جامعة الملك سعود ملصقًا ونموذجًا يوضح ترتيبًا مختلفًا للتقطير الغشائي.",
+        "title": "عرض نموذج تقطير غشائي في جامعة الملك سعود"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_0400_ksu_solar_geothermal_desal",
+        "keywords": "نظام بحثي يجمع مصادر متجددة لتحلية المياه",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يصف المشروع إمكانية تشغيل مضخة تدوير المياه بالخلايا الكهروضوئية بدلًا من اعتبار هذا التشغيل مثبتًا تجاريًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_0400_ksu_solar_geothermal_desal_ref"
+        ],
+        "subtitle": "التعليم والبحث",
+        "summary": "وصف مركز تقنيات الطاقة المستدامة في جامعة الملك سعود العمل على نموذج يجمع مقطرًا شمسيًا وتبريدًا حراريًا أرضيًا.",
+        "title": "نظام بحثي يجمع مصادر متجددة لتحلية المياه"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_albatin_crossborder_fan_model",
+        "keywords": "نموذج نشأة مروحة وادي الباطن الرسوبية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "اقترح الباحثون نشأتها بعد اختراق مجرى نهري قديم لحافة صخرية؛ وهو تفسير لأصل المروحة لا إثبات لمسار النهر كله.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_albatin_crossborder_fan_model_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "درس البحث مروحة وادي الباطن التي تمتد شمال شرق حفر الباطن إلى الكويت وجنوب غرب العراق.",
+        "title": "نموذج نشأة مروحة وادي الباطن الرسوبية"
+      }
+    },
+    {
+      "anchor": "article:tathlith_governorate",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_alqarah_kutman_pediment_alluvium",
+        "keywords": "رواسب السطح المائل جنوب جبل كُتمان في مربع القارة",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "tathlith_governorate"
+        ],
+        "sections": [
+          {
+            "text": "أظهر المسح تلك الرواسب في رقعة جنوب جبل كُتمان تحجب الغطاء الصخري؛ والمقصود مربع القارة الجنوبي لا موقع الأحساء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_alqarah_kutman_pediment_alluvium_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "بيّن مسح مربع جبل القارة تمييز رواسب مجاري الأودية عن رواسب الأسطح المائلة عند أقدام المرتفعات.",
+        "title": "رواسب السطح المائل جنوب جبل كُتمان في مربع القارة"
+      }
+    },
+    {
+      "anchor": "article:magan_copper",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_bih_relative_age_desert_pavement",
+        "keywords": "استعمال الرصف الصحراوي لمقارنة أعمار مصاطب البيح",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "magan_copper"
+        ],
+        "sections": [
+          {
+            "text": "اختبر الباحثون إمكان استخدام تطور هذا الغطاء لتقدير العمر النسبي للأسطح الترسيبية؛ العلامة للسياق الإقليمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_bih_relative_age_desert_pavement_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "قارن المسح أوصاف الرصف الحجري على مصاطب ومراوح وادي البيح في الإمارات وعُمان.",
+        "title": "استعمال الرصف الصحراوي لمقارنة أعمار مصاطب البيح"
+      }
+    },
+    {
+      "anchor": "article:magan_copper",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_emirates_ne_rubkhali_gravel_dune_age",
+        "keywords": "تعاقب حصى الأودية ورمال الكثبان شمال شرق الربع الخالي",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "magan_copper"
+        ],
+        "sections": [
+          {
+            "text": "أظهر التتابع المحفوظ أن الحصى الأقدم يرتبط بمرحلة مختلفة عن القسم الغالب من تراكم الرمال الريحية؛ العلامة للسياق الإقليمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_emirates_ne_rubkhali_gravel_dune_age_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "قارن البحث رواسب رملية ونهرية وبحيرية في موقعين بالجزء الإماراتي من شمال شرق الربع الخالي.",
+        "title": "تعاقب حصى الأودية ورمال الكثبان شمال شرق الربع الخالي"
+      }
+    },
+    {
+      "anchor": "article:magan_copper",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_hafit_wadi_dune_surroundings",
+        "keywords": "جبل حفيت بين رواسب الأودية والكثبان",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "magan_copper"
+        ],
+        "sections": [
+          {
+            "text": "توضح الصور الميدانية اختلاف السطح الصخري المرتفع عن المراوح والكثبان المحيطة؛ العلامة للسياق الإقليمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_hafit_wadi_dune_surroundings_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "يعرض بحث ميداني جبل حفيت على الحدود العمانية الإماراتية مثالًا على مرتفع تعرية تحيط به رواسب الأودية والرمال.",
+        "title": "جبل حفيت بين رواسب الأودية والكثبان"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_midyan_wajh_fan_proximal_distal",
+        "keywords": "تدرج رواسب المروحة النهرية القديمة في حوض مدين",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "أشارت اتجاهات الجريان القديمة وتدرج أحجام الحصى إلى قطاعات قريبة من المنبع شمالًا وأخرى أبعد جنوبًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_midyan_wajh_fan_proximal_distal_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "درس فريق مكاشف تكوين الوجه في حوض مدين لتحديد بنية نظام ترسيب نهري قديم.",
+        "title": "تدرج رواسب المروحة النهرية القديمة في حوض مدين"
+      }
+    },
+    {
+      "anchor": "article:magan_copper",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_musandam_bih_fan_settings",
+        "keywords": "أنواع المراوح الرسوبية في وادي البيح بجبال مسندم",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "magan_copper"
+        ],
+        "sections": [
+          {
+            "text": "شملت مراوح عند الجبهة الجبلية وأخرى عند التقاء روافد الوادي ومخاريط ركام على المنحدرات؛ علامة الخريطة للسياق فقط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_musandam_bih_fan_settings_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "ميّز البحث ثلاثة أوضاع للمراوح الرسوبية في وادي البيح ضمن جبال مسندم.",
+        "title": "أنواع المراوح الرسوبية في وادي البيح بجبال مسندم"
+      }
+    },
+    {
+      "anchor": "article:bisya_salut_oasis_landscape",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_adam_alluvial_fan_dates",
+        "keywords": "تأريخ مراحل تراكم المراوح الكبيرة جنوب جبال آدم",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "bisya_salut_oasis_landscape"
+        ],
+        "sections": [
+          {
+            "text": "ميّز التأريخ خمس مراحل تراكم في البليستوسين الأوسط والمتأخر وربطها الباحثون بفترات مطيرة؛ وعلامة الخريطة للسياق الإقليمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_adam_alluvial_fan_dates_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "جمع الباحثون صور الأقمار والتحليل الصخري والتأريخ باللمعان لدراسة مراوح داخل عُمان جنوب جبال آدم.",
+        "title": "تأريخ مراحل تراكم المراوح الكبيرة جنوب جبال آدم"
+      }
+    },
+    {
+      "anchor": "article:magan_copper",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_fan_forebulge_model",
+        "keywords": "تفسير نشأة السهل المروحي المتصل جنوب جبال عُمان",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "magan_copper"
+        ],
+        "sections": [
+          {
+            "text": "يفترض النموذج انثناء القشرة وارتفاعها عند جبال عُمان، ثم ترسّب الحصى فوق الجانب البعيد من ذلك الارتفاع ونقله خلال مراحل مطيرة؛ علامة الخريطة للسياق فقط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_fan_forebulge_model_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "عرضت دراسة جيولوجية تفسيرًا للسهل الواسع الذي تلتحم فيه المراوح الرسوبية جنوب جبال عُمان.",
+        "title": "تفسير نشأة السهل المروحي المتصل جنوب جبال عُمان"
+      }
+    },
+    {
+      "anchor": "article:magan_copper",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_quriyat_fan_surface_uplift",
+        "keywords": "مراوح السيول وترب المصاطب في نطاق قريات",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "magan_copper"
+        ],
+        "sections": [
+          {
+            "text": "حفظ مستوى من مصاطب المنطقة مراوح واضحة مع ترب شبيهة بالقشرة الكلسية؛ العلامة للسياق الإقليمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_quriyat_fan_surface_uplift_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "ميّز مسح لرفع هامش عُمان الشمالي الشرقي بقايا سهل في ممر قريات مكوّنة من رواسب المراوح النهرية والسيلية.",
+        "title": "مراوح السيول وترب المصاطب في نطاق قريات"
+      }
+    },
+    {
+      "anchor": "article:magan_copper",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_oman_sharsah_terrace_contraction",
+        "keywords": "تقلص المجرى النشط في مصاطب وادي شرصة بعُمان",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "magan_copper"
+        ],
+        "sections": [
+          {
+            "text": "فسر أغلب التتابع الهولوسيني بأنه يسجل تقلص المجرى النشط في وسط الهولوسين؛ وعلامة الخريطة للسياق فقط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_oman_sharsah_terrace_contraction_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "ميّز المسح ثلاثة مستويات من المصاطب النهرية في وادي شرصة قرب بات بعُمان.",
+        "title": "تقلص المجرى النشط في مصاطب وادي شرصة بعُمان"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_qassim_sarah_glacial_paleovalleys",
+        "keywords": "أودية جليدية قديمة في تكوين سارة بالقصيم",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "ربطها الباحثون برواسب طينية جليدية ومراوح رسوبية ومجار نهرية متشعبة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_qassim_sarah_glacial_paleovalleys_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "وثّق بحث جيولوجي أودية قديمة ضمن رواسب تكوين سارة العائدة إلى الأوردوفيشي الأعلى في القصيم.",
+        "title": "أودية جليدية قديمة في تكوين سارة بالقصيم"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_shaqran_terrace_gravel",
+        "keywords": "حصى المصاطب المرتفعة فوق أودية مربع جبل شقران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "تقع أسطح المصاطب الموصوفة على ارتفاع يقارب مترًا إلى ثلاثة أمتار عن الأودية الرئيسية الحالية؛ العلامة للسياق الإقليمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_shaqran_terrace_gravel_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "ميّزت خريطة جبل شقران حصى المصاطب عن الرواسب الأصغر عمرًا في مجاري الأودية.",
+        "title": "حصى المصاطب المرتفعة فوق أودية مربع جبل شقران"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_abana_library",
+        "keywords": "تدشين مكتبة المركز الحضاري في أبانات",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "ربط إعلان التدشين دور المكتبة بترسيخ القراءة واحتضان الأنشطة المعرفية؛ وتشير علامة الخريطة إلى نطاق القصيم لا موضع المبنى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_abana_library_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "دُشنت مكتبة مركز الأمير فيصل بن مشعل الحضاري في محافظة أبانات.",
+        "title": "تدشين مكتبة المركز الحضاري في أبانات"
+      }
+    },
+    {
+      "anchor": "article:buraydah_city",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_buraydah_drainage_2025",
+        "keywords": "متابعة منظومة تصريف السيول في مدينة بريدة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "buraydah_city"
+        ],
+        "sections": [
+          {
+            "text": "يصف التقرير مسار نقل المياه من بحيرات النقع إلى محطة الوادي بوصفه جزءًا من منظومة البلدية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_buraydah_drainage_2025_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "اطلع أمير القصيم ميدانيًا على مشروع منظومة تصريف السيول في بريدة.",
+        "title": "متابعة منظومة تصريف السيول في مدينة بريدة"
+      }
+    },
+    {
+      "anchor": "article:hail",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_hail_health_hq",
+        "keywords": "تدشين مقر الشؤون الصحية في حائل بعد تطويره",
+        "location": [
+          41.7,
+          27.5
+        ],
+        "related": [
+          "hail"
+        ],
+        "sections": [
+          {
+            "text": "تتعلق المناسبة بتجديد بيئة عمل المقر الإداري لا بافتتاح مستشفى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_hail_health_hq_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "دشّن أمير حائل مقر الشؤون الصحية في المنطقة بعد أعمال التطوير.",
+        "title": "تدشين مقر الشؤون الصحية في حائل بعد تطويره"
+      }
+    },
+    {
+      "anchor": "article:hail",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_hail_water_2024",
+        "keywords": "تدشين أحد عشر مشروعًا مائيًا في منطقة حائل",
+        "location": [
+          41.7,
+          27.5
+        ],
+        "related": [
+          "hail"
+        ],
+        "sections": [
+          {
+            "text": "تشمل الحزمة أعمالًا على محطات المياه وخطوط الإمداد وشبكات الصرف الصحي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_hail_water_2024_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "دشن أمير حائل حزمة تضم أحد عشر مشروعًا مائيًا نفذتها شركة المياه الوطنية.",
+        "title": "تدشين أحد عشر مشروعًا مائيًا في منطقة حائل"
+      }
+    },
+    {
+      "anchor": "article:buraydah_city",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_qassim_jubail_buraydah_contract",
+        "keywords": "توقيع عقد مشروع خط إمداد المياه بين الجبيل وبريدة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "buraydah_city"
+        ],
+        "sections": [
+          {
+            "text": "كان بدء التشغيل التجاري في الربع الثاني من 2029 موعدًا مقررًا عند التوقيع لا تاريخ تشغيل فعلي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_qassim_jubail_buraydah_contract_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "شهد أمير القصيم توقيع عقد تنفيذ مشروع خط نقل مياه الشرب المحلاة بين الجبيل وبريدة.",
+        "title": "توقيع عقد مشروع خط إمداد المياه بين الجبيل وبريدة"
+      }
+    },
+    {
+      "anchor": "article:rafha_local",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_rafha_100bed_maternity",
+        "keywords": "تدشين مستشفى النساء والولادة والأطفال في رفحاء",
+        "location": [
+          43.499,
+          29.6372
+        ],
+        "related": [
+          "rafha_local"
+        ],
+        "sections": [
+          {
+            "text": "أعلن التقرير أن سعة المستشفى مئة سرير.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_rafha_100bed_maternity_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "شمل تدشين المشروعات الصحية بالحدود الشمالية افتتاح مستشفى النساء والولادة والأطفال في رفحاء.",
+        "title": "تدشين مستشفى النساء والولادة والأطفال في رفحاء"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_riyadh_fenaa",
+        "keywords": "افتتاح فناء الأول بوصفه مركزًا ثقافيًا في الرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "استهدف المشروع توفير مكان للتعبير الإبداعي والحوار وتلاقي المهتمين بالثقافة والفنون.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_riyadh_fenaa_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "افتتحت وزارة الثقافة فناء الأول فضاءً ثقافيًا في الرياض.",
+        "title": "افتتاح فناء الأول بوصفه مركزًا ثقافيًا في الرياض"
+      }
+    },
+    {
+      "anchor": "article:sakaka_city",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_sakaka_central",
+        "keywords": "تأسيس أول مستشفى مركزي في سكاكا",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "sakaka_city"
+        ],
+        "sections": [
+          {
+            "text": "بلغت سعته الأصلية ثلاثين سريرًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_sakaka_central_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "بدأ أول مستشفى مركزي في سكاكا عام 1965 حسب توثيق الشؤون الصحية بالجوف.",
+        "title": "تأسيس أول مستشفى مركزي في سكاكا"
+      }
+    },
+    {
+      "anchor": "article:sakaka_city",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_sakaka_cultural_center_surrounds",
+        "keywords": "اكتمال تطوير محيط مركز الملك عبدالله الثقافي بسكاكا",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "sakaka_city"
+        ],
+        "sections": [
+          {
+            "text": "نُفذ العمل ضمن برنامج التدخلات الحضرية ولم يكن إعلانًا عن افتتاح المركز نفسه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_sakaka_cultural_center_surrounds_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "أعلنت أمانة الجوف اكتمال تطوير محيط مركز الملك عبدالله الثقافي.",
+        "title": "اكتمال تطوير محيط مركز الملك عبدالله الثقافي بسكاكا"
+      }
+    },
+    {
+      "anchor": "article:sakaka_city",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_sakaka_elite",
+        "keywords": "افتتاح مركز جراحة اليوم الواحد في سكاكا",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "sakaka_city"
+        ],
+        "sections": [
+          {
+            "text": "وصف الإعلان المركز بأنه أول مجمع خاص في الجوف يقدّم هذه الخدمة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_sakaka_elite_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "افتُتح مركز إيليت إن كير لجراحة اليوم الواحد في سكاكا يوم 31 يوليو 2025.",
+        "title": "افتتاح مركز جراحة اليوم الواحد في سكاكا"
+      }
+    },
+    {
+      "anchor": "article:sakaka_city",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_sakaka_haddaj",
+        "keywords": "افتتاح مستشفى فارس الهداج في سكاكا",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "sakaka_city"
+        ],
+        "sections": [
+          {
+            "text": "قدّمت إمارة الجوف الافتتاح مثالًا على مشاركة القطاع الخاص في توسيع الخدمات الطبية في المنطقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_sakaka_haddaj_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "افتُتح مستشفى الدكتور فارس الهداج في سكاكا يوم 3 نوفمبر 2022.",
+        "title": "افتتاح مستشفى فارس الهداج في سكاكا"
+      }
+    },
+    {
+      "anchor": "article:sakaka_city",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_sakaka_three_parks",
+        "keywords": "تدشين حدائق طيبة والمحمدية في سكاكا",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "sakaka_city"
+        ],
+        "sections": [
+          {
+            "text": "وفّرت المشروعات مساحات خضراء وممرات للمشي ومرافق خدمية وترفيهية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_sakaka_three_parks_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "دشّن أمير الجوف ثلاثة متنزهات أحياء في سكاكا هي حديقة طيبة وحديقتا المحمدية الأولى والثانية.",
+        "title": "تدشين حدائق طيبة والمحمدية في سكاكا"
+      }
+    },
+    {
+      "anchor": "article:hail",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات والخدمات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_civic_shamli_medical_tower",
+        "keywords": "افتتاح البرج الطبي بمستشفى الشملي",
+        "location": [
+          41.7,
+          27.5
+        ],
+        "related": [
+          "hail"
+        ],
+        "sections": [
+          {
+            "text": "يخص الحدث افتتاح برج جديد بسعة 52 سريرًا؛ وتشير علامة الخريطة إلى نطاق حائل لا مبنى المستشفى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_civic_shamli_medical_tower_ref"
+        ],
+        "subtitle": "المؤسسات والخدمات المحلية",
+        "summary": "افتتح البرج الطبي التابع لمستشفى الشملي في منطقة حائل.",
+        "title": "افتتاح البرج الطبي بمستشفى الشملي"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_object_key_bag",
+        "keywords": "حافظة مفتاح الكعبة في مجموعة الخليلي",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "توثق القطعة ملحقًا لحفظ المفتاح متميزًا عن المفتاح نفسه وعن كسوة جدران الكعبة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_key_bag_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تسجل المجموعة قطعة نسيجية بوصفها حافظة لمفتاح الكعبة.",
+        "title": "حافظة مفتاح الكعبة في مجموعة الخليلي"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_object_laris_futuh",
+        "keywords": "نسخة مصورة من فتوح الحرمين في منتصف القرن السادس عشر",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "يؤرخها المتحف بمنتصف القرن السادس عشر وتضم رسومًا تساعد القارئ على تمييز مواضع المناسك والزيارة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_laris_futuh_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "يحفظ متحف المتروبوليتان نسخة من منظومة محيي الدين اللاري عن الأماكن المقدسة بمكة والمدينة.",
+        "title": "نسخة مصورة من فتوح الحرمين في منتصف القرن السادس عشر"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_object_mahmal_camel",
+        "keywords": "زينة رأس جمل منسوبة إلى قافلة الحج المصرية",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "يعرض المتحف صلتها بقافلة الحج المصرية إلى مكة والمدينة بوصفها احتمالًا، لا توثيقًا لمشاركة الجمل في سنة محددة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_mahmal_camel_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "يحفظ متحف المتروبوليتان قطعة كانت تثبت على رأس جمل.",
+        "title": "زينة رأس جمل منسوبة إلى قافلة الحج المصرية"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_object_medallion",
+        "keywords": "ميدالية تحمل منظرين لمكة والمدينة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "يضم وجه مكة رسمًا للحرم وكتابة الشهادة، وترجّح المجموعة أن الرسمين مستوحيان من رسوم مخطوطات عثمانية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_medallion_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحفظ المجموعة ميدالية تصور مكة والمدينة على وجهيها.",
+        "title": "ميدالية تحمل منظرين لمكة والمدينة"
+      }
+    },
+    {
+      "anchor": "article:prophets_mosque_origin",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_minaret_curtain",
+        "keywords": "ستارة باب المئذنة الرئيسية بالمسجد النبوي",
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "related": [
+          "prophets_mosque_origin"
+        ],
+        "sections": [
+          {
+            "text": "تخص هذه النسبة باب المئذنة تحديدًا ولا تشير إلى ستارة الحجرة النبوية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_minaret_curtain_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تسجل مجموعة الخليلي ستارة نسيجية ارتبطت بباب المئذنة الرئيسية في المسجد النبوي.",
+        "title": "ستارة باب المئذنة الرئيسية بالمسجد النبوي"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_mini_sitarah",
+        "keywords": "نموذج مصغر لستارة باب الكعبة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وهو نموذج بمقياس أصغر وليس الستارة الكاملة التي يوثق تصميمها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_mini_sitarah_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحتفظ المجموعة بنموذج صُنع في مكة لستارة باب الكعبة التي قدمها الملك فهد.",
+        "title": "نموذج مصغر لستارة باب الكعبة"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_object_pilgrimage_scroll",
+        "keywords": "ثلاث قطع من لفافة حج مصورة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "توضح بطاقة المجموعة ارتباط رسوم الشهادات بمحطات الحج في مكة ومحيطها وبالمسجد النبوي في المدينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_pilgrimage_scroll_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحفظ مجموعة الخليلي ثلاث قطع من لفافة تنتمي إلى تقليد شهادات الحج المصورة.",
+        "title": "ثلاث قطع من لفافة حج مصورة"
+      }
+    },
+    {
+      "anchor": "article:prophets_mosque_origin",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_prophet_mihrab_textile",
+        "keywords": "ستارة محراب منسوبة إلى المسجد النبوي",
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "related": [
+          "prophets_mosque_origin"
+        ],
+        "sections": [
+          {
+            "text": "وترجّح من التصميم والنصين المتصلين بالصلاة أنها خُصصت لمحراب، لا أن موضع المحراب مثبت على وجه القطع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_prophet_mihrab_textile_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحفظ المجموعة ستارة منسوبة إلى المسجد النبوي تحمل قوسًا ومصباحًا وشمعدانين ضمن تصميمها.",
+        "title": "ستارة محراب منسوبة إلى المسجد النبوي"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_proxy_print",
+        "keywords": "شهادة الحج بالنيابة لمحمد بايزيد",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "بقيت معها حاويتها المعدنية الأصلية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_proxy_print_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحفظ المجموعة شهادة مطبوعة من مكة في القرن العشرين تفيد بأداء محمد بايزيد الحج نيابةً عن شخص آخر.",
+        "title": "شهادة الحج بالنيابة لمحمد بايزيد"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_object_qibla_instrument",
+        "keywords": "دائرة المعدّل ذات البوصلة وتصوير الكعبة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "يوضح سجل القطعة استعمالها للدلالة على اتجاه مكة عند محاذاتها لخط الزوال، ومكة هنا وجهة الآلة لا مكان صنعها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_qibla_instrument_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تضم مجموعة الخليلي آلة عثمانية من أواخر القرن الثامن عشر تجمع رسم الكعبة ومقام إبراهيم مع بوصلة مغناطيسية.",
+        "title": "دائرة المعدّل ذات البوصلة وتصوير الكعبة"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_rain_spout_script",
+        "keywords": "رسم كتابة ترميم ميزاب الكعبة لعبدالله زهدي",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "تنسب تصميم الخط إلى عبدالله زهدي المعروف بخطاط الحرمين.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_rain_spout_script_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحفظ المجموعة رسمًا للكتابة التي توثق ترميم ميزاب الكعبة.",
+        "title": "رسم كتابة ترميم ميزاب الكعبة لعبدالله زهدي"
+      }
+    },
+    {
+      "anchor": "article:prophets_mosque_origin",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_rawdah_curtain",
+        "keywords": "ستارة الروضة ذات نقش الحديث في المسجد النبوي",
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "related": [
+          "prophets_mosque_origin"
+        ],
+        "sections": [
+          {
+            "text": "تتضمن كتابتها حديثًا يصف الموضع الواقع بين قبر النبي ومنبره، بحسب قراءة المجموعة لنقش القطعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_rawdah_curtain_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحفظ المجموعة ستارة ترجّح من نصها أنها خُصصت للروضة في المسجد النبوي.",
+        "title": "ستارة الروضة ذات نقش الحديث في المسجد النبوي"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_reispass",
+        "keywords": "تصريح سفر إلى مكة صادر في سورابايا عام 1911",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "تورد الوثيقة بيانات الحاج المصرح له بالسفر إلى مكة؛ فموضع الخريطة هو وجهة السفر لا مقر إصدارها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_reispass_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحفظ المجموعة تصريح سفر للحج أصدرته السلطات الهولندية في سورابايا بجاوة في فبراير 1911.",
+        "title": "تصريح سفر إلى مكة صادر في سورابايا عام 1911"
+      }
+    },
+    {
+      "anchor": "article:prophets_mosque_origin",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_object_ribaat_quran",
+        "keywords": "جزء مصحف من مكتبة رباط المغاربة بالمدينة",
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "related": [
+          "prophets_mosque_origin"
+        ],
+        "sections": [
+          {
+            "text": "تربط ملاحظات هامشية الجزء بمكتبة رباط للمغاربة في المدينة المنورة، من دون أن تعني النسبة أن المخطوط أُنتج فيها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_ribaat_quran_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "يحفظ متحف المتروبوليتان الجزء الثاني من مصحف كان موزعًا على سبعة أجزاء.",
+        "title": "جزء مصحف من مكتبة رباط المغاربة بالمدينة"
+      }
+    },
+    {
+      "anchor": "article:prophets_mosque_origin",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_tawassul_curtain",
+        "keywords": "ستارة باب التوسل ضمن توسعة المسجد النبوي",
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "related": [
+          "prophets_mosque_origin"
+        ],
+        "sections": [
+          {
+            "text": "يستند تحديد الباب إلى نقش في الإكليل أعلى الستارة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_tawassul_curtain_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تربط بطاقة المجموعة ستارة بباب التوسل الذي فتح ضمن توسعة المسجد النبوي في عهد عبد المجيد الأول.",
+        "title": "ستارة باب التوسل ضمن توسعة المسجد النبوي"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_tawbah_sitara",
+        "keywords": "ستارة باب التوبة المؤرخة بسنة 1315هـ",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "نفذت في ورشة الخرنفش بالقاهرة على الحرير بالتطريز المعدني؛ ومكة هنا موضع استعمال القطعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_tawbah_sitara_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "يحفظ متحف المتروبوليتان ستارة كانت تعلق على باب التوبة داخل الكعبة، مؤرخة بسنة 1315هـ.",
+        "title": "ستارة باب التوبة المؤرخة بسنة 1315هـ"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_waqf_claims",
+        "keywords": "ملف جمعية المطالبة بأوقاف الحرمين",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "ويتضمن مناقشات حول مقترح بعثة غير رسمية عام 1935 تتصل بإيرادات الأوقاف خارج الحجاز.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_waqf_claims_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "يحفظ الأرشيف ملفًا عن جمعية تأسست للمطالبة بحقوق أوقاف الحرمين.",
+        "title": "ملف جمعية المطالبة بأوقاف الحرمين"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التراث والتوثيق",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_object_zamzam_flask",
+        "keywords": "مطارة عثمانية منسوبة إلى حمل ماء زمزم",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وترجّح البطاقة أنها استعملت لحمل ماء زمزم إلى السلطان عبد الحميد الثاني في إسطنبول دون الجزم بهوية حاملها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_object_zamzam_flask_ref"
+        ],
+        "subtitle": "التراث والتوثيق",
+        "summary": "تحفظ المجموعة مطارة ترتبط بالبلاط العثماني وبالحج إلى مكة.",
+        "title": "مطارة عثمانية منسوبة إلى حمل ماء زمزم"
+      }
+    },
+    {
+      "anchor": "article:bishah_local",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_bishah_upper_basin_soil_vegetation_survey",
+        "keywords": "مقارنة الغطاء النباتي والتربة السطحية في أعلى حوض بيشة",
+        "location": [
+          42.6065,
+          20.0074
+        ],
+        "related": [
+          "bishah_local"
+        ],
+        "sections": [
+          {
+            "text": "يقتصر نطاق العلاقة المدروسة على الجزء الأعلى من الحوض، والعلامة لسياق بيشة لا لمواقع العينات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_bishah_upper_basin_soil_vegetation_survey_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "بحثت دراسة في أعلى حوض وادي بيشة العلاقات بين خواص التربة السطحية والغطاء النباتي وخصائص المنحدرات.",
+        "title": "مقارنة الغطاء النباتي والتربة السطحية في أعلى حوض بيشة"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jazan_khulab_vascular_flora_inventory",
+        "keywords": "مسح النباتات الوعائية في وادي خلب بجازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "كانت الحوليات والنباتات التي تبقى براعمها قريبة من سطح الأرض من أشكال الحياة الأكثر حضورًا في القائمة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jazan_khulab_vascular_flora_inventory_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "وثّق مسح وادي خلب 119 نوعًا من النباتات الوعائية ضمن 44 فصيلة.",
+        "title": "مسح النباتات الوعائية في وادي خلب بجازان"
+      }
+    },
+    {
+      "anchor": "article:geo_kuwait_coast_two_geomorphic_provinces",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_kuwait_1982_desert_quadrat_types",
+        "keywords": "عينات ميدانية لثلاثة تجمعات نباتية في صحراء الكويت",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "geo_kuwait_coast_two_geomorphic_provinces"
+        ],
+        "sections": [
+          {
+            "text": "وجدت الدراسة أن اختلاف تركيب التجمعات أوضح من اختلاف طول الغطاء أو تغطيته الكلية، وعلامة الخريطة سياقية للكويت.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_kuwait_1982_desert_quadrat_types_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قارنت دراسة منشورة عام 1982 ثلاثة تجمعات نباتية سميت بحسب النبات السائد فيها باستخدام مربعات عينات.",
+        "title": "عينات ميدانية لثلاثة تجمعات نباتية في صحراء الكويت"
+      }
+    },
+    {
+      "anchor": "article:geo_kuwait_coast_two_geomorphic_provinces",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_kuwait_grazed_protected_desert_flora",
+        "keywords": "مقارنة غنى النباتات بين مراعي الكويت المفتوحة وأراض محمية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "geo_kuwait_coast_two_geomorphic_provinces"
+        ],
+        "sections": [
+          {
+            "text": "رصدت الدراسة غنى نباتيًا وغطاءً أقل في المراعي المفتوحة مقارنة بالأراضي المحمية المدروسة، وعلامة الخريطة سياقية للكويت.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_kuwait_grazed_protected_desert_flora_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قارن مسح 420 مربع عينة في مواقع صحراوية كويتية تُستخدم للرعي أو تخضع للحماية.",
+        "title": "مقارنة غنى النباتات بين مراعي الكويت المفتوحة وأراض محمية"
+      }
+    },
+    {
+      "anchor": "article:geo_north_kuwait_bahrah_tidal_zones",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_kuwait_jalzour_wadi_geomorphic_soil",
+        "keywords": "علاقة التربة وشكل الأودية بتوزع نباتات جال الزور",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "geo_north_kuwait_bahrah_tidal_zones"
+        ],
+        "sections": [
+          {
+            "text": "عالجت الدراسة اختلاف التجمعات بين مواضع أودية محمية، والعلامة لسياق شمال الكويت لا لحدود العينات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_kuwait_jalzour_wadi_geomorphic_soil_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "فحصت دراسة الأودية الصحراوية في جرف جال الزور شمال الكويت العلاقة بين شكل الموضع وخصائص التربة وبنية الغطاء النباتي.",
+        "title": "علاقة التربة وشكل الأودية بتوزع نباتات جال الزور"
+      }
+    },
+    {
+      "anchor": "article:oman_aflaj_irrigation",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_oman_akhdar_elevation_grazing_vegetation",
+        "keywords": "تدرج النباتات مع الارتفاع والرعي في الجبل الأخضر بعُمان",
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "related": [
+          "oman_aflaj_irrigation"
+        ],
+        "sections": [
+          {
+            "text": "حلل الباحثون اختلاف تركيب المجموعات النباتية على المستويين، والعلامة لسياق عُمان لا لقطع الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_oman_akhdar_elevation_grazing_vegetation_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قارنت دراسة ميدانية الغطاء النباتي عبر تدرجَي الارتفاع والرعي في منطقة الجبل الأخضر شمال عُمان.",
+        "title": "تدرج النباتات مع الارتفاع والرعي في الجبل الأخضر بعُمان"
+      }
+    },
+    {
+      "anchor": "article:oman_aflaj_irrigation",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_oman_saiq_rangeland_assessment",
+        "keywords": "رصد نباتات المراعي في هضبة سيق بعُمان",
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "related": [
+          "oman_aflaj_irrigation"
+        ],
+        "sections": [
+          {
+            "text": "تخص النتائج الهضبة المدروسة ولا تُعمم على كل الجبال العُمانية، وعلامة الخريطة سياقية لا تحدد مواقع الرصد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_oman_saiq_rangeland_assessment_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "عرضت دراسة تقييمًا ميدانيًا لنباتات المراعي في هضبة سيق ضمن الجبل الأخضر بعُمان.",
+        "title": "رصد نباتات المراعي في هضبة سيق بعُمان"
+      }
+    },
+    {
+      "anchor": "article:magan_copper",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_oman_umm_samim_inland_sabkha_flora",
+        "keywords": "أنماط الغطاء النباتي على هوامش سبخة أم السميم",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "magan_copper"
+        ],
+        "sections": [
+          {
+            "text": "قارنت الدراسة التربة والنبات لتحديد صلة الكثبان الرملية الدقيقة بتدرج الملوحة ونمو النباتات، وعلامة الخريطة لسياق عُمان لا لموضع العينات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_oman_umm_samim_inland_sabkha_flora_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "وثّقت دراسة ميدانية الحياة النباتية في نطاق سبخة أم السميم الداخلية بعُمان.",
+        "title": "أنماط الغطاء النباتي على هوامش سبخة أم السميم"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_qassim_rummah_plant_cover_survey",
+        "keywords": "جرد الغطاء النباتي في وادي الرمة بالقصيم",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "درست الورقة صفات الغطاء وتركيبه في جزء من الوادي، لا في امتداده الجغرافي الكامل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_qassim_rummah_plant_cover_survey_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قدّم مسح ميداني في الجزء القصيمي من وادي الرمة جردًا للأنواع النباتية المرصودة.",
+        "title": "جرد الغطاء النباتي في وادي الرمة بالقصيم"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_altwiqi_watershed_plant_clusters",
+        "keywords": "خمس مجموعات نباتية في حوض الطويقي وسط السعودية",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ربط التحليل اختلاف المجموعات بتضافر شكل الحوض والتربة وضغط الرعي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_altwiqi_watershed_plant_clusters_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قسّم مسح شمل 54 موقعًا نباتيًا في حوض الطويقي العينات إلى خمس مجموعات بحسب الوفرة النسبية لأشكال النمو والأنواع المرعية.",
+        "title": "خمس مجموعات نباتية في حوض الطويقي وسط السعودية"
+      }
+    },
+    {
+      "anchor": "article:taif_society",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_taif_sudyrah_canopy_grazing_comparison",
+        "keywords": "اختلاف الغطاء النباتي قرب مظلات الأشجار بين أرض محمية ومرعى",
+        "location": [
+          40.40566,
+          21.21629
+        ],
+        "related": [
+          "taif_society"
+        ],
+        "sections": [
+          {
+            "text": "خلصت الورقة إلى أن وجود الأشجار والرعي ارتبطا بتركيب النباتات المصاحبة؛ وعلامة الطائف للسياق الإقليمي لا لموضع العينات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_taif_sudyrah_canopy_grazing_comparison_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قارن مسح ميداني في غرب السعودية الغطاء النباتي المصاحب لأشجار السنط داخل موقع محمي وخارجه.",
+        "title": "اختلاف الغطاء النباتي قرب مظلات الأشجار بين أرض محمية ومرعى"
+      }
+    }
+  ],
+  "collection": "دراسات الجزيرة العربية في البيئة والتاريخ والثقافة",
+  "sources": {
+    "agri_ahsa_tamar_quality_norms_ref": [
+      "دراسة ميدانية منشورة",
+      "https://indjst.org/articles/assessing-fruit-characteristics-to-standardize-quality-norms-in-date-cultivars-of-saudi-arabia"
+    ],
+    "agri_coffee_highlands_economics_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.mdpi.com/2071-1050/18/17/8949"
+    ],
+    "agri_coffee_highlands_market_chain_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.mdpi.com/2077-0472/16/15/1689"
+    ],
+    "agri_fayfa_coffee_leaf_minerals_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0304423823005393"
+    ],
+    "agri_jawf_olive_byproducts_assessment_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.mdpi.com/2071-1050/17/10/4722"
+    ],
+    "agri_jazan_estidamah_agricultural_trials_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/en/N2302808"
+    ],
+    "agri_northern_picual_oil_comparison_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.jofamericanscience.org/journals/am-sci/am1001/013_22658am1001_2014_61_66.pdf#page=1"
+    ],
+    "agri_riyadh_crop_soil_residue_survey_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.mdpi.com/2297-8739/11/2/46"
+    ],
+    "agri_riyadh_greenhouse_biochar_soil_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.mdpi.com/2073-4395/12/8/1762"
+    ],
+    "agri_saudi_date_maturity_losses_ref": [
+      "دراسة ميدانية منشورة",
+      "https://ijoear.com/article-details/assessment-of-postharvest-loss-and-waste-for-date-palms-in-the-kingdom-of-saudi-arabia"
+    ],
+    "agri_southwest_agroclimate_cropping_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.mdpi.com/2673-7655/2/2/14"
+    ],
+    "agri_unayzah_date_compression_ref": [
+      "دراسة ميدانية منشورة",
+      "https://www.mdpi.com/2304-8158/14/11/1838"
+    ],
+    "edu_0400_kacst_arc_first_cohort_ref": [
+      "إعلان الجهة البحثية",
+      "https://kacst.gov.sa/en/news-details/ARC-milestones"
+    ],
+    "edu_0400_kacst_ceer_graphene_ref": [
+      "إعلان الجهة البحثية",
+      "https://kacst.gov.sa/ar/news-details/kacst-ceer"
+    ],
+    "edu_0400_kacst_chip_fabrication_ref": [
+      "إعلان الجهة البحثية",
+      "https://www.spa.gov.sa/fa/N2366783"
+    ],
+    "edu_0400_kacst_green_hydrogen_ref": [
+      "إعلان الجهة البحثية",
+      "https://kacst.gov.sa/ar/news-details/green-hydrogen"
+    ],
+    "edu_0400_kacst_solar_reliability_ref": [
+      "إعلان الجهة البحثية",
+      "https://kacst.gov.sa/ar/service-details/pv-solar-reliability"
+    ],
+    "edu_0400_kacst_water_community_ref": [
+      "إعلان الجهة البحثية",
+      "https://kacst.gov.sa/ar/news-details/water-technologies"
+    ],
+    "edu_0400_kfupm_neom_uhpc_ref": [
+      "إعلان الجهة البحثية",
+      "https://kfupm.edu.sa/research/our-research/research-impact/research-impact-details/engineered-uhpc-for-neom-mega-projects"
+    ],
+    "edu_0400_kfupm_novuscrete_aci_ref": [
+      "إعلان الجهة البحثية",
+      "https://ri.kfupm.edu.sa/irc-cbm/news/news-details/novuscrete-secures-first-place-at-aci-awards-2026"
+    ],
+    "edu_0400_kfupm_passive_water_sampler_ref": [
+      "إعلان الجهة البحثية",
+      "https://ri.kfupm.edu.sa/research-highlights/empowering-sustainability"
+    ],
+    "edu_0400_kfupm_solar_cooling_desal_ref": [
+      "إعلان الجهة البحثية",
+      "https://ri.kfupm.edu.sa/irc-ses/news-events/news/news-detail/establishment-of-a-dual-functional-zero-carbon-footprint-cooling-and-desalination-r-d-platform"
+    ],
+    "edu_0400_kfupm_waste_block_ref": [
+      "إعلان الجهة البحثية",
+      "https://kfupm.edu.sa/research/our-research/research-impact/research-impact-details/Turning-Plastic-Waste-into-Building-Blocks"
+    ],
+    "edu_0400_ksu_freeze_desalination_ref": [
+      "إعلان الجهة البحثية",
+      "https://news.ksu.edu.sa/index.php/en/node/145158"
+    ],
+    "edu_0400_ksu_membrane_distillation_prototype_ref": [
+      "إعلان الجهة البحثية",
+      "https://faculty.ksu.edu.sa/en/maijaz/announcement/444083"
+    ],
+    "edu_0400_ksu_solar_geothermal_desal_ref": [
+      "إعلان الجهة البحثية",
+      "https://set.ksu.edu.sa/en/solar-geo-desal"
+    ],
+    "geo_albatin_crossborder_fan_model_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://www.sciencedirect.com/science/article/abs/pii/003707389500011V"
+    ],
+    "geo_alqarah_kutman_pediment_alluvium_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://pubs.usgs.gov/unnumbered/70251230/report.pdf#page=42"
+    ],
+    "geo_bih_relative_age_desert_pavement_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://www.sciencedirect.com/science/article/pii/S0169555X00000490"
+    ],
+    "geo_emirates_ne_rubkhali_gravel_dune_age_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://www.sciencedirect.com/science/article/pii/S1040618212033812"
+    ],
+    "geo_hafit_wadi_dune_surroundings_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://era.ed.ac.uk/server/api/core/bitstreams/4190ceed-06b4-4605-8b81-a4ac176a45a5/content#page=53"
+    ],
+    "geo_midyan_wajh_fan_proximal_distal_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://www.sciencedirect.com/science/article/pii/S0264817224003453"
+    ],
+    "geo_musandam_bih_fan_settings_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://doi.org/10.1144/GSL.SP.2005.251.01.07"
+    ],
+    "geo_oman_adam_alluvial_fan_dates_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0169555X09001536"
+    ],
+    "geo_oman_fan_forebulge_model_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://www.sciencedirect.com/science/article/pii/S0037073802001264"
+    ],
+    "geo_oman_quriyat_fan_surface_uplift_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023GC011054"
+    ],
+    "geo_oman_sharsah_terrace_contraction_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0277379116302797"
+    ],
+    "geo_qassim_sarah_glacial_paleovalleys_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://www.sciencedirect.com/science/article/pii/S0016787805800513"
+    ],
+    "geo_shaqran_terrace_gravel_ref": [
+      "البحث الأصلي أو المسح الجيولوجي المنشور",
+      "https://pubs.usgs.gov/of/1982/0610/plate-1.pdf#page=1"
+    ],
+    "hist_civic_abana_library_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2739729"
+    ],
+    "hist_civic_buraydah_drainage_2025_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2435119"
+    ],
+    "hist_civic_hail_health_hq_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1857103"
+    ],
+    "hist_civic_hail_water_2024_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2142206"
+    ],
+    "hist_civic_qassim_jubail_buraydah_contract_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2274460"
+    ],
+    "hist_civic_rafha_100bed_maternity_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2304462"
+    ],
+    "hist_civic_riyadh_fenaa_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/w1827536"
+    ],
+    "hist_civic_sakaka_central_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/2386174"
+    ],
+    "hist_civic_sakaka_cultural_center_surrounds_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2130747"
+    ],
+    "hist_civic_sakaka_elite_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2370699"
+    ],
+    "hist_civic_sakaka_haddaj_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/2397944"
+    ],
+    "hist_civic_sakaka_three_parks_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2725269"
+    ],
+    "hist_civic_shamli_medical_tower_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1699470"
+    ],
+    "hist_object_key_bag_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/khalili-collection-hajj-and-the-arts-of-pilgrimage-bag-for-the-key-of-the-kabah-txt135/"
+    ],
+    "hist_object_laris_futuh_ref": [
+      "متحف المتروبوليتان",
+      "https://www.metmuseum.org/art/collection/search/448692"
+    ],
+    "hist_object_mahmal_camel_ref": [
+      "متحف المتروبوليتان",
+      "https://www.metmuseum.org/art/collection/search/948931"
+    ],
+    "hist_object_medallion_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/khalili-collection-hajj-and-the-arts-of-pilgrimage-a-unique-medallion-with-views-of-mecca-and-medina-av1/"
+    ],
+    "hist_object_minaret_curtain_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/khalili-collection-hajj-and-the-arts-of-pilgrimage-curtain-for-the-door-of-the-main-minaret-at-the-prophets-mosque-txt256/"
+    ],
+    "hist_object_mini_sitarah_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/scaled-down-model-of-a-sitarah-for-the-door-of-the-kabah-txt-154/"
+    ],
+    "hist_object_pilgrimage_scroll_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/khalili-collection-hajj-and-the-arts-of-pilgrimage-three-sections-from-a-pilgrimage-scroll-mss745/"
+    ],
+    "hist_object_prophet_mihrab_textile_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/khalili-collection-hajj-and-the-arts-of-pilgrimage-curtain-from-the-prophets-mosque-at-medina-txt333/"
+    ],
+    "hist_object_proxy_print_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/printed-certificate-of-hajj-by-proxy-with-original-metal-container-arc-ct-61/"
+    ],
+    "hist_object_qibla_instrument_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/dairal-al-muaddil-with-a-depiction-of-the-kabah-sci49/"
+    ],
+    "hist_object_rain_spout_script_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/khalili-collection-hajj-and-the-arts-of-pilgrimage-presentation-drawing-of-an-incription-recording-a-restoration-of-the-rain-spout-of-the-kabah-cal300/"
+    ],
+    "hist_object_rawdah_curtain_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/sitarah-for-the-rawdah-of-the-prophets-mosque-in-medina-txt-443/"
+    ],
+    "hist_object_reispass_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/permit-for-travelling-to-mecca-arc-mx-704/"
+    ],
+    "hist_object_ribaat_quran_ref": [
+      "متحف المتروبوليتان",
+      "https://www.metmuseum.org/art/collection/search/454664"
+    ],
+    "hist_object_tawassul_curtain_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/sitarah-for-the-bab-al-tawassul-in-the-prophets-mosque-txt-348/"
+    ],
+    "hist_object_tawbah_sitara_ref": [
+      "متحف المتروبوليتان",
+      "https://www.metmuseum.org/art/collection/search/456947"
+    ],
+    "hist_object_waqf_claims_ref": [
+      "مكتبة قطر الرقمية، سجلات المكتبة البريطانية",
+      "https://www.qdl.qa/en/archive/81055/vdc_100000000555.0x000279"
+    ],
+    "hist_object_zamzam_flask_ref": [
+      "مجموعة الخليلي",
+      "https://khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/khalili-collection-hajj-and-the-arts-of-pilgrimage-an-imperial-pilgrims-water-flask-mxd366/"
+    ],
+    "nat_bishah_upper_basin_soil_vegetation_survey_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://hull-repository.worktribe.com/index.php/output/4214313/an-assessment-of-the-relationships-between-the-surface-soil-properties-and-components-of-slope-and-vegetation-in-the-upper-wadi-bishah-basin-saudi-arabia"
+    ],
+    "nat_jazan_khulab_vascular_flora_inventory_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://www.journalijpss.com/index.php/IJPSS/article/view/259"
+    ],
+    "nat_kuwait_1982_desert_quadrat_types_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://www.sciencedirect.com/science/article/abs/pii/S014019631831543X"
+    ],
+    "nat_kuwait_grazed_protected_desert_flora_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/3364"
+    ],
+    "nat_kuwait_jalzour_wadi_geomorphic_soil_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://jms.imde.ac.cn/article/doi/10.1007/s11629-019-5538-0"
+    ],
+    "nat_oman_akhdar_elevation_grazing_vegetation_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://www.sciencedirect.com/science/article/pii/S014019630900144X"
+    ],
+    "nat_oman_saiq_rangeland_assessment_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://nieindia.org/Journal/index.php/ijees/article/view/3301"
+    ],
+    "nat_oman_umm_samim_inland_sabkha_flora_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0140196312001760"
+    ],
+    "nat_qassim_rummah_plant_cover_survey_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://www.interesjournals.org/articles/floristic-and-ecological-studies-on-the-plant-cover-ofwadi-al-rummah-qassim-region-saudi-arabia.pdf#page=1"
+    ],
+    "nat_riyadh_altwiqi_watershed_plant_clusters_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://www.sciencedirect.com/science/article/pii/S0341816212001038"
+    ],
+    "nat_taif_sudyrah_canopy_grazing_comparison_ref": [
+      "الدراسة الميدانية الأصلية",
+      "https://pubmed.ncbi.nlm.nih.gov/31762619/"
+    ]
+  }
+}

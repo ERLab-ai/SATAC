@@ -1,0 +1,103 @@
+{
+  "format": "satac-traditional-resource-concepts-v1",
+  "checked": "2026-12-08",
+  "base_commit": "e395aa6454a17a0a2aed30aa2946f0ad04b5d43e",
+  "sources": {
+    "dams": {
+      "title": "Water Management in Saudi Arabia: The Ancient Dams — Saudi Arabia, UNESCO Tentative List 6637",
+      "url": "https://whc.unesco.org/en/tentativelists/6637/",
+      "doi": null,
+      "published": "2023-01-23; tentative list submission",
+      "locator": "Description; Sadd Al-Bint; Sadd Al-Hasid; Sadd Al-‘Aqrab",
+      "access": "public HTML read; State Party description, not World Heritage inscription or independent engineering survey"
+    },
+    "hegra": {
+      "title": "Hegra Archaeological Site (al-Hijr / Madā’in Ṣāliḥ) — UNESCO World Heritage Centre 1293",
+      "url": "https://whc.unesco.org/en/list/1293",
+      "doi": null,
+      "published": "inscribed 2008; public statement of outstanding universal value",
+      "locator": "Outstanding Universal Value; Criterion (iii)",
+      "access": "public HTML read; no original well inventory or hydraulic measurements reviewed"
+    },
+    "forest": {
+      "title": "H. A. El Atta and I. M. Aref — The effect of terracing on rainwater harvesting, regeneration and growth of Juniperusus procera Hochst. ex Endlicher on the Sarawat mountains in south western Saudi Arabia",
+      "url": "https://academicjournals.org/journal/IJBC/article-abstract/33C7B963055",
+      "doi": "10.5897/IJBC.9000134",
+      "published": "2009-09-30; International Journal of Biodiversity and Conservation 1(5), pp. 119–128",
+      "locator": "Abstract; Publication Info",
+      "access": "publisher HTML abstract read 2026-12-08; CC BY 4.0; earlier PDF extracted text checked but screenshots failed; no figures imported"
+    },
+    "rijal": {
+      "title": "Rijal Almaa Heritage Village in Assir Region — Saudi Arabia, UNESCO Tentative List 6030",
+      "url": "https://whc.unesco.org/en/tentativelists/6030",
+      "doi": null,
+      "published": "2015-04-08; tentative list submission",
+      "locator": "Description; Architecture of Rijal Almaa; Authenticity",
+      "access": "public HTML read; State Party description; no building survey or image imported"
+    }
+  },
+  "entities": [
+    {
+      "key": "bint-dam-field-water-channels",
+      "kind": "Concept",
+      "name": "قنوات نقل مياه سد البنت إلى الحقول",
+      "article": "dam_bint",
+      "section": "الري",
+      "source": "dams",
+      "locator": "Sadd Al-Bint; water channels to fields; partially unstudied hydraulic system",
+      "note": "يصف ملف الترشيح السعودي قنوات تنقل الماء من السد إلى الحقول، ويذكر أن المنظومة لم تستكمل دراستها وتنقيبها. لا يُحسم تاريخ القنوات أو مساراتها أو مقاطعها أو معدل تدفقها."
+    },
+    {
+      "key": "hasid-twin-dam-retention-system",
+      "kind": "Concept",
+      "name": "منظومة السدين في الحصيد",
+      "article": "dam_hasid",
+      "section": "استمرارية الهندسة",
+      "source": "dams",
+      "locator": "Sadd Al-Hasid; twin system of water retention",
+      "note": "يصف الملف سدين منفصلين يشكلان حوضًا لحجز المياه لأغراض الري، ويذكر تدعيم السد الشمالي بالخرسانة في سبعينيات القرن العشرين. لا يؤرخ النظام بيقين، ولا يثبت صلاحيته الراهنة للزراعة أو سعة تخزينه."
+    },
+    {
+      "key": "aqrab-dam-dry-stone-central-channel",
+      "kind": "Concept",
+      "name": "القناة المركزية الحجرية في سد العقرب",
+      "article": "dam_aqrab",
+      "section": "تقنيات البناء",
+      "source": "dams",
+      "locator": "Sadd Al-‘Aqrab; central water channel; dry-laid slabs",
+      "note": "يصف الملف قناة وسطية أرضيتها من أحجار مستوية تشكل أربع درجات، ووضعت بلا مونة. هذا وصف للتقنية التاريخية لا مخطط هندسي أو تقييم سلامة إنشائية، ولا يثبت اتصال القناة بمنشأة أخرى."
+    },
+    {
+      "key": "hegra-rock-cut-agricultural-wells",
+      "kind": "Concept",
+      "name": "حفر آبار الحجر في الصخور",
+      "article": "hegra_wells",
+      "section": "المشهد",
+      "source": "hegra",
+      "locator": "Outstanding Universal Value; Criterion (iii); wells sunk into rock",
+      "note": "يذكر بيان القيمة العالمية أن عددًا كبيرًا من الآبار الاصطناعية في الحجر حفر في أرض صخرية، ويربطها بالتقنيات الزراعية النبطية. لا يحدد السجل عددًا أو عمقًا أو إنتاجية لبئر محددة ولا يثبت حالة تشغيلها اليوم."
+    },
+    {
+      "key": "sarawat-maintained-terraces-rainwater-harvesting",
+      "kind": "Concept",
+      "name": "صيانة مدرجات السروات وحصاد الأمطار",
+      "article": "sarawat_terrace_hydrology",
+      "section": "الماء",
+      "source": "forest",
+      "locator": "Abstract; study plots in four forests; maintained versus abandoned terraces",
+      "note": "قارنت دراسة 2009 أربع غابات في أبها والنماص، اثنتين بمدرجات مصانة واثنتين بمدرجات متضررة أو مهجورة. سجل الباحثان فقد تربة وجريانًا سطحيًا أكبر ونفاذية أقل في المواقع المهجورة. النتيجة مقيدة بتصميم الدراسة ومواقعها الغابية، ولا تعني قياس كل مدرج زراعي أو ضمان أثر مماثل في كل موقع."
+    },
+    {
+      "key": "rijal-almaa-multistorey-local-materials",
+      "kind": "Concept",
+      "name": "البناء متعدد الطوابق بالحجر والطين والخشب في رجال ألمع",
+      "article": "rijal_almaa_local",
+      "section": "العمارة",
+      "source": "rijal",
+      "locator": "Description; Architecture of Rijal Almaa; local use of materials",
+      "note": "يصف ملف الترشيح السعودي مباني متعددة الطوابق تستخدم الحجر والطين والخشب. يسجل المفهوم تنوع المواد مع التنظيم الرأسي للعمران؛ لا يحدد الوظيفة الإنشائية لكل مادة أو أداءها الحراري أو تأريخ مبنى بعينه، ولا يفترض أن المباني جميعها متجانسة."
+    }
+  ],
+  "scope": "Historical techniques and bounded reported environmental findings; no new places, geometries, routes, operational design or production publication.",
+  "publication_decision": null
+}

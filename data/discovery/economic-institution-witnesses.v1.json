@@ -1,0 +1,93 @@
+{
+  "format": "satac-economic-institution-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "96ef38c20e04281d9c46a43d69d152efc19bdeb9",
+  "sources": {
+    "lorimer": {
+      "title": "J. G. Lorimer — Gazetteer of the Persian Gulf, Oman and Central Arabia, Vol. I, Historical, Parts IA & IB (1915)",
+      "url": "https://www.qdl.qa/en/archive/81055/vdc_100023575946.0x00008a",
+      "doi": null,
+      "published": "1915",
+      "locator": "IOR/L/PS/20/C91/1; printed p. 982; image 1137/1782; Chapter VI History of Hasa",
+      "access": "public archival automatic transcription read; facsimile not inspected; retrospective colonial account; no text excerpts or images imported"
+    },
+    "chamber": {
+      "title": "Jeddah Chamber — About the Chamber",
+      "url": "https://www.jcci.org.sa/en/aboutthechamber",
+      "doi": null,
+      "published": "undated institutional page",
+      "locator": "About the Chamber; first paragraph",
+      "access": "public official institutional text read; original royal decree not reviewed"
+    },
+    "magazine": {
+      "title": "Jeddah Chamber — Saudipedia",
+      "url": "https://saudipedia.com/en/jeddah-chamber",
+      "doi": null,
+      "published": "2021-02-11",
+      "locator": "History and pioneering of Jeddah Chamber; first paragraph",
+      "access": "public institutional encyclopedia read; chamber's indexed timeline corroborates 1948; first issue not inspected"
+    },
+    "sama": {
+      "title": "Saudi Central Bank — Pilgrims Receipts",
+      "url": "https://www.sama.gov.sa/en-US/Currency/Pages/Pilgriams.aspx",
+      "doi": null,
+      "published": "undated institutional catalogue; page copyright 2025",
+      "locator": "Overview; Pilgrims' Receipt – Ten Riyals Denomination; 1372 AH (1953 CE)",
+      "access": "public official catalogue and inscription description read; no image or unique serial number imported"
+    }
+  },
+  "entities": [
+    {
+      "key": "darin-harbour-dues-1882",
+      "kind": "Concept",
+      "name": "رسوم المرفأ في دارين سنة 1882م",
+      "article": "darin_port",
+      "section": "السلع والأسواق",
+      "source": "lorimer",
+      "locator": "p. 982; fiscal administration of Hasa; paragraph dated 1882; harbour dues at Darin",
+      "note": "يورد لوريمر بدء تحصيل رسوم المرفأ في دارين في مطلع 1882 من السفن الداخلة إلى ميناء القطيف أو الخارجة منه. هذه رواية تاريخية من دليل منشور سنة 1915، لا نص تشريع أصلي. لا يحدد السجل قيمة الرسم أو طريقة احتسابه أو استمرار النظام بعد الفترة المذكورة."
+    },
+    {
+      "key": "qatif-export-date-tax-dispute",
+      "kind": "Concept",
+      "name": "الخلاف حول ضريبة التمور المصدرة من القطيف",
+      "article": "darin_port",
+      "section": "السلع والأسواق",
+      "source": "lorimer",
+      "locator": "p. 982; fiscal administration of Hasa; paragraph beginning Throughout a struggle; tax upon dates for export",
+      "note": "يصف الدليل خلافًا في القطيف بين التجار وجباة الإيرادات بشأن رفع ضريبة التمور المخصصة للتصدير ومطالبتهم بمتأخرات موسمين سابقين، ويذكر التوجه إلى البصرة والهجرة إلى البحرين في سياق الخلاف. هذا سياق اقتصادي إقليمي لمقال دارين، لا إثبات لوقوع النزاع في دارين أو انتقال كل صادرات التمور عبرها. لا تعيين لقيمة الضريبة أو عدد التجار."
+    },
+    {
+      "key": "jeddah-chamber-commerce",
+      "kind": "Institution",
+      "name": "غرفة جدة",
+      "article": "jeddah_chamber_history",
+      "section": "الوظيفة",
+      "source": "chamber",
+      "locator": "About the Chamber; founding by Royal decree in 1365 H – 1946",
+      "note": "يذكر الموقع الرسمي للغرفة تأسيسها بمرسوم ملكي سنة 1365هـ/1946م، ويصف دورها في خدمة مصالح منتسبي قطاع الأعمال. تاريخ التأسيس من الوصف المؤسسي؛ لم يُراجع أصل المرسوم ولا يفترض السجل استمرار الهيكل الإداري المعاصر دون تغير منذ التأسيس."
+    },
+    {
+      "key": "jeddah-chamber-al-tijara-periodical",
+      "kind": "Work",
+      "name": "مجلة التجارة الصادرة عن غرفة جدة",
+      "article": "jeddah_chamber_history",
+      "section": "السياق",
+      "source": "magazine",
+      "locator": "History and pioneering of Jeddah Chamber; 1948 Commerce Magazine",
+      "note": "تذكر سعوديبيديا إصدار الغرفة مجلة التجارة سنة 1948 للتواصل مع منتسبيها، وهو ما يورده أيضًا تاريخ الغرفة المفهرس. السجل للعمل الدوري ككل لا لعدد منفرد أو نسخة مادية. لم يُفحص العدد الأول ولا يُحسم تاريخ تغير التسمية أو دورية الصدور في كل فترة."
+    },
+    {
+      "key": "sama-pilgrim-receipt-ten-riyals-1372",
+      "kind": "Concept",
+      "name": "إيصال الحجاج من فئة عشرة ريالات — إصدار 1372هـ",
+      "article": "saudi_currency",
+      "section": "إيصالات الحجاج",
+      "source": "sama",
+      "locator": "Pilgrims' Receipt – Ten Riyals Denomination; 1372 AH (1953 CE); Front and Reverse",
+      "note": "يفهرس البنك المركزي إصدار عشرة ريالات سنة 1372هـ/1953م، ويشرح أن الإيصالات مضمونة بالريالات الفضية وأن النص يشير إلى احتفاظ المؤسسة بقيمتها في خزائن جدة وإمكان استردادها. ترد العربية والتركية والأردية والفارسية والملاوية والإنجليزية على الإصدار. السجل لفئة إصدار نقدي لا لورقة ذات رقم تسلسلي محدد، ولا يساوي بينها وبين جميع الإصدارات الورقية اللاحقة."
+    }
+  ],
+  "scope": "Saudi-reference economic institutions, publication, fiscal practices and monetary instrument type; no geometry, route, precise entity dating, or production decision",
+  "publication_decision": null
+}

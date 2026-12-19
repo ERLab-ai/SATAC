@@ -89,6 +89,152 @@ def stage(conn):
         return {"format":"satac-initial-proposal-v1","version_ids":[str(x) for x in ids],
                 "projection_sha256":digest_projection(conn,ids)}
 
+def stage_encyclopedia_growth(conn, batch):
+    """Stage a content batch using the existing importer, not the initial release."""
+    from pipelines.article_catalog import ROOT as ARTICLE_ROOT, iter_catalog
+    from pipelines.import_natural_history import load_collection, stage_collection
+    batches = {"early_islam_people_events_places.v1.json": 77,
+               "saudi_built_heritage.v1.json": 41,
+               "saudi_local_geography.v1.json": 80,
+               "arabian_literature_learning.v1.json": 66,
+               "arabian_tribes_markets_polities.v1.json": 73,
+               "saudi_biodiversity_species.v1.json": 88,
+               "saudi_geology_minerals_fossils.v1.json": 92,
+               "saudi_protected_landscapes.v1.json": 16,
+               "saudi_crafts_tools_materials.v1.json": 32,
+               "saudi_agriculture_tools_irrigation_harvest.v1.json": 32,
+               "saudi_coastal_fisheries_navigation.v1.json": 32,
+               "saudi_archaeology_inscriptions_surveys.v1.json": 32,
+               "satac_multilane_013_001.v1.json": 50,
+               "satac_multilane_013_002.v1.json": 107,
+               "satac_multilane_013_003.v1.json": 18,
+               "satac_multilane_013_004.v1.json": 30,
+               "satac_multilane_013_005.v1.json": 40,
+               "satac_multilane_013_006.v1.json": 12,
+               "satac_multilane_013_007.v1.json": 6,
+               "satac_multilane_013_008.v1.json": 29,
+               "satac_multilane_013_009.v1.json": 36,
+               "satac_multilane_013_010.v1.json": 52,
+               "satac_multilane_013_011.v1.json": 24,
+               "satac_multilane_013_012.v1.json": 10,
+               "satac_multilane_013_013.v1.json": 17,
+               "satac_multilane_013_014.v1.json": 12,
+               "satac_multilane_013_015.v1.json": 11,
+               "satac_multilane_013_016.v1.json": 10,
+               "satac_multilane_013_017.v1.json": 10,
+               "satac_multilane_013_018.v1.json": 8,
+               "satac_multilane_013_019.v1.json": 8,
+               "satac_multilane_013_020.v1.json": 11,
+               "satac_multilane_013_021.v1.json": 9,
+               "satac_multilane_013_022.v1.json": 7,
+               "satac_multilane_013_023.v1.json": 11,
+               "satac_multilane_013_024.v1.json": 14,
+               "satac_multilane_013_025.v1.json": 16,
+               "satac_multilane_013_026.v1.json": 19,
+               "satac_multilane_013_027.v1.json": 21,
+               "satac_multilane_013_028.v1.json": 23,
+               "satac_multilane_013_029.v1.json": 20,
+               "satac_multilane_013_030.v1.json": 16,
+               "satac_multilane_013_031.v1.json": 17,
+               "satac_multilane_013_032.v1.json": 35,
+               "satac_multilane_013_033.v1.json": 56,
+               "satac_multilane_013_034.v1.json": 62,
+               "satac_multilane_013_035.v1.json": 57,
+               "satac_multilane_013_036.v1.json": 61,
+               "satac_multilane_013_037.v1.json": 60,
+               "satac_multilane_013_038.v1.json": 68,
+               "satac_multilane_013_039.v1.json": 65,
+               "satac_multilane_013_040.v1.json": 64,
+               "satac_multilane_013_041.v1.json": 62,
+               "satac_multilane_013_042.v1.json": 62,
+               "satac_multilane_013_043.v1.json": 53,
+               "satac_multilane_013_044.v1.json": 54,
+               "satac_multilane_013_045.v1.json": 53,
+               "satac_multilane_013_046.v1.json": 52,
+               "satac_multilane_013_047.v1.json": 56,
+               "satac_multilane_013_048.v1.json": 53,
+               "satac_multilane_013_049.v1.json": 55,
+               "satac_multilane_013_050.v1.json": 56,
+               "satac_multilane_013_051.v1.json": 58,
+               "satac_multilane_013_052.v1.json": 61,
+               "satac_multilane_013_053.v1.json": 58,
+               "satac_multilane_013_054.v1.json": 61,
+               "satac_multilane_013_055.v1.json": 55,
+               "satac_multilane_013_056.v1.json": 56,
+               "satac_multilane_013_057.v1.json": 53,
+               "satac_multilane_013_058.v1.json": 57,
+               "satac_multilane_013_059.v1.json": 56,
+               "satac_multilane_013_060.v1.json": 51,
+               "satac_multilane_013_061.v1.json": 51,
+               "satac_multilane_013_062.v1.json": 52,
+               "satac_multilane_013_063.v1.json": 55,
+               "satac_multilane_013_064.v1.json": 51,
+               "satac_multilane_013_065.v1.json": 48,
+               "satac_multilane_013_066.v1.json": 49,
+               "satac_multilane_013_067.v1.json": 50,
+               "satac_multilane_013_068.v1.json": 52,
+               "satac_multilane_013_069.v1.json": 39,
+               "satac_multilane_013_070.v1.json": 60,
+               "satac_multilane_013_071.v1.json": 58,
+               "satac_multilane_013_072.v1.json": 58,
+               "satac_multilane_013_073.v1.json": 48,
+               "satac_multilane_013_074.v1.json": 46,
+               "satac_multilane_013_075.v1.json": 50,
+               "satac_multilane_013_076.v1.json": 54,
+               "satac_multilane_013_077.v1.json": 52,
+               "satac_multilane_013_078.v1.json": 57,
+               "satac_multilane_013_079.v1.json": 58,
+               "satac_multilane_013_080.v1.json": 61,
+               "satac_multilane_013_081.v1.json": 55,
+               "satac_multilane_013_082.v1.json": 62,
+               "satac_multilane_013_083.v1.json": 59,
+               "satac_multilane_013_084.v1.json": 58,
+               "satac_multilane_013_085.v1.json": 56,
+               "satac_multilane_013_086.v1.json": 56,
+               "satac_multilane_013_087.v1.json": 61,
+               "satac_multilane_013_088.v1.json": 61,
+               "satac_multilane_013_089.v1.json": 55,
+               "satac_multilane_013_090.v1.json": 54,
+               "satac_multilane_013_091.v1.json": 57,
+               "satac_multilane_013_092.v1.json": 58,
+               "satac_multilane_013_093.v1.json": 60,
+               "satac_multilane_013_094.v1.json": 94,
+               "satac_multilane_013_095.v1.json": 86,
+               "satac_multilane_013_096.v1.json": 79,
+               "satac_multilane_013_097.v1.json": 79,
+               "satac_multilane_013_098.v1.json": 67,
+               "satac_multilane_013_099.v1.json": 82,
+               "satac_multilane_013_100.v1.json": 81,
+               "satac_multilane_013_101.v1.json": 91,
+               "satac_multilane_013_102.v1.json": 82,
+               "satac_multilane_013_103.v1.json": 76,
+               "satac_multilane_013_104.v1.json": 80,
+               "satac_multilane_013_105.v1.json": 83,
+               "satac_multilane_013_106.v1.json": 74,
+               "satac_multilane_013_107.v1.json": 71,
+               "satac_multilane_013_108.v1.json": 65,
+               "satac_multilane_013_109.v1.json": 51,
+               "satac_multilane_013_110.v1.json": 58,
+               "satac_multilane_013_111.v1.json": 62,
+               "satac_multilane_013_112.v1.json": 47,
+               "satac_multilane_013_113.v1.json": 49,
+               "satac_multilane_013_114.v1.json": 48}
+    if batch not in batches:
+        raise ValueError("unknown encyclopedia batch")
+    prior = {a["id"] for _, _, rows in iter_catalog() for a in rows}
+    for name, count in batches.items():
+        data = load_collection(ARTICLE_ROOT / name, count, prior)
+        if name == batch:
+            namespace = name.removesuffix(".json")
+            versions = stage_collection(conn, data, "encyclopedia:"+namespace,
+                                        "encyclopedia-editorial:"+namespace,
+                                        "encyclopedia-evidence:"+namespace)
+            return {"batch":name,"articles":len(versions),
+                    "version_ids":[str(v) for v in versions],"publication_decision":None}
+        prior.update(row["article"]["id"] for row in data["articles"])
+    raise ValueError("unknown encyclopedia batch")
+
+
 def publish_initial(conn,args):
     raw=sys.stdin.buffer.read(2_000_001)
     if len(raw)>2_000_000 or hashlib.sha256(raw).hexdigest()!=args.manifest_sha256:
@@ -123,6 +269,8 @@ def main():
     sub=p.add_subparsers(dest="command",required=True)
     sub.add_parser("migrate")
     sub.add_parser("stage")
+    growth=sub.add_parser("stage-encyclopedia",help="Stage one encyclopedia growth batch")
+    growth.add_argument("--batch",required=True)
     for command in ("stage-geonames","propose-geonames-release","publish-geonames-release"):
         geo=sub.add_parser(command)
         geo.add_argument("--archive-dir",required=True,type=Path)
@@ -214,6 +362,7 @@ def main():
             result=run(conn,a)
         elif a.command=="migrate":result=migrate(conn)
         elif a.command=="stage":result=stage(conn)
+        elif a.command=="stage-encyclopedia":result=stage_encyclopedia_growth(conn,a.batch)
         elif a.command=="publish-initial":result=publish_initial(conn,a)
         elif a.command=="propose-enrichment-release":
             from ops.enrichment_release import prepare

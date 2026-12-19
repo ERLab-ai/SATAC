@@ -4,9 +4,7 @@ import json
 import os
 from uuid import UUID
 
-from pipelines.h3_domestic_discovery import MANIFESTS, history, replay
-
-EXTERNAL_MANIFEST = MANIFESTS[0].with_name('h3-external-kufa-san-francisco.v1.json')
+from pipelines.h3_domestic_discovery import MANIFESTS, EXTERNAL_MANIFEST, history, replay
 from pipelines.stage_h3_bukhara_enrichment import _stage_preview, payload
 from pipelines.article_catalog import iter_catalog
 

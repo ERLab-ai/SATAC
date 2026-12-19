@@ -1,0 +1,82 @@
+{
+  "format": "satac-natural-history-witnesses-v1",
+  "checked": "2026-12-09",
+  "base_commit": "36742668424f3292dc695cb7d1f78ab32b779ca6",
+  "sources": {
+    "platform": {
+      "title": "Powers et al. — Geology of the Arabian Peninsula: Sedimentary geology of Saudi Arabia",
+      "url": "https://pubs.usgs.gov/publication/pp560D",
+      "doi": "10.3133/pp560D",
+      "published": "1966; USGS Professional Paper 560-D",
+      "locator": "Abstract; paragraph on the Jurassic System and cyclic deposits in the Arab Formation",
+      "access": "Catalog URL could not be opened; matching USGS institutional HTML abstract read at https://www.usgs.gov/publications/geology-arabian-peninsula-sedimentary-geology-saudi-arabia; no PDF, plates, borehole logs or raw data examined"
+    },
+    "crust": {
+      "title": "Blanchette et al. — Thickness of the Saudi Arabian crust",
+      "url": "https://www.usgs.gov/publications/thickness-saudi-arabian-crust",
+      "doi": "10.3133/pp1862M",
+      "published": "2023-12-29; USGS Professional Paper 1862-M",
+      "locator": "Abstract; receiver functions, regional mean thicknesses and statistical comparison",
+      "access": "Public USGS HTML abstract and metadata read; no report PDF, station-level data or processing reproduced"
+    },
+    "green": {
+      "title": "Groucutt et al. — Multiple hominin dispersals into Southwest Asia over the past 400,000 years",
+      "url": "https://doi.org/10.1038/s41586-021-03863-y",
+      "doi": "10.1038/s41586-021-03863-y",
+      "published": "2021-09-01; Nature 597, 376–380",
+      "locator": "Abstract; Main, paragraphs on superimposed palaeolake sequences, sedimentary context and preservation",
+      "access": "Publisher open-access HTML abstract and selected Main paragraphs read; publisher page notes author correction in 2022, not independently examined; no supplementary data, images, coordinates, artefacts or dating measurements imported"
+    },
+    "dahna": {
+      "title": "Saudipedia — Al-Dahna Desert",
+      "url": "https://saudipedia.com/en/al-dahna-desert",
+      "published": "Displayed date 24/02/2021",
+      "locator": "Area of al-Dahna Desert; arched sandbar and connections to Great Nafud and Empty Quarter",
+      "access": "Public institutional HTML section and info box read; no original SGS mapping or spatial dataset examined"
+    }
+  },
+  "entities": [
+    {
+      "key": "arab-formation-late-jurassic-carbonate-evaporite-cycles-1966",
+      "kind": "Concept",
+      "name": "تعاقب الرواسب الكربوناتية والمتبخرات في تكوين العرب",
+      "article": "arabian_platform",
+      "section": "المصائد النفطية",
+      "source": "platform",
+      "locator": "Abstract; Jurassic System paragraph; cyclic anhydrite and calcarenite deposits of the Arab Formation",
+      "note": "يصف تقرير المسح الجيولوجي الأمريكي لعام 1966 تغير ظروف الترسيب في أواخر الجوراسي وتكون تتابعات دورية من الأنهيدريت والكالكارينيت في تكوين العرب، ويبرز أهمية أعضائه الكربوناتية المسامية نفطيًا. هذا شاهد طباقي من دراسة تاريخية؛ لا يحدد عمر كل طبقة أو كمية احتياطيات راهنة أو وجود مكمن في خلية بعينها. لم تفحص المقاطع أو الآبار الأصلية."
+    },
+    {
+      "key": "saudi-crust-receiver-function-regional-means-2023",
+      "kind": "Concept",
+      "name": "تقديرات سماكة القشرة الإقليمية باستخدام دوال استقبال الموجات الزلزالية",
+      "article": "red_sea_rift",
+      "section": "أثر التمدد في القشرة",
+      "source": "crust",
+      "locator": "Abstract; 154 stations; mean Moho depths of 29, 35, 37 and 38 km",
+      "note": "حللت الدراسة المشتركة المنشورة سنة 2023 دوال استقبال الموجات الزلزالية واستخرجت نتائج مفيدة من 154 محطة. أبلغت عن متوسط سماكة القشرة من السطح حتى حد موهو قدره 29 كم تحت السهل الساحلي للبحر الأحمر، و35 كم تحت الحرات، و37 كم تحت الدرع باستثناء الحرات، و38 كم تحت الرصيف. لم تجد فرقًا ذا دلالة إحصائية في السماكة الكلية بين الدرع والرصيف. هذه متوسطات عينة إقليمية وليست قياسات لكل خلية أو دليلًا على تغير السمك عبر الزمن."
+    },
+    {
+      "key": "nefud-superimposed-palaeolake-sedimentary-preservation-2021",
+      "kind": "Concept",
+      "name": "تعاقب رواسب البحيرات القديمة وحفظ الشواهد في النفود",
+      "article": "green_arabia",
+      "section": "قراءة رواسب البحيرات",
+      "source": "green",
+      "locator": "Main; paragraphs on stacked palaeolake deposits, fine-grained sediments and dune-mediated preservation",
+      "note": "تصف دراسة 2021 تتابعات بحيرية متراكبة في حوض بين الكثبان في النفود، يغلب عليها المارل الغني بالكربونات فوق الرمال. يربط المؤلفون دقة حبيبات الرواسب بظروف مائية منخفضة الطاقة، ويقترحون أن حركة الكثبان ساعدت على حفظ تتابعات منفصلة تضم أدوات حجرية وأحافير. لا تعني الرواسب استمرار البحيرة أو الإشغال دون انقطاع، ولا تحدد نوع صانع الأدوات أو طريق هجرة أو موضعًا دقيقًا. لم تفحص العينات أو بيانات التأريخ أو التصحيح اللاحق استقلالًا."
+    },
+    {
+      "key": "dahna-arched-sand-belt-connection-description",
+      "kind": "Concept",
+      "name": "الاتصال الرملي بين النفود الكبير والدهناء والربع الخالي",
+      "article": "dahna_geography",
+      "section": "الاتصال الجغرافي",
+      "source": "dahna",
+      "locator": "Area of al-Dahna Desert; 1,200-km arched sandbar",
+      "note": "تصف سعوديبيديا الدهناء بأنها نطاق رملي قوسي يبلغ طوله نحو 1200 كم، يتصل بالنفود الكبير شمالًا والربع الخالي جنوبًا. يمثل ذلك وصفًا جغرافيًا من مرجع ثانوي لا قياسًا مستقلًا للهندسة أو دليلًا على عمر الكثبان أو اتجاه انتقال الرمال أو وحدة المناخ عبر الماضي. لم تفحص خرائط المصدر الأصلية."
+    }
+  ],
+  "scope": "Four retained natural-history article contexts: sedimentary cycles, crustal structure, palaeolake preservation and modern desert connectivity as geomorphological context. No new geometry, cell-local observations, independent temporal extents, inferred migrations or publication decision.",
+  "publication_decision": null
+}

@@ -1,4 +1,5 @@
 import type {ReactNode} from 'react';
+import type {ArticleDetail} from './api';
 
 // Original explanatory diagrams. Facts and labels follow the corresponding
 // released article; diagrams are not surveys, reconstructions or scale maps.
@@ -79,7 +80,42 @@ const diagrams:Record<string,Item>={
  {label(160,190,'استجابة فنية وتقنية محلية',13)}
  </>}
 };
-export default function ArticleVisuals({id}:{id:string}){
+// These two editorial treatments are tied to the actual article sections returned
+// for this release. A corrected or missing passage must not leave an old visual.
+function ReadingVisual({article}:{article:ArticleDetail}){
+ const section=(title:string)=>article.sections.find(s=>s.title===title)?.text;
+ if(article.id==='mustatils_landscape'){
+  const architecture=section('مخطط معماري');
+  if(!architecture?.includes('تتميز أمثلة من المستطيلات بجدارين طويلين وبنيتين عند الطرفين،')||
+     !architecture.includes('ولا يكفي التشابه الهندسي لإثبات أنها جميعًا بنيت في فترة واحدة.'))return null;
+  return <figure data-testid="mustatil-reading-visual" className="topic-visual" style={{margin:'1rem 0',padding:12,border:'1px solid #aab5b7',borderRadius:10,background:'#f9f7f1',color:ink}}>
+   <h4>كيف نقرأ مخطط المستطيل؟</h4>
+   <svg role="img" aria-label="مخطط رمزي لجدارين طويلين وبنيتين عند الطرفين" viewBox="0 0 320 160" width="100%" style={{display:'block',maxHeight:220}}>
+    <rect x="37" y="44" width="246" height="72" fill={light}/>
+    <rect x="37" y="44" width="246" height="8" fill={earth} stroke={ink}/><rect x="37" y="108" width="246" height="8" fill={earth} stroke={ink}/>
+    <rect x="37" y="44" width="36" height="72" rx="2" fill={sand} stroke={ink}/><rect x="247" y="44" width="36" height="72" rx="2" fill={sand} stroke={ink}/>
+    {label(160,27,'جدار طويل')}{label(160,140,'جدار طويل')}
+    {label(55,83,'طرف',11)}{label(265,83,'طرف',11)}
+   </svg>
+   <figcaption>مخطط تعليمي مستند إلى وصف أمثلة في قسم «مخطط معماري»؛ ليس مسقطًا لمنشأة معينة أو قياسًا أو إعادة بناء أثرية.</figcaption>
+   <p>ولا يكفي التشابه الهندسي لإثبات أنها جميعًا بنيت في فترة واحدة.</p>
+  </figure>;
+ }
+ if(article.id==='early_arabic_writing'){
+  const inscription=section('نقش زهير'),material=section('المخطوط ومادة الكتابة');
+  if(!inscription?.includes('نقش زهير المؤرخ بسنة 24هـ')||
+     !material?.includes('يتعلق القياس بمادة الرق، لا بتاريخ نسخ النص على وجه القطع.'))return null;
+  return <section data-testid="writing-reading-visual" className="topic-visual" aria-label="مقارنة نوعي التأريخ">
+   <h3>ما الذي يؤرخه كل شاهد؟</h3>
+   <div className="note"><h4>نقش زهير · شاهد مؤرخ</h4><p>{inscription}</p></div>
+   <div className="note"><h4>المخطوط · تأريخ مادة الكتابة</h4><p>{material}</p></div>
+   <p className="muted">مقارنة في نوع التأريخ، لا سلسلة انتقال خطي أو إثبات تزامن النصين. التفاصيل والمراجع في المقال.</p>
+  </section>;
+ }
+ return null;
+}
+export default function ArticleVisuals({id,article}:{id:string;article?:ArticleDetail}){
+ if(article&&(id==='mustatils_landscape'||id==='early_arabic_writing'))return <ReadingVisual article={article}/>;
  const item=diagrams[id];
  if(!item)return null;
  return <figure data-testid="article-topic-visual" className="topic-visual" style={{margin:'1rem 0',padding:12,border:'1px solid #aab5b7',borderRadius:10,background:'#f9f7f1',color:ink}}>

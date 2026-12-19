@@ -1,0 +1,119 @@
+{
+  "format": "satac-traditional-craft-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "fc6ee3e3662ca16f6ec3f1ab27204ea6c7452e99",
+  "sources": {
+    "sadu": {
+      "title": "UNESCO — Decision 15.COM 8.B.4: Traditional weaving of Al Sadu",
+      "url": "https://ich.unesco.org/en/decisions/15.COM/8.B.4",
+      "doi": null,
+      "published": "2020; Saudi Arabia and Kuwait nomination 01586",
+      "locator": "indexed decision description; warp-faced plain weave on ground loom",
+      "access": "indexed decision text read; direct opening returned human-verification challenge; later 2025 extension 02158 separately indexed; no nomination PDF or images reviewed"
+    },
+    "bisht": {
+      "title": "Hasawi Bisht — Saudipedia",
+      "url": "https://saudipedia.com/en/hasawi-bisht",
+      "doi": null,
+      "published": "2022-08-19",
+      "locator": "Types of Hasawi Bisht; The handicraft of Hasawi Bisht",
+      "access": "public HTML read; institutional encyclopedia; no workshop or material testing"
+    },
+    "palm": {
+      "title": "صناعة الخوص في السعودية — سعوديبيديا",
+      "url": "https://saudipedia.com/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AE%D9%88%D8%B5-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "doi": null,
+      "published": "publication date not verified",
+      "locator": "أدوات صناعة الخوص؛ المسلة",
+      "access": "indexed Arabic text read; direct reopening failed; no original tool inventory"
+    },
+    "pottery": {
+      "title": "White Pottery Jar from the Dilmun Civilization — Saudipedia",
+      "url": "https://saudipedia.com/en/white-pottery-jar-from-the-dilmun-civilization",
+      "doi": null,
+      "published": "2023-09-21",
+      "locator": "opening paragraphs; inventory 1144; wheel-throwing and oxidizing atmosphere",
+      "access": "public HTML read; museum register and original excavation context not inspected"
+    },
+    "copper": {
+      "title": "الحرف اليدوية في منطقة مكة المكرمة — سعوديبيديا",
+      "url": "https://saudipedia.com/%D8%A7%D9%84%D8%AD%D8%B1%D9%81-%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%85%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%B1%D9%85%D8%A9",
+      "doi": null,
+      "published": "2025-01-21",
+      "locator": "حرفة النقش على النحاس في منطقة مكة المكرمة؛ الفقرة الثانية",
+      "access": "public Arabic HTML read; no workshop or original object inspected"
+    },
+    "ship": {
+      "title": "Al-Qallafah — Saudipedia",
+      "url": "https://saudipedia.com/en/al-qallafah",
+      "doi": null,
+      "published": "2023-09-04",
+      "locator": "Types of traditional ships; Indian teak and Ziziphus spina-christi",
+      "access": "public HTML read; no ship survey, wood analysis or original cited book reviewed"
+    }
+  },
+  "entities": [
+    {
+      "key": "sadu-warp-faced-plain-weave",
+      "kind": "Concept",
+      "name": "النسيج السدوي ذو السدى الظاهر",
+      "article": "sadu_weaving",
+      "section": "المواد والنسج",
+      "source": "sadu",
+      "locator": "Decision 15.COM 8.B.4; warp-faced plain weave on a ground loom",
+      "note": "يصف النص المفهرس لقرار 2020 النسيج السدوي بأنه نسيج سادة يغلب ظهور خيوط السدى على سطحه ويُنفذ على نول أرضي. هذا وصف تقني في ملف سعودي كويتي مشترك، ولا يحصر منشأ الحرفة أو يفترض تطابق جميع المنسوجات. لم تُراجع استمارة الترشيح الأصلية."
+    },
+    {
+      "key": "hasawi-bisht-zari-edge-embroidery",
+      "kind": "Concept",
+      "name": "التطريز بالزري في البشت الحساوي",
+      "article": "bisht_craft",
+      "section": "التطريز",
+      "source": "bisht",
+      "locator": "Types of Hasawi Bisht; metallic Zari threads on edges",
+      "note": "يصف المصدر زخرفة حواف البشت بخيوط معدنية تسمى الزري، مع تنوع الألوان واستعمال خيوط الحرير أيضًا. ولا يفترض السجل تركيبًا معدنيًا واحدًا أو أن كل زري من ذهب خالص أو منشأً واحدًا لكل الخيوط."
+    },
+    {
+      "key": "palm-frond-misalla-stitching-tool",
+      "kind": "Concept",
+      "name": "استعمال المسلة في صناعة الخوص",
+      "article": "palm_weaving",
+      "section": "المادة",
+      "source": "palm",
+      "locator": "أدوات صناعة الخوص؛ المسلة لخياطة السفيف والخصف",
+      "note": "يصف النص المفهرس المسلة بأنها إبرة حديدية طويلة وسميكة تستخدم في خياطة السفيف والخصف. السجل لنوع أداة ووظيفتها، لا لقطعة متحفية بعينها أو مواصفات إلزامية لجميع الأدوات. تعذر فتح الصفحة مباشرة."
+    },
+    {
+      "key": "tarut-white-pottery-jar-inventory-1144",
+      "kind": "Artifact",
+      "name": "الجرة الفخارية البيضاء من تاروت (1144)",
+      "article": "traditional_pottery",
+      "section": "بين الأثر والحرفة",
+      "source": "pottery",
+      "locator": "opening paragraphs; inventory 1144; wheel-throwing and oxidizing atmosphere",
+      "note": "يفهرس المصدر جرة من جزيرة تاروت برقم 1144 في المتحف الوطني بالرياض، ويصف تشكيلها بالدولاب وحرقها في جو مؤكسد. القطعة شاهد أثري لا إثبات لاستمرار التقنية نفسها دون انقطاع في الحرفة الحية. لم يُفحص سجل المتحف أو السياق الطبقي الأصلي، ولا يُنشأ ادعاء تأريخ مستقل."
+    },
+    {
+      "key": "makkah-copper-star-pattern-ornament",
+      "kind": "Concept",
+      "name": "الزخرفة النجمية في النقش على النحاس",
+      "article": "metal_engraving",
+      "section": "التصميم والتنفيذ",
+      "source": "copper",
+      "locator": "حرفة النقش على النحاس في منطقة مكة المكرمة؛ الترس واللوزات والكندات",
+      "note": "يصف المصدر تركيب الزخرفة النجمية من عنصر مركزي يسمى الترس، تحيط به وحدات اللوزات ثم الكندات، ويذكر اقتران الزخرفة الهندسية بالنباتية والخطية. الوصف لا يؤرخ قطعة معينة ولا يعمم هذا النمط على جميع المشغولات المعدنية."
+    },
+    {
+      "key": "eastern-qallafa-teak-and-sidr-wood",
+      "kind": "Concept",
+      "name": "استعمال الساج والسدر في القلافة",
+      "article": "qallafa_shipbuilding",
+      "section": "الخشب والبناء",
+      "source": "ship",
+      "locator": "Types of traditional ships; Indian teak and Ziziphus spina-christi wood",
+      "note": "يصف المصدر استعمال الساج الهندي مع بعض الأخشاب المحلية في أجزاء داخلية من السفن، ومنها خشب السدر. لا يحدد هذا الوصف نوع الخشب في كل سفينة أو مسار توريد محدد أو قياسات إنشائية أو صلاحية للإبحار."
+    }
+  ],
+  "scope": "Bounded craft techniques and an individually catalogued archaeological witness; no new geometry, route, dating claim, production specification or publication decision.",
+  "publication_decision": null
+}

@@ -1,0 +1,1690 @@
+{
+  "anchor_note": "علامات الخريطة للسياق العام، لا لمواقع أخذ العينات أو مباني المنشآت.",
+  "articles": [
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_abha_classroom_furniture_fit",
+        "keywords": "مطابقة مقاسات الأثاث لأبعاد الطلاب في مدارس أبها",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "ولم يلائم ارتفاع الطاولة 94٫1 في المئة من طلاب المرحلة المتوسطة و82٫3 في المئة من طلاب الثانوية في العينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_abha_classroom_furniture_fit_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "قارنت دراسة قياسات الأثاث المدرسي وأبعاد 879 طالبًا وطالبة في 12 مدرسة متوسطة وثانوية في أبها.",
+        "title": "مطابقة مقاسات الأثاث لأبعاد الطلاب في مدارس أبها"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_abha_school_energy_baseline",
+        "keywords": "معايرة نموذج طاقة مدرسة حكومية في أبها",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وقارنوا نتائج المحاكاة الشهرية ببيانات المدرسة لعامي 2017 و2018 للتحقق من مدلول النموذج قبل اختبار بدائل التصميم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_abha_school_energy_baseline_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "بنى الباحثون نموذجًا لمحاكاة استهلاك الطاقة في مدرسة حكومية بأبها وعايروه ببيانات استهلاكها الشهرية.",
+        "title": "معايرة نموذج طاقة مدرسة حكومية في أبها"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_dammam_educational_building_retrofit",
+        "keywords": "قياس الراحة الحرارية في مبنى تعليمي بالدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وكانت حرارة الهواء في معظم المساحات المقاسة دون نطاق الراحة المرجعي الذي استخدمته الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_dammam_educational_building_retrofit_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "قاس باحثون مؤشرات الراحة الحرارية في 15 مساحة بين قاعات تدريس واستوديوهات تصميم ومكاتب في مبنى تعليمي بالدمام.",
+        "title": "قياس الراحة الحرارية في مبنى تعليمي بالدمام"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_jeddah_classroom_co2_measurement",
+        "keywords": "قياس ثاني أكسيد الكربون داخل فصول ثانوية في جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وفي المتوسط تجاوز تركيز الغاز ألف جزء في المليون خلال 79 في المئة من وقت الطلاب داخل الفصول التي رصدتها الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_jeddah_classroom_co2_measurement_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "قاس باحثون تركيز ثاني أكسيد الكربون في 12 فصلًا بثلاث مدارس ثانوية حكومية في جدة تستخدم أنواعًا مختلفة من التكييف.",
+        "title": "قياس ثاني أكسيد الكربون داخل فصول ثانوية في جدة"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_najran_college_windows_daylight",
+        "keywords": "رصد الضوء والراحة الحرارية في كلية الهندسة بجامعة نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وربطت الدراسة قياسات ظروف الداخل باختلاف اتجاه النوافذ ومساحاتها لتقييم الإضاءة الطبيعية والراحة الحرارية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_najran_college_windows_daylight_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "قاس باحث ظروف الإضاءة والحرارة في أربعة فراغات في كلية الهندسة بجامعة نجران شملت مختبرًا وقاعة رسم وفصلًا ومكتبًا.",
+        "title": "رصد الضوء والراحة الحرارية في كلية الهندسة بجامعة نجران"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_psu_classroom_comfort_perception",
+        "keywords": "مقارنة قياس الحرارة وتقييم المستخدمين في مبنى تعليمي بالرياض",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وبلغ متوسط حرارة الهواء المقاسة 23 درجة مئوية خلال خمسة أيام عمل، بينما أفاد 48 في المئة من المستجيبين بعدم الرضا عن حرارة أماكنهم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_psu_classroom_comfort_perception_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "قارنت دراسة في منشأة رياضية وتعليمية بجامعة الأمير سلطان قياسات الظروف الحرارية داخل المبنى بإجابات المستخدمين عن درجة الحرارة.",
+        "title": "مقارنة قياس الحرارة وتقييم المستخدمين في مبنى تعليمي بالرياض"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_psu_courtyard_shade_observation",
+        "keywords": "رصد الجلوس والمشي في فناء جامعة الأمير سلطان بالرياض",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتمركز الجلوس والأنشطة الثابتة حول الأشجار والمقاعد والمناطق المظللة، فيما تركز المرور على المسارات الرئيسة للمشاة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_psu_courtyard_shade_observation_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "راقبت دراسة ميدانية أنماط استخدام الفناء الرئيس في جامعة الأمير سلطان بالرياض خلال أوقات مختلفة من اليوم.",
+        "title": "رصد الجلوس والمشي في فناء جامعة الأمير سلطان بالرياض"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_qassim_rajhi_university_electricity_benchmarks",
+        "keywords": "توزيع استهلاك الكهرباء في جامعة سليمان الراجحي بالقصيم",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وبلغ استهلاك الحرم نحو 13,859 ميغاواط ساعة في عام 2021، ونُسب نحو 79 في المئة منه إلى التكييف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_qassim_rajhi_university_electricity_benchmarks_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "حللت دراسة استهلاك الكهرباء في حرم جامعة سليمان الراجحي وحددت فرصًا لترشيده.",
+        "title": "توزيع استهلاك الكهرباء في جامعة سليمان الراجحي بالقصيم"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "industry",
+        "category": "التعليم والبحث العلمي",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1100_taif_classroom_proportions_simulation",
+        "keywords": "محاكاة أثر نسب الفصول الدراسية في الأداء البيئي بالطائف",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وفي المحاكاة لم يحصل شكل الفصل الأكثر شيوعًا على أعلى تقييم بيئي بين البدائل المدروسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1100_taif_classroom_proportions_simulation_ref"
+        ],
+        "subtitle": "التعليم والبحث العلمي",
+        "summary": "قارنت دراسة ثمانية تصاميم مستطيلة لفصول في ظروف مدينة الطائف، مع تغيير نسب الجدران وأحجام النوافذ واتجاهاتها.",
+        "title": "محاكاة أثر نسب الفصول الدراسية في الأداء البيئي بالطائف"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "deep"
+        ],
+        "id": "geo_1100_halaban_amar_urd_plutonic_zircon_age",
+        "keywords": "عمر صخر جوفي من مجموعة العُرض في نطاق حلبان والعمار",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وأعطت أقدم وحدة جوفية شملتها الدراسة، ضمن مجموعة العُرض، عمرًا قدره 694 مليون سنة بهامش ثمانية ملايين سنة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_1100_halaban_amar_urd_plutonic_zircon_age_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "قاس باحثون نسب اليورانيوم والرصاص في زركون صخور من نطاق حلبان والعمار بشرق الدرع العربي.",
+        "title": "عمر صخر جوفي من مجموعة العُرض في نطاق حلبان والعمار"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "deep"
+        ],
+        "id": "geo_1100_tuwaiq_hanifa_jurassic_strontium_calibration",
+        "keywords": "مضاهاة أعمار طبقات طويق وحنيفة باستخدام أحافير الأمونيت",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتوافقت الأعمار المستنتجة من النظائر مع التأريخ بأحافير الأمونيت بعد تصحيح أثر الروبيديوم في قياس السترونتيوم-87.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_1100_tuwaiq_hanifa_jurassic_strontium_calibration_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "قاس باحثون نسب نظائر السترونتيوم في الصخور الكربوناتية من الجزء العلوي لتكوين جبل طويق ومن تكوين حنيفة في وسط السعودية.",
+        "title": "مضاهاة أعمار طبقات طويق وحنيفة باستخدام أحافير الأمونيت"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_1100_ahsa_ithra_casoc_1933_gypsum_photo",
+        "keywords": "زخرفة الجص في صورة مقر كاسوك في الهفوف عام 1933",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وتنسب بطاقة الصورة المنشورة من أرشيف أرامكو تشييد المقر إلى الإخوة القصيبي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1100_ahsa_ithra_casoc_1933_gypsum_photo_ref"
+        ],
+        "subtitle": "الآثار والتراث",
+        "summary": "تُظهر صورة أرشيفية مؤرخة بعام 1933 الجدرانَ الجصية المنحوتة في مقر شركة كاسوك في الهفوف.",
+        "title": "زخرفة الجص في صورة مقر كاسوك في الهفوف عام 1933"
+      }
+    },
+    {
+      "anchor": "article:dadan_kingdom",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتراث",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_1100_dadan_spa_minaean_sandstone_inscription",
+        "keywords": "قطعة الحجر الرملي ذات النقش المَعيني في معرض دادان",
+        "location": [
+          37.9,
+          26.8
+        ],
+        "related": [
+          "dadan_kingdom"
+        ],
+        "sections": [
+          {
+            "text": "وكان المعرض يجمع أكثر من مئة قطعة أثرية من مكتشفات موقعي دادان وأم درج.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1100_dadan_spa_minaean_sandstone_inscription_ref"
+        ],
+        "subtitle": "الآثار والتراث",
+        "summary": "ضمّ معرض اكتشافات تضيء في العلا قطعة من الحجر الرملي تحمل نقشًا مَعينيًا.",
+        "title": "قطعة الحجر الرملي ذات النقش المَعيني في معرض دادان"
+      }
+    },
+    {
+      "anchor": "article:hail",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_1100_hail_ithra_amirate_doorwatcher_photo_1963",
+        "keywords": "حارس باب إمارة حائل في صورة أبريل 1963",
+        "location": [
+          41.7,
+          27.5
+        ],
+        "related": [
+          "hail"
+        ],
+        "sections": [
+          {
+            "text": "وتؤرخ البطاقة المرافقة للصورة التقاطها في حائل إلى أبريل 1963.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1100_hail_ithra_amirate_doorwatcher_photo_1963_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "نشر إثراء صورة من أرشيف أرامكو عنوانها حارس باب إمارة حائل.",
+        "title": "حارس باب إمارة حائل في صورة أبريل 1963"
+      }
+    },
+    {
+      "anchor": "article:hegra",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتراث",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_1100_hegra_spa_rhodes_pottery_handle",
+        "keywords": "مقبض الإناء الرودسي في معرض آثار الحِجر",
+        "location": [
+          37.9,
+          26.8
+        ],
+        "related": [
+          "hegra"
+        ],
+        "sections": [
+          {
+            "text": "ويضع إعلان المعرض تأريخ القطعة ما بين القرنين الثاني والأول قبل الميلاد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1100_hegra_spa_rhodes_pottery_handle_ref"
+        ],
+        "subtitle": "الآثار والتراث",
+        "summary": "عرض مركز زوار الحِجر مقبض إناء فخاري مستوردًا من جزيرة رودس.",
+        "title": "مقبض الإناء الرودسي في معرض آثار الحِجر"
+      }
+    },
+    {
+      "anchor": "article:hegra",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتراث",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_1100_hegra_spa_shell_beads_82",
+        "keywords": "اثنتان وثمانون خرزة صدفية من العصر البرونزي في الحِجر",
+        "location": [
+          37.9,
+          26.8
+        ],
+        "related": [
+          "hegra"
+        ],
+        "sections": [
+          {
+            "text": "ويؤرخ إعلان المعرض المجموعة إلى العصر البرونزي نحو عام 2000 قبل الميلاد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1100_hegra_spa_shell_beads_82_ref"
+        ],
+        "subtitle": "الآثار والتراث",
+        "summary": "يضم المعرض الأثري في مركز زوار الحِجر مجموعة من اثنتين وثمانين خرزة مصنوعة من الصدف.",
+        "title": "اثنتان وثمانون خرزة صدفية من العصر البرونزي في الحِجر"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_1100_jeddah_hayy_accommodations_architecture_archive",
+        "keywords": "وثائق السكن في معرض أكوموديشنز المعماري بجدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وجمع العرض صورًا ومواد أرشيفية ومخططات عمرانية ونماذج معمارية لتتبع تاريخ المآوي وتكيف المباني مع الظروف الاجتماعية المتغيرة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1100_jeddah_hayy_accommodations_architecture_archive_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "نقل فن جميل وهيئة فنون العمارة والتصميم معرض أكوموديشنز من الجناح السعودي في بينالي البندقية المعماري السابع عشر إلى فنون حي في جدة.",
+        "title": "وثائق السكن في معرض أكوموديشنز المعماري بجدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_1100_jeddah_hayy_gamal_fahmy_archive",
+        "keywords": "معرض أرشيف المصور جمال فهمي في مكتبة حي جميل",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "واختار فن جميل معروضاته من مجموعة مهرجان البحر الأحمر السينمائي الدولي، وشملت صورًا لم تُعرض من قبل وكاميرات قديمة ومقتنيات شخصية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1100_jeddah_hayy_gamal_fahmy_archive_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "استضافت مكتبة حي جميل في جدة معرض أرشيف المصور جمال فهمي بين ديسمبر 2022 ومارس 2023.",
+        "title": "معرض أرشيف المصور جمال فهمي في مكتبة حي جميل"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_1100_jeddah_hayy_osama_esid_wet_plate",
+        "keywords": "التصوير بالكولوديون في مشروع المرآة المتوقفة بجدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وأُقيمت استوديوهات ميدانية في جدة ومحيط الرياض والمنطقة الشرقية لتصوير فنانين سعوديين بالتعاون مع جهات وفنانين محليين.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1100_jeddah_hayy_osama_esid_wet_plate_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "كلّف حي جميل الفنان أسامة إسيد في عامه الأول بمشروع المرآة المتوقفة: الفنانون السعوديون الذي يستند إلى التصوير بالكولوديون على اللوح الرطب.",
+        "title": "التصوير بالكولوديون في مشروع المرآة المتوقفة بجدة"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_doc_1100_hail_fayd_eastwall_basalt_courtyard_tank",
+        "keywords": "خزان حجري بازلتي في فناء وحدة سكنية بفيد",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "وسجّل التقرير خزان ماء مبنيًا من حجارة بازلتية سوداء وملاصقًا للجدار الشرقي عند الفناء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_hail_fayd_eastwall_basalt_courtyard_tank_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "وثّق تقرير تنقيبات فيد فناءً مستطيلًا في إحدى الوحدات السكنية المرتبطة بموقع الحصن.",
+        "title": "خزان حجري بازلتي في فناء وحدة سكنية بفيد"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_doc_1100_hail_hait_caravanserai_zone",
+        "keywords": "منطقة خان القوافل في المسح الأثري لواحة الحائط",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "وجاءت النتيجة ضمن شواهد تعاقب الاستيطان على طريق القوافل بشرق حرة خيبر، وتظل بحاجة إلى مسوحات وتنقيبات أوسع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_hail_hait_caravanserai_zone_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "رصد المسح السعودي الفرنسي عام 2024 في واحة الحائط بمنطقة حائل قطاعًا حدده الباحثون بوصفه منطقة خان قوافل من العصر الإسلامي.",
+        "title": "منطقة خان القوافل في المسح الأثري لواحة الحائط"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "rock",
+        "category": "التاريخ",
+        "eras": [
+          "deep"
+        ],
+        "id": "hist_doc_1100_hail_jubbah_oraf_grinding_wear",
+        "keywords": "آثار استعمال أدوات الطحن لفحص معالجة النبات والصباغ في جبل أورف",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "وأظهرت المقارنة أن بعض أدوات الطحن كُسرت وأعيد استعمال شظاياها لوظائف أخرى قبل وضعها على المواقد أو طرحها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_hail_jubbah_oraf_grinding_wear_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "فحص الباحثون آثار الاستعمال على خمس أدوات طحن حجرية من جبل أورف في حوض جبة، وربطوها بمعالجة نباتات وعظام وإنتاج أصباغ في العصر الحجري الحديث.",
+        "title": "آثار استعمال أدوات الطحن لفحص معالجة النبات والصباغ في جبل أورف"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "rock",
+        "category": "التاريخ",
+        "eras": [
+          "deep"
+        ],
+        "id": "hist_doc_1100_hail_jubbah_oraf_two_hearth_contexts",
+        "keywords": "مواقد جبل أورف المكشوفة والمحمية في حوض جبة",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "أشارت تواريخ الكربون المشع والأدوات الحجرية إلى أن معظم المواقد استُخدمت في النصف الثاني من الألف السادس قبل الميلاد، وأن استخدام الموقعين تجدد على فترات متباعدة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_hail_jubbah_oraf_two_hearth_contexts_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "نقّب الباحثون سبعة عشر موقدًا في موقع جبل أورف المكشوف قرب بحيرة قديمة، وأحد عشر موقدًا في مأوى صخري آخر بحوض جبة.",
+        "title": "مواقد جبل أورف المكشوفة والمحمية في حوض جبة"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_doc_1100_jawf_dumat_east_mudbrick_1964",
+        "keywords": "سور اللبن الشرقي في دومة الجندل بصور 1964 الجوية",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf",
+          "duma_ancient_wall"
+        ],
+        "sections": [
+          {
+            "text": "واستكمل هذا الرصد إعادة رسم سابقة لمخطط التحصينات، بما يدعم تعريف دومة الجندل واحةً مسوّرة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_jawf_dumat_east_mudbrick_1964_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "أظهر تحليل صور جوية ملتقطة عام 1964 شبكة جدران من اللبن تمتد قرابة كيلومترين في الجزء الشرقي من واحة دومة الجندل قرب السبخة.",
+        "title": "سور اللبن الشرقي في دومة الجندل بصور 1964 الجوية"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "rock",
+        "category": "التاريخ",
+        "eras": [
+          "deep"
+        ],
+        "id": "hist_doc_1100_jazan_wadi_dabsa_large_acheulean_handaxe",
+        "keywords": "فأس يدوية كبيرة بين الأدوات الأشولية في وادي دبسا",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وصف فريق المسح القطعة بأنها أول مثال معروف في الجزيرة العربية من فئة الفؤوس اليدوية العملاقة وقت نشر الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_jazan_wadi_dabsa_large_acheulean_handaxe_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "وثّق مشروع مسح جنوب غرب الجزيرة العربية في وادي دبسا مجموعةً تربو على ألف قطعة حجرية، بينها فأس يدوية كبيرة من الصناعة الأشولية.",
+        "title": "فأس يدوية كبيرة بين الأدوات الأشولية في وادي دبسا"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_doc_1100_madinah_dadan_archaeological_z26_wall",
+        "keywords": "رصد مراحل الجدار الشرقي للمركز الديني في الخريبة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "ووثّق الفريق فتحات أُغلقت في أطوار معمارية مختلفة، وبقايا غرف خارج جدار المركز الديني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_madinah_dadan_archaeological_z26_wall_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "كشف الموسم التاسع للتنقيب في الخريبة بالعلا امتدادًا بطول 17 مترًا تقريبًا للجدار الشرقي الذي سجّله التقرير برمز زد 26.",
+        "title": "رصد مراحل الجدار الشرقي للمركز الديني في الخريبة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "oasis",
+        "category": "التاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_doc_1100_madinah_dadan_e_seed_fruit_counts",
+        "keywords": "عينات البذور والثمار من مبنى المنطقة هـ في دادان",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah",
+          "wadi_qura_cotton"
+        ],
+        "sections": [
+          {
+            "text": "ولم تُسجَّل بقايا بذور أو ثمار في أربع عينات فقط من العينات المدروسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_madinah_dadan_e_seed_fruit_counts_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "حلّل فريق دراسة المبنى في المنطقة هـ بدادان 38 عينة تربة جُمعت من 24 سياقًا أثريًا، وعزل منها 9675 من البقايا النباتية الكاملة أو المجزأة في فحص البذور والثمار.",
+        "title": "عينات البذور والثمار من مبنى المنطقة هـ في دادان"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_doc_1100_madinah_khaybar_ayn_tibq_comparable_bastions",
+        "keywords": "تشابه دعامات أسوار العين والطبق في حرة خيبر",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "ويشير التشابه والفخار المصقول الذي جُمع من أسطح المواقع الثلاثة إلى احتمال تقارب تواريخها حول عام 2000 قبل الميلاد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_madinah_khaybar_ayn_tibq_comparable_bastions_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "قارن باحثون أسوار واحتَي العين والطبق في حرة خيبر بصور الأقمار الصناعية وزيارات ميدانية، ووصفوا دعامات تتشابه في نمطها مع دعامات سور خيبر.",
+        "title": "تشابه دعامات أسوار العين والطبق في حرة خيبر"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_doc_1100_makkah_jeddah_bacteriology_labs_1937",
+        "keywords": "مختبرات للبكتيريا السريرية في مكة وجدة في تقرير 1937",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وأشار واضع التقرير إلى محدودية ما وصله آنذاك من معلومات عن عمل مختبر جدة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_makkah_jeddah_bacteriology_labs_1937_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "سجّل التقرير السنوي البريطاني عن السعودية لسنة 1937 إنشاء مختبرات بكتريولوجية في مكة وجدة للعمل السريري لا للأبحاث.",
+        "title": "مختبرات للبكتيريا السريرية في مكة وجدة في تقرير 1937"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_doc_1100_north_zubala_semicircular_pillars",
+        "keywords": "أعمدة حجرية نصف دائرية على قواعد مربعة في زبالة",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "ووثّق التقرير في الموقع نفسه أصنافًا من الفخار، بينها شظايا بيضاء رقيقة وقطع فخارية محلية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_doc_1100_north_zubala_semicircular_pillars_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "سجّل تقرير تنقيبات زبالة عناصر معمارية تشير إلى استخدام أعمدة حجرية نصف دائرية ترتكز على قواعد مربعة.",
+        "title": "أعمدة حجرية نصف دائرية على قواعد مربعة في زبالة"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "eras": [
+          "deep"
+        ],
+        "id": "inland_1100_asir_al_hassir_zircon_hafnium_oxygen",
+        "keywords": "ما الذي كشفه زركون جرانيت الحصير عن مصدر الصهارة؟",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "ورجّحوا أن صهارته نشأت من انصهار جزئي لقشرة سفلية حديثة التكوّن آنذاك، دون دليل على مساهمة قشرة أقدم من حقبة الطلائع الحديثة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "inland_1100_asir_al_hassir_zircon_hafnium_oxygen_ref"
+        ],
+        "subtitle": "الجيولوجيا العميقة والأحافير",
+        "summary": "حلّل الباحثون نظائر الهافنيوم والأكسجين في بلورات منفردة من زركون الجرانيت القلوي لمجمّع جبل الحصير.",
+        "title": "ما الذي كشفه زركون جرانيت الحصير عن مصدر الصهارة؟"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "eras": [
+          "deep"
+        ],
+        "id": "inland_1100_asir_nabitah_tarib_tathlith_arc_ages",
+        "keywords": "فارق الأعمار بين قوسي طريب وتثليث على جانبي نطاق نبيطة",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وبيّنت العينات أعمارًا تقارب 750 إلى 720 مليون سنة لقوس طريب إلى الغرب، مقابل نحو 700 إلى 670 مليون سنة لصخور أُخذت من نطاق تثليث إلى الشرق.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "inland_1100_asir_nabitah_tarib_tathlith_arc_ages_ref"
+        ],
+        "subtitle": "الجيولوجيا العميقة والأحافير",
+        "summary": "حلّل فريق عينات من الصخور النارية الجوفية على امتداد مسار يقطع نطاق فالق نبيطة جنوب غربي السعودية.",
+        "title": "فارق الأعمار بين قوسي طريب وتثليث على جانبي نطاق نبيطة"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "eras": [
+          "modern"
+        ],
+        "id": "inland_1100_central_arabia_merged_desert_fan_surfaces",
+        "keywords": "تمييز الأعمار النسبية لسطوح مروحة غرينية من صور الأقمار",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وميّزوا على مروحة غرينية أربعة سطوح متفاوتة العمر النسبي، ودعموا رسم الخرائط بمشاهدات ميدانية وقياسات مختبرية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "inland_1100_central_arabia_merged_desert_fan_surfaces_ref"
+        ],
+        "subtitle": "الجيولوجيا العميقة والأحافير",
+        "summary": "دمج باحثون بيانات أقمار صناعية لرسم خرائط لأشكال سطح الأرض عند واجهتين جبليتين مختلفتين جيولوجيًا في وسط السعودية.",
+        "title": "تمييز الأعمار النسبية لسطوح مروحة غرينية من صور الأقمار"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "eras": [
+          "deep"
+        ],
+        "id": "inland_1100_east_dammam_eocene_orbital_pacing",
+        "keywords": "إشارة دورات مدار الأرض في طبقات تكوين الدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وفسّروا تكرار مجموعات من الطبقات تصبح فيها بيئة الترسيب أضحل إلى أعلى بأنه متسق مع دورات تغيّر شكل مدار الأرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "inland_1100_east_dammam_eocene_orbital_pacing_ref"
+        ],
+        "subtitle": "الجيولوجيا العميقة والأحافير",
+        "summary": "جمع باحثون قياسات طيف أشعة غاما والقابلية المغناطيسية ونظائر الكربون والأكسجين من صخور تكوين الدمام الإيوسيني.",
+        "title": "إشارة دورات مدار الأرض في طبقات تكوين الدمام"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "eras": [
+          "deep"
+        ],
+        "id": "inland_1100_khuff_late_permian_four_cycles",
+        "keywords": "أربع دورات لتقدم البحر وتراجعه في صخور تكوين الخف",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وميّز أربع دورات ترسيبية تبدأ كل منها بتقدم البحر وتنتهي بتراجعه والترسيب في نطاق أعلى من مستوى المد المعتاد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "inland_1100_khuff_late_permian_four_cycles_ref"
+        ],
+        "subtitle": "الجيولوجيا العميقة والأحافير",
+        "summary": "قاس باحث خمسة عشر مقطعًا من تكوين الخف البرمي الأعلى في جنوب وسط السعودية.",
+        "title": "أربع دورات لتقدم البحر وتراجعه في صخور تكوين الخف"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "eras": [
+          "deep"
+        ],
+        "id": "inland_1100_riyadh_jurassic_platform_oxygen_isotopes",
+        "keywords": "نظائر الأكسجين تكشف فترات انكشاف المنصة الكربوناتية في وسط السعودية",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وفسّر الباحثون الانخفاضات بتأثر الصخور بمياه الأمطار المتسربة في فترات انكشاف أجزاء من المنصة القديمة فوق سطح البحر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "inland_1100_riyadh_jurassic_platform_oxygen_isotopes_ref"
+        ],
+        "subtitle": "الجيولوجيا العميقة والأحافير",
+        "summary": "سجّلت دراسة لصخور جوراسية في وسط السعودية خمسة انخفاضات كبيرة في نسب نظائر الأكسجين ضمن رواسب خلف الشعاب.",
+        "title": "نظائر الأكسجين تكشف فترات انكشاف المنصة الكربوناتية في وسط السعودية"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "eras": [
+          "deep"
+        ],
+        "id": "inland_1100_riyadh_khida_libab_gneiss_inherited_zircon",
+        "keywords": "بلورات زركون أقدم من الصخر الحامل لها في نطاق خِدا",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وعثرت في صخور جرانيتية منه على زركون موروث يصل عمره إلى نحو 2٫5 مليار سنة، ورجّحت بيانات النظائر مساهمة قشرة قارية أقدم في تكوّنها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "inland_1100_riyadh_khida_libab_gneiss_inherited_zircon_ref"
+        ],
+        "subtitle": "الجيولوجيا العميقة والأحافير",
+        "summary": "أرّخت دراسة صخورًا من مجمّع الليباب في شرق الدرع العربي بنحو 1٫87 مليار سنة.",
+        "title": "بلورات زركون أقدم من الصخر الحامل لها في نطاق خِدا"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا العميقة والأحافير",
+        "eras": [
+          "modern"
+        ],
+        "id": "inland_1100_wadi_fatimah_fault_stream_directions",
+        "keywords": "لماذا تتوافق اتجاهات مجاري وادي فاطمة مع البنيات الصخرية؟",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وظهر توافق في ثلاثة اتجاهات رئيسية، ففسّر الباحثون ذلك باتباع مجارٍ رئيسية للفوالق ومناطق القص.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "inland_1100_wadi_fatimah_fault_stream_directions_ref"
+        ],
+        "subtitle": "الجيولوجيا العميقة والأحافير",
+        "summary": "قارنت دراسة اتجاهات مجاري حوض وادي فاطمة باتجاهات الخطوط البنيوية المستخرجة من صور لاندسات، ضمن تحليل شمل أيضًا نموذج الارتفاع.",
+        "title": "لماذا تتوافق اتجاهات مجاري وادي فاطمة مع البنيات الصخرية؟"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "الحياة البرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_aseer_first_arabian_truncatellina_records",
+        "keywords": "أول سجل لجنس الحلزون ترونكاتيلّينا في شبه الجزيرة العربية",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "ووصف الباحثان أحدهما نوعًا جديدًا سمّياه ترونكاتيلّينا عسيرنسيس، فيما لم يُحسما هوية النوع الثاني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_aseer_first_arabian_truncatellina_records_ref"
+        ],
+        "subtitle": "الحياة البرية",
+        "summary": "وثّقت دراسة منشورة عام 2011 نوعين من الحلزون البري الدقيق من جنس ترونكاتيلّينا في جبال عسير، وهو أول توثيق للجنس في شبه الجزيرة العربية.",
+        "title": "أول سجل لجنس الحلزون ترونكاتيلّينا في شبه الجزيرة العربية"
+      }
+    },
+    {
+      "anchor": "article:haql_governorate",
+      "article": {
+        "art": "port",
+        "category": "البيئة البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_north_redsea_winter_heat_loss_cold_outbreaks",
+        "keywords": "أثر اندفاع الهواء البارد على فقد حرارة شمال البحر الأحمر",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "haql_governorate"
+        ],
+        "sections": [
+          {
+            "text": "وربطت إحدى صور الفقد الحراري الشديد برياح شمالية غربية تحمل هواءً باردًا من عروض أعلى عبر شرق المتوسط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_north_redsea_winter_heat_loss_cold_outbreaks_ref"
+        ],
+        "subtitle": "البيئة البحرية",
+        "summary": "درست أبحاث فقدان الحرارة من سطح البحر في شتاء شمال البحر الأحمر عند الساحل الشمالي الغربي لشبه الجزيرة العربية.",
+        "title": "أثر اندفاع الهواء البارد على فقد حرارة شمال البحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "oasis",
+        "category": "الطبيعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_northern_hilali_wadi_floristic_inventory",
+        "keywords": "الأنواع النباتية في مسح وادي الهلالي",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وشكّلت النباتات الحولية 72٪ تقريبًا من الأنواع المسجلة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_northern_hilali_wadi_floristic_inventory_ref"
+        ],
+        "subtitle": "الطبيعة",
+        "summary": "رصد مسح للنباتات البرية في وادي الهلالي بمنطقة الحدود الشمالية 116 نوعًا تتوزع على 26 فصيلة.",
+        "title": "الأنواع النباتية في مسح وادي الهلالي"
+      }
+    },
+    {
+      "anchor": "article:haql_governorate",
+      "article": {
+        "art": "port",
+        "category": "البيئة البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_northern_redsea_deep_water_renewal",
+        "keywords": "التجدّد المتقطع للمياه العميقة في شمال البحر الأحمر",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "haql_governorate"
+        ],
+        "sections": [
+          {
+            "text": "وخلصت إلى أن فصول شتاء شديدة البرودة ساعدت على تكوين مياه كثيفة شمال الحوض، حلّت على فترات محل أجزاء واسعة من المياه العميقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_northern_redsea_deep_water_renewal_ref"
+        ],
+        "subtitle": "البيئة البحرية",
+        "summary": "جمعت دراسة ست مجموعات من القياسات الهيدروغرافية والمحاكاة العددية لدراسة تجدد المياه العميقة في البحر الأحمر.",
+        "title": "التجدّد المتقطع للمياه العميقة في شمال البحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "port",
+        "category": "البيئة البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_redsea_extreme_water_level_reconstruction",
+        "keywords": "إعادة بناء المناسيب البحرية القصوى في البحر الأحمر",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "واختبرت الدراسة التقديرات بمقارنتها بقياسات ست محطات مد على الساحل السعودي، من جازان إلى شمال البحر الأحمر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_redsea_extreme_water_level_reconstruction_ref"
+        ],
+        "subtitle": "البيئة البحرية",
+        "summary": "أعادت دراسة بناء مناسيب سطح البحر الأحمر على أساس ساعي بدمج تأثير المد واندفاع المياه المرتبط بالطقس وبيانات الأقمار الصناعية.",
+        "title": "إعادة بناء المناسيب البحرية القصوى في البحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "port",
+        "category": "البيئة البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_redsea_satellite_eddy_statistics",
+        "keywords": "دوران الدوامات البحرية في قياسات البحر الأحمر الفضائية",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وبلغ متوسط عمر الدوامة المرصودة 45 يومًا، وكانت الدوامات أكثر تكرارًا في وسط الحوض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_redsea_satellite_eddy_statistics_ref"
+        ],
+        "subtitle": "البيئة البحرية",
+        "summary": "تتبعت دراسة الدوامات البحرية على نطاق حوض البحر الأحمر، المحاذي لغرب السعودية، من تغيرات ارتفاع سطح الماء المقاسة بالأقمار الصناعية بين 1992 و2012.",
+        "title": "دوران الدوامات البحرية في قياسات البحر الأحمر الفضائية"
+      }
+    },
+    {
+      "anchor": "article:seagrass_meadows",
+      "article": {
+        "art": "port",
+        "category": "البيئة البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_sa_redsea_habitat_daily_oxygen_and_heat",
+        "keywords": "الدورة اليومية للأكسجين قرب الموائل الساحلية في البحر الأحمر",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "seagrass_meadows"
+        ],
+        "sections": [
+          {
+            "text": "وبيّنت القياسات أن الأكسجين يرتفع نهارًا بالتزامن مع ارتفاع الحرارة في الموائل المرصودة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_sa_redsea_habitat_daily_oxygen_and_heat_ref"
+        ],
+        "subtitle": "البيئة البحرية",
+        "summary": "تتبعت دراسة الأكسجين المذاب وحرارة الماء في مروج الأعشاب البحرية والشعاب المرجانية وأشجار القرم على الساحل السعودي للبحر الأحمر.",
+        "title": "الدورة اليومية للأكسجين قرب الموائل الساحلية في البحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:rabigh_local",
+      "article": {
+        "art": "port",
+        "category": "البيئة البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_sa_redsea_tidal_harmonics_model_coherens",
+        "keywords": "اختبار نموذج المد على امتداد الساحل السعودي للبحر الأحمر",
+        "location": [
+          39.0345,
+          22.7937
+        ],
+        "related": [
+          "rabigh_local"
+        ],
+        "sections": [
+          {
+            "text": "واستعانت في المقارنة بمقاييس مد من خمس محطات سعودية، ما أتاح اختبار التمثيل في قطاعات مختلفة من الساحل الشرقي للحوض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_sa_redsea_tidal_harmonics_model_coherens_ref"
+        ],
+        "subtitle": "البيئة البحرية",
+        "summary": "اختبرت دراسة قدرة نموذج للديناميكا المائية على تمثيل المد في البحر الأحمر وغرب خليج عدن.",
+        "title": "اختبار نموذج المد على امتداد الساحل السعودي للبحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "الحياة البرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_saudi_tabanid_field_inventory",
+        "keywords": "سجل ذباب الخيل في مسح ثلاث جهات من السعودية",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وحدد الباحثون تسعة أنواع من العينات، منها نوعان سُجّلا لأول مرة في المملكة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_saudi_tabanid_field_inventory_ref"
+        ],
+        "subtitle": "الحياة البرية",
+        "summary": "شملت دراسة لذباب الخيل عينات ميدانية من جنوب السعودية ووسطها وشرقها.",
+        "title": "سجل ذباب الخيل في مسح ثلاث جهات من السعودية"
+      }
+    },
+    {
+      "anchor": "article:farasan_archipelago",
+      "article": {
+        "art": "port",
+        "category": "البيئة البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_southern_redsea_internal_solitary_wave_generation",
+        "keywords": "فرضية تولّد الموجات الداخلية المنفردة جنوب البحر الأحمر",
+        "location": [
+          42.1269,
+          16.7091
+        ],
+        "related": [
+          "farasan_archipelago"
+        ],
+        "sections": [
+          {
+            "text": "وتشير المحاكاة إلى أن مدًا داخليًا عريضًا يبدأ قرب حافة الرف ثم يتحول إلى موجات منفردة بعد ابتعاده عنها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_1100_southern_redsea_internal_solitary_wave_generation_ref"
+        ],
+        "subtitle": "البيئة البحرية",
+        "summary": "بحثت دراسة بالمحاكاة كيف تتكون الموجات المنفردة في طبقات المياه بجنوب البحر الأحمر، في نطاق بحري يقابل جنوب غرب السعودية.",
+        "title": "فرضية تولّد الموجات الداخلية المنفردة جنوب البحر الأحمر"
+      }
+    }
+  ],
+  "collection": "دراسات الجزيرة العربية في البيئة والتاريخ والثقافة",
+  "sources": {
+    "edu_1100_abha_classroom_furniture_fit_ref": [
+      "دراسة منشورة في International Journal of Environmental Research and Public Health",
+      "https://www.mdpi.com/1660-4601/16/8/1395"
+    ],
+    "edu_1100_abha_school_energy_baseline_ref": [
+      "دراسة منشورة في Buildings",
+      "https://www.mdpi.com/2075-5309/14/4/1147"
+    ],
+    "edu_1100_dammam_educational_building_retrofit_ref": [
+      "دراسة منشورة في Sustainability",
+      "https://www.mdpi.com/2071-1050/13/1/179"
+    ],
+    "edu_1100_jeddah_classroom_co2_measurement_ref": [
+      "دراسة منشورة في Journal of Engineering Research",
+      "https://kuwaitjournals.org/jer/index.php/JER/article/download/12937/3069"
+    ],
+    "edu_1100_najran_college_windows_daylight_ref": [
+      "دراسة منشورة في Buildings",
+      "https://www.mdpi.com/2075-5309/16/18/3650"
+    ],
+    "edu_1100_psu_classroom_comfort_perception_ref": [
+      "دراسة منشورة في Sustainability",
+      "https://www.mdpi.com/2071-1050/18/8/3723"
+    ],
+    "edu_1100_psu_courtyard_shade_observation_ref": [
+      "دراسة منشورة في Buildings",
+      "https://www.mdpi.com/2075-5309/16/21/4273"
+    ],
+    "edu_1100_qassim_rajhi_university_electricity_benchmarks_ref": [
+      "دراسة منشورة في Energies",
+      "https://www.mdpi.com/1996-1073/16/3/1204"
+    ],
+    "edu_1100_taif_classroom_proportions_simulation_ref": [
+      "دراسة منشورة في Sustainability",
+      "https://www.mdpi.com/2071-1050/17/7/3198"
+    ],
+    "geo_1100_halaban_amar_urd_plutonic_zircon_age_ref": [
+      "الدراسة الأصلية، مجلة الجمعية الجيولوجية",
+      "https://pubs.usgs.gov/publication/70014095"
+    ],
+    "geo_1100_tuwaiq_hanifa_jurassic_strontium_calibration_ref": [
+      "الدراسة الأصلية، مجلة الجغرافيا والمناخ والبيئة القديمة",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0031018220305319"
+    ],
+    "hist_1100_ahsa_ithra_casoc_1933_gypsum_photo_ref": [
+      "إثرائيات، من أرشيف أرامكو",
+      "https://ithraeyat.ithra.com/editions/light/the-life-of-photography"
+    ],
+    "hist_1100_dadan_spa_minaean_sandstone_inscription_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/en/N2732439"
+    ],
+    "hist_1100_hail_ithra_amirate_doorwatcher_photo_1963_ref": [
+      "إثرائيات، من أرشيف أرامكو",
+      "https://ithraeyat.ithra.com/editions/light/the-life-of-photography"
+    ],
+    "hist_1100_hegra_spa_rhodes_pottery_handle_ref": [
+      "وكالة الأنباء السعودية عن الهيئة الملكية لمحافظة العلا",
+      "https://www.spa.gov.sa/N2745330"
+    ],
+    "hist_1100_hegra_spa_shell_beads_82_ref": [
+      "وكالة الأنباء السعودية عن الهيئة الملكية لمحافظة العلا",
+      "https://www.spa.gov.sa/N2745330"
+    ],
+    "hist_1100_jeddah_hayy_accommodations_architecture_archive_ref": [
+      "حي جميل، الجهة المنظمة",
+      "https://hayyjameel.org/whats-on/accommodations-exhibition-hayy-jameel/"
+    ],
+    "hist_1100_jeddah_hayy_gamal_fahmy_archive_ref": [
+      "حي جميل، الجهة المنظمة",
+      "https://hayyjameel.org/whats-on/as-seen-a-gamal-fahmy-archival-exhibition/"
+    ],
+    "hist_1100_jeddah_hayy_osama_esid_wet_plate_ref": [
+      "حي جميل، الجهة المكلفة بالمشروع",
+      "https://hayyjameel.org/paused-mirror-the-saudi-artists-by-osama-esid/"
+    ],
+    "hist_doc_1100_hail_fayd_eastwall_basalt_courtyard_tank_ref": [
+      "أطلال: تقرير تنقيبات فيد، العدد 29",
+      "https://nyu.manifoldapp.org/system/resource/0/4/0/040e83fb-380d-4cc8-a097-be8b349ba9cc/attachment/55197158341d6a7bbad79ef5d1e7a5ac.pdf#page=234"
+    ],
+    "hist_doc_1100_hail_hait_caravanserai_zone_ref": [
+      "دورية الآثار والنقوش العربية",
+      "https://onlinelibrary.wiley.com/doi/abs/10.1111/aae.70022"
+    ],
+    "hist_doc_1100_hail_jubbah_oraf_grinding_wear_ref": [
+      "بلوس ون: تحليل آثار الاستعمال",
+      "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0291085"
+    ],
+    "hist_doc_1100_hail_jubbah_oraf_two_hearth_contexts_ref": [
+      "دورية البحوث الأثرية في آسيا",
+      "https://www.sciencedirect.com/science/article/abs/pii/S2352226721000258"
+    ],
+    "hist_doc_1100_jawf_dumat_east_mudbrick_1964_ref": [
+      "دورية أنتيكويتي: الواحات المسوّرة",
+      "https://www.cambridge.org/core/journals/antiquity/article/walled-oases-complex-in-northwest-arabia-evidence-for-a-longterm-settlement-model-in-the-desert/99321882261EC6CDD22E2D88A6BED7DB"
+    ],
+    "hist_doc_1100_jazan_wadi_dabsa_large_acheulean_handaxe_ref": [
+      "دورية أنتيكويتي",
+      "https://www.cambridge.org/core/journals/antiquity/article/abs/large-handaxe-from-wadi-dabsa-and-early-hominin-adaptations-within-the-arabian-peninsula/243F6FD9A8983EF17BAAA1C73B64FF8F"
+    ],
+    "hist_doc_1100_madinah_dadan_archaeological_z26_wall_ref": [
+      "أطلال: الموسم التاسع في الخريبة، العدد 29",
+      "https://nyu.manifoldapp.org/system/resource/0/4/0/040e83fb-380d-4cc8-a097-be8b349ba9cc/attachment/55197158341d6a7bbad79ef5d1e7a5ac.pdf#page=214"
+    ],
+    "hist_doc_1100_madinah_dadan_e_seed_fruit_counts_ref": [
+      "دورية الآثار والنقوش العربية",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/aae.70009"
+    ],
+    "hist_doc_1100_madinah_khaybar_ayn_tibq_comparable_bastions_ref": [
+      "دورية أنتيكويتي: الواحات المسوّرة",
+      "https://www.cambridge.org/core/journals/antiquity/article/walled-oases-complex-in-northwest-arabia-evidence-for-a-longterm-settlement-model-in-the-desert/99321882261EC6CDD22E2D88A6BED7DB"
+    ],
+    "hist_doc_1100_makkah_jeddah_bacteriology_labs_1937_ref": [
+      "مكتبة قطر الرقمية: التقرير السنوي لسنة 1937",
+      "https://qdl.qa/en/archive/81055/vdc_100036362870.0x000096"
+    ],
+    "hist_doc_1100_north_zubala_semicircular_pillars_ref": [
+      "أطلال: تقرير تنقيبات زبالة، العدد 29",
+      "https://nyu.manifoldapp.org/system/resource/0/4/0/040e83fb-380d-4cc8-a097-be8b349ba9cc/attachment/55197158341d6a7bbad79ef5d1e7a5ac.pdf#page=260"
+    ],
+    "inland_1100_asir_al_hassir_zircon_hafnium_oxygen_ref": [
+      "دراسة أصلية لكيمياء المعادن والنظائر",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0301926814003829"
+    ],
+    "inland_1100_asir_nabitah_tarib_tathlith_arc_ages_ref": [
+      "المسح القطبي البريطاني: صفحة الدراسة الأصلية",
+      "https://www.bas.ac.uk/data/our-data/publication/the-nabitah-fault-zone-saudi-arabia-a-pan-african-suture-separating-juvenile-oceanic-arcs/"
+    ],
+    "inland_1100_central_arabia_merged_desert_fan_surfaces_ref": [
+      "دراسة أصلية في علم أشكال سطح الأرض",
+      "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/1475-4959.04973"
+    ],
+    "inland_1100_east_dammam_eocene_orbital_pacing_ref": [
+      "جامعة الملك فهد للبترول والمعادن: الدراسة الأصلية",
+      "https://pure.kfupm.edu.sa/en/publications/assessing-milankovitch-forcing-during-and-in-the-aftermath-of-the/"
+    ],
+    "inland_1100_khuff_late_permian_four_cycles_ref": [
+      "دراسة طباقية ميدانية",
+      "https://onlinelibrary.wiley.com/doi/10.1111/j.1747-5457.1997.tb00638.x"
+    ],
+    "inland_1100_riyadh_jurassic_platform_oxygen_isotopes_ref": [
+      "دراسة أصلية لنظائر الصخور",
+      "https://www.sciencedirect.com/science/article/pii/S0031018218301573"
+    ],
+    "inland_1100_riyadh_khida_libab_gneiss_inherited_zircon_ref": [
+      "دراسة أصلية لتأريخ الصخور",
+      "https://www.sciencedirect.com/science/article/pii/S0301926823002620"
+    ],
+    "inland_1100_wadi_fatimah_fault_stream_directions_ref": [
+      "بحث أصلي في الاستشعار عن بعد",
+      "https://www.sciencedirect.com/science/article/pii/S1110982323000455"
+    ],
+    "nat_1100_aseer_first_arabian_truncatellina_records_ref": [
+      "ملخص الدراسة الأصلية، مجلة علم الأصداف",
+      "https://conchsoc.org/jconch-40-5"
+    ],
+    "nat_1100_north_redsea_winter_heat_loss_cold_outbreaks_ref": [
+      "الدراسة الأصلية",
+      "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.968114/full"
+    ],
+    "nat_1100_northern_hilali_wadi_floristic_inventory_ref": [
+      "الدراسة الميدانية الأصلية، المجلة الدولية لدراسات النبات",
+      "https://www.botanyjournals.com/assets/archives/2020/vol5issue2/5-2-24-656.pdf#page=1"
+    ],
+    "nat_1100_northern_redsea_deep_water_renewal_ref": [
+      "الدراسة الأصلية في ساينس أدفانسز",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6021143/"
+    ],
+    "nat_1100_redsea_extreme_water_level_reconstruction_ref": [
+      "الدراسة الأصلية",
+      "https://www.sciencedirect.com/science/article/pii/S0029801824030270"
+    ],
+    "nat_1100_redsea_satellite_eddy_statistics_ref": [
+      "الدراسة الأصلية",
+      "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013jc009563"
+    ],
+    "nat_1100_sa_redsea_habitat_daily_oxygen_and_heat_ref": [
+      "الدراسة الأصلية في ساينس أدفانسز",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6726443/"
+    ],
+    "nat_1100_sa_redsea_tidal_harmonics_model_coherens_ref": [
+      "الدراسة الأصلية",
+      "https://www.sciencedirect.com/science/article/pii/S2352485517302347"
+    ],
+    "nat_1100_saudi_tabanid_field_inventory_ref": [
+      "النص الكامل للدراسة الميدانية الأصلية",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730872/"
+    ],
+    "nat_1100_southern_redsea_internal_solitary_wave_generation_ref": [
+      "الدراسة الأصلية",
+      "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016JC012221"
+    ]
+  }
+}

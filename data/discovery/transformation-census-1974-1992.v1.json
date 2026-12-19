@@ -1,0 +1,55 @@
+{
+  "version": "satac-transformation-observation-dossier-v1",
+  "case_id": "census-1974-1992",
+  "review_date": "2026-12-04",
+  "origin": {
+    "seed_id": "census-population",
+    "definition_id": "population",
+    "article_id": "saudi_census_1974",
+    "policy_blob": "10be57d593e6011829ee2e0347dc65590346cc39",
+    "research_manifest": "h3-domestic-baljurashi-census-hejaz.v1.json",
+    "research_blob": "fdacc391620167379ef80e9f96187ae92d2c2c81",
+    "run_id": "h3-20261130-census-population-01",
+    "collection": "foundation_knowledge.v1.json",
+    "collection_blob": "47585ed331182a4368818eacc96c673ac4adaea8"
+  },
+  "spatial_scope": "national_census_reporting_scope_only",
+  "metric": "reported_population_count",
+  "unit": "persons",
+  "source": {
+    "recorded_source_id": "glmm",
+    "url": "https://gulfmigration.grc.net/population-by-citizenship-saudi-non-saudi-and-sex-1974-1992-2004-2010/",
+    "locator": "Table: 1974 and 1992 rows, total columns for Saudis, Non-Saudis and Total; Annexed Note 1",
+    "access": "table_and_technical_note_read",
+    "basis": "secondary_table_attributed_to_national_censuses",
+    "original_census_volumes_read": false
+  },
+  "observations": [
+    {
+      "year": "1974",
+      "saudi": 6218361,
+      "non_saudi": 791105,
+      "total": 7009466
+    },
+    {
+      "year": "1992",
+      "saudi": 12310053,
+      "non_saudi": 4638335,
+      "total": 16948388
+    }
+  ],
+  "limitations": [
+    "الجدول ينقل أعداد التعدادات الوطنية؛ لم تُعاين مجلدات التعداد الأصلية.",
+    "يوضح الملحق منهج العد بحسب مكان الوجود في الفترة المرجعية واستثناءات لبعض المواطنين الموجودين خارج المملكة مؤقتًا؛ لم يُتحقق من تطابق جميع تعريفات الدورتين.",
+    "لم يعتمد يوم محدد لأي تعداد؛ ولا تعني سنة القياس استمرار العدد طوال السنة.",
+    "لا توزيع خلوي أو إقليمي، ولا استنتاج حدود تاريخية من النطاق الوطني.",
+    "لا يساوي الفرق صافي الهجرة أو الزيادة الطبيعية، ولا يثبت أسبابه."
+  ],
+  "source_recheck": {
+    "ilo": "not_accessible_on_recheck",
+    "historical_access_limits_preserved": true
+  },
+  "status": "internal_observation_review_candidate",
+  "canonical_claim_versions": null,
+  "publication_decision": null
+}

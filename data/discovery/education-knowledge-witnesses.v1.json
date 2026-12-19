@@ -1,0 +1,101 @@
+{
+  "format": "satac-education-knowledge-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "371f2cdd2e05cb654142753d71bd250db9c41cd6",
+  "sources": {
+    "dar": {
+      "title": "مدرسة دار التوحيد — سعوديبيديا",
+      "url": "https://saudipedia.com/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D9%8A%D8%AF",
+      "doi": null,
+      "published": "2023-01-16",
+      "locator": "كتاب عن مدرسة دار التوحيد",
+      "access": "public Arabic HTML read; neither edition of the book nor original school files inspected"
+    },
+    "uqu": {
+      "title": "عن كلية الشريعة والدراسات الإسلامية — جامعة أم القرى",
+      "url": "https://uqu.edu.sa/colshria/App/About",
+      "doi": null,
+      "published": "undated institutional history page; accessed 2026-12-08",
+      "locator": "النبذة؛ البند 7، الأمر الملكي م/11",
+      "access": "public university HTML read; original royal order and postgraduate enrolment registers not inspected"
+    },
+    "ksu": {
+      "title": "حول القسم — قسم التاريخ، جامعة الملك سعود",
+      "url": "https://chss.ksu.edu.sa/en/node/910",
+      "doi": null,
+      "published": "undated departmental history page; accessed 2026-12-08",
+      "locator": "حول القسم؛ الفقرة الأولى",
+      "access": "public university HTML read; original college opening records and course schedules not inspected"
+    },
+    "kaust": {
+      "title": "Imaging and Characterization Core Lab — KAUST",
+      "url": "https://corelabs.kaust.edu.sa/labs/imaging-and-characterization-core-lab",
+      "doi": null,
+      "published": "undated institutional description; accessed 2026-12-08",
+      "locator": "Physical Characterization",
+      "access": "public university laboratory HTML read; facility availability and experimental outputs not independently assessed"
+    },
+    "kairouan": {
+      "title": "The Manuscripts — Kairouan Manuscript Project, University of Hamburg",
+      "url": "https://www.csmc.uni-hamburg.de/kairouan/manuscripts/manuscripts.html",
+      "doi": null,
+      "published": "last update 2025-07-04",
+      "locator": "The Manuscripts; paragraph on fragment of the Mudawwana studied in AH 235",
+      "access": "public project description by Jonathan Brockopp read; original fragment, shelfmark and reading certificate not inspected"
+    }
+  },
+  "entities": [
+    {
+      "key": "dar-al-tawhid-fi-mizan-al-tarikh",
+      "kind": "Work",
+      "name": "مدرسة دار التوحيد في ميزان التاريخ",
+      "article": "dar_al_tawhid_school",
+      "section": "الأرشيف",
+      "source": "dar",
+      "locator": "كتاب عن مدرسة دار التوحيد؛ وصف الطبعتين والملاحق",
+      "note": "يعرف المصدر المؤسسي كتابًا بهذا العنوان لصالح غازي الجودي، ويصف اشتمال ملاحقه على قوائم دفعات الطلاب والبرقيات والصور، وإضافة وثائق وقوائم خريجين حتى 1400هـ في الطبعة الثانية. السجل تعريف بالعمل ومحتواه وفق الوصف، لا قراءة للكتاب أو تحقق من كل وثيقة أو إحصاء للخريجين؛ لم تُفحص الطبعتان."
+    },
+    {
+      "key": "makkah-sharia-postgraduate-approval-1388",
+      "kind": "Concept",
+      "name": "الموافقة على افتتاح قسم الدراسات العليا الشرعية سنة 1388هـ",
+      "article": "makkah_sharia_college",
+      "section": "التطور",
+      "source": "uqu",
+      "locator": "النبذة؛ البند 7، الأمر الملكي م/11 بتاريخ 1388/5/4هـ",
+      "note": "تذكر الجامعة صدور الأمر الملكي رقم م/11 في 4/5/1388هـ بالموافقة على افتتاح قسم الدراسات العليا الشرعية. يميز السجل الموافقة الإدارية عن بدء الدراسة وتخرج أول دفعة أو تأسيس الجامعة لاحقًا. لم يُفحص أصل الأمر أو سجلات القبول، ولا يعين موضع القسم أو تاريخ تشغيله."
+    },
+    {
+      "key": "ksu-history-department-arts-opening-1957-1958",
+      "kind": "Concept",
+      "name": "نشأة قسم التاريخ مع افتتاح كلية الآداب سنة 1957–1958م",
+      "article": "king_saud_university",
+      "section": "البداية",
+      "source": "ksu",
+      "locator": "حول القسم؛ الفقرة الأولى، العام الدراسي 1377/1378هـ",
+      "note": "يربط قسم التاريخ في نبذته المؤسسية نشأته بافتتاح كلية الآداب في العام الدراسي 1377/1378هـ الموافق 1957/1958م. يدل ذلك على تنوع التعليم الجامعي المبكر، ولا يثبت عدد الطلاب أو أسماء المدرسين أو يوم افتتاح محدد. لم تفحص وثائق التأسيس أو سجلات التدريس الأصلية."
+    },
+    {
+      "key": "kaust-core-lab-physical-characterization",
+      "kind": "Concept",
+      "name": "تقنيات التوصيف الفيزيائي في المختبرات المركزية بكاوست",
+      "article": "kaust_research",
+      "section": "المرافق",
+      "source": "kaust",
+      "locator": "Physical Characterization; X-ray diffraction and Raman spectroscopy",
+      "note": "يصف موقع المختبر المركزي للتصوير والتوصيف قدرات للتعرف على أطوار العينات متعددة البلورات بحيود الأشعة السينية، وتعيين البنية البلورية، والتوصيف الطيفي برامان. السجل يوضح دور المرافق البحثية المشتركة في دراسة المواد؛ لا ينسب نتائج تجربة معينة أو كفاءة تشغيلية أو إتاحة مؤكدة في وقت بعينه. لم تفحص سجلات الأجهزة أو نتائج التجارب."
+    },
+    {
+      "key": "kairouan-mudawwana-study-witness-235-ah",
+      "kind": "Concept",
+      "name": "شاهد دراسة المدونة في القيروان سنة 235هـ",
+      "article": "kairouan_city",
+      "section": "المعرفة",
+      "source": "kairouan",
+      "locator": "The Manuscripts; fragment of the Mudawwana studied with Sahnun in AH 235 (849–850 CE)",
+      "note": "يصف مشروع مخطوطات القيروان قطعة من المدونة ضمن مقتنيات المختبر الوطني لصيانة وترميم الرقوق والمخطوطات برقادة، ويذكر أنها دُرست مع سحنون سنة 235هـ (849–850م). يمثل ذلك شاهدًا على التلقي المباشر لنص فقهي في سياق تقاليد القيروان المالكية التي ترتبط موضوعيًا بفقه المدينة. لا يثبت انتقال القطعة من الحجاز أو رحلة شخص أو إسنادًا كاملًا أو أنها نسخة المؤلف. لم يفحص المخطوط أو رمز حفظه أو شهادة القراءة؛ لذا يمثل السجل دلالة الشاهد لا هوية قطعة مادية مستقلة."
+    }
+  ],
+  "scope": "Bounded educational history, documentary work, shared research capabilities and Maliki textual transmission. No geometry, routes, temporal extent, operational availability or publication decision.",
+  "publication_decision": null
+}
