@@ -84,6 +84,18 @@ export const EPISTEMIC_META: Record<
 };
 
 export const OVERVIEW_CAMERA: MapCamera = [40.8, 24.2, 4.3, 0, 0];
+export const MOBILE_OVERVIEW_CAMERA: MapCamera = [40.8, 24.2, 3.4, 0, 0];
+
+export function getOverviewCamera(): MapCamera {
+  if (
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(max-width: 860px)').matches
+  ) {
+    return MOBILE_OVERVIEW_CAMERA;
+  }
+  return OVERVIEW_CAMERA;
+}
 
 export function haversineKm(a: [number, number], b: [number, number]): number {
   const toRad = (deg: number) => (deg * Math.PI) / 180;

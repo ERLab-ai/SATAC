@@ -1,7 +1,9 @@
 import {expect,test} from '@playwright/test';
 
-test('ADR-011 quiet reading, vertical stratigraphy, corridor echo, and researcher notebook',async({page})=>{
+test('ADR-011 quiet reading, vertical stratigraphy, corridor echo, camera padding, and researcher notebook',async({page})=>{
+ await page.setViewportSize({width:1280,height:800});
  await page.goto('/');
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await expect(page.getByRole('button',{name:'طبقات المكان'})).toBeVisible();
 
  // Enter Quiet Reading mode.
@@ -15,11 +17,25 @@ test('ADR-011 quiet reading, vertical stratigraphy, corridor echo, and researche
  await expect(page.locator('.toolbar')).toBeHidden();
  await expect(page.locator('.timeline')).toBeHidden();
 
- // Prologue -> first station (Hima).
+ // Prologue: single start button (no duplicate) and corridor echo pins hidden on map.
  await expect(page.getByTestId('stratigraphy-prologue')).toBeVisible();
+ await expect(shell.getByRole('button',{name:/ابدأ/})).toHaveCount(1);
+ await expect(page.locator('.stratigraphy-echo-pin')).toHaveCount(0);
+
+ // Prologue -> first station (Hima).
  await page.getByRole('button',{name:/ابدأ من بئر حِمى/}).click();
  await expect(page.getByTestId('station-hima')).toBeVisible();
  await expect(shell).toHaveAttribute('data-era-tone','caravan');
+ await expect(page.locator('.stratigraphy-echo-pin')).toHaveCount(3);
+
+ // Desktop camera padding keeps active station pin in unobstructed left map area.
+ const activePin=page.locator('.stratigraphy-map-pin.is-active');
+ await expect(activePin).toBeVisible();
+ const colBox=await page.locator('.quiet-reading-column').boundingBox();
+ const pinBox=await activePin.boundingBox();
+ expect(colBox).not.toBeNull();
+ expect(pinBox).not.toBeNull();
+ expect(pinBox!.x+pinBox!.width).toBeLessThanOrEqual(colBox!.x+12);
 
  // Vertical stratigraphy switching updates era tone and reveals stratum text.
  await page.getByRole('button',{name:/الصخور الرملية ورسوم الصيد/}).click();
@@ -57,4 +73,22 @@ test('ADR-011 quiet reading, vertical stratigraphy, corridor echo, and researche
  await page.getByRole('button',{name:/إلى الخاتمة/}).click();
  await expect(page.getByTestId('stratigraphy-epilogue')).toBeVisible();
  await expect(page.getByRole('button',{name:/التالي|إلى الخاتمة/})).toBeDisabled();
+});
+
+test('ADR-011 mobile camera padding keeps active station pin above reading sheet',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/');
+ await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
+ await page.getByRole('button',{name:'طبقات المكان'}).click();
+ await expect(page.locator('.stratigraphy-echo-pin')).toHaveCount(0);
+ await page.getByRole('button',{name:/ابدأ من بئر حِمى/}).click();
+ await expect(page.getByTestId('station-hima')).toBeVisible();
+
+ const activePin=page.locator('.stratigraphy-map-pin.is-active');
+ await expect(activePin).toBeVisible();
+ const colBox=await page.locator('.quiet-reading-column').boundingBox();
+ const pinBox=await activePin.boundingBox();
+ expect(colBox).not.toBeNull();
+ expect(pinBox).not.toBeNull();
+ expect(pinBox!.y+pinBox!.height).toBeLessThanOrEqual(colBox!.y+12);
 });

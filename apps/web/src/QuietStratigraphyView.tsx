@@ -3,9 +3,9 @@ import type {MapCamera} from './discoveryContext';
 import {
   CORRIDOR_ECHOES,
   EPISTEMIC_META,
-  OVERVIEW_CAMERA,
   STRATIGRAPHY_STATIONS,
   echoById,
+  getOverviewCamera,
   haversineKm,
   stationById,
   type EraTone,
@@ -62,6 +62,8 @@ export default function QuietStratigraphyView({
   const notebookDialogRef = useRef<HTMLElement>(null);
   const notebookHeadingRef = useRef<HTMLHeadingElement>(null);
   const readingHeadingRef = useRef<HTMLHeadingElement>(null);
+  const readingBodyRef = useRef<HTMLDivElement>(null);
+  const arcNavRef = useRef<HTMLElement>(null);
 
   const currentStation =
     phase === 'station' ? STRATIGRAPHY_STATIONS[stationIndex] ?? null : null;
@@ -99,8 +101,24 @@ export default function QuietStratigraphyView({
       onCamera([...currentStation.camera]);
       return;
     }
-    onCamera([...OVERVIEW_CAMERA]);
+    onCamera([...getOverviewCamera()]);
   }, [phase, currentStation, currentEcho, onCamera]);
+
+  useEffect(() => {
+    if (readingBodyRef.current) readingBodyRef.current.scrollTop = 0;
+    const activeStep = arcNavRef.current?.querySelector<HTMLElement>('[aria-current="step"]');
+    if (activeStep && typeof activeStep.scrollIntoView === 'function') {
+      const reduced =
+        typeof window !== 'undefined' &&
+        typeof window.matchMedia === 'function' &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      activeStep.scrollIntoView({
+        behavior: reduced ? 'auto' : 'smooth',
+        block: 'nearest',
+        inline: 'center'
+      });
+    }
+  }, [phase, stationIndex, activeEchoId]);
 
   // Handle direct clicks on MapLibre station or corridor echo markers.
   useEffect(() => {
@@ -305,7 +323,7 @@ export default function QuietStratigraphyView({
           </div>
         </div>
 
-        <nav className="quiet-arc-nav" aria-label="محطات المسار الاستدلالي">
+        <nav ref={arcNavRef} className="quiet-arc-nav" aria-label="محطات المسار الاستدلالي">
           <button
             type="button"
             className="quiet-arc-dot"
@@ -350,7 +368,7 @@ export default function QuietStratigraphyView({
           </button>
         </nav>
 
-        <div className="quiet-column-body">
+        <div ref={readingBodyRef} className="quiet-column-body">
           {currentEcho ? (
             <article className="quiet-echo-article" data-testid="corridor-echo-view">
               <button
@@ -593,22 +611,19 @@ export default function QuietStratigraphyView({
           )}
         </div>
 
-        {!currentEcho && (
+        {!currentEcho && phase !== 'prologue' && (
           <footer className="quiet-column-footer">
             <button
               type="button"
               className="quiet-ghost-btn"
-              disabled={phase === 'prologue'}
               onClick={stepPrev}
             >
               → السابق
             </button>
             <span className="quiet-footer-hint">
-              {phase === 'prologue'
-                ? 'المفتتح'
-                : phase === 'epilogue'
-                  ? 'نهاية المسار'
-                  : `${stationIndex + 1} / ${STRATIGRAPHY_STATIONS.length}`}
+              {phase === 'epilogue'
+                ? 'نهاية المسار'
+                : `${stationIndex + 1} / ${STRATIGRAPHY_STATIONS.length}`}
             </span>
             <button
               type="button"
@@ -616,12 +631,10 @@ export default function QuietStratigraphyView({
               disabled={phase === 'epilogue'}
               onClick={stepNext}
             >
-              {phase === 'prologue'
-                ? 'ابدأ القراءة ←'
-                : phase === 'station' &&
-                    stationIndex === STRATIGRAPHY_STATIONS.length - 1
-                  ? 'إلى الخاتمة ←'
-                  : 'التالي ←'}
+              {phase === 'station' &&
+              stationIndex === STRATIGRAPHY_STATIONS.length - 1
+                ? 'إلى الخاتمة ←'
+                : 'التالي ←'}
             </button>
           </footer>
         )}

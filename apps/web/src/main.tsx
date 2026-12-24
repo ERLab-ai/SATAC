@@ -322,7 +322,7 @@ function App(){
  const quietStratigraphy=panel==='stratigraphy';
  const handleStratigraphyCamera=useCallback((cam:MapCamera)=>{setRestoreCamera(cam);},[]);
  const handleStratigraphyState=useCallback((s:QuietStratigraphyState)=>{setStratigraphyState(s);},[]);
- const stratigraphyOverlay=useMemo<StratigraphyMapOverlay|null>(()=>quietStratigraphy?{activeStationId:stratigraphyState.stationId,activeEchoId:stratigraphyState.echoId,tone:stratigraphyState.tone,onSelectStation:id=>setStratigraphyExternal(prev=>({kind:'station',id,seq:(prev?.seq??0)+1})),onSelectEcho:id=>setStratigraphyExternal(prev=>({kind:'echo',id,seq:(prev?.seq??0)+1}))}:null,[quietStratigraphy,stratigraphyState]);
+ const stratigraphyOverlay=useMemo<StratigraphyMapOverlay|null>(()=>quietStratigraphy?{phase:stratigraphyState.phase,activeStationId:stratigraphyState.stationId,activeEchoId:stratigraphyState.echoId,tone:stratigraphyState.tone,onSelectStation:id=>setStratigraphyExternal(prev=>({kind:'station',id,seq:(prev?.seq??0)+1})),onSelectEcho:id=>setStratigraphyExternal(prev=>({kind:'echo',id,seq:(prev?.seq??0)+1}))}:null,[quietStratigraphy,stratigraphyState]);
  function toggleStratigraphy(){setPlaying(false);setPanel(p=>{if(p==='stratigraphy')return null;setReference(r=>({...r,borders:false}));return 'stratigraphy';});}
  return <div ref={appRef} className="app">
  <a className="skip-link" href={panel==='discovery'?'#discovery-heading':'#atlas-search'} onClick={e=>{e.preventDefault();document.getElementById(panel==='discovery'?'discovery-heading':'search')?.focus();}}>{panel==='discovery'?'انتقل إلى المجلة':'انتقل إلى البحث'}</a>
