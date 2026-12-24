@@ -14,8 +14,10 @@ import type {ReferenceSettings} from './LayerPanel';
 import MiniMap,{type Extent} from './MiniMap';
 import {loadH3Viewport,locateH3Point,normalizeDisplayBounds,type H3Display} from './H3Display';
 import {captureViewport,type MapCamera,type MapViewport} from './discoveryContext';
+import {CORRIDOR_ECHOES,STRATIGRAPHY_STATIONS,buildStratigraphyGeoJSON,type EraTone} from './stratigraphyModel';
 type GeoLabel=[string,number,number,'water'|'land'|'city',number];
-export default function AtlasMap({data,selected,onSelect,physical,geoLabels,dated,modernReference,reference,onReference,articles,selectedArticle,onArticleSelect,network,connectionPath,showLinks,journey,focus,directory,directorySelected,onDirectorySelect,routes,routePath,snapshots,comparison,territorySelected,onTerritorySelect,geology,geoLabelsEnabled,geoSelected,onGeoSelect,cells,cellLens,cellStats,cellSelected,onCellSelect,topics,topicSelected,onTopicSelect,h3Enabled,onH3Select,restoreCamera,onViewport}:{restoreCamera:MapCamera|null;onViewport:(v:MapViewport)=>void;data:Features;selected:string|null;onSelect:(id:string)=>void;physical:'relief'|'etopo'|'flat'|'hex';geoLabels:boolean;dated:boolean;modernReference:boolean;reference:ReferenceSettings;onReference:(v:ReferenceSettings|((r:ReferenceSettings)=>ReferenceSettings))=>void;articles:ArticleSummary[];selectedArticle:string|null;onArticleSelect:(id:string)=>void;network:EditorialNetwork|null;connectionPath:string[];showLinks:boolean;journey:number|null;focus:[number,number]|undefined;directory:DirectoryEntry[];directorySelected:string|null;onDirectorySelect:(id:string)=>void;routes:RouteNetwork|null;routePath:RoutePath|null;snapshots:Snapshot[];comparison:Snapshot[];territorySelected:string|null;onTerritorySelect:(id:string)=>void;geology:GeologyRecord[];geoLabelsEnabled:boolean;geoSelected:string|null;onGeoSelect:(id:string)=>void;cells:CellData|null;cellLens:Lens;cellStats:CellStats;cellSelected:string|null;onCellSelect:(id:string)=>void;topics:ExtendedTopic[];topicSelected:string|null;onTopicSelect:(id:string)=>void;h3Enabled:boolean;onH3Select:(id:string)=>void}){
+export interface StratigraphyMapOverlay{activeStationId:string|null;activeEchoId:string|null;tone:EraTone;onSelectStation:(id:string)=>void;onSelectEcho:(id:string)=>void}
+export default function AtlasMap({data,selected,onSelect,physical,geoLabels,dated,modernReference,reference,onReference,articles,selectedArticle,onArticleSelect,network,connectionPath,showLinks,journey,focus,directory,directorySelected,onDirectorySelect,routes,routePath,snapshots,comparison,territorySelected,onTerritorySelect,geology,geoLabelsEnabled,geoSelected,onGeoSelect,cells,cellLens,cellStats,cellSelected,onCellSelect,topics,topicSelected,onTopicSelect,h3Enabled,onH3Select,restoreCamera,onViewport,quietMode,stratigraphy}:{restoreCamera:MapCamera|null;onViewport:(v:MapViewport)=>void;data:Features;selected:string|null;onSelect:(id:string)=>void;physical:'relief'|'etopo'|'flat'|'hex';geoLabels:boolean;dated:boolean;modernReference:boolean;reference:ReferenceSettings;onReference:(v:ReferenceSettings|((r:ReferenceSettings)=>ReferenceSettings))=>void;articles:ArticleSummary[];selectedArticle:string|null;onArticleSelect:(id:string)=>void;network:EditorialNetwork|null;connectionPath:string[];showLinks:boolean;journey:number|null;focus:[number,number]|undefined;directory:DirectoryEntry[];directorySelected:string|null;onDirectorySelect:(id:string)=>void;routes:RouteNetwork|null;routePath:RoutePath|null;snapshots:Snapshot[];comparison:Snapshot[];territorySelected:string|null;onTerritorySelect:(id:string)=>void;geology:GeologyRecord[];geoLabelsEnabled:boolean;geoSelected:string|null;onGeoSelect:(id:string)=>void;cells:CellData|null;cellLens:Lens;cellStats:CellStats;cellSelected:string|null;onCellSelect:(id:string)=>void;topics:ExtendedTopic[];topicSelected:string|null;onTopicSelect:(id:string)=>void;h3Enabled:boolean;onH3Select:(id:string)=>void;quietMode?:boolean;stratigraphy?:StratigraphyMapOverlay|null}){
  const node=useRef<HTMLDivElement>(null),map=useRef<maplibregl.Map|null>(null),select=useRef(onSelect);
  select.current=onSelect;
  const cameraTarget=useRef(restoreCamera),appliedCamera=useRef<MapCamera|null>(null),report=useRef(onViewport);
@@ -52,7 +54,7 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  if(!node.current)return;
  let m:maplibregl.Map;
  try{m=new maplibregl.Map({container:node.current,center:[42,24],zoom:4,minZoom:1,maxZoom:14,renderWorldCopies:false,attributionControl:false,
- style:{version:8,sources:{land:{type:'geojson',data:'/land.geojson'},relief:{type:'raster',tiles:[location.origin+'/physical/relief/{z}/{x}/{y}.webp'],tileSize:512,maxzoom:2},etopo:{type:'raster',tiles:[location.origin+'/physical/etopo/{z}/{x}/{y}.webp'],tileSize:512,maxzoom:2},hex:{type:'geojson',data:{type:'FeatureCollection',features:[]}},hexTexture:{type:'image',url:'/physical/hex-texture.webp',coordinates:[[3.6,55.8],[95.4,55.8],[95.4,-14.4],[3.6,-14.4]]},worldBorders:{type:'geojson',data:{type:'FeatureCollection',features:[]}},regionalBorders:{type:'geojson',data:{type:'FeatureCollection',features:[]}},outsideBorders:{type:'geojson',data:{type:'FeatureCollection',features:[]}},graticule:{type:'geojson',data:{type:'FeatureCollection',features:[]}},worldRivers:{type:'geojson',data:{type:'FeatureCollection',features:[]}},regionalRivers:{type:'geojson',data:{type:'FeatureCollection',features:[]}},outsideRivers:{type:'geojson',data:{type:'FeatureCollection',features:[]}},editorial:{type:'geojson',data:{type:'FeatureCollection',features:[]}},directory:{type:'geojson',data:{type:'FeatureCollection',features:[]}},routes:{type:'geojson',data:{type:'FeatureCollection',features:[]}},territories:{type:'geojson',data:{type:'FeatureCollection',features:[]}},geology:{type:'geojson',data:{type:'FeatureCollection',features:[]}},cells:{type:'geojson',data:{type:'FeatureCollection',features:[]}},h3Reference:{type:'geojson',data:{type:'FeatureCollection',features:[]}},places:{type:'geojson',data:{type:'FeatureCollection',features:[]}}},
+ style:{version:8,sources:{land:{type:'geojson',data:'/land.geojson'},relief:{type:'raster',tiles:[location.origin+'/physical/relief/{z}/{x}/{y}.webp'],tileSize:512,maxzoom:2},etopo:{type:'raster',tiles:[location.origin+'/physical/etopo/{z}/{x}/{y}.webp'],tileSize:512,maxzoom:2},hex:{type:'geojson',data:{type:'FeatureCollection',features:[]}},hexTexture:{type:'image',url:'/physical/hex-texture.webp',coordinates:[[3.6,55.8],[95.4,55.8],[95.4,-14.4],[3.6,-14.4]]},worldBorders:{type:'geojson',data:{type:'FeatureCollection',features:[]}},regionalBorders:{type:'geojson',data:{type:'FeatureCollection',features:[]}},outsideBorders:{type:'geojson',data:{type:'FeatureCollection',features:[]}},graticule:{type:'geojson',data:{type:'FeatureCollection',features:[]}},worldRivers:{type:'geojson',data:{type:'FeatureCollection',features:[]}},regionalRivers:{type:'geojson',data:{type:'FeatureCollection',features:[]}},outsideRivers:{type:'geojson',data:{type:'FeatureCollection',features:[]}},editorial:{type:'geojson',data:{type:'FeatureCollection',features:[]}},directory:{type:'geojson',data:{type:'FeatureCollection',features:[]}},routes:{type:'geojson',data:{type:'FeatureCollection',features:[]}},territories:{type:'geojson',data:{type:'FeatureCollection',features:[]}},geology:{type:'geojson',data:{type:'FeatureCollection',features:[]}},cells:{type:'geojson',data:{type:'FeatureCollection',features:[]}},h3Reference:{type:'geojson',data:{type:'FeatureCollection',features:[]}},places:{type:'geojson',data:{type:'FeatureCollection',features:[]}},stratigraphy:{type:'geojson',data:{type:'FeatureCollection',features:[]}}},
  layers:[
  {id:'water',type:'background',paint:{'background-color':'#193d50'}},
  {id:'land',type:'fill',source:'land',paint:{'fill-color':'#b9a77c','fill-outline-color':'#8b9d85'}},
@@ -87,7 +89,9 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  {id:'areas',type:'fill',source:'places',filter:['==',['geometry-type'],'Polygon'],paint:{'fill-color':'#b17a3a','fill-opacity':0.35}},
  {id:'lines',type:'line',source:'places',filter:['==',['geometry-type'],'LineString'],paint:{'line-color':'#936629','line-width':3}},
  {id:'points',type:'circle',source:'places',filter:['==',['geometry-type'],'Point'],paint:{'circle-radius':7,'circle-color':'#346b61','circle-stroke-color':'#f0d4a1','circle-stroke-width':2}},
- {id:'selected',type:'circle',source:'places',filter:['all',['==',['geometry-type'],'Point'],['==',['get','subject_id'],'']],paint:{'circle-radius':12,'circle-color':'#e8a547','circle-stroke-color':'#fff','circle-stroke-width':3}}
+ {id:'selected',type:'circle',source:'places',filter:['all',['==',['geometry-type'],'Point'],['==',['get','subject_id'],'']],paint:{'circle-radius':12,'circle-color':'#e8a547','circle-stroke-color':'#fff','circle-stroke-width':3}},
+ {id:'stratigraphy-corridors',type:'line',source:'stratigraphy',filter:['==',['get','kind'],'corridor'],paint:{'line-color':['case',['==',['get','active'],true],'#f3c979',['==',['get','adjacent'],true],'#d9b16c','#b9a276'],'line-width':['case',['==',['get','active'],true],3.5,['==',['get','adjacent'],true],2.4,1.6],'line-opacity':['case',['==',['get','active'],true],0.95,0.68],'line-dasharray':[4,4]}},
+ {id:'stratigraphy-stations',type:'circle',source:'stratigraphy',filter:['==',['get','kind'],'station'],paint:{'circle-radius':['case',['==',['get','active'],true],9,6],'circle-color':['case',['==',['get','active'],true],'#e8a547','#1d3a40'],'circle-stroke-color':'#f6e5be','circle-stroke-width':2}}
  ]}});}catch(e){console.error('Map initialization:',e);setFailed(true);return;}
  map.current=m;
  const observer=new ResizeObserver(()=>m.resize());observer.observe(node.current);
@@ -300,12 +304,43 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  const markers=topics.flatMap(t=>{if(!t.location)return [];const el=document.createElement('button');el.type='button';el.className='extended-marker '+t.type;el.textContent=t.type==='geosite'?'▲':'✦';el.title=topicTitle(t);el.setAttribute('aria-label','موضوع '+topicTitle(t));el.addEventListener('click',e=>{e.stopPropagation();topicSelect.current(topicKey(t));});return [new maplibregl.Marker({element:el,anchor:'bottom',offset:t.type==='geosite'?[13,-10]:[-13,-10]}).setLngLat(t.location).addTo(m)];});return ()=>markers.forEach(x=>x.remove());
  },[ready,topics]);
  useEffect(()=>{if(!ready||!map.current)return;const t=topics.find(t=>topicKey(t)===topicSelected);if(t?.location)map.current.easeTo({center:t.location,zoom:Math.max(5,map.current.getZoom()),duration:0});},[ready,topics,topicSelected]);
- return <section className="map-shell" aria-label="الخريطة الجغرافية" aria-describedby="map-keyboard-help"><p id="map-keyboard-help" className="sr-only">يمكن التنقل في الخريطة بمفاتيح الأسهم عند التركيز عليها. استخدم البحث والمعجم واللوحات للوصول إلى السجلات دون الاعتماد على العلامات المرئية.</p><div ref={node} className="map" data-testid="map" data-ready={ready?'true':'false'} data-gazetteer-glyphs={glyphsReady?'ready':'fallback'} dir="ltr"/>
- {failed&&<p className="map-message" role="alert">تعذر عرض جزء من الخريطة. يمكنك استخدام قائمة المواضع.</p>}
- <div className="map-tools-stack"><div className="map-views"><button onClick={()=>map.current?.jumpTo({center:[42,24],zoom:4})}>الجزيرة</button><button onClick={()=>map.current?.jumpTo({center:[0,20],zoom:1})}>العالم</button></div>
+ useEffect(()=>{
+  if(!ready||!map.current)return;
+  const m=map.current;
+  const src=m.getSource('stratigraphy') as GeoJSONSource|undefined;
+  if(!stratigraphy){
+   src?.setData({type:'FeatureCollection',features:[]});
+   return;
+  }
+  src?.setData(buildStratigraphyGeoJSON(stratigraphy.activeStationId,stratigraphy.activeEchoId));
+  const markers:maplibregl.Marker[]=[];
+  for(const st of STRATIGRAPHY_STATIONS){
+   const btn=document.createElement('button');
+   btn.type='button';
+   btn.className='stratigraphy-map-pin'+(stratigraphy.activeStationId===st.id&&!stratigraphy.activeEchoId?' is-active':'');
+   btn.textContent=st.name_ar;
+   btn.setAttribute('aria-label','محطة '+st.name_ar);
+   btn.addEventListener('click',e=>{e.stopPropagation();stratigraphy.onSelectStation(st.id);});
+   markers.push(new maplibregl.Marker({element:btn,anchor:'bottom',offset:[0,-10]}).setLngLat(st.coords).addTo(m));
+  }
+  for(const echo of CORRIDOR_ECHOES){
+   const btn=document.createElement('button');
+   btn.type='button';
+   btn.className='stratigraphy-echo-pin'+(stratigraphy.activeEchoId===echo.id?' is-active':'');
+   btn.textContent='صدى الممر';
+   btn.title=echo.title_ar;
+   btn.setAttribute('aria-label','صدى الممر: '+echo.title_ar);
+   btn.addEventListener('click',e=>{e.stopPropagation();stratigraphy.onSelectEcho(echo.id);});
+   markers.push(new maplibregl.Marker({element:btn,anchor:'center'}).setLngLat(echo.midpoint).addTo(m));
+  }
+  return ()=>markers.forEach(x=>x.remove());
+ },[ready,stratigraphy]);
+ return <section className={'map-shell'+(quietMode?' is-quiet':'')} data-era-tone={stratigraphy?.tone} aria-label="الخريطة الجغرافية" aria-describedby="map-keyboard-help"><p id="map-keyboard-help" className="sr-only">يمكن التنقل في الخريطة بمفاتيح الأسهم عند التركيز عليها. استخدم البحث والمعجم واللوحات للوصول إلى السجلات دون الاعتماد على العلامات المرئية.</p><div ref={node} className="map" data-testid="map" data-ready={ready?'true':'false'} data-gazetteer-glyphs={glyphsReady?'ready':'fallback'} dir="ltr"/>
+ {failed&&<p className="map-message" role="alert">تعذر عرض جزء من الخريطة. يمكنك استخدام قائمة المواضع أو متابعة القراءة.</p>}
+ {!quietMode&&<div className="map-tools-stack"><div className="map-views"><button onClick={()=>map.current?.jumpTo({center:[42,24],zoom:4})}>الجزيرة</button><button onClick={()=>map.current?.jumpTo({center:[0,20],zoom:1})}>العالم</button></div>
  <button className="map-tools-toggle" aria-expanded={toolsOpen} onClick={()=>setToolsOpen(v=>!v)}>أدوات الخريطة</button><div className="reference-controls" hidden={!toolsOpen}><button aria-pressed={borders&&modernReference} disabled={!modernReference} onClick={()=>onReference(r=>({...r,borders:!r.borders}))}>الحدود المعاصرة</button><button aria-pressed={grid} onClick={()=>onReference(r=>({...r,grid:!r.grid}))}>شبكة الإحداثيات</button>{physical==='hex'&&<button aria-pressed={texture} onClick={()=>onReference(r=>({...r,texture:!r.texture}))}>تظليل الشبكة</button>}<button aria-pressed={rivers} onClick={()=>onReference(r=>({...r,rivers:!r.rivers}))}>المجاري المائية</button><button aria-pressed={mini} onClick={()=>onReference(r=>({...r,mini:!r.mini}))}>الخريطة المصغرة</button></div>
- {referenceError&&<p className="reference-warning" role="status">{referenceError}</p>}</div>
- <div className="map-legend-stack" aria-label="مفاتيح الخريطة">
+ {referenceError&&<p className="reference-warning" role="status">{referenceError}</p>}</div>}
+ {!quietMode&&<div className="map-legend-stack" aria-label="مفاتيح الخريطة">
  {borders&&modernReference&&<div className="border-legend" data-testid="modern-border-legend">حدود دول مرجعية معاصرة · GSHHG / Basemap</div>}
  {grid&&<div className="grid-legend" data-testid="graticule-legend">شبكة إحداثيات 15°</div>}
  {h3Active&&<div className="grid-legend" data-testid="h3-legend" role="status">{h3Error||(h3Result?('H3 · المستوى '+h3Result.resolution+' · '+h3Result.drawn_count+' خلية مرجعية · تغطية تجريبية غير مكتملة'):'جارٍ تحميل الشبكة متعددة المقاييس…')}</div>}
@@ -321,6 +356,6 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  {snapshots.length>0&&<div className="territory-legend" data-testid="territory-map-legend">{yearText(snapshots[0].year)} · {snapshots[0].type==='milestone'?'موضع حدث لا حدود دولة':'نطاقات تقريبية من المصدر'}{comparison.length>0&&` · الخط السماوي: ${yearText(comparison[0].year)}`}</div>}
  {geology.length>0&&<div className="geology-legend" data-testid="geology-map-legend">جيولوجيا مرجعية معاصرة · USGS / Smithsonian</div>}
  {cells&&<div className="cell-legend" data-testid="cell-map-legend">{lensNames[cellLens]} · {cells.cells.length} خلية <button onClick={()=>{const m=map.current;if(!m)return;const p=m.getCenter(),c=atCell(p.lng,p.lat,cells.cells);if(c){setCellMessage('');cellSelect.current(c.id);}else setCellMessage('مركز الخريطة خارج الخلايا المتاحة.');}}>خلية مركز الخريطة</button>{cellMessage&&<p role="status">{cellMessage}</p>}</div>}
- </div>{mini&&<MiniMap extent={extent} onNavigate={(lon,lat)=>map.current?.jumpTo({center:[lon,lat]})} onWorld={()=>map.current?.jumpTo({center:[0,20],zoom:1})}/>}
- <div className="map-caption">خلفية جغرافية معاصرة · {physical==='relief'?'تظليل التضاريس':physical==='etopo'?'ألوان الارتفاعات والأعماق':physical==='hex'?'شبكة سداسية إقليمية غير متساوية المساحة':'يابسة ومياه'} · لا تمثل حدودًا تاريخية</div></section>;
+ </div>}{!quietMode&&mini&&<MiniMap extent={extent} onNavigate={(lon,lat)=>map.current?.jumpTo({center:[lon,lat]})} onWorld={()=>map.current?.jumpTo({center:[0,20],zoom:1})}/>}
+ <div className="map-caption">{quietMode?'خلفية تضاريسية معاصرة · المسار المنقّط استدلالي وتوضيحي ولا يمثل طريقًا أثريًا مثبتًا':`خلفية جغرافية معاصرة · ${physical==='relief'?'تظليل التضاريس':physical==='etopo'?'ألوان الارتفاعات والأعماق':physical==='hex'?'شبكة سداسية إقليمية غير متساوية المساحة':'يابسة ومياه'} · لا تمثل حدودًا تاريخية`}</div></section>;
 }

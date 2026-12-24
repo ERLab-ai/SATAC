@@ -127,3 +127,106 @@ main>div:not([hidden])>.wide-reader{left:8px;right:8px;width:min(850px,calc(100%
 .discovery-time-control{display:flex;flex-direction:column;gap:5px;max-width:440px;margin:12px 0}
 .discovery-grid article>button+button{margin-top:8px}
 .discovery-place-summary{font-size:13px;line-height:1.7;margin:5px 4px 12px}
+
+/* ADR-011: Quiet Reading, Vertical Time Stratigraphy, and Corridor Echoes. */
+main[data-quiet="true"]{grid-template-rows:minmax(0,1fr)}
+main[data-quiet="true"]>.toolbar[hidden],main[data-quiet="true"]>.map-status[hidden],main[data-quiet="true"]>.timeline[hidden]{display:none!important}
+main[data-quiet="true"]>.main-map{grid-area:1/1}
+.map-shell.is-quiet .map-caption{right:auto;left:12px;bottom:10px;background:#12252ad9;border-color:#536a68;color:#c9d3cc;font-size:11px;max-width:min(420px,52vw)}
+.stratigraphy-map-pin{min-height:28px;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;background:#132b30eb;color:#f4ead0;border:1px solid #bda26d;box-shadow:0 2px 8px #0a191d77;white-space:nowrap}
+.stratigraphy-map-pin.is-active{background:#8f6c39;color:#fff8e6;border-color:#f4d395}
+.stratigraphy-echo-pin{min-height:24px;padding:2px 8px;border-radius:999px;font-size:10px;background:#173137e0;color:#d9e5dc;border:1px dashed #b9a276;white-space:nowrap}
+.stratigraphy-echo-pin:hover,.stratigraphy-echo-pin.is-active{background:#2d5054;color:#fff4d8;border-style:solid;border-color:#f0cc88}
+
+.quiet-stratigraphy-shell{grid-area:1/1;position:relative;z-index:8;pointer-events:none;display:flex;justify-content:flex-start;min-height:0;overflow:hidden;--tone-accent:#d1af72;--tone-soft:#253d3e;--tone-surface:#13262bf2}
+.quiet-stratigraphy-shell[data-era-tone="deep"]{--tone-accent:#8eb8c2;--tone-soft:#1d353d;--tone-surface:#112329f4}
+.quiet-stratigraphy-shell[data-era-tone="caravan"]{--tone-accent:#d9b372;--tone-soft:#2b3a34;--tone-surface:#16292df4}
+.quiet-stratigraphy-shell[data-era-tone="later"]{--tone-accent:#b8c79b;--tone-soft:#253835;--tone-surface:#15282af4}
+
+.quiet-reading-column{pointer-events:auto;width:min(490px,46vw);height:100%;display:flex;flex-direction:column;background:var(--tone-surface);border-inline-end:1px solid color-mix(in srgb,var(--tone-accent) 45%,#3c5251);box-shadow:-6px 0 28px #08151980;backdrop-filter:blur(8px)}
+.quiet-column-top{flex:none;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:14px 18px 10px;border-bottom:1px solid #2b4447}
+.quiet-column-brand{display:flex;flex-direction:column;gap:5px;min-width:0}
+.quiet-kicker{font-size:11px;color:var(--tone-accent);letter-spacing:.01em;margin:0}
+.quiet-epistemic-pill{display:inline-block;width:fit-content;font-size:10px;padding:2px 8px;border-radius:999px;background:#1d363b;border:1px solid #4d6768;color:#d6dfd8}
+.quiet-column-actions{display:flex;gap:6px;flex:none}
+.quiet-ghost-btn{background:transparent;border:1px solid #567070;color:#e5e2d3;font-size:12px;padding:5px 10px;min-height:34px;border-radius:6px}
+.quiet-ghost-btn:hover{background:#233f44}
+.quiet-primary-btn{background:var(--tone-accent);color:#132428;border:1px solid var(--tone-accent);font-weight:700;font-size:13px;padding:7px 14px;min-height:36px;border-radius:6px}
+.quiet-primary-btn:hover{filter:brightness(1.06);background:var(--tone-accent)}
+.quiet-return-btn{background:transparent;border:1px solid var(--tone-accent);color:var(--tone-accent);font-size:12px;padding:5px 11px;min-height:34px;border-radius:6px;margin-bottom:12px}
+.quiet-return-btn:hover{background:#223a3f}
+
+.quiet-arc-nav{flex:none;display:flex;flex-wrap:wrap;gap:5px;padding:10px 18px;border-bottom:1px solid #243b3e;background:#10222799}
+.quiet-arc-dot{font-size:11px;min-height:28px;padding:3px 9px;border-radius:999px;background:#1a3136;border:1px solid #3c5759;color:#c7d3cb}
+.quiet-arc-dot.visited{border-color:#7f7755;color:#ebe2c7}
+.quiet-arc-dot[aria-current="step"]{background:var(--tone-soft);border-color:var(--tone-accent);color:#fff7e2;font-weight:700}
+
+.quiet-column-body{flex:1;min-height:0;overflow-y:auto;padding:20px 22px 24px;overscroll-behavior:contain;scrollbar-width:thin}
+.quiet-column-body h2{font-size:clamp(21px,2.2vw,27px);color:#f7eed6;line-height:1.35;margin:6px 0 8px}
+.quiet-column-body h2:focus{outline:2px solid var(--tone-accent);outline-offset:3px;border-radius:4px}
+.quiet-lead{font-size:15px;line-height:1.85;color:#ece6d4;margin:0 0 14px}
+.quiet-station-sub{font-size:12px;color:#b8c6be;margin:0 0 12px}
+.quiet-temporal-note{font-size:12.5px;line-height:1.7;color:#d6decb;background:#1b3337;border-inline-start:3px solid var(--tone-accent);padding:9px 12px;border-radius:4px;margin:0 0 18px}
+
+.quiet-strata-section{margin-top:18px}
+.quiet-section-title-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}
+.quiet-section-title-row h3,.quiet-echo-prompts h3{font-size:14px;color:var(--tone-accent);margin:0}
+.quiet-axis-hint{font-size:11px;color:#9eb0a8}
+.quiet-strata-stack{display:flex;flex-direction:column;gap:8px}
+.quiet-stratum-card{border:1px solid #355052;border-radius:8px;background:#182f34;transition:border-color .18s ease,background-color .18s ease}
+.quiet-stratum-card.is-selected{border-color:var(--tone-accent);background:var(--tone-soft)}
+.quiet-stratum-toggle{width:100%;text-align:start;background:transparent;border:0;padding:11px 13px;display:flex;flex-direction:column;gap:5px;border-radius:8px}
+.quiet-stratum-toggle:hover{background:#213d42}
+.quiet-stratum-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;width:100%}
+.quiet-era-label{font-size:11px;color:#c9d6ce}
+.quiet-epistemic-badge{font-size:10px;padding:2px 7px;border-radius:999px;background:#13262b;border:1px solid #4c6768;color:#d7e0d9}
+.quiet-epistemic-badge[data-tag="verified_repo_text"]{border-color:#c6a464;color:#f3dca9}
+.quiet-epistemic-badge[data-tag="geological_deep_context"]{border-color:#6ea3b0;color:#cae4eb}
+.quiet-stratum-heading{font-size:14px;color:#f6edd4;line-height:1.5}
+.quiet-stratum-body{padding:0 13px 13px;border-top:1px solid #2e484b}
+.quiet-stratum-body p{font-size:14px;line-height:1.85;color:#e7e1cf;margin:10px 0 0}
+.quiet-source-line{font-size:12px!important;color:#aebdb5!important}
+.quiet-source-line a{color:#f0cf93}
+
+.quiet-echo-prompts{margin-top:22px;padding-top:16px;border-top:1px solid #2b4447}
+.quiet-echo-list{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.quiet-echo-btn{width:100%;text-align:start;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 13px;border-radius:8px;background:#162d32;border:1px dashed #8d7f5c;color:#f0e7cf}
+.quiet-echo-btn:hover{background:#233f44;border-style:solid;border-color:var(--tone-accent)}
+.quiet-echo-q{font-size:13px;line-height:1.5}
+.quiet-echo-dist{font-size:11px;color:var(--tone-accent);flex:none}
+.quiet-echo-layer{border:1px solid #365052;border-radius:8px;padding:12px 14px;background:#182f34}
+.quiet-echo-layer h3{font-size:15px;color:#f5ecd4;margin:7px 0 6px}
+.quiet-echo-layer p{font-size:14px;line-height:1.85;margin:0;color:#e5dfcd}
+
+.quiet-prologue-actions,.quiet-epilogue-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.quiet-column-footer{flex:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 18px;border-top:1px solid #2b4447;background:#102227e8}
+.quiet-footer-hint{font-size:12px;color:#b8c7bf}
+
+.quiet-notebook-drawer{pointer-events:auto;position:absolute;inset-block:14px;inset-inline-end:14px;width:min(440px,calc(100% - 28px));display:flex;flex-direction:column;background:#112429f8;border:1px solid #bda26d;border-radius:10px;box-shadow:0 12px 36px #061114a8;z-index:12;overflow:hidden}
+.quiet-notebook-header{flex:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px solid #2d4749}
+.quiet-notebook-header h2{margin:0;font-size:16px;color:var(--gold)}
+.quiet-notebook-header h2:focus{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.quiet-notebook-body{flex:1;min-height:0;overflow-y:auto;padding:15px 16px;display:flex;flex-direction:column;gap:16px}
+.quiet-notebook-block h3{font-size:13px;color:var(--gold);margin:0 0 8px}
+.quiet-notebook-block p{font-size:13px;line-height:1.75;color:#dde3d8;margin:0 0 10px}
+.quiet-border-toggle{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;color:#e8e2cd;cursor:pointer}
+.quiet-border-toggle input{min-height:0;margin-top:3px;accent-color:var(--gold)}
+.quiet-ref-list,.quiet-distance-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.quiet-ref-list li{padding:9px 10px;border:1px solid #2f4a4c;border-radius:6px;background:#172e33;font-size:12.5px}
+.quiet-ref-list li.is-current{border-color:var(--gold);background:#20393b}
+.quiet-ref-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:5px}
+.quiet-ref-links a{color:#f2d099;font-size:12px}
+.quiet-link-btn{background:transparent;border:1px solid #597272;color:#dce4dc;font-size:11px;min-height:26px;padding:2px 8px;border-radius:5px}
+.quiet-distance-list li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 9px;border-bottom:1px solid #274042;font-size:12.5px}
+.quiet-distance-list bdi{color:#f2d099;font-weight:600}
+
+@media(max-width:860px){
+ .quiet-stratigraphy-shell{align-items:flex-end}
+ .quiet-reading-column{width:100%;height:58%;border-inline-end:0;border-top:1px solid #8a7853;box-shadow:0 -8px 26px #07141899}
+ .quiet-column-top{padding:10px 13px 8px}
+ .quiet-arc-nav{padding:7px 13px}
+ .quiet-column-body{padding:14px 15px 18px}
+ .quiet-column-footer{padding:9px 13px}
+ .quiet-notebook-drawer{inset:8px;width:auto}
+ .map-shell.is-quiet .map-caption{display:none}
+}
