@@ -1,0 +1,101 @@
+{
+  "format": "satac-communication-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "586efe883c5d859d80127e1a92de5a1764e79cf2",
+  "sources": {
+    "wireless": {
+      "title": "Ministry of Communications and Information Technology — Saudipedia",
+      "url": "https://saudipedia.com/en/ministry-of-communications-and-information-technology",
+      "doi": null,
+      "published": "2020-12-30 (page date; subsequently updated)",
+      "locator": "Communications sector development in Saudi Arabia; 1948 decision",
+      "access": "public HTML read; original decision and station commissioning records not examined"
+    },
+    "printing": {
+      "title": "Printing and Publishing During the Reign of King Abdulaziz — Saudipedia",
+      "url": "https://saudipedia.com/en/printing-and-publishing-during-the-reign-of-king-abdulaziz",
+      "doi": null,
+      "published": "2025-09-01",
+      "locator": "Printing and publishing during the reign of King Abdulaziz",
+      "access": "public HTML read; original employee records and training schedules not examined"
+    },
+    "stamps": {
+      "title": "Saudi Stamps — Saudipedia",
+      "url": "https://saudipedia.com/en/saudi-stamps",
+      "doi": null,
+      "published": "2023-08-10",
+      "locator": "Notable Saudi stamps; Hejaz and Najd stamp 1930",
+      "access": "public HTML read; original stamp, philatelic catalogue and denomination not examined"
+    },
+    "pgp4738": {
+      "title": "Princeton Geniza Project — Letter T-S Misc.25.103, PGP ID 4738",
+      "url": "https://geniza.princeton.edu/en/documents/4738/",
+      "doi": null,
+      "published": "undated catalogue page; PGP since 2004; India Book 3, 2010",
+      "locator": "Metadata; Description; English translation recto lines 16–26; Cambridge University Library Taylor-Schechter",
+      "access": "public catalogue metadata, description and edited English translation read; manuscript image not inspected; no transcription, translation or image imported"
+    },
+    "pgp5538": {
+      "title": "Princeton Geniza Project — Letter T-S 24.64, PGP ID 5538",
+      "url": "https://geniza.princeton.edu/en/documents/5538/",
+      "doi": null,
+      "published": "undated catalogue page; PGP since 2004; India Book 1, 2008 and India Book 3, 2010",
+      "locator": "Metadata; Description; English translation recto lines 14–20; Cambridge University Library Taylor-Schechter",
+      "access": "public catalogue metadata, description and edited English translation read; manuscript image not inspected; no transcription, translation or image imported"
+    }
+  },
+  "entities": [
+    {
+      "key": "jeddah-international-wireless-station-decision-1948",
+      "kind": "Concept",
+      "name": "قرار إنشاء محطة لاسلكية دولية في جدة سنة 1948م",
+      "article": "saudi_telegraph_network",
+      "section": "التنظيم",
+      "source": "wireless",
+      "locator": "Communications sector development in Saudi Arabia; 1948 decision",
+      "note": "يذكر المصدر صدور قرار سنة 1948 بإنشاء محطة لاسلكية دولية بجدة للاتصال البرقي المباشر بالولايات المتحدة. السجل للقرار ووظيفته المقصودة لا لإثبات تاريخ بدء التشغيل أو مسار الإشارة أو تجهيزات المحطة أو دوام الخدمة. لم يُفحص أصل القرار."
+    },
+    {
+      "key": "umm-al-qura-press-printing-staff-training-egypt",
+      "kind": "Concept",
+      "name": "تدريب بعض موظفي مطبعة أم القرى على الطباعة في مصر",
+      "article": "hejaz_printing_press",
+      "section": "التغير",
+      "source": "printing",
+      "locator": "Printing and publishing during the reign of King Abdulaziz; government press and staff training in Egypt",
+      "note": "يصف المصدر تجديد المطبعة الحكومية ودمج مطابع خاصة صغيرة معها، وطباعة القرارات الرسمية، وإرسال بعض الموظفين إلى مصر للتدرب على أعمال الطباعة. يمثل ذلك شاهدًا على نقل المهارات المؤسسية، لا سجلًا بأسماء الموظفين أو المؤسسات التدريبية أو مواعيد السفر أو برنامج التدريب. لم تُفحص سجلات الموظفين."
+    },
+    {
+      "key": "hejaz-najd-commemorative-stamp-issue-1930",
+      "kind": "Concept",
+      "name": "إصدار طابع الحجاز ونجد التذكاري سنة 1930م",
+      "article": "saudi_postage_stamps",
+      "section": "القراءة",
+      "source": "stamps",
+      "locator": "Notable Saudi stamps; Hejaz and Najd stamp 1930",
+      "note": "يصف المصدر إصدارًا تذكاريًا سنة 1930 باللغتين العربية والفرنسية قبل توحيد المملكة، بمناسبة تولي الحكم. السجل لفئة إصدار بريدي لا لقطعة بعينها أو فئة نقدية محددة؛ لا يُستنتج تاريخ طباعة كل نسخة أو موضع استخدامها أو سنة الواقعة المحتفى بها من سنة الإصدار. لم يُفحص الطابع أو فهرس متخصص مستقل."
+    },
+    {
+      "key": "geniza-letter-ts-misc-25-103",
+      "kind": "Work",
+      "name": "رسالة الجنيزة عن فقد المراسلات في البحر (T-S Misc.25.103)",
+      "article": "cairo_geniza_indian_ocean",
+      "section": "الوثائق",
+      "source": "pgp4738",
+      "locator": "PGP 4738; English translation recto lines 16–26",
+      "note": "يفهرس مشروع الجنيزة ببرنستون رسالة من خلف بن إسحاق في عدن إلى إبراهيم بن يجو في جربتن، مؤرخة بشهر أيلول 1458 سلوقي وفق الفهرس (30 يوليو–27 أغسطس 1147م). تفيد الترجمة المنشورة بأن مراسلات وشحنة فُقدت مع سفينة وأن سفينة أخرى حملت رسالة إيضاح تعرضت لمصير مماثل. يبين النص صلة الاتصال التجاري بالنقل البحري في شبكة عدن والهند ضمن موضوع المقال القائم، ولا يثبت عبور جدة أو مسارًا ملاحيًا أو واقعة غرق مستقلة عن شهادة المرسل. السجل لنص الرسالة المحفوظ ضمن مجموعة Taylor-Schechter، لا للورقة المادية أو صورة المخطوط."
+    },
+    {
+      "key": "geniza-letter-ts-24-64",
+      "kind": "Work",
+      "name": "رسالة الجنيزة عن تسلم البضائع والرسوم الجمركية (T-S 24.64)",
+      "article": "ben_yiju_letters",
+      "section": "العلاقات",
+      "source": "pgp5538",
+      "locator": "PGP 5538; English translation recto lines 14–20",
+      "note": "يفهرس المشروع رسالة من خلف بن إسحاق في عدن إلى إبراهيم بن يجو في دهبتن على ساحل المليبار، يرجح المحررون تأريخها بعد 1138 أو 1139. تتضمن الترجمة إقرارًا باستلام شحنة حديد وغيرها من البضائع ودفع رسوم جمركية على الهيل وفق مراسلات سابقة. يمثل النص مثالًا على تبادل المعلومات عن استلام السلع وتنفيذ تعليمات التاجر بين عدن والهند، دون إثبات معدل رسوم أو نظام موحد أو اتصال سعودي مباشر. لا تُحسم سنة الرسالة أو مسارات السفن؛ لم تفحص صورة المخطوط."
+    }
+  ],
+  "scope": "Saudi institutional communication and two documentary witnesses to the existing Aden–India maritime correspondence topic; no direct Saudi connection claimed for the letters, new geometry, individual travel, temporal extent or publication decision.",
+  "publication_decision": null
+}

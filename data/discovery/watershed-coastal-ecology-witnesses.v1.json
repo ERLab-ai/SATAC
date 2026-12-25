@@ -1,0 +1,65 @@
+{
+  "format": "satac-watershed-coastal-ecology-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "921eedb3ac278676783697107351db94abb0d1cf",
+  "sources": {
+    "baysh": {
+      "title": "Ejaz et al. — Soil Erosion Modelling and Accumulation Using RUSLE and Remote Sensing Techniques: Case Study Wadi Baysh, Kingdom of Saudi Arabia",
+      "url": "https://ideas.repec.org/a/gam/jsusta/v15y2023i4p3218-d1063679.html",
+      "doi": "10.3390/su15043218",
+      "published": "2023-02; Sustainability 15(4), 3218",
+      "locator": "Abstract; RUSLE, TerrSet, CHIRPS 2015–2020",
+      "access": "IDEAS/RePEc HTML abstract and bibliographic metadata opened; publisher URL https://www.mdpi.com/2071-1050/15/4/3218 indexed, direct access failed; no PDF or original model inputs inspected"
+    },
+    "tarut": {
+      "title": "Environmental assessment of coastal surface sediments at Tarut Island, Arabian Gulf (Saudi Arabia)",
+      "url": "https://faculty.ksu.edu.sa/ar/asmohamed/publication/147111",
+      "doi": "10.1016/j.marpolbul.2015.05.010",
+      "published": "2015-07-01; Marine Pollution Bulletin 96, 424–433",
+      "locator": "University publication abstract; 38 surface sediment samples and ICP-MS",
+      "access": "King Saud University faculty publication HTML abstract opened; DOI and bibliographic metadata corroborated by OpenAIRE indexed record; PubMed 25963571 indexed, direct opening blocked by browser challenge; no attached PDF or raw data inspected"
+    },
+    "baha": {
+      "title": "Al-Aklabi et al. — Main vegetation types and plant species diversity along an altitudinal gradient of Al Baha region, Saudi Arabia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5109499/",
+      "doi": "10.1016/j.sjbs.2016.02.007",
+      "published": "2016-03-03 online; Saudi Journal of Biological Sciences 23(6), 687–697; issue November 2016",
+      "locator": "Abstract; 59 plots (25 × 25 m), 15 vegetation types",
+      "access": "PMC HTML metadata and abstract opened; relevant discussion visible; supplementary matrix, sample maps and raw data not inspected"
+    }
+  },
+  "entities": [
+    {
+      "key": "wadi-baysh-rusle-terrset-sediment-modelling",
+      "kind": "Concept",
+      "name": "نمذجة تعرية التربة واحتجاز الرواسب في حوض وادي بيش",
+      "article": "wadi_baysh_sediments",
+      "section": "النمذجة",
+      "source": "baysh",
+      "locator": "Abstract; RUSLE and TerrSet; CHIRPS rainfall erosivity 2015–2020",
+      "note": "تصف دراسة 2023 استعمال معادلة الفقد الترابي العامة المعدلة مع نموذج احتجاز الرواسب، وتقدير عامل تعرية المطر من بيانات CHIRPS للفترة 2015–2020. يمثل الشاهد أسلوبًا لتمييز التفاوت المكاني في الفقد الترابي المحتمل، لا قياسًا ميدانيًا لحجم الرواسب المتراكمة في الخزان. لا يعتمد السجل رقمًا لعمر السد أو تنبؤًا بموعد امتلائه، ولم تفحص مدخلات النموذج أو تُستورد خرائطه."
+    },
+    {
+      "key": "tarut-surface-sediment-icp-ms-assessment-2015",
+      "kind": "Concept",
+      "name": "تحليل العناصر في الرواسب الساحلية حول تاروت في دراسة 2015م",
+      "article": "tarut_coastal_sediment",
+      "section": "الرواسب",
+      "source": "tarut",
+      "locator": "University publication abstract; 38 samples; ICP-MS",
+      "note": "تصف الدراسة المنشورة سنة 2015 جمع 38 عينة من الرواسب السطحية حول تاروت وقياس تراكيز عدة عناصر باستخدام مطياف الكتلة بالبلازما المقترنة حثيًا. ناقش الباحثون تفاوت التراكيز واحتمال ارتباطه بخصائص الرواسب والأنشطة البشرية. لا يقدم السجل تقييمًا راهنًا للشواطئ أو المياه أو سلامة المنتجات البحرية، ولا يعمم النتائج خارج عينات الدراسة. لم تفحص بيانات العينات الأصلية."
+    },
+    {
+      "key": "al-baha-elevation-vegetation-plot-classification-2016",
+      "kind": "Concept",
+      "name": "تصنيف الغطاء النباتي في الباحة باستخدام قطع المعاينة وتدرج الارتفاع",
+      "article": "baha_vegetation_gradient",
+      "section": "التدرج",
+      "source": "baha",
+      "locator": "Abstract; 59 stratified randomly placed plots; 15 vegetation types",
+      "note": "استندت دراسة 2016 إلى 59 قطعة معاينة مربعة بقياس 25×25 مترًا وتحليل إحصائي لتركيب المجتمعات النباتية وعوامل البيئة. ميز الباحثون 15 نمطًا نباتيًا يرتبط اختلافها بمجموعات من خصائص الارتفاع والتضاريس. تمثل النتيجة تصنيفًا خاصًا بالدراسة وخط أساس للمقارنة، لا جردًا راهنًا كاملًا أو إثبات حضور نوع في كل خلية. لم تفحص مصفوفة البيانات التكميلية أو تُستورد مواضع العينات."
+    }
+  ],
+  "scope": "Saudi watershed erosion modelling, coastal sediment sampling and vegetation classification. No new geometry, present-day environmental safety judgment, inferred local presence, sensitive locations, temporal extent or publication decision.",
+  "publication_decision": null
+}

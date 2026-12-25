@@ -1,0 +1,107 @@
+{
+  "format": "satac-maritime-archaeological-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "1373a71c852adc400312aded4cfbb24b939c72c4",
+  "sources": {
+    "aynuna": {
+      "title": "Aynuna. A Nabataean port on the Red Sea. Seven seasons of Saudi-Polish excavations (2014–2018)",
+      "url": "https://open.icm.edu.pl/items/5f0ce060-572c-4fda-8537-34109ab27101/full",
+      "doi": null,
+      "published": "2021",
+      "locator": "dc.description.abstract (repository metadata)",
+      "access": "indexed repository abstract; direct reopening failed; no full book or images imported",
+      "authors": "M. Gawlikowski, K. Juchniewicz, A. al-Zahrani (eds.)"
+    },
+    "umluj": {
+      "title": "An eighteenth-century merchantman off the Red Sea coast of Saudi Arabia",
+      "url": "https://archaeopresspublishing.com/ojs/index.php/PSAS/article/view/1235",
+      "doi": null,
+      "published": "2017-06-01; PSAS 47, pp. 253–265",
+      "locator": "public publisher Abstract",
+      "access": "publisher abstract opened; full text requires subscription or fee; no full text or images imported",
+      "authors": "C. Zazzaro, R. Loreto, C. Visconti"
+    },
+    "hijaz": {
+      "title": "A Preliminary Report on a Coastal and Underwater Survey in the Area of Jeddah, Saudi Arabia",
+      "url": "https://ajaonline.org/field-report/1943/",
+      "doi": "10.3764/aja.119.1.0125",
+      "published": "2015-01; AJA 119(1), pp. 125–136",
+      "locator": "public field-report summary",
+      "access": "journal summary opened; full article not reviewed; no images imported",
+      "authors": "R. K. Pedersen"
+    },
+    "aynuna_upper": {
+      "title": "Aynuna on the Red Sea",
+      "url": "https://pamjournal.publisherspanel.com/article/145030/en",
+      "doi": "10.31338/uw.2083-537X.pam29.1.03",
+      "published": "2020-12-31; Polish Archaeology in the Mediterranean 29(1), pp. 35–44",
+      "locator": "indexed Abstract",
+      "access": "indexed journal abstract and issue metadata; direct reopening failed; full text not reviewed; no images imported",
+      "authors": "M. Gawlikowski"
+    }
+  },
+  "entities": [
+    {
+      "key": "aynuna-lower-commercial-complex",
+      "kind": "Place",
+      "name": "مجمع التخزين التجاري في عينونة السفلى",
+      "article": "aynuna_leuke_kome",
+      "section": "القرائن",
+      "source": "aynuna",
+      "locator": "dc.description.abstract; lower site; interpretation of warehouses",
+      "note": "يصف ملخص تقرير التنقيب منشآت متعددة في الموقع السفلي، تتألف من غرف متقاربة الشكل حول أفنية. ويرجح الباحثون استعمالها لتخزين بضائع واردة بحرًا قبل نقلها برًا. الوظيفة تفسير أثري وليست إثباتًا لكل غرفة أو سلعة؛ لا حسم لمطابقة عينونة مع لوكي كومي، ولا تعيين لهندسة الموقع."
+    },
+    {
+      "key": "aynuna-upper-settlement",
+      "kind": "Place",
+      "name": "المستوطنة المحصنة في عينونة العليا",
+      "article": "aynuna_leuke_kome",
+      "section": "القرائن",
+      "source": "aynuna_upper",
+      "locator": "Abstract; fortified settlement distinguished from commercial complex",
+      "note": "يميز ملخص الدراسة موقعين في عينونة: مجمعًا تجاريًا ومستوطنة محصنة. ويصف ملخص تقرير التنقيب المنشور سنة 2021 المستوطنة العلوية بأنها كثيفة البناء. لا يُستنتج تاريخ تشييد كل سور أو نطاق السيطرة، ولا تُدمج المستوطنة مع عينونة السفلى. لا تُعيّن هندسة للموقع."
+    },
+    {
+      "key": "umluj-merchant-wreck-2015",
+      "kind": "Artifact",
+      "name": "حطام السفينة التجارية قبالة أملج",
+      "article": "ocean",
+      "section": "تبادل في الاتجاهين",
+      "source": "umluj",
+      "locator": "Abstract; 2015 survey and preliminary cargo dating",
+      "note": "وثق مسح 2015 أجزاء من هيكل السفينة وحمولتها. يرجح تحليل الخزف الأولي أن الحمولة تعود إلى منتصف القرن الثامن عشر، ويقارن الباحثون السفينة بسفن تجارية من البحر الأحمر. لا يحدد ذلك سنة الغرق أو البناء أو المالك أو خط سير بعينه."
+    },
+    {
+      "key": "umluj-hull-structural-elements",
+      "kind": "Concept",
+      "name": "العناصر الإنشائية الخشبية لهيكل سفينة أملج",
+      "article": "ocean",
+      "section": "تبادل في الاتجاهين",
+      "source": "umluj",
+      "locator": "Abstract; frames and stringers",
+      "note": "يذكر ملخص الدراسة أضلاع الهيكل والعناصر الطولية الداعمة، ويشير إلى أن حجمها يوحي بهيكل كبير. هذا سجل موضوعي لتقنية الهيكل وليس جردًا لقطع مرقمة أو إثباتًا لطريقة خياطة الألواح أو منشأ الخشب."
+    },
+    {
+      "key": "umluj-chinese-porcelain-cargo",
+      "kind": "Concept",
+      "name": "الخزف الصيني ضمن حمولة سفينة أملج",
+      "article": "ocean",
+      "section": "تبادل في الاتجاهين",
+      "source": "umluj",
+      "locator": "Abstract; blue and white Chinese porcelain cups",
+      "note": "رصدت الدراسة أكوابًا من الخزف الصيني الأزرق والأبيض ضمن الحمولة. وهي قرينة على تداول سلع بعيدة المنشأ؛ لا تثبت سفر هذه السفينة إلى الصين أو ميناء التحميل، ولا تُسجل قطعة فردية غير محددة."
+    },
+    {
+      "key": "hijaz-roman-amphora-wreck-survey-2012",
+      "kind": "Artifact",
+      "name": "حطام السفينة ذي الأمفورات الرومانية على ساحل الحجاز",
+      "article": "ocean",
+      "section": "تبادل في الاتجاهين",
+      "source": "hijaz",
+      "locator": "Field report summary; late third or fourth century shipwreck and Roman amphoras",
+      "note": "يذكر تقرير المسح لعام 2012 اكتشاف حطام مؤرخ إلى أواخر القرن الثالث أو القرن الرابع الميلادي، يضم أمفورات رومانية. النطاق ساحلي عام؛ لا يحدد السجل موضع الحطام ولا ميناء الانطلاق أو وجهة السفينة، ولا يدمجه مع حطام آخر دون تحقق الهوية."
+    }
+  ],
+  "scope": "Domestic Red Sea archaeological evidence; no precise location, geometry, dated entity claim, identity merge, route, or production publication.",
+  "publication_decision": null
+}

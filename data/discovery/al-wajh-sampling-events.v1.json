@@ -1,0 +1,73 @@
+{
+  "format": "satac-al-wajh-sampling-events-v1",
+  "checked": "2026-12-09",
+  "article": "al_wajh_carbonate_lagoon",
+  "section": "المنهج",
+  "source": {
+    "title": "Petrovic, Alexander; Vahrenkamp, Volker (2022): Total organic carbon contents (Al Wajh carbonate platform lagoon) [dataset]. PANGAEA",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.940746",
+    "doi": "10.1594/PANGAEA.940746",
+    "published": "2022-02-07",
+    "license": "CC BY 4.0",
+    "locator": "Event(s); campaign comment, method/device, latitude, longitude and elevation",
+    "access": "Repository metadata read via indexed official page; DOI redirect not accessible; sample table not retrieved; positional uncertainty and individual sampling dates unavailable"
+  },
+  "context_source": {
+    "title": "Petrovic et al. — Holocene sediment distribution in the Al Wajh platform lagoon (northern Red Sea, Saudi Arabia), a modern analogue for large rift basin carbonate platforms",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/sed.12955",
+    "doi": "10.1111/sed.12955",
+    "locator": "Publisher indexed abstract; PANGAEA Related to field; regional sediment sampling context",
+    "access": "Indexed publisher abstract read; no individual station matching or reconciliation of sample counts"
+  },
+  "temporal": {
+    "start_kind": "bounded",
+    "start_low": 2019,
+    "start_high": 2019,
+    "end_kind": "bounded",
+    "end_low": 2019,
+    "end_high": 2019,
+    "original_text": "March 2019 — three-week sampling campaign (individual dates unavailable)",
+    "calendar": "gregorian",
+    "precision_label": "حملة مارس 2019؛ اليوم الفردي غير متاح؛ المطابقة على مستوى السنة",
+    "normalization_method": "Gregorian year bucket of reported campaign month; no year-long sampling or exact day asserted"
+  },
+  "events": [
+    {
+      "key": "sampling-pangaea-940746-al-wajh-1",
+      "kind": "Event",
+      "event_label": "Al_Wajh_1",
+      "name": "حدث أخذ عينات رواسب الوجه — Al_Wajh_1 (مارس 2019)",
+      "elevation_m": -30,
+      "coordinates": [
+        36.71803,
+        25.575843
+      ],
+      "note": "تسجل البيانات الوصفية PANGAEA.940746 حدث Al_Wajh_1 ضمن حملة أخذ عينات استمرت ثلاثة أسابيع في مارس 2019 باستخدام ملقاط van Veen. الارتفاع المنشور -30 م، والإحداثيات 25.575843 شمالًا و36.71803 شرقًا. الموضع لنقطة الحدث المسجلة، لا معلم مدينة الوجه ولا نطاق أخذ العينات أو خريطة أعماق. عدم اليقين المكاني واليوم الفردي غير متاحين. لم تُسترجع قياسات الكربون لكل عينة؛ لا تُسند نتائج مجمعة إلى هذه المحطة، ولا يعني تاريخ الحملة استمرارها طوال السنة."
+    },
+    {
+      "key": "sampling-pangaea-940746-al-wajh-2",
+      "kind": "Event",
+      "event_label": "Al_Wajh_2",
+      "name": "حدث أخذ عينات رواسب الوجه — Al_Wajh_2 (مارس 2019)",
+      "elevation_m": -33,
+      "coordinates": [
+        36.725113,
+        25.587413
+      ],
+      "note": "تسجل البيانات الوصفية PANGAEA.940746 حدث Al_Wajh_2 ضمن حملة أخذ عينات استمرت ثلاثة أسابيع في مارس 2019 باستخدام ملقاط van Veen. الارتفاع المنشور -33 م، والإحداثيات 25.587413 شمالًا و36.725113 شرقًا. الموضع لنقطة الحدث المسجلة، لا معلم مدينة الوجه ولا نطاق أخذ العينات أو خريطة أعماق. عدم اليقين المكاني واليوم الفردي غير متاحين. لم تُسترجع قياسات الكربون لكل عينة؛ لا تُسند نتائج مجمعة إلى هذه المحطة، ولا يعني تاريخ الحملة استمرارها طوال السنة."
+    },
+    {
+      "key": "sampling-pangaea-940746-al-wajh-3",
+      "kind": "Event",
+      "event_label": "Al_Wajh_3",
+      "name": "حدث أخذ عينات رواسب الوجه — Al_Wajh_3 (مارس 2019)",
+      "elevation_m": -35,
+      "coordinates": [
+        36.732683,
+        25.601883
+      ],
+      "note": "تسجل البيانات الوصفية PANGAEA.940746 حدث Al_Wajh_3 ضمن حملة أخذ عينات استمرت ثلاثة أسابيع في مارس 2019 باستخدام ملقاط van Veen. الارتفاع المنشور -35 م، والإحداثيات 25.601883 شمالًا و36.732683 شرقًا. الموضع لنقطة الحدث المسجلة، لا معلم مدينة الوجه ولا نطاق أخذ العينات أو خريطة أعماق. عدم اليقين المكاني واليوم الفردي غير متاحين. لم تُسترجع قياسات الكربون لكل عينة؛ لا تُسند نتائج مجمعة إلى هذه المحطة، ولا يعني تاريخ الحملة استمرارها طوال السنة."
+    }
+  ],
+  "publication_decision": null
+}

@@ -1,0 +1,751 @@
+{
+  "anchor_note": "علامات الخريطة معالم عامة للسياق وليست مواضع أخذ العينات أو محطات القياس أو مباني المنشآت أو الأسواق.",
+  "articles": [
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "port",
+        "category": "أسماك البحر الأحمر",
+        "eras": [
+          "modern"
+        ],
+        "id": "fauna_central_red_sea_reef_fish_vegetated_habitats",
+        "keywords": "أسماك الشعاب في الموائل النباتية بوسط البحر الأحمر",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وظهرت 36٪ من أنواع أسماك الشعاب المحلية في موئل نباتي واحد على الأقل. وكان 83٪ من الأسماك المرصودة في القرم في طور اليافعين. تعكس النسب المسح البصري في الموائل المختارة ولا تثبت مسار انتقال كل سمكة بينها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "fauna_central_red_sea_reef_fish_vegetated_habitats_ref"
+        ],
+        "subtitle": "أسماك البحر الأحمر",
+        "summary": "قارنت دراسة ميدانية منشورة عام 2023 الأسماك المرصودة بصريًا في الشعاب المرجانية والقرم ومروج الأعشاب البحرية ومناطق الطحالب الكبيرة بوسط البحر الأحمر السعودي.",
+        "title": "أسماك الشعاب في الموائل النباتية بوسط البحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "port",
+        "category": "اللافقاريات البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "fauna_gulf_saudi_intertidal_macrofauna_survey",
+        "keywords": "اللافقاريات القاعية بين المد والجزر على الساحل السعودي للخليج",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وسجلت الدراسة المنشورة عام 2021 ما مجموعه 81 مجموعة تصنيفية، منها 48 نوعًا من الديدان عديدة الأشواك. واختلفت تركيبة التجمعات بين النطاقات؛ لذلك لا يمثل العدد الكلي قائمة موحدة لكل محطة أو حصرًا شاملًا لكل الساحل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "fauna_gulf_saudi_intertidal_macrofauna_survey_ref"
+        ],
+        "subtitle": "اللافقاريات البحرية",
+        "summary": "أخذ فريق بحثي عينات من 34 محطة موزعة على أربعة نطاقات من الساحل السعودي للخليج العربي لدراسة اللافقاريات الكبيرة في منطقة المد والجزر.",
+        "title": "اللافقاريات القاعية بين المد والجزر على الساحل السعودي للخليج"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "port",
+        "category": "الطيور الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "fauna_jazan_vegetated_coast_waterbirds",
+        "keywords": "الطيور المرتبطة بالماء في الموائل الساحلية النباتية بجازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "سجّلت العدّات من نقاط ثابتة 29 نوعًا من الطيور المرتبطة بالماء، تنتمي إلى 14 فصيلة. وفي غير الصيف كان عدد الأنواع المرصودة أعلى في الموئل المختلط مقارنة بالموقعين المكشوفين. تصف المقارنة المحطات الثلاث والمواسم المشمولة، ولا تعزل أثر القرم عن أثر الأعشاب أو شكل الخليج.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "fauna_jazan_vegetated_coast_waterbirds_ref"
+        ],
+        "subtitle": "الطيور الساحلية",
+        "summary": "قارنت دراسة نُشرت عام 2025 ثلاثة أنماط ساحلية في جازان: موئلًا يجمع القرم والأعشاب البحرية، وساحلًا مكشوفًا مجاورًا للقرم، وساحلًا مكشوفًا بلا غطاء نباتي.",
+        "title": "الطيور المرتبطة بالماء في الموائل الساحلية النباتية بجازان"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "port",
+        "category": "الثدييات البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "fauna_saudi_gulf_marine_mammal_survey_methods",
+        "keywords": "كيف رُصدت الثدييات البحرية في المياه السعودية للخليج؟",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "جُمعت 508 استمارات بين يناير 2017 ويناير 2019؛ وسجّل الباحثون على نحو منفصل 94 مشاهدة عرضية بين فبراير 2018 وأكتوبر 2020. تختلف هذه الأرقام في نوع السجل وفترة جمعه، فلا تُجمع لتقدير عدد الحيوانات ولا تُقارن مباشرة باعتبارها جهد رصد متساويًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "fauna_saudi_gulf_marine_mammal_survey_methods_ref"
+        ],
+        "subtitle": "الثدييات البحرية",
+        "summary": "قارنت دراسة منشورة عام 2021 طرائق لرصد الثدييات البحرية في المياه السعودية للخليج، منها استبيانات الصيادين والمشاهدات العرضية والمسوح المنظمة.",
+        "title": "كيف رُصدت الثدييات البحرية في المياه السعودية للخليج؟"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "oasis",
+        "category": "جغرافيا الزراعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jawf_agriculture_expansion_landsat_1988_2017",
+        "keywords": "اتساع الغطاء الزراعي في الجوف في صور لاندسات",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "وفي جدولها بلغت المساحة المصنفة زراعية 37.9 كيلومترًا مربعًا في لقطة أبريل 1988، و2734.6 كيلومترًا مربعًا في لقطة أغسطس 2017. هذه مقارنة لمساحة الغطاء المصنف في صور الدراسة، وليست جردًا لجميع المزارع أو قياسًا مباشرًا لسحب المياه الجوفية. وتشير نقطة سكاكا إلى المنطقة، لا إلى مزرعة مرصودة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jawf_agriculture_expansion_landsat_1988_2017_ref"
+        ],
+        "subtitle": "جغرافيا الزراعة",
+        "summary": "تتبعت دراسة صور لاندسات بدقة مكانية قدرها 30 مترًا امتداد المساحات الزراعية في نطاقها المدروس بالجوف.",
+        "title": "اتساع الغطاء الزراعي في الجوف في صور لاندسات"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "oasis",
+        "category": "نباتات البيئات الزراعية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jawf_orchard_weed_communities_2011",
+        "keywords": "النباتات المصاحبة للمحاصيل في مسح الجوف",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "ووجد المسح 71 نوعًا من 22 فصيلة، وكان غنى الأنواع أعلى في عينات بساتين الزيتون والنخيل منه في عينات القمح والبطيخ. وتوزعت العينات بحسب الموسم ونوع الزراعة؛ لذلك لا تمثل الأعداد جردًا لنباتات الجوف كلها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jawf_orchard_weed_communities_2011_ref"
+        ],
+        "subtitle": "نباتات البيئات الزراعية",
+        "summary": "سجّل مسح ميداني في الجوف عام 2011 النباتات التي نمت مصاحبة للمحاصيل في 54 موقعًا، باستخدام عشر مربعات مساحتها متر مربع في كل موقع.",
+        "title": "النباتات المصاحبة للمحاصيل في مسح الجوف"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "globe",
+        "category": "مؤشرات المناخ",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jawf_warm_nights_percentile_1978_2019",
+        "keywords": "رصد الليالي الدافئة والباردة نسبيًا في الجوف",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "وفي سلسلة محطة الجوف بين 1978 و2019 قدّر التحليل اتجاهًا خطيًا بزيادة نحو 30 يومًا في العقد لليالي الدافئة نسبيًا، ونقص نحو 17 يومًا في العقد لليالي الباردة نسبيًا. المؤشر نسبي إلى سجل الرصد ولا يُساوي عدّ ليالي الصقيع، ولا يصف كل سنة على حدة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jawf_warm_nights_percentile_1978_2019_ref"
+        ],
+        "subtitle": "مؤشرات المناخ",
+        "summary": "حددت الدراسة الليالي الدافئة نسبيًا بالأيام التي تتجاوز فيها درجة الحرارة الدنيا المئين التسعين، والليالي الباردة بالأيام التي تنزل فيها عن المئين العاشر.",
+        "title": "رصد الليالي الدافئة والباردة نسبيًا في الجوف"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "dune",
+        "category": "الغبار والمناخ",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_north_saudi_dust_observation_seasonality_1978_2010",
+        "keywords": "موسمية أحداث الغبار في سجلات شمال السعودية",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وكانت أحداث الفئة الأضعف أشيع في الأشهر الباردة، بينما غلبت أحداث فئة العواصف في الأشهر الحارة. واستعان الباحثون بمؤشر الهباء من القمر الصناعي وبيانات إعادة التحليل لقراءة الظروف الجوية المصاحبة. يخص هذا التوزيع فئات الرصد في العينة، ولا يعني أن كل شهر حار شهد عاصفة. ونقطة عرعر مرجع لشمال المملكة، لا إحداثية لمحطات الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_north_saudi_dust_observation_seasonality_1978_2010_ref"
+        ],
+        "subtitle": "الغبار والمناخ",
+        "summary": "قارنت الدراسة سجلات الغبار في إحدى عشرة محطة سطحية شمال السعودية بين 1978 و2010.",
+        "title": "موسمية أحداث الغبار في سجلات شمال السعودية"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "dam",
+        "category": "مناخ شمال السعودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_northern_borders_rainfall_station_contrast_1978_2019",
+        "keywords": "تفاوت متوسط المطر بين طريف ورفحاء وعرعر",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "هذه متوسطات لمحطات بعينها؛ وهي تُظهر تفاوتًا داخل المنطقة الواحدة، ولا تحدد مقدار المطر في كل سنة أو عند كل موضع. وتمثل نقطة عرعر المدينة مرجعًا للمنطقة لا موضع المحطة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_northern_borders_rainfall_station_contrast_1978_2019_ref"
+        ],
+        "subtitle": "مناخ شمال السعودية",
+        "summary": "في سجلات الفترة 1978–2019 بلغ متوسط المطر السنوي 84.9 ملم في محطة طريف، و80.6 ملم في رفحاء، و59.7 ملم في عرعر.",
+        "title": "تفاوت متوسط المطر بين طريف ورفحاء وعرعر"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "port",
+        "category": "كيمياء الموائل الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_saudi_coastal_vegetation_sediment_nutrients",
+        "keywords": "النيتروجين والفوسفور في رواسب الموائل الساحلية النباتية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern",
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "حلّل الفريق 81 لبابًا رسوبيًا من ثمانية مواقع في وسط البحر الأحمر وعلى الساحل السعودي للخليج. وفي رواسب القرم التي شملتها عينة الخليج بلغ أعلى معدّل قصير الأمد لتراكم النيتروجين في المقارنة 0.38 ملليغرام لكل سنتيمتر مربع سنويًا. يصف المعدل تراكم العنصر في الرواسب في الموائل المدروسة، لا تركيزه في الماء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_saudi_coastal_vegetation_sediment_nutrients_ref"
+        ],
+        "subtitle": "كيمياء الموائل الساحلية",
+        "summary": "قدّرت دراسة منشورة عام 2020 مخزون النيتروجين والفوسفور في أعلى 20 سنتيمترًا من الرواسب في موائل القرم والأعشاب البحرية والمستنقعات الملحية.",
+        "title": "النيتروجين والفوسفور في رواسب الموائل الساحلية النباتية"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "dam",
+        "category": "المياه الجوفية والاستشعار عن بعد",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_sirhan_grace_groundwater_storage_2002_2021",
+        "keywords": "تغير مخزون المياه الجوفية في حوض وادي السرحان بقياسات غريس",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf",
+          "wadi_sirhan_channel"
+        ],
+        "sections": [
+          {
+            "text": "قُدّر اتجاه تناقص المخزون بنحو 13.81 ± 0.24 ملم سنويًا من سماكة الماء المكافئة فوق مساحة الحوض. هذه وحدة تعبر عن تغير المخزون الموزع على المساحة، لا عن هبوط منسوب المياه داخل بئر بعينها. وتشير علامة الخريطة إلى سكاكا مرجعًا للمنطقة، لا إلى موقع قياس منفرد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_sirhan_grace_groundwater_storage_2002_2021_ref"
+        ],
+        "subtitle": "المياه الجوفية والاستشعار عن بعد",
+        "summary": "جمع الباحثون بين قياسات تغيّر مجال الجاذبية من بعثة غريس ومخرجات نماذج سطح الأرض لتقدير تغيّر مخزون المياه الجوفية في حوض وادي السرحان من أبريل 2002 إلى ديسمبر 2021.",
+        "title": "تغير مخزون المياه الجوفية في حوض وادي السرحان بقياسات غريس"
+      }
+    },
+    {
+      "anchor": "article:al_wajh_local",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ العمراني",
+        "eras": [
+          "states"
+        ],
+        "id": "hist_alwajh_market_fort_1276",
+        "keywords": "قلعة السوق في الوجه وعلاقتها بالميناء",
+        "location": [
+          36.473,
+          26.2402
+        ],
+        "related": [
+          "al_wajh_local"
+        ],
+        "sections": [
+          {
+            "text": "وتصفها ببناء مستطيل يتوسطه فناء تحيط به الحجرات ويدخل إليه من الغرب. وكانت مقرًا لحامية البلدة وتشرف على الميناء والسوق القديم، وهو ارتباط يميزها عن مباني السوق التجارية نفسها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_alwajh_market_fort_1276_ref"
+        ],
+        "subtitle": "التاريخ العمراني",
+        "summary": "تؤرخ وكالة الأنباء السعودية بناء قلعة السوق، المعروفة أيضًا بقلعة البلدة في الوجه، بسنة 1276هـ.",
+        "title": "قلعة السوق في الوجه وعلاقتها بالميناء"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم الأثري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_archaeology_department_1398",
+        "keywords": "بدايات تدريس الآثار في جامعة الملك سعود",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وفي 1398هـ (1978م) أصبحت الشعبة قسمًا مستقلًا، ثم انتقل القسم إلى كلية السياحة والآثار عند تأسيسها في 1426هـ. يميّز هذا التسلسل بين بدء التدريس واستقلال القسم وتغيّر الكلية التي تضمه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_archaeology_department_1398_ref"
+        ],
+        "subtitle": "تاريخ التعليم الأثري",
+        "summary": "بدأ تدريس الآثار في جامعة الملك سعود كشعبة متخصصة بقسم التاريخ في كلية الآداب في العام الجامعي 1393–1394هـ (1973–1974م)، وفق دليل القسم.",
+        "title": "بدايات تدريس الآثار في جامعة الملك سعود"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ البحث التاريخي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_first_arabian_history_symposium_1397",
+        "keywords": "الندوة الأولى لمصادر تاريخ الجزيرة العربية بالرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh",
+          "king_saud_university"
+        ],
+        "sections": [
+          {
+            "text": "وخُصّصت الندوة لدراسة المصادر التي يعتمد عليها الباحثون في كتابة تاريخ الجزيرة العربية. وصدرت أبحاثها في مجلدين في ذي القعدة 1399هـ (نوفمبر 1979م). يفرق السجل الجامعي بذلك بين تاريخ اجتماع الباحثين وتاريخ نشر المحصلة العلمية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_first_arabian_history_symposium_1397_ref"
+        ],
+        "subtitle": "تاريخ البحث التاريخي",
+        "summary": "عقدت جامعة الملك سعود الندوة الأولى لدراسات تاريخ الجزيرة العربية في جمادى الأولى 1397هـ (أبريل 1977م).",
+        "title": "الندوة الأولى لمصادر تاريخ الجزيرة العربية بالرياض"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "المتاحف التعليمية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_ksu_anatomy_teaching_museum",
+        "keywords": "متحف التشريح التعليمي بكلية الطب في الرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويصف دليلها دور المتحف في تدريس الجانب العملي من التشريح، من خلال إتاحة عينات للدراسة وإعارة العظام للطلاب. كما تتيح المجموعة عينات للبحث وتستقبل زيارات مدرسية. ويؤرخ عام 1401هـ في المصدر لظهور الفكرة، لا لافتتاح المتحف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_ksu_anatomy_teaching_museum_ref"
+        ],
+        "subtitle": "المتاحف التعليمية",
+        "summary": "تربط كلية الطب بجامعة الملك سعود ظهور فكرة متحف التشريح بعام 1401هـ (1981م).",
+        "title": "متحف التشريح التعليمي بكلية الطب في الرياض"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "rock",
+        "category": "المتاحف العلمية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_ksu_geological_museum_1406",
+        "keywords": "المتحف الجيولوجي التعليمي بجامعة الملك سعود",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتضم مجموعاته عينات من المعادن والصخور والأحافير؛ وتعرض المعادن وفق تركيبها البلوري والكيميائي، وتضم مجموعة الفقاريات نموذجًا لهيكل ديناصور. ويختلف دور المتحف التعليمي عن مجرد حفظ العينات، إذ يجمع أنواعًا مختلفة من الشواهد الجيولوجية للمقارنة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_ksu_geological_museum_1406_ref"
+        ],
+        "subtitle": "المتاحف العلمية",
+        "summary": "أُسس المتحف الجيولوجي التعليمي بكلية العلوم في جامعة الملك سعود عام 1406هـ، وتضع الكلية تأسيسه في 1986م.",
+        "title": "المتحف الجيولوجي التعليمي بجامعة الملك سعود"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ مبادرات القراءة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_renew_reading_relationship_project_1424",
+        "keywords": "المشروع الثقافي الوطني لتجديد الصلة بالكتاب",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh",
+          "hist_kapl"
+        ],
+        "sections": [
+          {
+            "text": "ومن مبادراته الميدانية مهرجان للقراءة الحرة لطلاب التعليم العام، ومكتبة متنقلة تزور المدارس والفعاليات. يوضح هذان المساران الفرق بين تنظيم نشاط للقراءة في فروع المكتبة ونقل الكتب إلى قراء خارجها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_renew_reading_relationship_project_1424_ref"
+        ],
+        "subtitle": "تاريخ مبادرات القراءة",
+        "summary": "نال مشروع تجديد الصلة بالكتاب الموافقة السامية في 4 صفر 1424هـ (6 أبريل 2003م)، وأصبحت مكتبة الملك عبدالعزيز العامة مقر أمانته العامة، بحسب صفحة المشروع.",
+        "title": "المشروع الثقافي الوطني لتجديد الصلة بالكتاب"
+      }
+    },
+    {
+      "anchor": "article:najran_ukhdud",
+      "article": {
+        "art": "industry",
+        "category": "التاريخ التجاري والعمراني",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_ukhdud_market_sesame_mill",
+        "keywords": "معصرة السمسم والرحى في سوق الأخدود",
+        "location": [
+          44.2995,
+          17.58603
+        ],
+        "related": [
+          "najran_ukhdud",
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وتوثق هذه المعالم وجود أدوات لمعالجة المواد الغذائية في نطاق السوق؛ ولا تعطي حجم إنتاج المعصرة أو سنة تشغيلها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ukhdud_market_sesame_mill_ref"
+        ],
+        "subtitle": "التاريخ التجاري والعمراني",
+        "summary": "تذكر وثيقة المحتوى العلمي لهيئة التراث وجود معصرة للسمسم ورحى كبيرة وقطع فخارية في نطاق السوق التجاري بمدينة الأخدود القديمة.",
+        "title": "معصرة السمسم والرحى في سوق الأخدود"
+      }
+    },
+    {
+      "anchor": "article:najran_ukhdud",
+      "article": {
+        "art": "industry",
+        "category": "تاريخ الأدوات واللقى الأثرية",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_ukhdud_metal_repairs_soapstone",
+        "keywords": "القطع المعدنية وترميم أواني الحجر الصابوني في الأخدود",
+        "location": [
+          44.2995,
+          17.58603
+        ],
+        "related": [
+          "najran_ukhdud",
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وتذكر أيضًا أجزاء من أوانٍ نحاسية وأدوات معدنية دقيقة مثل الإبر والمخارز. وتبين اللقى اختلاف استخدامات المعادن في الموقع، لكن الوصف لا يحدد تاريخ كل قطعة أو طريقة تصنيعها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ukhdud_metal_repairs_soapstone_ref"
+        ],
+        "subtitle": "تاريخ الأدوات واللقى الأثرية",
+        "summary": "تسجل وثيقة هيئة التراث العثور في الأخدود بنجران على قطع معدنية فسّرتها على أنها مقابض لترميم أوانٍ مصنوعة من الحجر الصابوني.",
+        "title": "القطع المعدنية وترميم أواني الحجر الصابوني في الأخدود"
+      }
+    },
+    {
+      "anchor": "article:najran_ukhdud",
+      "article": {
+        "art": "fort",
+        "category": "تاريخ العمران الإسلامي",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_ukhdud_mosque_foundations",
+        "keywords": "أساسات المسجد الأثري في الأخدود",
+        "location": [
+          44.2995,
+          17.58603
+        ],
+        "related": [
+          "najran_ukhdud",
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "ووفق وثيقة هيئة التراث، تتمثل البقايا في أساسات الجدران والأعمدة، لا في مبنى قائم كامل. ويساعد موضعه في تمييز آثار الاستيطان الإسلامي عن أجزاء القلعة الأقدم، من دون تعميم تاريخ البناء على كامل الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ukhdud_mosque_foundations_ref"
+        ],
+        "subtitle": "تاريخ العمران الإسلامي",
+        "summary": "كشفت أعمال التنقيب في الأخدود بنجران بقايا مسجد شمال شرقي القلعة القديمة.",
+        "title": "أساسات المسجد الأثري في الأخدود"
+      }
+    },
+    {
+      "anchor": "article:najran_ukhdud",
+      "article": {
+        "art": "industry",
+        "category": "تاريخ الحرف واللقى الأثرية",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_ukhdud_wheelmade_pottery_assemblage",
+        "keywords": "الفخار المصنوع بالعجلة في الأخدود",
+        "location": [
+          44.2995,
+          17.58603
+        ],
+        "related": [
+          "najran_ukhdud",
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وتصف قطعًا صُنعت بالعجلة من عجينة بنية داكنة تضم حبيبات حجرية، إلى جانب طاسات وجرار اختلفت أشكالها وأحجامها. لا تكفي هذه السمات وحدها لتعيين تاريخ كل إناء أو إثبات أنه صُنع محليًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ukhdud_wheelmade_pottery_assemblage_ref"
+        ],
+        "subtitle": "تاريخ الحرف واللقى الأثرية",
+        "summary": "توثق هيئة التراث الفخار ضمن أكثر اللقى انتشارًا في موقع الأخدود بنجران، وتذكر العثور على عدد من التنانير الفخارية في الموقع.",
+        "title": "الفخار المصنوع بالعجلة في الأخدود"
+      }
+    }
+  ],
+  "collection": "بيئات السعودية وتاريخها الثقافي والعلمي",
+  "sources": {
+    "fauna_central_red_sea_reef_fish_vegetated_habitats_ref": [
+      "الأسماك في الموائل الساحلية النباتية بوسط البحر الأحمر، Marine Biology (2023)",
+      "https://link.springer.com/article/10.1007/s00227-023-04234-z"
+    ],
+    "fauna_gulf_saudi_intertidal_macrofauna_survey_ref": [
+      "Regional Studies in Marine Science (2021): اللافقاريات القاعية في منطقة المد والجزر بالساحل السعودي للخليج",
+      "https://www.sciencedirect.com/science/article/pii/S2352485521003467"
+    ],
+    "fauna_jazan_vegetated_coast_waterbirds_ref": [
+      "الطيور الساحلية في موائل القرم والأعشاب البحرية جنوب البحر الأحمر، Marine Ornithology (2025)",
+      "https://digitalcommons.usf.edu/marine_ornithology/vol53/iss1/14/"
+    ],
+    "fauna_saudi_gulf_marine_mammal_survey_methods_ref": [
+      "مسح الثدييات البحرية متعدد الطرق في المياه السعودية للخليج، Frontiers in Marine Science (2021)",
+      "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.687445/full"
+    ],
+    "geo_jawf_agriculture_expansion_landsat_1988_2017_ref": [
+      "Sustainability (2019)، القسمان 3.1 و4.1 والجدول 2",
+      "https://www.mdpi.com/2071-1050/11/15/4177"
+    ],
+    "geo_jawf_orchard_weed_communities_2011_ref": [
+      "Saudi Journal of Biological Sciences: مسح النباتات المصاحبة للمحاصيل، الملخص والقسم 2.2 والمناقشة",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730741/"
+    ],
+    "geo_jawf_warm_nights_percentile_1978_2019_ref": [
+      "Advances in Meteorology (2020): مؤشرات أقصى درجات الحرارة، الجدولان 2 و5",
+      "https://onlinelibrary.wiley.com/doi/10.1155/2020/8828421"
+    ],
+    "geo_north_saudi_dust_observation_seasonality_1978_2010_ref": [
+      "International Journal of Climatology: موسمية الغبار في شمال السعودية",
+      "https://rmets.onlinelibrary.wiley.com/doi/10.1002/joc.6290"
+    ],
+    "geo_northern_borders_rainfall_station_contrast_1978_2019_ref": [
+      "Atmosphere (2020)، الجدول 1",
+      "https://www.mdpi.com/2073-4433/11/9/964"
+    ],
+    "geo_saudi_coastal_vegetation_sediment_nutrients_ref": [
+      "النيتروجين والفوسفور في رواسب السواحل السعودية، Environmental Research Letters (2020)",
+      "https://pure.kfupm.edu.sa/en/publications/role-of-vegetated-coastal-ecosystems-as-nitrogen-and-phosphorous-/"
+    ],
+    "geo_sirhan_grace_groundwater_storage_2002_2021_ref": [
+      "Water (2023): تقدير تغيّر مخزون المياه الجوفية في حوض وادي السرحان",
+      "https://www.mdpi.com/2073-4441/15/2/282"
+    ],
+    "hist_alwajh_market_fort_1276_ref": [
+      "واس: تقرير محافظة الوجه، وصف القلعة",
+      "https://www.spa.gov.sa/1703948"
+    ],
+    "hist_riyadh_archaeology_department_1398_ref": [
+      "دليل قسم الآثار بجامعة الملك سعود، النبذة التاريخية والمقدمة الإدارية",
+      "https://cta.ksu.edu.sa/sites/cta.ksu.edu.sa/files/imce_images/dlyl_qsm_lathr.pdf#page=6"
+    ],
+    "hist_riyadh_first_arabian_history_symposium_1397_ref": [
+      "جامعة الملك سعود، سجل الندوة العالمية الأولى لدراسات تاريخ الجزيرة العربية",
+      "https://issha.ksu.edu.sa/ar/node/2962"
+    ],
+    "hist_riyadh_ksu_anatomy_teaching_museum_ref": [
+      "كلية الطب بجامعة الملك سعود، نبذة المتحف ومقتنياته",
+      "https://medicine.ksu.edu.sa/ar/node/6731"
+    ],
+    "hist_riyadh_ksu_geological_museum_1406_ref": [
+      "جامعة الملك سعود، كلية العلوم، صفحة المتحف الجيولوجي",
+      "https://sciences.ksu.edu.sa/ar/node/2129"
+    ],
+    "hist_riyadh_renew_reading_relationship_project_1424_ref": [
+      "مكتبة الملك عبدالعزيز العامة، تأسيس المشروع ومبادراته الميدانية",
+      "https://kapl.org.sa/ar/cultural-projects/the-national-cultural-project-for-the-renewal-of-our-relationship-with-the-book"
+    ],
+    "hist_ukhdud_market_sesame_mill_ref": [
+      "هيئة التراث: وثيقة مركز زوار الأخدود، تخطيط المدينة §3.1.3.1.7",
+      "https://heritage.moc.gov.sa/-/media/Project/Ministries/Commission/heritage/Centers/najran.pdf#page=17"
+    ],
+    "hist_ukhdud_metal_repairs_soapstone_ref": [
+      "هيئة التراث: وثيقة مركز زوار الأخدود، §3.1.3.4.2، ص21 المطبوعة",
+      "https://heritage.moc.gov.sa/-/media/Project/Ministries/Commission/heritage/Centers/najran.pdf#page=20"
+    ],
+    "hist_ukhdud_mosque_foundations_ref": [
+      "هيئة التراث: وثيقة مركز زوار الأخدود، §3.1.3.1.5، ص17 المطبوعة",
+      "https://heritage.moc.gov.sa/-/media/Project/Ministries/Commission/heritage/Centers/najran.pdf#page=16"
+    ],
+    "hist_ukhdud_wheelmade_pottery_assemblage_ref": [
+      "هيئة التراث: وثيقة مركز زوار الأخدود، الفخار §3.1.3.4.1",
+      "https://heritage.moc.gov.sa/-/media/Project/Ministries/Commission/heritage/Centers/najran.pdf#page=19"
+    ]
+  }
+}

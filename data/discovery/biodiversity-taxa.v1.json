@@ -1,0 +1,55 @@
+{
+  "format": "satac-biodiversity-taxa-v1",
+  "checked": "2026-12-06",
+  "sources": {
+    "oryx": {
+      "title": "‘Uruq Bani Ma’arid — UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1699/",
+      "doi": null,
+      "published": "undated property description",
+      "locator": "Outstanding Universal Value; Brief synthesis; Arabian Oryx reintroduction",
+      "access": "readable_institutional_report"
+    },
+    "turtle": {
+      "title": "Green turtle tracking leads the discovery of seagrass blue carbon resources",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11597470/",
+      "doi": "10.1098/rspb.2024.0502",
+      "published": "2024-11-27",
+      "locator": "Abstract; Introduction; Methods, ground-truthing foraging sites",
+      "access": "readable_publisher_sections"
+    }
+  },
+  "entities": [
+    {
+      "key": "taxon-oryx-leucoryx",
+      "name": "المها العربي (Oryx leucoryx)",
+      "article": "arabian_oryx",
+      "section": "العودة إلى الموطن",
+      "source": "oryx",
+      "note": "تحدد اليونسكو المها العربي بالاسم العلمي Oryx leucoryx وتذكر إعادة توطينه في عروق بني معارض. لا يحدد هذا الاسم تعداد الجماعة أو مواقع الأفراد أو تاريخ رصد بعينه."
+    },
+    {
+      "key": "taxon-chelonia-mydas",
+      "name": "السلحفاة الخضراء (Chelonia mydas)",
+      "article": "marine_turtles",
+      "section": "المسح العلمي",
+      "source": "turtle",
+      "note": "استعمل بحث منشور في نوفمبر 2024 تتبع السلاحف الخضراء لتحديد مروج أعشاب بحرية في البحر الأحمر. لا تعني نتائج العينة أن كل السلاحف البحرية تستخدم الموئل نفسه."
+    },
+    {
+      "key": "taxon-juniperus-procera",
+      "name": "العرعر (Juniperus procera)",
+      "article": "juniper_dieback",
+      "section": "التفاوت بين مواقع الرصد",
+      "source": "juniper",
+      "note": "النوع النباتي الذي تناولته دراسة التدهور في اثني عشر موقعًا في السروات. الاسم يحدد الوحدة التصنيفية المدروسة ولا يعمم قياسات الدراسة على جميع أشجار العرعر أو غابات المملكة."
+    }
+  ],
+  "relation": {
+    "subject": "taxon-chelonia-mydas",
+    "predicate": "TAXON_USES_HABITAT",
+    "object": "seagrass-meadows",
+    "source": "turtle",
+    "note": "أظهر البحث المنشور في 27 نوفمبر 2024 استخدام السلاحف الخضراء المتتبعة لمروج الأعشاب البحرية للتغذية في البحر الأحمر؛ وتحقق الباحثون ميدانيًا من موائل تغذية مختارة على الساحل السعودي عام 2022. العلاقة بنوع الموئل، لا بمروج فرسان تحديدًا، ولا تعني وجودًا مستمرًا أو توزيعًا مكانيًا أو اعتماد جميع الأفراد عليه في كل مراحل الحياة."
+  }
+}

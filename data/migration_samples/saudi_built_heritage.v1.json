@@ -1,0 +1,1623 @@
+{
+  "collection": "saudi-built-heritage-v1",
+  "anchor_note": "الإحداثيات موروثة من مقالات المدن والواحات المرجعية للاستكشاف الإقليمي، وليست إحداثيات المواقع التفصيلية.",
+  "sources": {
+    "murabba": [
+      "سعوديبيديا — al murabba historical palace",
+      "https://saudipedia.com/en/al-murabba-historical-palace"
+    ],
+    "hukm": [
+      "سعوديبيديا — qasr al hukm",
+      "https://saudipedia.com/en/qasr-al-hukm"
+    ],
+    "nassif": [
+      "سعوديبيديا — nassif house",
+      "https://saudipedia.com/en/nassif-house"
+    ],
+    "khuzam": [
+      "سعوديبيديا — khuzam palace",
+      "https://saudipedia.com/en/khuzam-palace"
+    ],
+    "shubra": [
+      "سعوديبيديا — the historical shubra palace",
+      "https://saudipedia.com/en/the-historical-shubra-palace"
+    ],
+    "makkah_palaces": [
+      "سعوديبيديا — list of nine historical palaces in makkah al mukarramah province",
+      "https://saudipedia.com/en/list-of-nine-historical-palaces-in-makkah-al-mukarramah-province"
+    ],
+    "ahsa": [
+      "سعوديبيديا — al ahsa oasis",
+      "https://saudipedia.com/en/al-ahsa-oasis"
+    ],
+    "east_province": [
+      "سعوديبيديا — eastern province",
+      "https://saudipedia.com/en/eastern-province"
+    ],
+    "eastern": [
+      "سعوديبيديا — antiquities in the eastern province",
+      "https://saudipedia.com/en/antiquities-in-the-eastern-province"
+    ],
+    "qishlah": [
+      "سعوديبيديا — al qishlah palace",
+      "https://saudipedia.com/en/al-qishlah-palace"
+    ],
+    "arif": [
+      "سعوديبيديا — arif fort",
+      "https://saudipedia.com/en/arif-fort"
+    ],
+    "hail_icons": [
+      "سعوديبيديا — list of visual icons in hail province",
+      "https://saudipedia.com/en/list-of-visual-icons-in-hail-province"
+    ],
+    "aan": [
+      "سعوديبيديا — al aan palace",
+      "https://saudipedia.com/en/al-aan-palace"
+    ],
+    "najran_palaces": [
+      "سعوديبيديا — list of the most notable historical palaces in najran province",
+      "https://saudipedia.com/en/list-of-the-most-notable-historical-palaces-in-najran-province"
+    ],
+    "marid": [
+      "سعوديبيديا — marid castle",
+      "https://saudipedia.com/en/marid-castle"
+    ],
+    "duma": [
+      "سعوديبيديا — what are the historical sites located in dumat al jandal in al jawf province",
+      "https://saudipedia.com/en/what-are-the-historical-sites-located-in-dumat-al-jandal-in-al-jawf-province"
+    ],
+    "duma_oasis": [
+      "سعوديبيديا — the oasis of dawmat al jandal",
+      "https://saudipedia.com/en/the-oasis-of-dawmat-al-jandal"
+    ],
+    "jawf": [
+      "سعوديبيديا — antiquities in al jawf province",
+      "https://saudipedia.com/en/antiquities-in-al-jawf-province"
+    ],
+    "qiblatayn": [
+      "سعوديبيديا — al qiblatayn mosque",
+      "https://saudipedia.com/en/al-qiblatayn-mosque"
+    ],
+    "waqf": [
+      "سعوديبيديا — historical endowments in al madinah al munawwarah",
+      "https://saudipedia.com/en/historical-endowments-in-al-madinah-al-munawwarah"
+    ],
+    "madinah": [
+      "سعوديبيديا — antiquities in al madinah al munawwarah province",
+      "https://saudipedia.com/en/antiquities-in-al-madinah-al-munawwarah-province"
+    ],
+    "madinah_mosques": [
+      "سعوديبيديا — a list of mosques where the prophet prayed in al madinah al munawwarah",
+      "https://saudipedia.com/en/a-list-of-mosques-where-the-prophet-prayed-in-al-madinah-al-munawwarah"
+    ],
+    "seven": [
+      "سعوديبيديا — the seven mosques",
+      "https://saudipedia.com/en/the-seven-mosques"
+    ],
+    "jinn": [
+      "سعوديبيديا — al jinn mosque",
+      "https://saudipedia.com/en/al-jinn-mosque"
+    ],
+    "holy": [
+      "سعوديبيديا — holy sites",
+      "https://saudipedia.com/en/holy-sites"
+    ],
+    "makkah": [
+      "سعوديبيديا — makkah al mukarramah city",
+      "https://saudipedia.com/en/makkah-al-mukarramah-city"
+    ],
+    "holy_mosques": [
+      "سعوديبيديا — list of holy sites mosques",
+      "https://saudipedia.com/en/list-of-holy-sites-mosques"
+    ],
+    "jeddah": [
+      "سعوديبيديا — jeddah city",
+      "https://saudipedia.com/en/jeddah-city"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "murabba_palace",
+        "title": "قصر المربع",
+        "subtitle": "العمران — العمارة",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.72,
+          24.64
+        ],
+        "summary": "قصر تاريخي في الرياض انتقل إليه الملك عبدالعزيز سنة 1938م بعد إقامته في قصر الحكم.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "مثل الانتقال إلى المربع خارج نواة المدينة القديمة مرحلة من توسع العاصمة. ويجمع المجمع بين مرافق الإدارة والإقامة والاستقبال."
+          },
+          {
+            "title": "العمارة",
+            "text": "توضح الأفنية وتوزيع الغرف خصائص العمارة النجدية، كما يكشف تغير وظائف المبنى عن تطور مؤسسات الدولة."
+          }
+        ],
+        "sources": [
+          "murabba"
+        ],
+        "related": [
+          "qasr_al_hukm",
+          "king_abdulaziz",
+          "riyadh"
+        ],
+        "keywords": "قصر المربع العمران العمارة"
+      },
+      "anchor": "article:riyadh"
+    },
+    {
+      "article": {
+        "id": "qasr_al_hukm",
+        "title": "قصر الحكم في الرياض",
+        "subtitle": "مركز المدينة — مراحل البناء",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.72,
+          24.64
+        ],
+        "summary": "مقر تاريخي للحكم في قلب الرياض ارتبط بأئمة الدولة السعودية وحكامها.",
+        "sections": [
+          {
+            "title": "مركز المدينة",
+            "text": "نشأت حوله عناصر مركز الرياض التقليدي، ومنها الجامع والأسواق والمرافق الإدارية، فتجاورت السلطة والنشاط التجاري."
+          },
+          {
+            "title": "مراحل البناء",
+            "text": "شهد الموضع تجديدًا عبر العصور. لا تمثل عمارة القصر الحالية جميع تفاصيله خلال الدولة السعودية الثانية."
+          }
+        ],
+        "sources": [
+          "hukm"
+        ],
+        "related": [
+          "murabba_palace",
+          "second_saudi_state",
+          "riyadh"
+        ],
+        "keywords": "قصر الحكم في الرياض مركز المدينة مراحل البناء"
+      },
+      "anchor": "article:riyadh"
+    },
+    {
+      "article": {
+        "id": "nassif_house",
+        "title": "بيت نصيف",
+        "subtitle": "بيت التاجر — الدور السياسي",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "بيت تاريخي في جدة اتخذه الملك عبدالعزيز مقرًا عند دخوله المدينة سنة 1925م.",
+        "sections": [
+          {
+            "title": "بيت التاجر",
+            "text": "يمثل عمران البيوت الحجازية المرتفعة التي استعملت الحجر البحري والخشب ونظمت الإضاءة والتهوية بما يلائم البيئة الساحلية."
+          },
+          {
+            "title": "الدور السياسي",
+            "text": "ارتبط البيت بإقامة الملك ولقاءات مرحلة التوحيد، ثم اكتسب وظيفة تراثية."
+          }
+        ],
+        "sources": [
+          "nassif"
+        ],
+        "related": [
+          "khuzam_jeddah_palace",
+          "jeddah_coral_masonry",
+          "jeddah"
+        ],
+        "keywords": "بيت نصيف بيت التاجر الدور السياسي"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "khuzam_jeddah_palace",
+        "title": "قصر خزام في جدة",
+        "subtitle": "تقنيات البناء — الدولة والاقتصاد",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "قصر أنشئ بأمر الملك عبدالعزيز للإقامة والعمل الإداري في جدة واكتمل في أوائل ثلاثينيات القرن العشرين.",
+        "sections": [
+          {
+            "title": "تقنيات البناء",
+            "text": "كان استخدام الأسمنت والحديد فيه من شواهد تحول مواد البناء في المدينة مقارنة بعمارتها الحجرية التقليدية."
+          },
+          {
+            "title": "الدولة والاقتصاد",
+            "text": "شهد أعمالًا واتفاقات مرتبطة بتأسيس الدولة وبدايات الاقتصاد النفطي. وهو غير قصر خزام بالأحساء."
+          }
+        ],
+        "sources": [
+          "khuzam"
+        ],
+        "related": [
+          "nassif_house",
+          "oil_economy",
+          "jeddah"
+        ],
+        "keywords": "قصر خزام في جدة تقنيات البناء الدولة والاقتصاد"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "shubra_palace",
+        "title": "قصر شبرا",
+        "subtitle": "البيئة — التراث",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          40.40566,
+          21.21629
+        ],
+        "summary": "معلم معماري تاريخي بالطائف أصبح متحفًا، وارتبط بمكانة المدينة السكنية والإدارية.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "ساعد المناخ الجبلي للطائف على نمو الإقامة الصيفية، وظهرت فيها عمائر كبيرة تختلف وظائفها عن مساكن الحواضر الساحلية."
+          },
+          {
+            "title": "التراث",
+            "text": "تسمح دراسة القصر بقراءة التقاء تقاليد معمارية متعددة وتغير استخدام المبنى بين السكن والإدارة والعرض المتحفي."
+          }
+        ],
+        "sources": [
+          "shubra"
+        ],
+        "related": [
+          "taif_society",
+          "king_abdulaziz"
+        ],
+        "keywords": "قصر شبرا البيئة التراث"
+      },
+      "anchor": "article:taif_society"
+    },
+    {
+      "article": {
+        "id": "al_zahir_palace",
+        "title": "قصر الزاهر في مكة",
+        "subtitle": "المجال الحضري — الوظيفة",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "من قصور مكة التاريخية المرتبطة بالإقامة الملكية في العصر السعودي.",
+        "sections": [
+          {
+            "title": "المجال الحضري",
+            "text": "يمثل جانبًا من عمران مكة خارج نواتها التاريخية القريبة من المسجد الحرام."
+          },
+          {
+            "title": "الوظيفة",
+            "text": "ارتبط لاحقًا بالعرض المتحفي لتاريخ مكة، وينبغي التمييز بين تاريخ البناء وتواريخ القطع الأثرية المعروضة داخله."
+          }
+        ],
+        "sources": [
+          "makkah_palaces"
+        ],
+        "related": [
+          "makkah",
+          "holy_mosques_expansion",
+          "mecca_before_islam"
+        ],
+        "keywords": "قصر الزاهر في مكة المجال الحضري الوظيفة"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "al_muabada_royal_palace",
+        "title": "القصر الملكي في المعابدة",
+        "subtitle": "الحي — الإدارة",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "أحد مباني حي المعابدة التاريخية بمكة المرتبطة بالإقامة الملكية.",
+        "sections": [
+          {
+            "title": "الحي",
+            "text": "تمثل المعابدة جزءًا من الامتداد العمراني لمكة نحو طرقها الخارجية، وقد نمت فيها مرافق الإقامة والخدمات."
+          },
+          {
+            "title": "الإدارة",
+            "text": "توضح المقرات الملكية توزيع وظائف الدولة في المدينة المقدسة خلال مواسم الحج وخارجها."
+          }
+        ],
+        "sources": [
+          "makkah_palaces"
+        ],
+        "related": [
+          "makkah",
+          "al_zahir_palace",
+          "mecca_before_islam"
+        ],
+        "keywords": "القصر الملكي في المعابدة الحي الإدارة"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "ibrahim_ahsa_palace",
+        "title": "قصر إبراهيم",
+        "subtitle": "التخطيط — تغير الحكم",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "حصن تاريخي بالهفوف في الأحساء ترجع بعض مراحل بنائه إلى العصر العثماني المبكر.",
+        "sections": [
+          {
+            "title": "التخطيط",
+            "text": "جمع المجمع بين التحصين والمرافق الإدارية والدينية. ويتيح المسجد داخل الحصن فهم تعدد وظائف الموقع."
+          },
+          {
+            "title": "تغير الحكم",
+            "text": "يمثل جانبًا من تاريخ الأحساء قبل دخولها تحت سلطة الملك عبدالعزيز عام 1913م."
+          }
+        ],
+        "sources": [
+          "ahsa"
+        ],
+        "related": [
+          "sahoud_palace",
+          "bani_khalid_ahsa",
+          "ahsa"
+        ],
+        "keywords": "قصر إبراهيم التخطيط تغير الحكم"
+      },
+      "anchor": "article:ahsa"
+    },
+    {
+      "article": {
+        "id": "sahoud_palace",
+        "title": "قصر صاهود",
+        "subtitle": "الواحة — الاستعمال",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "حصن تاريخي بالمبرز يوضح أهمية التحصين في مراكز الاستقرار الزراعي بالأحساء.",
+        "sections": [
+          {
+            "title": "الواحة",
+            "text": "لم تقتصر القلاع على الهفوف، بل توزعت على مواضع تخدم حماية مراكز العمران والطرق بين القرى والبساتين."
+          },
+          {
+            "title": "الاستعمال",
+            "text": "تعاقبت عليه وظائف مرتبطة بالدفاع والإدارة والحفظ التراثي، ولا تنسب جميع أجزاء بنائه إلى مرحلة واحدة."
+          }
+        ],
+        "sources": [
+          "east_province"
+        ],
+        "related": [
+          "ibrahim_ahsa_palace",
+          "ahsa"
+        ],
+        "keywords": "قصر صاهود الواحة الاستعمال"
+      },
+      "anchor": "article:ahsa"
+    },
+    {
+      "article": {
+        "id": "khuzam_ahsa_palace",
+        "title": "قصر خزام في الأحساء",
+        "subtitle": "الموقع — تمييز الاسم",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "معلم محصن تاريخي في الأحساء، مستقل عن القصر الملكي الذي يحمل الاسم نفسه في جدة.",
+        "sections": [
+          {
+            "title": "الموقع",
+            "text": "ترتبط تحصينات الواحة بتوزع المدن والبساتين والطرق، وتعد القصور الصغيرة شواهد على تنظيم المجال العمراني."
+          },
+          {
+            "title": "تمييز الاسم",
+            "text": "يشترك القصران في الاسم لكنهما مختلفان في الإقليم والوظيفة والسياق التاريخي."
+          }
+        ],
+        "sources": [
+          "eastern"
+        ],
+        "related": [
+          "ibrahim_ahsa_palace",
+          "khuzam_jeddah_palace",
+          "ahsa"
+        ],
+        "keywords": "قصر خزام في الأحساء الموقع تمييز الاسم"
+      },
+      "anchor": "article:ahsa"
+    },
+    {
+      "article": {
+        "id": "al_muhaires_palace",
+        "title": "قصر محيرس",
+        "subtitle": "شبكة الحصون — دراسة البناء",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "معلم محصن يرد ضمن آثار الأحساء التاريخية.",
+        "sections": [
+          {
+            "title": "شبكة الحصون",
+            "text": "توضح القلاع الصغيرة إلى جانب المجمعات الكبيرة تعدد مستويات التحصين في مجال الواحة الزراعي."
+          },
+          {
+            "title": "دراسة البناء",
+            "text": "تفيد المقارنة مع صاهود وإبراهيم في معرفة خصائص المواد والتخطيط، لكن تأريخ مراحل قصر محيرس يحتاج أدلة تخصه."
+          }
+        ],
+        "sources": [
+          "eastern"
+        ],
+        "related": [
+          "sahoud_palace",
+          "ahsa"
+        ],
+        "keywords": "قصر محيرس شبكة الحصون دراسة البناء"
+      },
+      "anchor": "article:ahsa"
+    },
+    {
+      "article": {
+        "id": "abu_zahmol_tower",
+        "title": "برج أبو زهمول",
+        "subtitle": "وظيفة البرج — المجال التاريخي",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          49.6,
+          25.4
+        ],
+        "summary": "برج تاريخي ضمن الآثار العمرانية بالأحساء.",
+        "sections": [
+          {
+            "title": "وظيفة البرج",
+            "text": "تختلف الأبراج عن القصور المركبة في حجمها وتكوينها، وقد أتاح ارتفاعها الإشراف على أجزاء من العمران والطرق."
+          },
+          {
+            "title": "المجال التاريخي",
+            "text": "تتضح أهمية المعلم بربطه بشبكة التحصينات ومراكز الاستقرار، دون استنتاج مجال رؤيته أو تاريخ إنشائه من الاسم وحده."
+          }
+        ],
+        "sources": [
+          "east_province"
+        ],
+        "related": [
+          "ibrahim_ahsa_palace",
+          "ahsa"
+        ],
+        "keywords": "برج أبو زهمول وظيفة البرج المجال التاريخي"
+      },
+      "anchor": "article:ahsa"
+    },
+    {
+      "article": {
+        "id": "qishlah_hail_palace",
+        "title": "قصر القشلة",
+        "subtitle": "التكوين — طبقات المدينة",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "قصر تاريخي وسط حائل مرتبط بالمنشآت الحكومية والعسكرية في العصر السعودي.",
+        "sections": [
+          {
+            "title": "التكوين",
+            "text": "توضح الأفنية والمباني المحيطة بها تنظيم الإقامة والعمل داخل المجمع، وتبرز فيه عناصر العمارة المحلية."
+          },
+          {
+            "title": "طبقات المدينة",
+            "text": "يشكل مع أعيرف وبرزان شواهد من مراحل مختلفة في تاريخ حائل، وليس كل هذه الأبنية من عهد واحد."
+          }
+        ],
+        "sources": [
+          "qishlah"
+        ],
+        "related": [
+          "arif_hail_fort",
+          "hail_rashidi",
+          "region_hail"
+        ],
+        "keywords": "قصر القشلة التكوين طبقات المدينة"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "arif_hail_fort",
+        "title": "قلعة أعيرف",
+        "subtitle": "التضاريس — التاريخ",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "قلعة تاريخية قائمة على مرتفع يشرف على مدينة حائل.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "أتاح ارتفاع موقع القلعة الإشراف على المجال الحضري، وتأقلم البناء مع سطح التل."
+          },
+          {
+            "title": "التاريخ",
+            "text": "ترتبط بتاريخ حائل في القرن التاسع عشر، وتختلف في تكوينها ووظيفتها عن مجمع القشلة الأحدث."
+          }
+        ],
+        "sources": [
+          "arif"
+        ],
+        "related": [
+          "qishlah_hail_palace",
+          "hail_rashidi",
+          "region_hail"
+        ],
+        "keywords": "قلعة أعيرف التضاريس التاريخ"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "barzan_hail_palace",
+        "title": "قصر برزان",
+        "subtitle": "عمارة الطين — البقايا",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "قصر تاريخي اشتهر في حائل وارتبط بالحكم المحلي ولم يبق من بنائه الواسع إلا أجزاء.",
+        "sections": [
+          {
+            "title": "عمارة الطين",
+            "text": "مثل القصر عنصرًا بارزًا في عمران المدينة المبني بمواد محلية، وكانت ضخامة البناء تميزه عن المساكن."
+          },
+          {
+            "title": "البقايا",
+            "text": "تساعد الأبراج الباقية والصور والأخبار في دراسة القصر، لكن إعادة تصور هيئته الكاملة تحتاج وثائق معمارية مستقلة."
+          }
+        ],
+        "sources": [
+          "hail_icons"
+        ],
+        "related": [
+          "arif_hail_fort",
+          "hail_rashidi",
+          "region_hail"
+        ],
+        "keywords": "قصر برزان عمارة الطين البقايا"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "al_aan_najran_palace",
+        "title": "قصر العان",
+        "subtitle": "بيئة الوادي — استمرار التراث",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "قصر العان أو سعدان من معالم نجران الطينية التاريخية، وتؤرخ مصادر تعريفية بدايته إلى أواخر القرن السابع عشر.",
+        "sections": [
+          {
+            "title": "بيئة الوادي",
+            "text": "استفادت العمارة الطينية من المواد المتاحة محليًا، وأتاح البناء متعدد الطوابق تنظيم الفضاء السكني."
+          },
+          {
+            "title": "استمرار التراث",
+            "text": "يمثل نموذجًا لتقاليد عمرانية ظلت حاضرة في نجران، دون افتراض أن كل جزء حالي منه يعود إلى تاريخ الإنشاء الأول."
+          }
+        ],
+        "sources": [
+          "aan"
+        ],
+        "related": [
+          "najran_emara_palace",
+          "region_najran"
+        ],
+        "keywords": "قصر العان بيئة الوادي استمرار التراث"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "najran_emara_palace",
+        "title": "قصر الإمارة في نجران",
+        "subtitle": "الوظيفة — العمران",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "معلم تاريخي ارتبط بتنظيم الإدارة المحلية في نجران خلال العصر السعودي، ويعرف بقصر بن ماضي.",
+        "sections": [
+          {
+            "title": "الوظيفة",
+            "text": "احتاجت الإدارة إلى فضاءات للاستقبال والعمل والخدمات تختلف عن تنظيم المساكن العائلية."
+          },
+          {
+            "title": "العمران",
+            "text": "يتيح دراسة استمرار عناصر العمارة المحلية مع تطور الوظائف الحكومية، ويتميز تاريخيًا عن الآثار القديمة في نجران."
+          }
+        ],
+        "sources": [
+          "najran_palaces"
+        ],
+        "related": [
+          "al_aan_najran_palace",
+          "region_najran"
+        ],
+        "keywords": "قصر الإمارة في نجران الوظيفة العمران"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "marid_duma_castle",
+        "title": "قلعة مارد",
+        "subtitle": "التكوين — التاريخ",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "حصن تاريخي فوق مرتفع في دومة الجندل بجوار حي الدرع ومسجد عمر بن الخطاب.",
+        "sections": [
+          {
+            "title": "التكوين",
+            "text": "يجمع بناؤه بين الحجر وأجزاء طينية وأبراج دفاعية، وتدل اختلافات المواد على تعدد مراحل العمارة."
+          },
+          {
+            "title": "التاريخ",
+            "text": "يرتبط اسم مارد بأخبار دومة الجندل القديمة. ويتطلب تحديد عمر كل جدار أو برج التمييز بين الروايات والقرائن المادية."
+          }
+        ],
+        "sources": [
+          "marid"
+        ],
+        "related": [
+          "dari_duma_quarter",
+          "oasis_duma"
+        ],
+        "keywords": "قلعة مارد التكوين التاريخ"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "dari_duma_quarter",
+        "title": "حي الدرع في دومة الجندل",
+        "subtitle": "نسيج الواحة — الطبقات",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "حي تاريخي يضم بيوتًا حجرية وممرات متقاربة بجوار قلعة مارد ومسجد عمر.",
+        "sections": [
+          {
+            "title": "نسيج الواحة",
+            "text": "توضح الأزقة وتقارب المباني نمطًا من الاستقرار المكثف يربط المساكن بالمرافق العامة."
+          },
+          {
+            "title": "الطبقات",
+            "text": "تتجاور في المشهد آثار من عصور مختلفة. ولا يتعين تاريخ كل منزل بمجرد معرفة العمر الإجمالي للحي."
+          }
+        ],
+        "sources": [
+          "duma"
+        ],
+        "related": [
+          "marid_duma_castle",
+          "umar_duma_mosque",
+          "oasis_duma"
+        ],
+        "keywords": "حي الدرع في دومة الجندل نسيج الواحة الطبقات"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "umar_duma_mosque",
+        "title": "مسجد عمر بن الخطاب في دومة الجندل",
+        "subtitle": "الموقع — التأريخ",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "مسجد تاريخي ذو مئذنة حجرية مميزة ينسبه التقليد المحلي إلى الخليفة عمر.",
+        "sections": [
+          {
+            "title": "الموقع",
+            "text": "يجاور المسجد حي الدرع وقلعة مارد، بما يعكس تداخل السكن والعبادة والتحصين في عمران الواحة."
+          },
+          {
+            "title": "التأريخ",
+            "text": "لا يعني الاسم التقليدي ثبوت تاريخ كل جزء من المبنى الحالي في عهد عمر؛ فالمساجد التاريخية تخضع للترميم والتوسعة."
+          }
+        ],
+        "sources": [
+          "duma_oasis"
+        ],
+        "related": [
+          "dari_duma_quarter",
+          "umar_ibn_al_khattab",
+          "oasis_duma"
+        ],
+        "keywords": "مسجد عمر بن الخطاب في دومة الجندل الموقع التأريخ"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "duma_ancient_wall",
+        "title": "سور دومة الجندل",
+        "subtitle": "التحصين — الحدود",
+        "category": "التراث العمراني والآثار",
+        "art": "fort",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "عنصر من المشهد الأثري للواحة يختلف عن القلعة في امتداده حول أجزاء من مجال الاستقرار.",
+        "sections": [
+          {
+            "title": "التحصين",
+            "text": "تكشف الأسوار عن علاقة العمران بالطرق الخارجية والحاجة إلى الحماية. وقد يتغير مسارها مع تغير نطاق المدينة."
+          },
+          {
+            "title": "الحدود",
+            "text": "يتطلب تحديد المسار الأصلي ومراحل البناء مسحًا أثريًا مستقلًا. ولا يمثل السور حدود المحافظة الإدارية الحالية."
+          }
+        ],
+        "sources": [
+          "jawf"
+        ],
+        "related": [
+          "marid_duma_castle",
+          "oasis_duma"
+        ],
+        "keywords": "سور دومة الجندل التحصين الحدود"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "qiblatayn_mosque",
+        "title": "مسجد القبلتين",
+        "subtitle": "الحدث — العمارة",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "مسجد تاريخي بالمدينة يرتبط في التراث بتحويل القبلة إلى الكعبة في السنة الثانية للهجرة.",
+        "sections": [
+          {
+            "title": "الحدث",
+            "text": "احتلت أخبار تحويل القبلة مكانة في كتب التفسير والسيرة، بوصف اتجاه الصلاة عنصرًا من شعائر المجتمع الإسلامي."
+          },
+          {
+            "title": "العمارة",
+            "text": "تعاقبت على المسجد أعمال إعادة بناء وتوسعة، ومنها أعمال عهد الملك عبدالعزيز. ويختلف تاريخ الحدث عن تاريخ المبنى."
+          }
+        ],
+        "sources": [
+          "qiblatayn"
+        ],
+        "related": [
+          "quba_mosque_origin",
+          "prophets_mosque_origin",
+          "yathrib_oasis"
+        ],
+        "keywords": "مسجد القبلتين الحدث العمارة"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "ghamama_mosque",
+        "title": "مسجد الغمامة",
+        "subtitle": "المصلى — التحولات",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "مسجد تاريخي قريب من المسجد النبوي يرتبط بأخبار صلاة العيد والاستسقاء.",
+        "sections": [
+          {
+            "title": "المصلى",
+            "text": "كانت المصليات فضاءات تجمع في مناسبات معينة، ويعكس المسجد ذاكرة هذا الاستعمال في المدينة."
+          },
+          {
+            "title": "التحولات",
+            "text": "تغيرت الأحياء المحيطة بالموقع مع توسع المدينة، ويحفظ البناء التاريخي مراحل معمارية لا تطابق بالضرورة هيئة المصلى الأول."
+          }
+        ],
+        "sources": [
+          "waqf"
+        ],
+        "related": [
+          "prophets_mosque_origin",
+          "medina_charter",
+          "yathrib_oasis"
+        ],
+        "keywords": "مسجد الغمامة المصلى التحولات"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "jumah_madinah_mosque",
+        "title": "مسجد الجمعة",
+        "subtitle": "الانتقال — المعلم",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "معلم تاريخي يرتبط في السيرة بصلاة الجمعة بعد خروج النبي من قباء نحو المدينة.",
+        "sections": [
+          {
+            "title": "الانتقال",
+            "text": "يساعد موقعه على قراءة الاتصال بين مواضع الاستقرار القديمة داخل واحة يثرب عند بداية الهجرة."
+          },
+          {
+            "title": "المعلم",
+            "text": "مر المسجد بمراحل بناء وتوسعة. ويجب فصل أخبار الحدث عن هيئة المبنى الحالي وعن إعادة بناء مسار الهجرة."
+          }
+        ],
+        "sources": [
+          "madinah"
+        ],
+        "related": [
+          "quba_mosque_origin",
+          "hijra",
+          "yathrib_oasis"
+        ],
+        "keywords": "مسجد الجمعة الانتقال المعلم"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "ijabah_mosque",
+        "title": "مسجد الإجابة",
+        "subtitle": "الأحياء — الرواية والعمارة",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "مسجد تاريخي بالمدينة يعرف أيضًا في التراث بمسجد بني معاوية.",
+        "sections": [
+          {
+            "title": "الأحياء",
+            "text": "تظهر أسماء المساجد المرتبطة بالجماعات المحلية تعدد مواضع السكن والعبادة في يثرب."
+          },
+          {
+            "title": "الرواية والعمارة",
+            "text": "تربط أخبار السيرة الموضع بصلاة النبي ودعائه، ويختلف تأريخ الأخبار عن تحديد عمر الأبنية التي قامت فيه تباعًا."
+          }
+        ],
+        "sources": [
+          "madinah_mosques"
+        ],
+        "related": [
+          "yathrib_oasis",
+          "prophets_mosque_origin"
+        ],
+        "keywords": "مسجد الإجابة الأحياء الرواية والعمارة"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "saqya_mosque",
+        "title": "مسجد السقيا",
+        "subtitle": "الماء — الدلالة",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "من مساجد المدينة المرتبطة بأخبار السيرة ويحمل اسمًا متصلًا بموضع السقيا.",
+        "sections": [
+          {
+            "title": "الماء",
+            "text": "ارتبطت موارد المياه بالأحياء وطرق الحركة داخل الواحة، حيث اعتمد السكان والزراعة على الآبار."
+          },
+          {
+            "title": "الدلالة",
+            "text": "ترد روايات عن صلاة النبي في هذا الموضع، وتوضح صلة المسجد بمحيطه تداخل أسماء المياه والعبادة في الجغرافيا التاريخية."
+          }
+        ],
+        "sources": [
+          "madinah_mosques"
+        ],
+        "related": [
+          "yathrib_oasis",
+          "battle_badr"
+        ],
+        "keywords": "مسجد السقيا الماء الدلالة"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "manaratayn_mosque",
+        "title": "مسجد المنارتين",
+        "subtitle": "العمران — التسمية",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "مسجد تاريخي في المدينة يعرف أيضًا بمسجد بني دينار.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "ارتبطت مساجد الأحياء بالتجمعات السكانية وبالممرات التي تصل المساكن والمزارع بمركز المدينة."
+          },
+          {
+            "title": "التسمية",
+            "text": "يعبر تعدد أسماء المسجد عن طبقات الذاكرة المحلية. ويحتاج تحديد تاريخه وتفسير تسمياته إلى مصادر تخص الموقع."
+          }
+        ],
+        "sources": [
+          "madinah"
+        ],
+        "related": [
+          "quba_mosque_origin",
+          "yathrib_oasis"
+        ],
+        "keywords": "مسجد المنارتين العمران التسمية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "bani_haram_mosque",
+        "title": "مسجد بني حرام",
+        "subtitle": "المشهد — الحدود",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "مسجد تاريخي في المدينة يرتبط باسمه بأحياء الأنصار.",
+        "sections": [
+          {
+            "title": "المشهد",
+            "text": "يقرأ ضمن مواقع غرب المدينة المتصلة بجبل سلع وذاكرة الخندق حيث تجاور العمران والتضاريس."
+          },
+          {
+            "title": "الحدود",
+            "text": "تساعد أسماء الجماعات والمساجد على فهم توزيع الاستقرار القديم، لكنها ليست كافية لرسم حدود الأحياء القبلية في فترة بعينها."
+          }
+        ],
+        "sources": [
+          "madinah"
+        ],
+        "related": [
+          "battle_trench",
+          "ansar",
+          "yathrib_oasis"
+        ],
+        "keywords": "مسجد بني حرام المشهد الحدود"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "seven_mosques_madinah",
+        "title": "المساجد السبعة",
+        "subtitle": "الموقع — الذاكرة",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "اسم متداول لمجموعة مساجد تاريخية ترتبط بذاكرة الخندق، ويختلف استعمال التسمية بحسب إدراج مسجد القبلتين.",
+        "sections": [
+          {
+            "title": "الموقع",
+            "text": "تتركز المعالم في مجال مرتفعات جبل سلع، وتضم مواضع منفصلة تجمعها تجربة زيارة واحدة."
+          },
+          {
+            "title": "الذاكرة",
+            "text": "لا تعني تسمية المجموعة أن جميع مبانيها أنشئت زمن الغزوة، بل لكل منشأة تاريخ معماري مستقل."
+          }
+        ],
+        "sources": [
+          "seven"
+        ],
+        "related": [
+          "qiblatayn_mosque",
+          "battle_trench",
+          "yathrib_oasis"
+        ],
+        "keywords": "المساجد السبعة الموقع الذاكرة"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "fath_madinah_mosque",
+        "title": "مسجد الفتح في المدينة",
+        "subtitle": "الموضع — التمييز",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "مسجد الفتح أو الأحزاب من معالم المساجد السبعة ويرتبط بأخبار الخندق.",
+        "sections": [
+          {
+            "title": "الموضع",
+            "text": "يقع في مجال جبل سلع، وتوضح تضاريسه اتصال الذاكرة الدينية بالمشهد الطبيعي للمدينة."
+          },
+          {
+            "title": "التمييز",
+            "text": "يختلف عن مساجد تحمل الاسم نفسه في المملكة، ويجب التمييز بين تاريخ الواقعة وتاريخ بناء المسجد وترميمه."
+          }
+        ],
+        "sources": [
+          "seven"
+        ],
+        "related": [
+          "seven_mosques_madinah",
+          "battle_trench",
+          "yathrib_oasis"
+        ],
+        "keywords": "مسجد الفتح في المدينة الموضع التمييز"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "rumah_well",
+        "title": "بئر رومة",
+        "subtitle": "موارد الواحة — الوقف",
+        "category": "الموارد المائية التاريخية",
+        "art": "dam",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "بئر تاريخية تعرف ببئر عثمان وتربطها الروايات بشراء عثمان بن عفان لها وتيسير الانتفاع بمائها.",
+        "sections": [
+          {
+            "title": "موارد الواحة",
+            "text": "كانت الآبار عنصرًا حاسمًا في استقرار المدينة وري المزارع، واتصل توزيع ملكيتها بأحوال السكان."
+          },
+          {
+            "title": "الوقف",
+            "text": "توضح الرواية صلة الوقف بالمنافع العامة في صدر الإسلام، ولا يعين تاريخ الوقف عمر كل منشأة أضيفت إلى المورد."
+          }
+        ],
+        "sources": [
+          "waqf"
+        ],
+        "related": [
+          "uthman_ibn_affan",
+          "yathrib_oasis"
+        ],
+        "keywords": "بئر رومة موارد الواحة الوقف"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "ghars_well",
+        "title": "بئر غرس",
+        "subtitle": "المياه والاستقرار — الذاكرة",
+        "category": "الموارد المائية التاريخية",
+        "art": "dam",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "بئر تاريخية من آبار المدينة المرتبطة بأخبار السيرة ومجال قباء.",
+        "sections": [
+          {
+            "title": "المياه والاستقرار",
+            "text": "ساعد توزيع الآبار في تشكيل مواضع الزراعة والسكن داخل الواحة، واختلفت مواردها واستعمالاتها."
+          },
+          {
+            "title": "الذاكرة",
+            "text": "ترد أخبار عن النبي مرتبطة بالبئر، وهي تختلف عن الأدلة المادية المتعلقة بمنشآت الموقع وحالته المائية المعاصرة."
+          }
+        ],
+        "sources": [
+          "madinah"
+        ],
+        "related": [
+          "quba_mosque_origin",
+          "rumah_well",
+          "yathrib_oasis"
+        ],
+        "keywords": "بئر غرس المياه والاستقرار الذاكرة"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "ariss_well",
+        "title": "بئر أريس",
+        "subtitle": "الموضع — الرواية",
+        "category": "الموارد المائية التاريخية",
+        "art": "dam",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "بئر تاريخية تعرف ببئر الخاتم وترتبط بأخبار الخلفاء الراشدين.",
+        "sections": [
+          {
+            "title": "الموضع",
+            "text": "تقترن البئر بمجال قباء ضمن شبكة موارد المياه في المدينة."
+          },
+          {
+            "title": "الرواية",
+            "text": "تذكر كتب الحديث سقوط خاتم النبي فيها في خلافة عثمان، ومن ذلك اشتهر الاسم. لا يحدد الخبر تاريخ التعديلات المادية للموقع."
+          }
+        ],
+        "sources": [
+          "madinah"
+        ],
+        "related": [
+          "uthman_ibn_affan",
+          "quba_mosque_origin",
+          "yathrib_oasis"
+        ],
+        "keywords": "بئر أريس الموضع الرواية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "jinn_mosque",
+        "title": "مسجد الجن",
+        "subtitle": "التسمية — العمران",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "مسجد تاريخي في حي الغزة بمكة ضمن المجال القريب من المسجد الحرام.",
+        "sections": [
+          {
+            "title": "التسمية",
+            "text": "يرتبط في الروايات الإسلامية بأخبار استماع الجن إلى القرآن وله حضور في كتب السيرة."
+          },
+          {
+            "title": "العمران",
+            "text": "توضح دراسة المسجد صلة المعالم الدينية بأحياء مكة ومداخلها التاريخية. وقد تغير بناء المسجد ومحيطه بتوسع المدينة."
+          }
+        ],
+        "sources": [
+          "jinn"
+        ],
+        "related": [
+          "prophetic_revelation",
+          "makkah",
+          "mecca_before_islam"
+        ],
+        "keywords": "مسجد الجن التسمية العمران"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "bayah_mina_mosque",
+        "title": "مسجد البيعة",
+        "subtitle": "السيرة — البناء والحدث",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "معلم تاريخي قرب جمرة العقبة في منى أنشئ تخليدًا للموضع المرتبط ببيعة العقبة.",
+        "sections": [
+          {
+            "title": "السيرة",
+            "text": "سبقت بيعتا العقبة الهجرة النبوية وارتبطتا باتصال النبي بجماعات من أهل يثرب في موسم الحج."
+          },
+          {
+            "title": "البناء والحدث",
+            "text": "وجود المسجد شاهد على تخليد الموضع في العصور اللاحقة، ولا يعني أن البناء الحالي كان قائمًا حين تمت البيعة."
+          }
+        ],
+        "sources": [
+          "holy"
+        ],
+        "related": [
+          "aqaba_pledges",
+          "mina_valley",
+          "mecca_before_islam"
+        ],
+        "keywords": "مسجد البيعة السيرة البناء والحدث"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "taneem_mosque",
+        "title": "مسجد التنعيم",
+        "subtitle": "الحل والحرم — السياق التاريخي",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "مسجد عائشة في التنعيم عند حدود الحرم باتجاه المدينة يقصده من يريد الإحرام بالعمرة من مكة.",
+        "sections": [
+          {
+            "title": "الحل والحرم",
+            "text": "يختلف مفهوم حدود الحرم عن الحدود الإدارية للمدينة، ويشكل التنعيم مثالًا على ارتباط الجغرافيا بأحكام النسك."
+          },
+          {
+            "title": "السياق التاريخي",
+            "text": "يرتبط المسجد في الرواية الفقهية بعمرة عائشة، وتغيرت مرافق الموضع مع نمو مكة وخدمات المعتمرين."
+          }
+        ],
+        "sources": [
+          "makkah"
+        ],
+        "related": [
+          "aisha_bint_abi_bakr",
+          "makkah",
+          "mecca_before_islam"
+        ],
+        "keywords": "مسجد التنعيم الحل والحرم السياق التاريخي"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "namirah_mosque",
+        "title": "مسجد نمرة",
+        "subtitle": "الموقع — التوسع",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "معلم للحج في مجال عرفات تقام فيه خطبة يوم عرفة وصلاة الظهر والعصر.",
+        "sections": [
+          {
+            "title": "الموقع",
+            "text": "يقع المسجد عند طرف المشعر ويمتد جزء منه خارج حد عرفات، لذلك لا يساوي دخول المبنى تحقق الوقوف داخل المشعر."
+          },
+          {
+            "title": "التوسع",
+            "text": "ارتبطت توسعات المسجد باستيعاب الحجاج وتطور إدارة المناسك، وتختلف هيئة المبنى المعاصر عن موضع الصلاة التاريخي."
+          }
+        ],
+        "sources": [
+          "holy_mosques"
+        ],
+        "related": [
+          "arafat_plain",
+          "farewell_pilgrimage",
+          "mecca_before_islam"
+        ],
+        "keywords": "مسجد نمرة الموقع التوسع"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "khayf_mosque",
+        "title": "مسجد الخيف",
+        "subtitle": "الوظيفة — البناء",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "مسجد تاريخي في مشعر منى عند سفح الجبل يرتبط بالحج عبر العصور.",
+        "sections": [
+          {
+            "title": "الوظيفة",
+            "text": "تتداخل وظيفته في الصلاة والتعليم مع حركة الحجاج بين مواضع الإقامة والجمرات أيام النسك."
+          },
+          {
+            "title": "البناء",
+            "text": "تغيرت هيئة المسجد وسعته عبر مراحل متعددة. ويتصل تاريخه بعمارة المشعر دون أن يختزلها."
+          }
+        ],
+        "sources": [
+          "holy_mosques"
+        ],
+        "related": [
+          "mina_valley",
+          "farewell_pilgrimage",
+          "mecca_before_islam"
+        ],
+        "keywords": "مسجد الخيف الوظيفة البناء"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "mashar_haram_mosque",
+        "title": "مسجد المشعر الحرام",
+        "subtitle": "الجغرافيا — المسجد والمشعر",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "مسجد في مزدلفة بين عرفات ومنى يرتبط بذكر الله بعد الإفاضة من عرفة.",
+        "sections": [
+          {
+            "title": "الجغرافيا",
+            "text": "تمر بمزدلفة حركة الحجاج في ليلة النحر وتتعلق بها أحكام ومواقيت تختلف عن الوقوف بعرفات."
+          },
+          {
+            "title": "المسجد والمشعر",
+            "text": "يمثل المسجد منشأة محددة داخل مجال أوسع، فلا ينحصر المشعر كله في حدوده. وتغيرت مرافقه مع توسع خدمات الحج."
+          }
+        ],
+        "sources": [
+          "holy"
+        ],
+        "related": [
+          "muzdalifa",
+          "namirah_mosque",
+          "mecca_before_islam"
+        ],
+        "keywords": "مسجد المشعر الحرام الجغرافيا المسجد والمشعر"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "akkash_jeddah_mosque",
+        "title": "مسجد عكاش",
+        "subtitle": "السوق — التراث",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "مسجد تاريخي في جدة تذكر مصادر تعريفية بناءه سنة 1786م.",
+        "sections": [
+          {
+            "title": "السوق",
+            "text": "تجاورت المساجد والمتاجر والمساكن في قلب المدينة، فأدت المساجد وظيفة دينية واجتماعية متصلة بحركة السكان والتجار."
+          },
+          {
+            "title": "التراث",
+            "text": "يمثل المسجد جانبًا من عمران جدة الساحلي إلى جانب الرواشين والبيوت والأربطة، وتكشف إصلاحاته عن استمرار الاستخدام."
+          }
+        ],
+        "sources": [
+          "jeddah"
+        ],
+        "related": [
+          "jeddah_market_streets",
+          "jeddah"
+        ],
+        "keywords": "مسجد عكاش السوق التراث"
+      },
+      "anchor": "article:jeddah"
+    },
+    {
+      "article": {
+        "id": "ebony_jeddah_mosque",
+        "title": "مسجد عثمان بن عفان في جدة",
+        "subtitle": "المواد — التأريخ",
+        "category": "المساجد التاريخية",
+        "art": "fort",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.19,
+          21.49
+        ],
+        "summary": "يعرف بمسجد الأبنوس، وهو من مساجد جدة القديمة، وترجع أخباره المعمارية إلى القرنين الخامس عشر والسادس عشر الميلاديين.",
+        "sections": [
+          {
+            "title": "المواد",
+            "text": "تتصل تسمية الأبنوس بعناصر خشبية عرفت في وصف المسجد، وتبرز صلة العمارة الساحلية بتداول مواد البناء."
+          },
+          {
+            "title": "التأريخ",
+            "text": "لا تعني تسمية المسجد باسم عثمان أنه بني في عهد الخليفة. وهو معلم مستقل من معالم المدينة التاريخية."
+          }
+        ],
+        "sources": [
+          "jeddah"
+        ],
+        "related": [
+          "akkash_jeddah_mosque",
+          "jeddah"
+        ],
+        "keywords": "مسجد عثمان بن عفان في جدة المواد التأريخ"
+      },
+      "anchor": "article:jeddah"
+    }
+  ]
+}

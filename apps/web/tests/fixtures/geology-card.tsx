@@ -15,7 +15,7 @@ function Fixture(){
  <button data-testid="empty" onClick={()=>setCell(q.get('empty')??'')}>Unassigned</button>
  <button data-testid="release" onClick={()=>setRelease(v=>v.endsWith('a')?'fixture-release-b':'fixture-release-a')}>Release</button>
  <button data-testid="dated" onClick={()=>setDated(v=>!v)}>Historical</button>
- <H3PlaceCard cell={cell} release={release} active theme="all" dated={dated} lens={lens} onLens={setLens} onArticle={()=>{}} onClose={()=>{}}/>
+ <H3PlaceCard cell={cell} release={release} active theme="all" dated={dated} certainty="any" lens={lens} onLens={setLens} onArticle={()=>{}} onClose={()=>{}}/>
  </>;
 }
 createRoot(document.getElementById('root')!).render(<Fixture/>);

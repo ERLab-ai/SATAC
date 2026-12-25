@@ -1,0 +1,1968 @@
+{
+  "anchor_note": "علامات الخريطة معالم عامة للسياق وليست مواضع أخذ العينات أو محطات القياس أو مباني المنشآت أو الأسواق.",
+  "articles": [
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "rock",
+        "category": "جيولوجيا الصخور الرسوبية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_eastern_safaniya_sandstone_early_cements",
+        "keywords": "معادن التلاحم المبكر في حجر السفانية الرملي",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وحددت الكالسيت والسيديريت والغلوكونيت والبيريت ضمن المعادن التي تكوّنت مبكرًا عند سطح تماس الرواسب والماء أو بالقرب منه. هذا توصيف لتاريخ الصخر، لا لتوزيع المعادن في كل طبقات التكوين. تشير العلامة إلى المنطقة الشرقية سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_eastern_safaniya_sandstone_early_cements_ref"
+        ],
+        "subtitle": "جيولوجيا الصخور الرسوبية",
+        "summary": "درست ورقة تغير الرواسب بعد ترسبها في عضو السفانية الرملي من تكوين الواسية.",
+        "title": "معادن التلاحم المبكر في حجر السفانية الرملي"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "oasis",
+        "category": "كيمياء المياه الجوفية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_hail_groundwater_17_wells_chemical_screen",
+        "keywords": "تحليل كيمياء مياه سبع عشرة بئرًا في حائل",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "وشملت المقارنة الكلوريد والكبريتات والنترات، إلى جانب التوصيل الكهربائي والمواد الصلبة الذائبة والعسر الكلي. يصف التحليل عينة من الآبار لا كل مياه المنطقة. تشير العلامة إلى حائل دون تحديد مواقع أخذ العينات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_hail_groundwater_17_wells_chemical_screen_ref"
+        ],
+        "subtitle": "كيمياء المياه الجوفية",
+        "summary": "حللت دراسة بيانات مياه جوفية من سبع عشرة بئرًا في منطقة حائل جُمعت بياناتها في مارس 2023.",
+        "title": "تحليل كيمياء مياه سبع عشرة بئرًا في حائل"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "جيوكيمياء البحر الأحمر",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_makkah_deep_red_sea_brine_sulfate_isotopes",
+        "keywords": "نظائر الكبريتات في المحاليل الملحية العميقة بالبحر الأحمر",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وبيّن الباحثون أن نسبة نظائر الأكسجين في كبريتات أتلانتس 2 يمكن تفسيرها بتبادل نظائري عند حرارة مرتفعة. هذا تفسير لتاريخ الكبريتات، وليس قياسًا آنيًا لحرارة كل الحوض. تشير العلامة إلى الساحل السعودي المقابل على سبيل السياق، لا إلى مواقع الأحواض العميقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_makkah_deep_red_sea_brine_sulfate_isotopes_ref"
+        ],
+        "subtitle": "جيوكيمياء البحر الأحمر",
+        "summary": "قارنت دراسة نظائر المحاليل الملحية العميقة في أتلانتس 2 وسواكن وفالديفيا.",
+        "title": "نظائر الكبريتات في المحاليل الملحية العميقة بالبحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الحفريات البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_riyadh_tuwaiq_upper_limestone_ammonites",
+        "keywords": "أمونيت الحجر الجيري في الجزء العلوي من جبل طويق",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يستخدم هذا التحديد في مقارنة الطبقات الجوراسية البحرية، ولا يعني ظهور الأحافير نفسها في كل مكشف من التكوين. تشير العلامة إلى منطقة الرياض سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_riyadh_tuwaiq_upper_limestone_ammonites_ref"
+        ],
+        "subtitle": "الحفريات البحرية",
+        "summary": "درست ورقة أحافير الأمونيت من الجزء العلوي لتكوين الحجر الجيري لجبل طويق في وسط السعودية، وحددت ضمن المجموعة أحافير من جنس باكيسيراس.",
+        "title": "أمونيت الحجر الجيري في الجزء العلوي من جبل طويق"
+      }
+    },
+    {
+      "anchor": "article:abha_local",
+      "article": {
+        "art": "globe",
+        "category": "ذاكرة وتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_abha_king_salman_architecture_charter_exhibit_2022",
+        "keywords": "المشروعات العمرانية في معرض ميثاق الملك سلمان بأبها",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "abha_local"
+        ],
+        "sections": [
+          {
+            "text": "وقدم في قاعة المؤتمرات بالمدينة الجامعية مشروعات عمرانية حاصلة على جوائز محلية وعالمية. يثبت الخبر عرض النماذج، لا أن الأبنية المعروضة كلها تقع في أبها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_abha_king_salman_architecture_charter_exhibit_2022_ref"
+        ],
+        "subtitle": "ذاكرة وتراث",
+        "summary": "افتُتح في يناير 2022 معرض «ميثاق الملك سلمان العمراني» في أبها، بتنظيم هيئة فنون العمارة والتصميم بالشراكة مع هيئة تطوير عسير.",
+        "title": "المشروعات العمرانية في معرض ميثاق الملك سلمان بأبها"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "globe",
+        "category": "ذاكرة وتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_bayat_house_henna_exhibition_2022",
+        "keywords": "معرض الحناء الأحسائي في بيت البيعة عام 2022",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وأقيم المعرض ضمن برنامج تفاعلي نظمته هيئة التراث بالتعاون مع المحافظة والأمانة، واشتمل أيضًا على عروض تعرّف الزوار بقصة البيت. يوثق الخبر تقديم الحناء ضمن برنامج البيت، لا تاريخ ظهور استعمالها في الأحساء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_bayat_house_henna_exhibition_2022_ref"
+        ],
+        "subtitle": "ذاكرة وتراث",
+        "summary": "احتضن بيت البيعة بمدينة الهفوف التاريخية معرضًا للحناء الأحسائي ضمن مهرجان «واحة الأحساء» في ديسمبر 2022.",
+        "title": "معرض الحناء الأحسائي في بيت البيعة عام 2022"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "globe",
+        "category": "ذاكرة وتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_dates_festival_six_photography_projects_2022",
+        "keywords": "تصوير الإنسان والنخلة في مهرجان تمور الأحساء عام 2022",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وتناولت الصور دور الأهالي في الحفاظ على منتج التمور، كما أظهرت بعض الصور العيون والطبيعة في الواحة. ويصف التقرير ما اختير للعرض، لا كل ما أنتج من صور عن الزراعة في الأحساء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_dates_festival_six_photography_projects_2022_ref"
+        ],
+        "subtitle": "ذاكرة وتراث",
+        "summary": "اختار معرض التصوير في مهرجان تمور الأحساء في يناير 2022 ستة مشروعات فوتوغرافية، بثماني صور لكل مشروع.",
+        "title": "تصوير الإنسان والنخلة في مهرجان تمور الأحساء عام 2022"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_aseer_bareq_quran_education_1428",
+        "keywords": "تأسيس جمعية تحفيظ القرآن بمحافظة بارق",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وتقدم تعليم التلاوة والحفظ والتجويد والتدبر لمختلف شرائح المجتمع. علامة الخريطة لمنطقة عسير، لا لمقر الجمعية في بارق.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_aseer_bareq_quran_education_1428_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسست جمعية تحفيظ القرآن بمحافظة بارق في منطقة عسير عام 1428هـ، وتحمل ترخيصًا برقم 3447.",
+        "title": "تأسيس جمعية تحفيظ القرآن بمحافظة بارق"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "ذاكرة وتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_aseer_turuq_music_field_documentation_2022",
+        "keywords": "حصر الفنون الموسيقية والأدائية في جولة «طروق السعودية» بعسير",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وذكر تقرير الجولة أن الفريق حصر خمسة وستين لونًا تراثيًا، وصنّف سبعة منها مندثرة وتسعة مهددة بالاندثار وتسعة وأربعين مستمرة الممارسة. وهذه فئات التقرير الميداني في حينه، لا حكم على وضعها اليوم. علامة الخريطة لمنطقة عسير، لا لقرية أو موقع بعينه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_aseer_turuq_music_field_documentation_2022_ref"
+        ],
+        "subtitle": "ذاكرة وتراث",
+        "summary": "أنهى برنامج «طروق السعودية» جولة لتوثيق الفنون الموسيقية والأدائية في عسير في سبتمبر 2022.",
+        "title": "حصر الفنون الموسيقية والأدائية في جولة «طروق السعودية» بعسير"
+      }
+    },
+    {
+      "anchor": "article:hail",
+      "article": {
+        "art": "globe",
+        "category": "ذاكرة وتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_hail_eva_womens_visual_art_exhibit_2021",
+        "keywords": "لوحات فنانات حائل في معرض «إيڤا» التشكيلي",
+        "location": [
+          41.7,
+          27.5
+        ],
+        "related": [
+          "hail"
+        ],
+        "sections": [
+          {
+            "text": "وذكر مسؤول المعرض مشاركة ست وعشرين فنانة من المنطقة بنحو ثلاثمئة لوحة تنتمي إلى مدارس فنية مختلفة. وتخص الأعداد ما عُرض في هذه الدورة، لا مجموع إنتاج الفنانات أو عددهن في المنطقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_hail_eva_womens_visual_art_exhibit_2021_ref"
+        ],
+        "subtitle": "ذاكرة وتراث",
+        "summary": "افتُتح معرض «إيڤا» التشكيلي في حائل في ديسمبر 2021 بتنظيم الغرفة التجارية الصناعية.",
+        "title": "لوحات فنانات حائل في معرض «إيڤا» التشكيلي"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jazan_brazil_livestock_first_shipment_2020",
+        "keywords": "أول شحنة أنعام من البرازيل عبر ميناء جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وجاء تفريغها بعد فحص أطباء المحاجر الحيوانية، تمهيدًا لتوزيعها داخل المملكة. يخص العدد الشحنة المذكورة، ولا يمثل إجمالي واردات الأنعام عبر الميناء. وتشير العلامة إلى منطقة جازان سياقًا للميناء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jazan_brazil_livestock_first_shipment_2020_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "استقبل ميناء جازان في نوفمبر 2020 أول شحنة أنعام قادمة إليه من البرازيل، وعلى متنها 5144 رأسًا.",
+        "title": "أول شحنة أنعام من البرازيل عبر ميناء جازان"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jazan_industrial_port_six_gantry_cranes_2023",
+        "keywords": "وصول ست رافعات جسرية إلى ميناء مدينة جازان الصناعية",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وذكر الإعلان أن شركة هوتشيسون، مشغلة الميناء، ستتولى تشغيلها. يوثق الخبر وصول المعدات، ولا يحدد بدء عمل كل رافعة. وتشير العلامة إلى منطقة جازان سياقًا للميناء الصناعي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jazan_industrial_port_six_gantry_cranes_2023_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "استقبل ميناء مدينة جازان للصناعات الأساسية والتحويلية في ديسمبر 2023 ست رافعات جسرية لمناولة الحاويات والبضائع، مزودة بتقنية التحكم عن بعد.",
+        "title": "وصول ست رافعات جسرية إلى ميناء مدينة جازان الصناعية"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_kau_moderation_chair_to_institute_1437_1440",
+        "keywords": "من كرسي الاعتدال إلى معهد الأمير خالد الفيصل بجدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وصدرت الموافقة على تحويل الكرسي إلى مركز في 3 شوال 1437هـ، ثم صدر قرار وزير التعليم بتغيير اسم المركز إلى معهد الأمير خالد الفيصل للاعتدال في 24 محرم 1440هـ.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_kau_moderation_chair_to_institute_1437_1440_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "بدأ معهد الأمير خالد الفيصل للاعتدال في جامعة الملك عبدالعزيز بجدة كرسيًا علميًا.",
+        "title": "من كرسي الاعتدال إلى معهد الأمير خالد الفيصل بجدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_kau_translation_arabization_center_1441",
+        "keywords": "تأسيس مركز الترجمة والتعريب بجامعة الملك عبدالعزيز",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "ويعمل على ترجمة المؤلفات والبحوث العلمية وتعريب المصطلحات التقنية وتقديم الاستشارات للجهات التعليمية والبحثية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_kau_translation_arabization_center_1441_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس مركز الترجمة والتعريب بجامعة الملك عبدالعزيز في جدة بقرار رئيس الجامعة رقم 3182/ق في 10 ربيع الأول 1441هـ.",
+        "title": "تأسيس مركز الترجمة والتعريب بجامعة الملك عبدالعزيز"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ مؤسسات البحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_madinah_taibah_noor_quran_it_research_center_1433",
+        "keywords": "تدشين مركز «نور» لأبحاث تقنية المعلومات في جامعة طيبة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وعُقدت بالتزامن ورشة للتعريف بمنحه البحثية، وكان من أهدافه الجمع بين خبرات المتخصصين في علوم القرآن وتقنية المعلومات. علامة الخريطة لمنطقة المدينة المنورة، لا لمقر الجامعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_taibah_noor_quran_it_research_center_1433_ref"
+        ],
+        "subtitle": "تاريخ مؤسسات البحث",
+        "summary": "دشنت جامعة طيبة في المدينة المنورة مركز «نور» لأبحاث تقنية المعلومات لخدمة القرآن الكريم في 23 صفر 1433هـ.",
+        "title": "تدشين مركز «نور» لأبحاث تقنية المعلومات في جامعة طيبة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_madinah_taibah_womens_university_section_1424",
+        "keywords": "إنشاء شطر الطالبات في جامعة طيبة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وتولت عمادة الدراسات الجامعية للطالبات الإشراف الإداري والتنظيمي على العمل فيه، بما يشمل كلياته ووحداته ومراكزه. علامة الخريطة لمنطقة المدينة المنورة، لا لمقر الجامعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_taibah_womens_university_section_1424_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أُنشئ شطر الطالبات بجامعة طيبة في المدينة المنورة عام 1424هـ.",
+        "title": "إنشاء شطر الطالبات في جامعة طيبة"
+      }
+    },
+    {
+      "anchor": "article:majmaah_local",
+      "article": {
+        "art": "globe",
+        "category": "مؤسسات البحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_majmaah_humanities_administrative_research_center",
+        "keywords": "مركز بحوث العلوم الإنسانية والإدارية بجامعة المجمعة",
+        "location": [
+          45.339,
+          25.9074
+        ],
+        "related": [
+          "majmaah_local"
+        ],
+        "sections": [
+          {
+            "text": "وتتمثل مهمته في تنمية المعرفة في مجالات البحث والدراسات الاجتماعية ونشرها لخدمة المجتمع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_majmaah_humanities_administrative_research_center_ref"
+        ],
+        "subtitle": "مؤسسات البحث",
+        "summary": "تأسس مركز بحوث العلوم الإنسانية والإدارية بجامعة المجمعة فرعًا من عمادة البحث العلمي.",
+        "title": "مركز بحوث العلوم الإنسانية والإدارية بجامعة المجمعة"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ العمل الأهلي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_makkah_bakkah_humanitarian_charity_1444",
+        "keywords": "تأسيس جمعية بكة للخدمات الإنسانية في مكة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتعمل في مكة المكرمة وتقدم خدماتها للمحتاجين من السكان، ومنهم الأرامل والأيتام، ولزوار البلد الحرام.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_makkah_bakkah_humanitarian_charity_1444_ref"
+        ],
+        "subtitle": "تاريخ العمل الأهلي",
+        "summary": "تأسست جمعية بكة للخدمات الإنسانية في 5 ربيع الآخر 1444هـ.",
+        "title": "تأسيس جمعية بكة للخدمات الإنسانية في مكة"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ العمل الأهلي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_makkah_baraa_youth_talent_association_2024",
+        "keywords": "ترخيص جمعية براعة لحاضنة الطاقات الشبابية بمكة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتعمل الجمعية على تمكين الشباب وتطوير قدراتهم في بيئة مؤسسية داعمة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_makkah_baraa_youth_talent_association_2024_ref"
+        ],
+        "subtitle": "تاريخ العمل الأهلي",
+        "summary": "أُنشئت جمعية براعة حاضنة الطاقات الشبابية في مدينة مكة المكرمة، وصدر ترخيصها في 28 يوليو 2024م.",
+        "title": "ترخيص جمعية براعة لحاضنة الطاقات الشبابية بمكة"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_makkah_bayan_quran_teaching_association_1445",
+        "keywords": "تأسيس جمعية بيان لتعليم القرآن بمكة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتشمل أعمالها حلقات التعليم القرآني وإعداد المعلمين والمعلمات وتشجيع الطلاب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_makkah_bayan_quran_teaching_association_1445_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسست جمعية بيان لتعليم القرآن الكريم بمكة المكرمة في 22 جمادى الآخرة 1445هـ بترخيص رقم 5096.",
+        "title": "تأسيس جمعية بيان لتعليم القرآن بمكة"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ العمل الأهلي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_makkah_musand_orphans_association_1444",
+        "keywords": "تأسيس جمعية مساند لتمكين الأيتام في مكة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتخصصت في تمكين الأيتام ذوي الظروف الخاصة، وتعمل على تحسين جودة حياتهم عبر مشروعات تنموية وتعزيز قدرتهم على الاعتماد على الذات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_makkah_musand_orphans_association_1444_ref"
+        ],
+        "subtitle": "تاريخ العمل الأهلي",
+        "summary": "تأسست جمعية مساند بمكة المكرمة عام 1444هـ بترخيص رقم 5030.",
+        "title": "تأسيس جمعية مساند لتمكين الأيتام في مكة"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ العمل الأهلي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_makkah_shufaa_orphan_care_1445",
+        "keywords": "تأسيس جمعية شفعاء لرعاية الأيتام بمكة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتتخذ من حي الملك فهد بمدينة مكة المكرمة مقرًا، وتخصص نشاطها لرعاية الأيتام.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_makkah_shufaa_orphan_care_1445_ref"
+        ],
+        "subtitle": "تاريخ العمل الأهلي",
+        "summary": "تأسست جمعية شفعاء لرعاية الأيتام في 22 جمادى الأولى 1445هـ.",
+        "title": "تأسيس جمعية شفعاء لرعاية الأيتام بمكة"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ العمل الأهلي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_makkah_sila_humanitarian_association_1445",
+        "keywords": "تأسيس جمعية صلة للخدمات الإنسانية بغرب مكة",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتقدم خدمات اجتماعية وإنسانية للأيتام والأرامل والأسر محدودة الدخل في الأحياء الواقعة غرب المدينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_makkah_sila_humanitarian_association_1445_ref"
+        ],
+        "subtitle": "تاريخ العمل الأهلي",
+        "summary": "تأسست جمعية صلة للخدمات الإنسانية بغرب مكة في 11 شوال 1445هـ.",
+        "title": "تأسيس جمعية صلة للخدمات الإنسانية بغرب مكة"
+      }
+    },
+    {
+      "anchor": "article:arar_local",
+      "article": {
+        "art": "industry",
+        "category": "التنمية الصناعية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_modon_arar_developed_land_snapshot_2016",
+        "keywords": "الأراضي المطورة في مدينة عرعر الصناعية بتقرير 2016",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "arar_local"
+        ],
+        "sections": [
+          {
+            "text": "يصف الرقمان المساحات المسجلة في التقرير لا المساحة المشغولة بالمصانع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_modon_arar_developed_land_snapshot_2016_ref"
+        ],
+        "subtitle": "التنمية الصناعية",
+        "summary": "فصل جدول مدن لعام 2016 بين المساحة الكلية لمدينة عرعر الصناعية، وهي 2,000,119 مترًا مربعًا، ومساحتها المطورة، وهي 900 ألف متر مربع.",
+        "title": "الأراضي المطورة في مدينة عرعر الصناعية بتقرير 2016"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "dam",
+        "category": "المياه والخدمات البلدية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_modon_baha_drinking_water_tanks_progress_2016",
+        "keywords": "مشروع خزانات مياه الشرب للمدينة الصناعية بالباحة في 2016",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "وبلغت نسبة الإنجاز المسجلة 48٪ وظل المشروع مصنفًا تحت التنفيذ. لا يحدد التقرير مقدار المياه المخزنة أو تاريخ التشغيل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_modon_baha_drinking_water_tanks_progress_2016_ref"
+        ],
+        "subtitle": "المياه والخدمات البلدية",
+        "summary": "عرض تقرير مدن لعام 2016 مشروعًا لتصميم خزانات مياه الشرب وتنفيذها وتشغيلها في المدينة الصناعية بالباحة.",
+        "title": "مشروع خزانات مياه الشرب للمدينة الصناعية بالباحة في 2016"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "industry",
+        "category": "التنمية الصناعية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_modon_madinah_industrial_admin_building_completion_2016",
+        "keywords": "اكتمال المبنى الإداري للمدينة الصناعية بالمدينة المنورة في تقرير 2016",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "يتعلق التصنيف بالمبنى الإداري وحده، ولا يعني اكتمال جميع المشروعات الخدمية في المدينة الصناعية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_modon_madinah_industrial_admin_building_completion_2016_ref"
+        ],
+        "subtitle": "التنمية الصناعية",
+        "summary": "صنف تقرير مدن لعام 2016 مشروع إنشاء المبنى الإداري للمدينة الصناعية بالمدينة المنورة بأنه مكتمل، وسجّل له إنجازًا قدره 100٪.",
+        "title": "اكتمال المبنى الإداري للمدينة الصناعية بالمدينة المنورة في تقرير 2016"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "industry",
+        "category": "الخدمات البلدية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_modon_madinah_industrial_fire_station_progress_2016",
+        "keywords": "مشروع محطة الإطفاء في المدينة الصناعية بالمدينة المنورة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "يصف التقرير تقدم أعمال الإنشاء في ذلك الوقت، ولا يؤرخ لبدء عمل فرق الإطفاء فيها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_modon_madinah_industrial_fire_station_progress_2016_ref"
+        ],
+        "subtitle": "الخدمات البلدية",
+        "summary": "سجل تقرير مدن لعام 2016 أن إنشاء محطة إطفاء في المدينة الصناعية بالمدينة المنورة بلغ 33٪ وكان تحت التنفيذ.",
+        "title": "مشروع محطة الإطفاء في المدينة الصناعية بالمدينة المنورة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "dam",
+        "category": "المياه والخدمات البلدية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_modon_madinah_industrial_wastewater_plant_progress_2016",
+        "keywords": "محطة معالجة الصرف في المدينة الصناعية بالمدينة المنورة عام 2016",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وسجل نسبة إنجاز تبلغ 53٪ وصنّفه تحت التنفيذ، دون أن يحدد تاريخ تشغيل المحطة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_modon_madinah_industrial_wastewater_plant_progress_2016_ref"
+        ],
+        "subtitle": "المياه والخدمات البلدية",
+        "summary": "أدرج تقرير مدن لعام 2016 مشروع تصميم محطة لمعالجة الصرف الصحي والصناعي في المدينة الصناعية بالمدينة المنورة وتنفيذها وتشغيلها.",
+        "title": "محطة معالجة الصرف في المدينة الصناعية بالمدينة المنورة عام 2016"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "industry",
+        "category": "التنمية الصناعية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_modon_najran_phase_two_progress_2016",
+        "keywords": "تطوير المرحلة الثانية من المدينة الصناعية بنجران في 2016",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وأبقى التقرير المشروع ضمن الأعمال تحت التنفيذ؛ فلا تدل النسبة على أن المرحلة دخلت الخدمة كاملة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_modon_najran_phase_two_progress_2016_ref"
+        ],
+        "subtitle": "التنمية الصناعية",
+        "summary": "سجل تقرير مدن لعام 2016 بلوغ نسبة إنجاز مشروع تطوير المرحلة الثانية من المدينة الصناعية بنجران 56٪.",
+        "title": "تطوير المرحلة الثانية من المدينة الصناعية بنجران في 2016"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "industry",
+        "category": "التنمية الصناعية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_modon_tabuk_eight_ready_factories_2016",
+        "keywords": "مشروع ثمانية مصانع جاهزة بمدينة تبوك الصناعية في 2016",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وسجل للمشروع نسبة إنجاز تبلغ 42٪، مع تصنيفه تحت التنفيذ؛ فالعدد يحدد نطاق المشروع ولا يعني أن المصانع الثمانية كانت عاملة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_modon_tabuk_eight_ready_factories_2016_ref"
+        ],
+        "subtitle": "التنمية الصناعية",
+        "summary": "أحصى تقرير مدن لعام 2016 ثمانية مصانع جاهزة ضمن مشروع إنشاء في مدينة تبوك الصناعية.",
+        "title": "مشروع ثمانية مصانع جاهزة بمدينة تبوك الصناعية في 2016"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "industry",
+        "category": "التنمية الصناعية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_modon_yanbu_oasis_development_progress_2016",
+        "keywords": "تطوير واحة مدن في ينبع عام 2016",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "يشير الرقم إلى تقدم التطوير في سنة التقرير، ولا يبين عدد المصانع العاملة أو تاريخ اكتمال المشروع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_modon_yanbu_oasis_development_progress_2016_ref"
+        ],
+        "subtitle": "التنمية الصناعية",
+        "summary": "سجّل تقرير مدن لعام 2016 أن مشروع تطوير واحة ينبع بلغ 44٪ وبقي تحت التنفيذ.",
+        "title": "تطوير واحة مدن في ينبع عام 2016"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_qassim_applied_medical_sciences_college_1426",
+        "keywords": "إنشاء كلية العلوم الطبية التطبيقية في القصيم",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وفي إطار الهيكلة الشاملة للجامعة عام 1445هـ، دُمج عدد من الكليات مع الكلية. علامة الخريطة لمنطقة القصيم، لا لمقر الكلية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_qassim_applied_medical_sciences_college_1426_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أُنشئت كلية العلوم الطبية التطبيقية بجامعة القصيم عام 1426هـ لإعداد الكوادر الصحية عبر برامج في العلوم الطبية التطبيقية.",
+        "title": "إنشاء كلية العلوم الطبية التطبيقية في القصيم"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_qassim_computer_college_1426",
+        "keywords": "إنشاء كلية الحاسب بجامعة القصيم",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وشملت أهدافها إعداد كوادر علمية وفنية للعمل في مجالات الحاسب ومواصلة الدراسات العليا، ودعم البحث ونقل المعرفة وتوطين التقنية. علامة الخريطة لمنطقة القصيم، لا لمقر الكلية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_qassim_computer_college_1426_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أُنشئت كلية الحاسب بجامعة القصيم عام 1426هـ.",
+        "title": "إنشاء كلية الحاسب بجامعة القصيم"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_qassim_educational_affairs_vice_presidency_1426",
+        "keywords": "الموافقة على إنشاء وكالة جامعة القصيم للشؤون التعليمية",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وتولت الوكالة قيادة الجانب الأكاديمي من خلال وضع السياسات التعليمية وتفويض الجهات المعنية وفق اللوائح الجامعية. علامة الخريطة لمنطقة القصيم، لا لمقر الوكالة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_qassim_educational_affairs_vice_presidency_1426_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "وافق مجلس التعليم العالي في جلسته الأربعين في 12 محرم 1426هـ على إنشاء وكالة جامعة القصيم للشؤون التعليمية.",
+        "title": "الموافقة على إنشاء وكالة جامعة القصيم للشؤون التعليمية"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "ذاكرة وتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_royal_institute_traditional_arts_visual_identity_2021",
+        "keywords": "الخط والطابع البريدي في هوية معهد الفنون التقليدية",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "واستلهم تصميم حروف الاسم خط الرقاع والخط المدني، وأحاطها بإطار على هيئة طابع بريدي ترمز حوافه المدرّجة إلى طرز معمارية وفنون تقليدية محلية. يوثق الخبر اختيار عناصر للهوية المعاصرة، لا إصدار طابع بريدي للتداول. علامة الخريطة تشير إلى الرياض سياقًا مؤسسيًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_royal_institute_traditional_arts_visual_identity_2021_ref"
+        ],
+        "subtitle": "ذاكرة وتراث",
+        "summary": "أطلق المعهد الملكي للفنون التقليدية هويته البصرية في يونيو 2021.",
+        "title": "الخط والطابع البريدي في هوية معهد الفنون التقليدية"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "ذاكرة وتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_saudi_ardah_world_photography_display_2022",
+        "keywords": "جناح «العرضة عالميًا» في معرض العرضة السعودية",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وضم المعرض جناحًا بعنوان «العرضة عالميًا»، عُرضت فيه صور لرؤساء دول ودبلوماسيين أثناء أدائهم العرضة السعودية. يصف الخبر زاوية من زوايا العرض، لا تاريخ نشأة العرضة أو انتشارها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_saudi_ardah_world_photography_display_2022_ref"
+        ],
+        "subtitle": "ذاكرة وتراث",
+        "summary": "افتتحت وزارة الثقافة معرض العرضة السعودية في ساحة الصفاة بجوار قصر المصمك في الرياض في ديسمبر 2022.",
+        "title": "جناح «العرضة عالميًا» في معرض العرضة السعودية"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "ذاكرة وتراث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_sayahid_camel_afala_yanzurun_photo_exhibit_2021",
+        "keywords": "صور الإبل في معرض «أفلا ينظرون» بالصياهد",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وأورد التقرير أن بين الصور مشاهد للملك عبدالعزيز على الإبل. يخص العدد صور المعرض. علامة الخريطة لمنطقة الرياض، لا لمواضع التقاط الصور.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_sayahid_camel_afala_yanzurun_photo_exhibit_2021_ref"
+        ],
+        "subtitle": "ذاكرة وتراث",
+        "summary": "ذكر تقرير صحفي في ديسمبر 2021 أن معرض «أفلا ينظرون» ضم أكثر من ثلاثمئة صورة تاريخية عن حياة سكان شبه الجزيرة العربية وصلتهم بالإبل، ضمن الدورة السادسة لمهرجان الملك عبدالعزيز للإبل في الصياهد.",
+        "title": "صور الإبل في معرض «أفلا ينظرون» بالصياهد"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ العمل الأهلي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_basamat_future_youth_1446",
+        "keywords": "تأسيس جمعية بصمات المستقبل الشبابية بالطائف",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتحمل ترخيصًا برقم 1000618600 من المركز الوطني لتنمية القطاع غير الربحي. علامة الخريطة لمنطقة مكة المكرمة، لا لمقر الجمعية في الطائف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_basamat_future_youth_1446_ref"
+        ],
+        "subtitle": "تاريخ العمل الأهلي",
+        "summary": "تأسست جمعية بصمات المستقبل الشبابية في مدينة الطائف مطلع عام 1446هـ (2024م).",
+        "title": "تأسيس جمعية بصمات المستقبل الشبابية بالطائف"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_yanbu_clinker_bomar_oyster_seaborne_loading_2018",
+        "keywords": "مناولة الكلنكر للتصدير في ميناء ينبع التجاري",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وكان المنتج صادرًا عن شركة أسمنت ينبع. يخص الرقم معدل المناولة في هذه العملية، لا كمية صادرات الميناء السنوية. وتشير العلامة إلى منطقة المدينة المنورة سياقًا لينبع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_yanbu_clinker_bomar_oyster_seaborne_loading_2018_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "سجّل ميناء ينبع التجاري في أبريل 2018 مناولة 11,383 طنًا من الكلنكر السائب خلال 24 ساعة على السفينة «بومار أويستر».",
+        "title": "مناولة الكلنكر للتصدير في ميناء ينبع التجاري"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_yanbu_commercial_six_parallel_ship_operations_2018",
+        "keywords": "مناولة ست سفن في وقت واحد بميناء ينبع التجاري",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وشملت العمليات بضائع عامة وزيوتًا وحبوبًا، إلى جانب سفينة لتصدير الأسمنت وسفينة ركاب. يصف العدد عملية متزامنة، ولا يبين الطاقة القصوى للميناء. وتشير العلامة إلى منطقة المدينة المنورة سياقًا لينبع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_yanbu_commercial_six_parallel_ship_operations_2018_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "وثق تقرير في أبريل 2018 مناولة ست سفن في وقت واحد بميناء ينبع التجاري.",
+        "title": "مناولة ست سفن في وقت واحد بميناء ينبع التجاري"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_yanbu_industrial_anchorage_expansion_2024",
+        "keywords": "توسعة مناطق المخطاف في ميناء ينبع الصناعي",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وذكرت أن المناطق الخمس المتفاوتة الأعماق تستوعب 27 سفينة مقارنة بخمس سفن في السابق. يخص العدد سعة الانتظار في مناطق المخطاف، لا عدد السفن التي يمكن أن ترسو على الأرصفة. وتشير العلامة إلى منطقة المدينة المنورة سياقًا لينبع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_yanbu_industrial_anchorage_expansion_2024_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "أعلنت الهيئة العامة للموانئ في يناير 2024 إنشاء مناطق مخطاف جديدة وتحديث أخرى في ميناء الملك فهد الصناعي بينبع.",
+        "title": "توسعة مناطق المخطاف في ميناء ينبع الصناعي"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_yanbu_industrial_liquid_storage_reclamation_contract_2008",
+        "keywords": "عقد تعميق واستصلاح منطقة تخزين السوائل في ميناء ينبع الصناعي",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وأورد الإعلان قيمة قدرها 105 ملايين ريال ومدة تنفيذ تصل إلى 15 شهرًا، وذكر تعميق مياه الأرصفة إلى 20 مترًا ضمن الأعمال المقررة. يصف الخبر نطاق العقد، لا قياس العمق بعد التنفيذ. وتشير العلامة إلى منطقة المدينة المنورة سياقًا لينبع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_yanbu_industrial_liquid_storage_reclamation_contract_2008_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "وقّعت المؤسسة العامة للموانئ في نوفمبر 2008 عقد المرحلة الثالثة لتعميق واستصلاح منطقة تخزين السوائل في ميناء الملك فهد الصناعي بينبع.",
+        "title": "عقد تعميق واستصلاح منطقة تخزين السوائل في ميناء ينبع الصناعي"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "التنوع الوراثي للنباتات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_aseer_juniper_marker_comparison_saudi",
+        "keywords": "مقارنة بصمات وراثية للعرعر في السعودية",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "تقيس المقارنة التباين في الواسمات المقروءة، ولا تمثل تسلسلًا كاملًا لجينوم كل شجرة. تشير العلامة إلى منطقة عسير سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_aseer_juniper_marker_comparison_saudi_ref"
+        ],
+        "subtitle": "التنوع الوراثي للنباتات",
+        "summary": "قارنت دراسة طريقتين لقراءة الواسمات الوراثية في 23 عينة عرعر جُمعت عام 2022 من جنوب غربي السعودية، هما واسمات المسافات بين التكرارات وواسمات المناطق القريبة من بداية الترجمة.",
+        "title": "مقارنة بصمات وراثية للعرعر في السعودية"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "بيئة الطيور",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_aseer_raydah_juniper_bird_habitats",
+        "keywords": "تنوع الطيور بين العرعر والموائل المجاورة في ريدة",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وسجلت تنوعًا أعلى في الشجيرات والغابات المختلطة ومجاري المياه مقارنة ببعض تجمعات العرعر، مع أهمية العرعر لعدد من الطيور المقيمة. تشير العلامة إلى منطقة عسير سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_aseer_raydah_juniper_bird_habitats_ref"
+        ],
+        "subtitle": "بيئة الطيور",
+        "summary": "قارنت دراسة ميدانية للطيور بين تجمعات العرعر والموائل المجاورة في جبال عسير.",
+        "title": "تنوع الطيور بين العرعر والموائل المجاورة في ريدة"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "تنوع الزواحف",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_aseer_tathleeth_lizards_2015_three_years",
+        "keywords": "رصد السحالي في تثليث على مدى ثلاث سنوات",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وسجلت 22 نوعًا تنتمي إلى ست فصائل، ومثلت الأبراص أكثر من نصف الأفراد المجمعة. تشير العلامة إلى منطقة عسير سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_aseer_tathleeth_lizards_2015_three_years_ref"
+        ],
+        "subtitle": "تنوع الزواحف",
+        "summary": "مسحت دراسة سحالي محافظة تثليث على امتداد ثلاث سنوات بدءًا من 2015.",
+        "title": "رصد السحالي في تثليث على مدى ثلاث سنوات"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "globe",
+        "category": "الرصد الساحلي",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_eastern_brown_algae_timing_element_sampling",
+        "keywords": "توقيت قياس العناصر في الطحالب البنية على ساحل الخليج",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "ويتعلق السؤال بما تسجله الطحالب خلال فترات أخذ العينات، ولا يعادل القياس المباشر لتركيز العناصر في مياه البحر. تشير العلامة إلى المنطقة الشرقية سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_eastern_brown_algae_timing_element_sampling_ref"
+        ],
+        "subtitle": "الرصد الساحلي",
+        "summary": "درست ورقة أثر توقيت أخذ العينات في قياسات العناصر المعدنية في الطحالب البنية، ضمن رصد من العقير ورأس تنورة والجبيل.",
+        "title": "توقيت قياس العناصر في الطحالب البنية على ساحل الخليج"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "تنوع العنكبيات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_hail_leiurus_nigellus_regional_identification",
+        "keywords": "تعرّف باحثون على عقرب ليوروس نيغيلوس في حائل",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "ويسجل البحث وجود النوع في المنطقة، لا مدى انتشاره فيها أو قابلية العثور عليه في كل موئل. تشير العلامة إلى المنطقة سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_hail_leiurus_nigellus_regional_identification_ref"
+        ],
+        "subtitle": "تنوع العنكبيات",
+        "summary": "وثق فريق ميداني عقرب ليوروس نيغيلوس في منطقة حائل باستخدام السمات الشكلية وبيانات وراثية في تحديد النوع.",
+        "title": "تعرّف باحثون على عقرب ليوروس نيغيلوس في حائل"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "تنوع الزواحف",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_hail_lizards_19_species_survey",
+        "keywords": "مسح أضاف سجلات لسحالي حائل",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "يصف العدد ما أظهرته العينات، ولا يدل على أن جميع الموائل أو فصول السنة رُصدت بالقدر نفسه. تشير العلامة إلى المنطقة سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_hail_lizards_19_species_survey_ref"
+        ],
+        "subtitle": "تنوع الزواحف",
+        "summary": "وثقت دراسة مبنية على جمع عينات من منطقة حائل 19 نوعًا من السحالي تمثل ست فصائل.",
+        "title": "مسح أضاف سجلات لسحالي حائل"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "تنوع الزواحف",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_itba_reptile_field_observations_2024",
+        "keywords": "رصد الزواحف في محمية الإمام تركي بن عبدالله",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "عدد المشاهدات لا يساوي عدد الأفراد الفريدة ولا يحدد وفرتها. تشير العلامة إلى الحدود الشمالية بوصفها جزءًا من نطاق المحمية، لا إلى جميع مواقع الرصد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_itba_reptile_field_observations_2024_ref"
+        ],
+        "subtitle": "تنوع الزواحف",
+        "summary": "وثق تقرير المسوحات الميدانية لعام 2024 في المحمية 1887 مشاهدة لـ30 نوعًا من الزواحف، منها 22 نوعًا من السحالي وثمانية أنواع من الثعابين.",
+        "title": "رصد الزواحف في محمية الإمام تركي بن عبدالله"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "رصد التلوث البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jazan_redsea_fish_gut_microplastic_field",
+        "keywords": "رصد اللدائن الدقيقة في القناة الهضمية لأسماك البحر الأحمر",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وتتعلق النتيجة بالأسماك المدروسة ومحتوى جهازها الهضمي، ولا تقيس تراكم اللدائن في العضلات. تشير العلامة إلى منطقة جازان بوصفها إحدى مناطق أخذ العينات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jazan_redsea_fish_gut_microplastic_field_ref"
+        ],
+        "subtitle": "رصد التلوث البحري",
+        "summary": "حللت دراسة محتويات القناة الهضمية لأسماك جُمعت على امتداد الساحل السعودي للبحر الأحمر بحثًا عن جسيمات اللدائن الدقيقة.",
+        "title": "رصد اللدائن الدقيقة في القناة الهضمية لأسماك البحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "بيئة القرم",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jazan_two_mangrove_leaf_adaptation_comparison",
+        "keywords": "مقارنة صفات أوراق نوعين من القرم جنوب البحر الأحمر",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وشملت المقارنة الصفات التشريحية للأوراق ومحتواها من الكلوروفيل، إلى جانب بيانات الكثافة والتوزيع. لا تستنتج المقارنة وحدها معدل نمو كل غابة. تشير العلامة إلى جازان سياقًا للساحل الجنوبي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jazan_two_mangrove_leaf_adaptation_comparison_ref"
+        ],
+        "subtitle": "بيئة القرم",
+        "summary": "قارن بحث نوعين من القرم على الساحل الجنوبي السعودي للبحر الأحمر، هما القرم الرمادي والريزوفورا.",
+        "title": "مقارنة صفات أوراق نوعين من القرم جنوب البحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "تنوع الطيور",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_northern_turaif_provisional_bird_list",
+        "keywords": "قائمة ميدانية أولية لطيور طريف",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "ووصف الباحثون الناتج بأنه قائمة أولية، فلا تثبت عدم وجود الأنواع التي لم ترصدها الجولات. تشير العلامة إلى منطقة الحدود الشمالية سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_northern_turaif_provisional_bird_list_ref"
+        ],
+        "subtitle": "تنوع الطيور",
+        "summary": "سجل مسح ميداني في محافظة طريف 33 نوعًا من الطيور.",
+        "title": "قائمة ميدانية أولية لطيور طريف"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "تنوع الزواحف",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_northern_turaif_snake_inventory_2017",
+        "keywords": "مسح الثعابين في محافظة طريف",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وتتعلق الأعداد بعينة الدراسة ولا تعبر عن أحجام الجماعات أو وفرة الثعابين في المنطقة. تشير العلامة إلى الحدود الشمالية سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_northern_turaif_snake_inventory_2017_ref"
+        ],
+        "subtitle": "تنوع الزواحف",
+        "summary": "وصفت دراسة ميدانية 28 عينة من الثعابين في نطاق طريف، ومثلت العينات 11 نوعًا في أربع فصائل.",
+        "title": "مسح الثعابين في محافظة طريف"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "تنوع الزواحف",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_tabuk_2015_reptile_amphibian_inventory",
+        "keywords": "جرد مبكر للبرمائيات والزواحف في تبوك",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وأوردت 34 نوعًا، بينها نوع برمائي واحد و33 نوعًا من الزواحف. هذه قائمة لما توفر في الدراسة، لا حصر نهائي للحياة البرية الإقليمية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_tabuk_2015_reptile_amphibian_inventory_ref"
+        ],
+        "subtitle": "تنوع الزواحف",
+        "summary": "جمعت دراسة منشورة عام 2015 سجلات ميدانية ومعلومات توزيع للبرمائيات والزواحف في منطقة تبوك.",
+        "title": "جرد مبكر للبرمائيات والزواحف في تبوك"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "بيئة الشعاب البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_tabuk_mesophotic_coral_symbiont_north_south",
+        "keywords": "تشابه الطحالب المتكافلة مع مرجان متوسط العمق على امتداد البحر الأحمر",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وساد جنس كلادوكوبيوم في عينات النوع المدروس عبر نطاق الرصد، ولم يرصد الباحثون تبدلًا واضحًا من الشمال إلى الجنوب في تركيب التجمعات. النتيجة تخص ذلك المرجان ولا تعمم على الأنواع الضحلة. تشير العلامة إلى تبوك بوصفها جزءًا من النطاق الشمالي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_tabuk_mesophotic_coral_symbiont_north_south_ref"
+        ],
+        "subtitle": "بيئة الشعاب البحرية",
+        "summary": "قارنت دراسة تجمعات الطحالب المتكافلة مع نوع مرجاني متخصص في الأعماق المتوسطة على امتداد الساحل السعودي للبحر الأحمر.",
+        "title": "تشابه الطحالب المتكافلة مع مرجان متوسط العمق على امتداد البحر الأحمر"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "بيئة البرمائيات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_tabuk_northwest_amphibian_habitat_variation",
+        "keywords": "اختلاف موائل البرمائيات في شمال غربي السعودية",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وتشير المشاهدات إلى وجود هذا النوع في موائل مختلفة، ولا تعني تساوي قدرته على التكاثر فيها. تشير العلامة إلى تبوك سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_tabuk_northwest_amphibian_habitat_variation_ref"
+        ],
+        "subtitle": "بيئة البرمائيات",
+        "summary": "مسحت دراسة موائل رطبة مختلفة في تبوك عامي 2021 و2022، ولم تسجل في المواقع التي زارتها إلا العلجوم العربي.",
+        "title": "اختلاف موائل البرمائيات في شمال غربي السعودية"
+      }
+    }
+  ],
+  "collection": "دراسات البيئات السعودية وتاريخها المحلي",
+  "sources": {
+    "geo_eastern_safaniya_sandstone_early_cements_ref": [
+      "Sedimentary Geology، ملخص البحث الأصلي",
+      "https://pure.kfupm.edu.sa/en/publications/diagenesis-of-the-safaniya-sandstone-member-mid-cretaceous-in-sau/"
+    ],
+    "geo_hail_groundwater_17_wells_chemical_screen_ref": [
+      "مجلة جامعة الملك سعود للعلوم، الدراسة الأصلية",
+      "https://jksus.org/groundwater-quality-analysis-in-hail-region-of-northwest-saudi-arabia-based-on-physicochemical-investigation/"
+    ],
+    "geo_makkah_deep_red_sea_brine_sulfate_isotopes_ref": [
+      "Geochimica et Cosmochimica Acta، ملخص الدراسة الأصلية",
+      "https://www.sciencedirect.com/science/article/pii/001670378690075X"
+    ],
+    "geo_riyadh_tuwaiq_upper_limestone_ammonites_ref": [
+      "جامعة الملك سعود، البحث الأصلي عن أمونيت طويق",
+      "https://direct.ksu.edu.sa/server/api/core/bitstreams/f09a259f-33e3-4fb1-a0fd-6e2ddf49fbd5/content"
+    ],
+    "hist_abha_king_salman_architecture_charter_exhibit_2022_ref": [
+      "واس: افتتاح معرض ميثاق الملك سلمان العمراني في أبها",
+      "https://www.spa.gov.sa/2322155"
+    ],
+    "hist_ahsa_bayat_house_henna_exhibition_2022_ref": [
+      "واس: فعاليات بيت البيعة ضمن مهرجان واحة الأحساء",
+      "https://www.spa.gov.sa/w1822275"
+    ],
+    "hist_ahsa_dates_festival_six_photography_projects_2022_ref": [
+      "واس: الحرف اليدوية تجذب زوار مهرجان تمور الأحساء",
+      "https://www.spa.gov.sa/2321408"
+    ],
+    "hist_aseer_bareq_quran_education_1428_ref": [
+      "جمعية تحفيظ القرآن الكريم بمحافظة بارق، نبذة عنا",
+      "https://www.quranbareq.org.sa/about/"
+    ],
+    "hist_aseer_turuq_music_field_documentation_2022_ref": [
+      "واس: طروق السعودية ينهي جولته التوثيقية في منطقة عسير",
+      "https://www.spa.gov.sa/2381623"
+    ],
+    "hist_hail_eva_womens_visual_art_exhibit_2021_ref": [
+      "واس: افتتاح معرض إيڤا التشكيلي بحائل",
+      "https://www.spa.gov.sa/2308779"
+    ],
+    "hist_jazan_brazil_livestock_first_shipment_2020_ref": [
+      "واس: أول شحنة أنعام من البرازيل",
+      "https://www.spa.gov.sa/w1458439"
+    ],
+    "hist_jazan_industrial_port_six_gantry_cranes_2023_ref": [
+      "واس: وصول ست رافعات جسرية إلى ميناء جازان الصناعي",
+      "https://www.spa.gov.sa/N2021988"
+    ],
+    "hist_jeddah_kau_moderation_chair_to_institute_1437_1440_ref": [
+      "جامعة الملك عبدالعزيز، عن معهد الأمير خالد الفيصل للاعتدال",
+      "https://kau.edu.sa/faculty/ar/moderation-institute/page/about"
+    ],
+    "hist_jeddah_kau_translation_arabization_center_1441_ref": [
+      "جامعة الملك عبدالعزيز، مركز الترجمة والتعريب، نبذة عن المركز",
+      "https://kau.edu.sa/ar/page/translation-and-arabization-center"
+    ],
+    "hist_madinah_taibah_noor_quran_it_research_center_1433_ref": [
+      "جامعة طيبة، تدشين مركز نور وورشة المنح البحثية",
+      "https://www.taibahu.edu.sa/media-center/news/1448"
+    ],
+    "hist_madinah_taibah_womens_university_section_1424_ref": [
+      "جامعة طيبة، لقاء عميدة الدراسات الجامعية حول شطر الطالبات",
+      "https://www.taibahu.edu.sa/media-center/news/3485"
+    ],
+    "hist_majmaah_humanities_administrative_research_center_ref": [
+      "جامعة المجمعة، مركز بحوث العلوم الإنسانية والإدارية",
+      "https://m.mu.edu.sa/ar/administrations/vice-rectors-office-graduate-studies-and-scientific-research/615"
+    ],
+    "hist_makkah_bakkah_humanitarian_charity_1444_ref": [
+      "جمعية بكة للخدمات الإنسانية، نبذة عنا",
+      "https://www.jbakkah.org.sa/about/"
+    ],
+    "hist_makkah_baraa_youth_talent_association_2024_ref": [
+      "جمعية براعة حاضنة الطاقات الشبابية، نبذة عنا",
+      "https://www.bara3h.org.sa/about/"
+    ],
+    "hist_makkah_bayan_quran_teaching_association_1445_ref": [
+      "جمعية بيان لتعليم القرآن الكريم وعلومه بمكة، نبذة عنا",
+      "https://www.bayanmakkah.org.sa/about/"
+    ],
+    "hist_makkah_musand_orphans_association_1444_ref": [
+      "جمعية مساند لتمكين الأيتام ذوي الظروف الخاصة، نبذة عنا",
+      "https://www.msand.org.sa/about/"
+    ],
+    "hist_makkah_shufaa_orphan_care_1445_ref": [
+      "جمعية شفعاء لرعاية الأيتام، نبذة عنا",
+      "https://www.shufaa.org.sa/about/"
+    ],
+    "hist_makkah_sila_humanitarian_association_1445_ref": [
+      "جمعية صلة للخدمات الإنسانية بغرب مكة، نبذة عنا",
+      "https://www.sila-m.org.sa/about/"
+    ],
+    "hist_modon_arar_developed_land_snapshot_2016_ref": [
+      "مدن، تقرير 2016، جدول المساحات (1827–1829)",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/Modon%20Annual%20Report%202016%20-%20Lower%20V.pdf#page=91"
+    ],
+    "hist_modon_baha_drinking_water_tanks_progress_2016_ref": [
+      "مدن، تقرير 2016، ص71 (1300–1303)",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/Modon%20Annual%20Report%202016%20-%20Lower%20V.pdf#page=73"
+    ],
+    "hist_modon_madinah_industrial_admin_building_completion_2016_ref": [
+      "مدن، تقرير 2016، ص71 (1290–1292)",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/Modon%20Annual%20Report%202016%20-%20Lower%20V.pdf#page=73"
+    ],
+    "hist_modon_madinah_industrial_fire_station_progress_2016_ref": [
+      "مدن، تقرير 2016، ص71 (1295–1297)",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/Modon%20Annual%20Report%202016%20-%20Lower%20V.pdf#page=73"
+    ],
+    "hist_modon_madinah_industrial_wastewater_plant_progress_2016_ref": [
+      "مدن، تقرير 2016، ص71 (1274–1277)",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/Modon%20Annual%20Report%202016%20-%20Lower%20V.pdf#page=73"
+    ],
+    "hist_modon_najran_phase_two_progress_2016_ref": [
+      "مدن، تقرير 2016، ص71 (1256–1259)",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/Modon%20Annual%20Report%202016%20-%20Lower%20V.pdf#page=73"
+    ],
+    "hist_modon_tabuk_eight_ready_factories_2016_ref": [
+      "مدن، تقرير 2016، ص71 (1262–1265)",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/Modon%20Annual%20Report%202016%20-%20Lower%20V.pdf#page=73"
+    ],
+    "hist_modon_yanbu_oasis_development_progress_2016_ref": [
+      "مدن، تقرير 2016، ص71 (1268–1271)",
+      "https://modon.gov.sa/ar/MediaCenter/AnnualReports/Modon%20Annual%20Report%202016%20-%20Lower%20V.pdf#page=73"
+    ],
+    "hist_qassim_applied_medical_sciences_college_1426_ref": [
+      "جامعة القصيم، عن كلية العلوم الطبية التطبيقية",
+      "https://www.qu.edu.sa/colleges/cams/about/"
+    ],
+    "hist_qassim_computer_college_1426_ref": [
+      "جامعة القصيم، عن كلية الحاسب",
+      "https://www.qu.edu.sa/colleges/coc/about/"
+    ],
+    "hist_qassim_educational_affairs_vice_presidency_1426_ref": [
+      "جامعة القصيم، عن وكالة الجامعة للشؤون التعليمية",
+      "https://www.qu.edu.sa/agencies/vaa/about/"
+    ],
+    "hist_riyadh_royal_institute_traditional_arts_visual_identity_2021_ref": [
+      "واس: المعهد الملكي للفنون التقليدية يطلق هويته البصرية",
+      "https://www.spa.gov.sa/w1578439"
+    ],
+    "hist_riyadh_saudi_ardah_world_photography_display_2022_ref": [
+      "واس: وزارة الثقافة تفتتح معرض العرضة السعودية في الرياض",
+      "https://www.spa.gov.sa/w1822727"
+    ],
+    "hist_riyadh_sayahid_camel_afala_yanzurun_photo_exhibit_2021_ref": [
+      "واس: أكثر من 300 صورة تاريخية في معرض أفلا ينظرون بالصياهد",
+      "https://www.spa.gov.sa/w1665873"
+    ],
+    "hist_taif_basamat_future_youth_1446_ref": [
+      "جمعية بصمات المستقبل الشبابية، نبذة عنا",
+      "https://www.basamatsh.org.sa/about/"
+    ],
+    "hist_yanbu_clinker_bomar_oyster_seaborne_loading_2018_ref": [
+      "واس: معدل مناولة الكلنكر للتصدير في ينبع",
+      "https://www.spa.gov.sa/1756264?lang=en&newsid=1756264"
+    ],
+    "hist_yanbu_commercial_six_parallel_ship_operations_2018_ref": [
+      "واس: مناولة ست سفن في وقت واحد بميناء ينبع التجاري",
+      "https://www.spa.gov.sa/w666112"
+    ],
+    "hist_yanbu_industrial_anchorage_expansion_2024_ref": [
+      "واس: إنشاء مناطق مخطاف جديدة في ميناء ينبع الصناعي",
+      "https://www.spa.gov.sa/N2038582"
+    ],
+    "hist_yanbu_industrial_liquid_storage_reclamation_contract_2008_ref": [
+      "واس: عقد المرحلة الثالثة لتعميق واستصلاح منطقة تخزين السوائل",
+      "https://www.spa.gov.sa/605708"
+    ],
+    "nat_aseer_juniper_marker_comparison_saudi_ref": [
+      "البحث الأصلي، النص المؤرشف في PubMed Central",
+      "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1356917/full"
+    ],
+    "nat_aseer_raydah_juniper_bird_habitats_ref": [
+      "Bird Conservation International، الدراسة الأصلية",
+      "https://www.cambridge.org/core/journals/bird-conservation-international/article/seasonal-changes-in-the-abundance-and-diversity-of-birds-in-threatened-juniper-forest-in-the-southern-asir-mountains-saudi-arabia/169F976939EEF2FB09BDB64A2503BD6F"
+    ],
+    "nat_aseer_tathleeth_lizards_2015_three_years_ref": [
+      "Egyptian Academic Journal of Biological Sciences، الدراسة الأصلية",
+      "https://journals.ekb.eg/article_13427_a1d9a99eb1a6aaf8c06160cb71d526e1.pdf#page=2"
+    ],
+    "nat_eastern_brown_algae_timing_element_sampling_ref": [
+      "Chemosphere، الدراسة الأصلية ونطاق العينات",
+      "https://www.sciencedirect.com/science/article/pii/S0045653520321937"
+    ],
+    "nat_hail_leiurus_nigellus_regional_identification_ref": [
+      "Diversity، الدراسة الأصلية",
+      "https://www.mdpi.com/1424-2818/18/3/149"
+    ],
+    "nat_hail_lizards_19_species_survey_ref": [
+      "Russian Journal of Herpetology، الدراسة الأصلية",
+      "https://rjh.folium.ru/index.php/rjh/article/view/379"
+    ],
+    "nat_itba_reptile_field_observations_2024_ref": [
+      "تقرير تقييم التنوع الحيوي للمحمية، قسم مسح الزواحف",
+      "https://panorama.solutions/sites/default/files/2025-08/Excutive%20Summery%20Final.pdf#page=50"
+    ],
+    "nat_jazan_redsea_fish_gut_microplastic_field_ref": [
+      "Marine Pollution Bulletin، ملخص الدراسة الأصلية",
+      "https://www.sciencedirect.com/science/article/pii/S0025326X18302625"
+    ],
+    "nat_jazan_two_mangrove_leaf_adaptation_comparison_ref": [
+      "مجلة العلوم الطبيعية والحياتية والتطبيقية، البحث الأصلي",
+      "https://www.journals.ajsrp.com/index.php/jnslas/en/article/view/9762"
+    ],
+    "nat_northern_turaif_provisional_bird_list_ref": [
+      "Saudi Journal of Biological Sciences، الدراسة الأصلية",
+      "https://www.sciencedirect.com/science/article/pii/S1319562X19300762"
+    ],
+    "nat_northern_turaif_snake_inventory_2017_ref": [
+      "Saudi Journal of Biological Sciences، الدراسة الأصلية",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415266/"
+    ],
+    "nat_tabuk_2015_reptile_amphibian_inventory_ref": [
+      "Herpetozoa، نسخة من الدراسة الأصلية",
+      "https://www.lacerta.de/AF/Bibliografie/BIB_9748.pdf#page=1"
+    ],
+    "nat_tabuk_mesophotic_coral_symbiont_north_south_ref": [
+      "Frontiers in Marine Science، الملخص والنتائج",
+      "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1264175/full"
+    ],
+    "nat_tabuk_northwest_amphibian_habitat_variation_ref": [
+      "Russian Journal of Herpetology، الدراسة الأصلية",
+      "https://rjh.folium.ru/index.php/rjh/article/view/1948"
+    ]
+  }
+}

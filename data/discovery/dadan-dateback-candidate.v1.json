@@ -1,0 +1,114 @@
+{
+  "format": "satac-dateback-dadan-extract-v1",
+  "checked": "2026-12-15",
+  "article": "dadan_early_date_palms",
+  "site": "Tall al-Sālimīyyah (al-ʿUlā)",
+  "country": "Saudi Arabia",
+  "reference": "Rohmer et al. (2022)",
+  "reference_url": "https://cnrs.hal.science/hal-03930118/",
+  "sources": {
+    "main": {
+      "doi": "10.23708/4ZHYZU",
+      "dataset_version": 4,
+      "file": "data_v.1.1_DB_context_clean.csv",
+      "file_id": 46459,
+      "url": "https://dataverse.ird.fr/api/access/datafile/46459",
+      "license": "CC BY 4.0",
+      "reported_file_md5": "ba3167df02310bf6feebe3530d2116e7"
+    },
+    "c14": {
+      "doi": "10.23708/C5N9CM",
+      "dataset_version": 2,
+      "file": "data_v.1.1_C14.csv",
+      "file_id": 46442,
+      "url": "https://dataverse.ird.fr/api/access/datafile/46442",
+      "license": "CC BY 4.0",
+      "reported_file_md5": "044e8f25588310d8adce27a19a95e2da",
+      "metadata_url": "https://dataverse.ird.fr/file.xhtml?fileId=46442&version=2.0",
+      "license_checked": "2026-12-15",
+      "license_scope_note": "Repository file terms CC BY 4.0; DateBack article notes table contents follow original datasource or CC BY. Original study reuse terms not independently verified."
+    }
+  },
+  "acquisition": "Text extracted from the two direct CSV endpoints via TinyFish; exact matching site label, selected fields only; no original file bytes or MD5 verification; original study not independently checked. Coordinates deliberately omitted.",
+  "contexts": [
+    {
+      "ID_DB": 113,
+      "Context_ID": "Phase 1a, Trench C, Sounding 3, Hearth, SU 83",
+      "Context_start": -1215,
+      "Context_finish": -1015,
+      "Exca_years": "2019",
+      "Taxon": "Phoenix dactylifera",
+      "Dating_quality": "absolute",
+      "Number": "5 seed fragments + 6 petiole fragments + 13 stipe fragments + 2 charcoal fragments of Phoenix sp.",
+      "C14_date_palm": true
+    },
+    {
+      "ID_DB": 115,
+      "Context_ID": "Phase 2, Trench B, Sounding 5, Pass 7 below Wall 33, SU 34 + Phase 3, Trench D, Sounding 7, Demolition layer, SU 28 & 58 (C14 dating on this Phase 3)",
+      "Context_start": -808,
+      "Context_finish": -416,
+      "Exca_years": "2019",
+      "Taxon": "Phoenix dactylifera",
+      "Dating_quality": "absolute",
+      "Number": "1 seed fragment + 14 limb fragments + 18 petiole fragment + 19 stipe fragments + 13 charcoal fragments of Phoenix sp. + 3 charcoal fragments of cf. Phoenix sp.",
+      "C14_date_palm": true
+    }
+  ],
+  "measurements": [
+    {
+      "ID_C14": 40,
+      "ID_DB": 115,
+      "Context_ID": "Phase 2, Trench B, Sounding 5, Pass 7 below Wall 33, SU 34 + Phase 3, Trench D, Sounding 7, Demolition layer, SU 28 & 58 (date palm C14 on this Phase 3, SU 28)",
+      "Context_start": -758,
+      "Context_finish": -416,
+      "C14_sample_number": "4215_19_28",
+      "C14_lab_code": "Beta-547122",
+      "C14_anato_part": "Seed",
+      "C14_preserv": "Charred",
+      "C14_BP": 2460,
+      "C14_BP_plus_minus": 30,
+      "C14_calibrated_from": -758,
+      "C14_calibrated_to": -416,
+      "Calibration_curve": "IntCal20"
+    },
+    {
+      "ID_C14": 41,
+      "ID_DB": 113,
+      "Context_ID": "Phase 1a, Trench C, Sounding 3, Hearth, SU 83",
+      "Context_start": -1215,
+      "Context_finish": -1015,
+      "C14_sample_number": "4215_19_83_Seed",
+      "C14_lab_code": "MUSE 21126-ECHo-4586.1.1",
+      "C14_anato_part": "Seed",
+      "C14_preserv": "Charred",
+      "C14_BP": 2915,
+      "C14_BP_plus_minus": 25,
+      "C14_calibrated_from": -1207,
+      "C14_calibrated_to": -1016,
+      "Calibration_curve": "IntCal20"
+    },
+    {
+      "ID_C14": 42,
+      "ID_DB": 113,
+      "Context_ID": "Phase 1a, Trench C, Sounding 3, Hearth, SU 83",
+      "Context_start": -1215,
+      "Context_finish": -1015,
+      "C14_sample_number": "4215_19_83_Petiole",
+      "C14_lab_code": "MUSE 21127-ECHo-4525.1.1",
+      "C14_anato_part": "Petiole",
+      "C14_preserv": "Charred",
+      "C14_BP": 2925,
+      "C14_BP_plus_minus": 25,
+      "C14_calibrated_from": -1215,
+      "C14_calibrated_to": -1019,
+      "Calibration_curve": "IntCal20"
+    }
+  ],
+  "calibration_probability": null,
+  "calendar_normalization": "none; signed source fields preserved",
+  "canonical_identity_resolved": false,
+  "original_bytes_verified": false,
+  "local_presence_asserted": false,
+  "temporal_extent_asserted": false,
+  "publication_decision": null
+}

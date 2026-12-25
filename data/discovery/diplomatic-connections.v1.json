@@ -1,0 +1,84 @@
+{
+  "format": "satac-diplomatic-connections-v1",
+  "checked": "2026-12-07",
+  "article": "un",
+  "section": "دبلوماسية عابرة للقارات",
+  "external_scope": "Saudi participation in the 1945 conference; not generic US discovery",
+  "sources": {
+    "un": {
+      "title": "The San Francisco Conference — United Nations",
+      "url": "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+      "doi": null,
+      "published": "undated institutional history",
+      "locator": "Indexed text: conference dates 25 April–26 June 1945; adoption and signature of Charter",
+      "access": "indexed_institutional_excerpt_direct_access_failed"
+    },
+    "charter": {
+      "title": "UN Charter — United Nations",
+      "url": "https://www.un.org/en/about-us/un-charter/",
+      "doi": null,
+      "published": "1945-06-26 (signature date)",
+      "locator": "Indexed introduction: signature at conclusion of conference, 26 June 1945; entry into force 24 October 1945",
+      "access": "indexed_institutional_excerpt_direct_access_failed"
+    }
+  },
+  "entities": [
+    {
+      "key": "san-francisco-conference-1945",
+      "kind": "Event",
+      "name": "مؤتمر سان فرانسيسكو للأمم المتحدة (1945)",
+      "source": "un",
+      "note": "انعقد المؤتمر بين 25 أبريل و26 يونيو 1945 بحسب تاريخ الأمم المتحدة المفهرس؛ لا يساوي تاريخ انعقاده تاريخ دخول الميثاق حيز النفاذ."
+    },
+    {
+      "key": "saudi-delegation-san-francisco-1945",
+      "kind": "Community",
+      "name": "الوفد السعودي في مؤتمر سان فرانسيسكو (1945)",
+      "source": "frus",
+      "note": "تؤكد الحاشية التحريرية الأولى للوثيقة 469 أن السعودية كانت ممثلة في المؤتمر. يمثل الكيان الوفد في هذه المناسبة، لا قائمة أعضائه أو تفاصيل سفرهم أو مواقفهم."
+    },
+    {
+      "key": "un-charter-1945",
+      "kind": "Work",
+      "name": "ميثاق الأمم المتحدة (1945)",
+      "source": "charter",
+      "note": "وقع الميثاق في سان فرانسيسكو في 26 يونيو 1945 ودخل حيز النفاذ في 24 أكتوبر 1945 بحسب المقدمة المفهرسة للأمم المتحدة. هو العمل القانوني، لا نسخة مادية بعينها."
+    },
+    {
+      "key": "frus-yalta-draft-469",
+      "kind": "Work",
+      "name": "مسودة مذكرة دعوة السعودية إلى مؤتمر الأمم المتحدة — الوثيقة 469",
+      "source": "frus",
+      "note": "مسودة مؤرخة 11 فبراير 1945 في يالطا، مشطوبة في الأصل ولم يحدد مؤلفها بحسب الحاشية الأولى. تسجل سياق مناقشة الدعوة، لا قرارًا نافذًا أو شهادة على كل مراحل التفاوض."
+    }
+  ],
+  "relations": [
+    {
+      "subject": "saudi-delegation-san-francisco-1945",
+      "predicate": "PARTICIPATED_IN",
+      "object": "san-francisco-conference-1945",
+      "source": "frus",
+      "locator": "FRUS Malta and Yalta, document 469, editorial footnote 1 (not the crossed-out memorandum text)",
+      "note": "تثبت الحاشية التحريرية تمثيل السعودية في المؤتمر عام 1945. المطابقة السنوية شاهد مشاركة خلال المؤتمر، لا حضور مستمر طوال العام أو حصر الوفد.",
+      "temporal": {
+        "start_kind": "bounded",
+        "start_low": 1945,
+        "start_high": 1945,
+        "end_kind": "bounded",
+        "end_low": 1945,
+        "end_high": 1945,
+        "original_text": "1945؛ مشاركة في مؤتمر سان فرانسيسكو",
+        "calendar": "gregorian",
+        "precision_label": "سنة المشاركة؛ لا مدة حضور متصلة",
+        "normalization_method": "explicit year of reported representation; annual event bucket"
+      }
+    },
+    {
+      "subject": "san-francisco-conference-1945",
+      "predicate": "ATTESTED_BY",
+      "object": "un-charter-1945",
+      "source": "charter",
+      "note": "توضح مقدمة الميثاق المفهرسة توقيعه في ختام المؤتمر في 26 يونيو 1945. العلاقة شاهد معرفي على ختام المؤتمر لا إسناد لجميع مداولاته أو لمواقف الوفد السعودي."
+    }
+  ]
+}
