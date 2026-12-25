@@ -1,4 +1,5 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
+import {get,type ArticleDetail} from './api';
 import type {MapCamera} from './discoveryContext';
 import {
   CORRIDOR_ECHOES,
@@ -13,15 +14,18 @@ import {
 } from './stratigraphyModel';
 
 export type StratigraphyPhase = 'prologue' | 'station' | 'epilogue';
+export type StratigraphyCompareCase = 'a' | 'b' | 'c';
 
 export interface QuietStratigraphyState {
   phase: StratigraphyPhase;
   stationId: StratigraphyStation['id'] | null;
   echoId: string | null;
   tone: EraTone;
+  cameraPadding: boolean;
 }
 
 interface Props {
+  release?: string;
   bordersEnabled: boolean;
   onToggleBorders: (next: boolean) => void;
   onCamera: (camera: MapCamera) => void;
@@ -29,6 +33,12 @@ interface Props {
   externalSelection: {kind: 'station' | 'echo'; id: string; seq: number} | null;
   onOpenArticle?: (articleId: string) => void;
   onClose: () => void;
+}
+
+function initialCompareCase(): StratigraphyCompareCase {
+  if (typeof window === 'undefined') return 'b';
+  const v = new URLSearchParams(window.location.search).get('stratigraphy_case');
+  return v === 'a' || v === 'b' || v === 'c' ? v : 'b';
 }
 
 function defaultStratumFor(station: StratigraphyStation): string {
@@ -40,6 +50,7 @@ function defaultStratumFor(station: StratigraphyStation): string {
 }
 
 export default function QuietStratigraphyView({
+  release,
   bordersEnabled,
   onToggleBorders,
   onCamera,
@@ -48,6 +59,7 @@ export default function QuietStratigraphyView({
   onOpenArticle,
   onClose
 }: Props) {
+  const [compareCase, setCompareCase] = useState<StratigraphyCompareCase>(initialCompareCase);
   const [phase, setPhase] = useState<StratigraphyPhase>('prologue');
   const [stationIndex, setStationIndex] = useState<number>(0);
   const [activeStratumId, setActiveStratumId] = useState<string>(() =>
@@ -57,6 +69,11 @@ export default function QuietStratigraphyView({
   const [visitedIds, setVisitedIds] = useState<string[]>([]);
   const [notebookOpen, setNotebookOpen] = useState(false);
   const [announcement, setAnnouncement] = useState('');
+  const [liveArticle, setLiveArticle] = useState<{
+    status: 'idle' | 'loading' | 'live' | 'fallback';
+    articleId?: string;
+    article?: ArticleDetail;
+  }>({status: 'idle'});
 
   const notebookTriggerRef = useRef<HTMLButtonElement>(null);
   const notebookDialogRef = useRef<HTMLElement>(null);
@@ -82,15 +99,18 @@ export default function QuietStratigraphyView({
     ? currentEcho.tone
     : currentStratum?.tone ?? 'caravan';
 
+  const cameraPaddingEnabled = compareCase !== 'a';
+
   // Sync camera and overlay state back to AtlasMap whenever the reader moves.
   useEffect(() => {
     onStateChange({
       phase,
       stationId: currentStation?.id ?? null,
       echoId: activeEchoId,
-      tone: activeTone
+      tone: activeTone,
+      cameraPadding: cameraPaddingEnabled
     });
-  }, [phase, currentStation?.id, activeEchoId, activeTone, onStateChange]);
+  }, [phase, currentStation?.id, activeEchoId, activeTone, cameraPaddingEnabled, onStateChange]);
 
   useEffect(() => {
     if (currentEcho) {
@@ -102,7 +122,35 @@ export default function QuietStratigraphyView({
       return;
     }
     onCamera([...getOverviewCamera()]);
-  }, [phase, currentStation, currentEcho, onCamera]);
+  }, [phase, currentStation, currentEcho, cameraPaddingEnabled, onCamera]);
+
+  // Case C: hydrate live SATAC encyclopedia article from /api/v1/articles/{id} with graceful fallback.
+  useEffect(() => {
+    if (compareCase !== 'c' || phase !== 'station' || !currentStation?.article_id) {
+      setLiveArticle({status: 'idle'});
+      return;
+    }
+    const articleId = currentStation.article_id;
+    const c = new AbortController();
+    setLiveArticle({status: 'loading', articleId});
+    get<{release_id?: string; article?: ArticleDetail}>(
+      '/api/v1/articles/' + encodeURIComponent(articleId),
+      release ? {release} : {},
+      c.signal
+    )
+      .then((res) => {
+        if (c.signal.aborted) return;
+        if (res?.article && res.article.id === articleId) {
+          setLiveArticle({status: 'live', articleId, article: res.article});
+        } else {
+          setLiveArticle({status: 'fallback', articleId});
+        }
+      })
+      .catch(() => {
+        if (!c.signal.aborted) setLiveArticle({status: 'fallback', articleId});
+      });
+    return () => c.abort();
+  }, [compareCase, phase, currentStation?.article_id, release]);
 
   useEffect(() => {
     if (readingBodyRef.current) readingBodyRef.current.scrollTop = 0;
@@ -386,7 +434,7 @@ export default function QuietStratigraphyView({
                 <bdi dir="ltr">{currentEcho.geodesic_km.toLocaleString('en-US')} km</bdi>{' '}
                 مسافة جيوديسية
               </p>
-              <h2 ref={readingHeadingRef} tabIndex={-1}>
+              <h2 id="stratigraphy-heading" ref={readingHeadingRef} tabIndex={-1}>
                 {currentEcho.title_ar}
               </h2>
               <p className="quiet-lead">{currentEcho.subtitle_ar}</p>
@@ -412,7 +460,7 @@ export default function QuietStratigraphyView({
           ) : phase === 'prologue' ? (
             <article className="quiet-prologue" data-testid="stratigraphy-prologue">
               <p className="quiet-kicker">ممر القوافل والواحات · الزمن الرأسي للمكان</p>
-              <h2 ref={readingHeadingRef} tabIndex={-1}>
+              <h2 id="stratigraphy-heading" ref={readingHeadingRef} tabIndex={-1}>
                 المكان لا يعيش في قرنٍ واحد
               </h2>
               <p className="quiet-lead">
@@ -438,7 +486,7 @@ export default function QuietStratigraphyView({
           ) : phase === 'epilogue' ? (
             <article className="quiet-epilogue" data-testid="stratigraphy-epilogue">
               <p className="quiet-kicker">خاتمة القراءة · توقف هادئ</p>
-              <h2 ref={readingHeadingRef} tabIndex={-1}>
+              <h2 id="stratigraphy-heading" ref={readingHeadingRef} tabIndex={-1}>
                 أربعة مواضع، وطبقات زمنية ما تزال تتحدث
               </h2>
               <p className="quiet-lead">
@@ -485,7 +533,7 @@ export default function QuietStratigraphyView({
                     محطة {stationIndex + 1} من {STRATIGRAPHY_STATIONS.length} ·{' '}
                     {currentStation.region_ar}
                   </p>
-                  <h2 ref={readingHeadingRef} tabIndex={-1}>
+                  <h2 id="stratigraphy-heading" ref={readingHeadingRef} tabIndex={-1}>
                     {currentStation.name_ar}
                   </h2>
                   <p className="quiet-station-sub">
@@ -576,6 +624,80 @@ export default function QuietStratigraphyView({
                   </div>
                 </section>
 
+                {compareCase === 'c' && (
+                  <section
+                    className="quiet-live-box"
+                    data-testid="live-encyclopedia-block"
+                    aria-labelledby="live-encyclopedia-heading"
+                  >
+                    <div className="quiet-section-title-row">
+                      <h3 id="live-encyclopedia-heading">مقتطف حي من موسوعة SATAC</h3>
+                      <span
+                        className="quiet-live-badge"
+                        data-status={liveArticle.status}
+                      >
+                        {liveArticle.status === 'live'
+                          ? 'متصل بالموسوعة الحية'
+                          : liveArticle.status === 'loading'
+                            ? 'جارٍ الجلب…'
+                            : 'وضع احتياطي محلي'}
+                      </span>
+                    </div>
+                    {liveArticle.status === 'live' && liveArticle.article ? (() => {
+                      const art = liveArticle.article;
+                      const safeSections = Array.isArray(art.sections)
+                        ? art.sections.filter(
+                            (sec): sec is {title: string; text: string} =>
+                              Boolean(sec && typeof sec.title === 'string' && typeof sec.text === 'string')
+                          )
+                        : [];
+                      const safeBib = Array.isArray(art.bibliography)
+                        ? art.bibliography.filter(
+                            (b): b is {id: string; title: string; url: string} =>
+                              Boolean(b && typeof b.title === 'string')
+                          )
+                        : [];
+                      return (
+                        <div className="quiet-live-content">
+                          {typeof art.heritage_status === 'string' && art.heritage_status && (
+                            <p className="quiet-live-heritage">{art.heritage_status}</p>
+                          )}
+                          {typeof art.summary === 'string' && art.summary && <p>{art.summary}</p>}
+                          {safeSections.slice(0, 2).map((sec, idx) => (
+                            <div key={idx} className="quiet-live-section">
+                              <strong>{sec.title}</strong>
+                              <p>{sec.text}</p>
+                            </div>
+                          ))}
+                          {safeBib.length > 0 && (
+                            <p className="quiet-source-line">
+                              مراجع السجل الحي:{' '}
+                              {safeBib.slice(0, 2).map((b, i) =>
+                                typeof b.url === 'string' && b.url.startsWith('https://') ? (
+                                  <a
+                                    key={b.id || i}
+                                    href={b.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                  >
+                                    {b.title}
+                                  </a>
+                                ) : (
+                                  <span key={b.id || i}>{b.title}</span>
+                                )
+                              )}
+                            </p>
+                          )}
+                        </div>
+                      );
+                    })() : liveArticle.status === 'fallback' ? (
+                      <p className="muted">
+                        خادم الموسوعة غير متصل حالياً — تُعرض الطبقات المرجعية الموثقة محلياً دون انقطاع.
+                      </p>
+                    ) : null}
+                  </section>
+                )}
+
                 {stationEchoes.length > 0 && (
                   <section
                     className="quiet-echo-prompts"
@@ -623,7 +745,7 @@ export default function QuietStratigraphyView({
             <span className="quiet-footer-hint">
               {phase === 'epilogue'
                 ? 'نهاية المسار'
-                : `${stationIndex + 1} / ${STRATIGRAPHY_STATIONS.length}`}
+                : `محطة ${stationIndex + 1} من ${STRATIGRAPHY_STATIONS.length}`}
             </span>
             <button
               type="button"
@@ -665,6 +787,45 @@ export default function QuietStratigraphyView({
           </div>
 
           <div className="quiet-notebook-body">
+            <section className="quiet-notebook-block" data-testid="compare-case-switcher">
+              <h3>مقارنة الحالات الثلاث (A / B / C)</h3>
+              <div className="quiet-compare-grid" role="group" aria-label="اختيار حالة المقارنة">
+                <button
+                  type="button"
+                  aria-pressed={compareCase === 'a'}
+                  onClick={() => {
+                    setCompareCase('a');
+                    setAnnouncement('تفعيل الحالة أ: الأساس الهادئ بدون إزاحة كاميرا');
+                  }}
+                >
+                  <strong>أ · الأساس الهادئ</strong>
+                  <small>كاميرا مركزية افتراضية + نصوص محلية</small>
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={compareCase === 'b'}
+                  onClick={() => {
+                    setCompareCase('b');
+                    setAnnouncement('تفعيل الحالة ب: إزاحة الكاميرا لتوسيط المحطة');
+                  }}
+                >
+                  <strong>ب · إزاحة الكاميرا</strong>
+                  <small>توسيط الدبوس في المساحة المكشوفة يسار العمود</small>
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={compareCase === 'c'}
+                  onClick={() => {
+                    setCompareCase('c');
+                    setAnnouncement('تفعيل الحالة ج: ربط الموسوعة الحية مع إزاحة الكاميرا');
+                  }}
+                >
+                  <strong>ج · الموسوعة الحية</strong>
+                  <small>إزاحة الكاميرا + جلب حي من /api/v1/articles مع fallback</small>
+                </button>
+              </div>
+            </section>
+
             <section className="quiet-notebook-block">
               <h3>المنهجية والتمييز المعرفي</h3>
               <p>

@@ -16,11 +16,11 @@ import {loadH3Viewport,locateH3Point,normalizeDisplayBounds,type H3Display} from
 import {captureViewport,type MapCamera,type MapViewport} from './discoveryContext';
 import {CORRIDOR_ECHOES,STRATIGRAPHY_STATIONS,buildStratigraphyGeoJSON,type EraTone} from './stratigraphyModel';
 type GeoLabel=[string,number,number,'water'|'land'|'city',number];
-export interface StratigraphyMapOverlay{phase:'prologue'|'station'|'epilogue';activeStationId:string|null;activeEchoId:string|null;tone:EraTone;onSelectStation:(id:string)=>void;onSelectEcho:(id:string)=>void}
+export interface StratigraphyMapOverlay{phase:'prologue'|'station'|'epilogue';activeStationId:string|null;activeEchoId:string|null;tone:EraTone;cameraPadding?:boolean;onSelectStation:(id:string)=>void;onSelectEcho:(id:string)=>void}
 function quietCameraPadding(el:HTMLElement|null,quiet?:boolean):maplibregl.PaddingOptions{
  if(!quiet||!el)return {top:0,bottom:0,left:0,right:0};
  const w=el.clientWidth||window.innerWidth,h=el.clientHeight||window.innerHeight;
- if(window.innerWidth<=860)return {top:20,bottom:Math.min(Math.round(h*0.6)+16,Math.max(0,h-120)),left:16,right:16};
+ if(window.innerWidth<=860)return {top:16,bottom:Math.min(Math.round(h*0.66)+12,Math.max(0,h-110)),left:16,right:16};
  return {top:24,bottom:24,left:24,right:Math.min(Math.min(490,Math.round(w*0.46))+24,Math.max(0,w-160))};
 }
 export default function AtlasMap({data,selected,onSelect,physical,geoLabels,dated,modernReference,reference,onReference,articles,selectedArticle,onArticleSelect,network,connectionPath,showLinks,journey,focus,directory,directorySelected,onDirectorySelect,routes,routePath,snapshots,comparison,territorySelected,onTerritorySelect,geology,geoLabelsEnabled,geoSelected,onGeoSelect,cells,cellLens,cellStats,cellSelected,onCellSelect,topics,topicSelected,onTopicSelect,h3Enabled,onH3Select,restoreCamera,onViewport,quietMode,stratigraphy}:{restoreCamera:MapCamera|null;onViewport:(v:MapViewport)=>void;data:Features;selected:string|null;onSelect:(id:string)=>void;physical:'relief'|'etopo'|'flat'|'hex';geoLabels:boolean;dated:boolean;modernReference:boolean;reference:ReferenceSettings;onReference:(v:ReferenceSettings|((r:ReferenceSettings)=>ReferenceSettings))=>void;articles:ArticleSummary[];selectedArticle:string|null;onArticleSelect:(id:string)=>void;network:EditorialNetwork|null;connectionPath:string[];showLinks:boolean;journey:number|null;focus:[number,number]|undefined;directory:DirectoryEntry[];directorySelected:string|null;onDirectorySelect:(id:string)=>void;routes:RouteNetwork|null;routePath:RoutePath|null;snapshots:Snapshot[];comparison:Snapshot[];territorySelected:string|null;onTerritorySelect:(id:string)=>void;geology:GeologyRecord[];geoLabelsEnabled:boolean;geoSelected:string|null;onGeoSelect:(id:string)=>void;cells:CellData|null;cellLens:Lens;cellStats:CellStats;cellSelected:string|null;onCellSelect:(id:string)=>void;topics:ExtendedTopic[];topicSelected:string|null;onTopicSelect:(id:string)=>void;h3Enabled:boolean;onH3Select:(id:string)=>void;quietMode?:boolean;stratigraphy?:StratigraphyMapOverlay|null}){
@@ -54,7 +54,7 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  const h3Active=h3Enabled&&h3Allowed;
  useEffect(()=>{setH3Choice('');setH3PointError('');h3PointRequest.current?.abort();return ()=>h3PointRequest.current?.abort();},[h3Active,h3Result]);
  const [toolsOpen,setToolsOpen]=useState(()=>!window.matchMedia('(max-width:760px)').matches);
- const [ready,setReady]=useState(false),[failed,setFailed]=useState(false),[labels,setLabels]=useState<GeoLabel[]>([]);
+ const [ready,setReady]=useState(false),[failed,setFailed]=useState(false),[noticeDismissed,setNoticeDismissed]=useState(false),[labels,setLabels]=useState<GeoLabel[]>([]);
  useEffect(()=>{const c=new AbortController();fetch('/physical/labels.json',{signal:c.signal}).then(r=>{if(!r.ok)throw Error('labels');return r.json();}).then(setLabels).catch(()=>{if(!c.signal.aborted)setFailed(true);});return ()=>c.abort();},[]);
  useEffect(()=>{
  if(!node.current)return;
@@ -120,22 +120,23 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  m.on('click','cell-fill',e=>{const id=e.features?.[0]?.properties?.id;if(typeof id==='string')cellSelect.current(id);});
  return ()=>{observer.disconnect();m.remove();map.current=null;};
  },[]);
+ const useQuietPadding=!!(quietMode&&(stratigraphy?.cameraPadding??true));
  useEffect(()=>{
   const m=map.current;
   if(!ready||!m)return;
-  const syncPadding=()=>{m.setPadding(quietCameraPadding(node.current,quietMode));};
+  const syncPadding=()=>{m.setPadding(quietCameraPadding(node.current,useQuietPadding));};
   syncPadding();
   window.addEventListener('resize',syncPadding);
   return ()=>window.removeEventListener('resize',syncPadding);
- },[ready,quietMode]);
+ },[ready,useQuietPadding]);
  useEffect(()=>{
   const m=map.current;
   if(!ready||!m||!restoreCamera||appliedCamera.current===restoreCamera)return;
   appliedCamera.current=restoreCamera;
   const [lon,lat,zoom,bearing,pitch]=restoreCamera;
-  m.jumpTo({center:[lon,lat],zoom,bearing,pitch,padding:quietCameraPadding(node.current,quietMode)});
+  m.jumpTo({center:[lon,lat],zoom,bearing,pitch,padding:quietCameraPadding(node.current,useQuietPadding)});
   reportViewport(m);
- },[ready,restoreCamera,quietMode]);
+ },[ready,restoreCamera,useQuietPadding]);
  useEffect(()=>{
  if(!ready||!map.current)return;
  const m=map.current;
@@ -352,7 +353,7 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
   return ()=>markers.forEach(x=>x.remove());
  },[ready,stratigraphy]);
  return <section className={'map-shell'+(quietMode?' is-quiet':'')} data-era-tone={stratigraphy?.tone} aria-label="الخريطة الجغرافية" aria-describedby="map-keyboard-help"><p id="map-keyboard-help" className="sr-only">يمكن التنقل في الخريطة بمفاتيح الأسهم عند التركيز عليها. استخدم البحث والمعجم واللوحات للوصول إلى السجلات دون الاعتماد على العلامات المرئية.</p><div ref={node} className="map" data-testid="map" data-ready={ready?'true':'false'} data-gazetteer-glyphs={glyphsReady?'ready':'fallback'} dir="ltr"/>
- {failed&&<p className="map-message" role="alert">تعذر عرض جزء من الخريطة. يمكنك استخدام قائمة المواضع أو متابعة القراءة.</p>}
+ {failed&&!noticeDismissed&&<div className="map-message" role="alert" data-testid="map-notice"><span>تعذر عرض جزء من الخريطة. يمكنك استخدام قائمة المواضع أو متابعة القراءة.</span><button type="button" className="map-message-close" aria-label="إغلاق تنبيه الخريطة" onClick={()=>setNoticeDismissed(true)}>×</button></div>}
  {!quietMode&&<div className="map-tools-stack"><div className="map-views"><button onClick={()=>map.current?.jumpTo({center:[42,24],zoom:4})}>الجزيرة</button><button onClick={()=>map.current?.jumpTo({center:[0,20],zoom:1})}>العالم</button></div>
  <button className="map-tools-toggle" aria-expanded={toolsOpen} onClick={()=>setToolsOpen(v=>!v)}>أدوات الخريطة</button><div className="reference-controls" hidden={!toolsOpen}><button aria-pressed={borders&&modernReference} disabled={!modernReference} onClick={()=>onReference(r=>({...r,borders:!r.borders}))}>الحدود المعاصرة</button><button aria-pressed={grid} onClick={()=>onReference(r=>({...r,grid:!r.grid}))}>شبكة الإحداثيات</button>{physical==='hex'&&<button aria-pressed={texture} onClick={()=>onReference(r=>({...r,texture:!r.texture}))}>تظليل الشبكة</button>}<button aria-pressed={rivers} onClick={()=>onReference(r=>({...r,rivers:!r.rivers}))}>المجاري المائية</button><button aria-pressed={mini} onClick={()=>onReference(r=>({...r,mini:!r.mini}))}>الخريطة المصغرة</button></div>
  {referenceError&&<p className="reference-warning" role="status">{referenceError}</p>}</div>}

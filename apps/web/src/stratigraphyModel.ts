@@ -173,7 +173,7 @@ export const STRATIGRAPHY_STATIONS: StratigraphyStation[] = [
   },
   {
     id: 'faw',
-    article_id: 'qaryat_al_faw',
+    article_id: 'faw',
     name_ar: 'قرية الفاو',
     name_en: 'Qaryat al-Faw',
     region_ar: 'حافة طويق والربع الخالي · وسط الجزيرة',
@@ -231,7 +231,7 @@ export const STRATIGRAPHY_STATIONS: StratigraphyStation[] = [
   },
   {
     id: 'hegra',
-    article_id: 'al_hijr',
+    article_id: 'hegra',
     name_ar: 'الحِجر (مدائن صالح)',
     name_en: 'Hegra (Al-Hijr)',
     region_ar: 'العُلا · شمال غرب الجزيرة العربية',
