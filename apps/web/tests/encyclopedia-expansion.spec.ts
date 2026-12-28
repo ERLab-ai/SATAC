@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
 
 test('new encyclopedia: thematic browsing, sources, map anchors and related articles',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a1400000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a1400000-0000-4000-8000-000000000001');
@@ -25,7 +25,7 @@ test('new encyclopedia: thematic browsing, sources, map anchors and related arti
 });
 
 test('second expansion: prehistoric topics and inbound reading links',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a1500000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a1500000-0000-4000-8000-000000000001');
@@ -44,7 +44,7 @@ test('second expansion: prehistoric topics and inbound reading links',async({pag
 });
 
 test('third expansion: ancient languages and connections to civilizations',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a1600000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a1600000-0000-4000-8000-000000000001');
@@ -63,7 +63,7 @@ test('third expansion: ancient languages and connections to civilizations',async
 });
 
 test('fourth expansion: late antiquity and early Islamic society',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a1700000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a1700000-0000-4000-8000-000000000001');
@@ -82,7 +82,7 @@ test('fourth expansion: late antiquity and early Islamic society',async({page})=
 });
 
 test('fifth expansion: scientific works and knowledge transmission',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a1800000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a1800000-0000-4000-8000-000000000001');
@@ -101,7 +101,7 @@ test('fifth expansion: scientific works and knowledge transmission',async({page}
 });
 
 test('sixth expansion: Najd history and eastern Arabia connections',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a1900000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a1900000-0000-4000-8000-000000000001');
@@ -120,7 +120,7 @@ test('sixth expansion: Najd history and eastern Arabia connections',async({page}
 });
 
 test('seventh expansion: Saudi state history and modern institutions',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a2000000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a2000000-0000-4000-8000-000000000001');
@@ -139,7 +139,7 @@ test('seventh expansion: Saudi state history and modern institutions',async({pag
 });
 
 test('eighth expansion: contemporary Saudi knowledge and infrastructure',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a2100000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a2100000-0000-4000-8000-000000000001');
@@ -158,7 +158,7 @@ test('eighth expansion: contemporary Saudi knowledge and infrastructure',async({
 });
 
 test('ninth expansion: regional atlas beyond 200 articles',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a2200000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a2200000-0000-4000-8000-000000000001');
@@ -177,7 +177,7 @@ test('ninth expansion: regional atlas beyond 200 articles',async({page})=>{
 });
 
 test('tenth expansion: explore protected landscapes and biodiversity',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a2300000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a2300000-0000-4000-8000-000000000001');
@@ -196,7 +196,7 @@ test('tenth expansion: explore protected landscapes and biodiversity',async({pag
 });
 
 test('eleventh expansion: living heritage, crafts and architecture',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a2400000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a2400000-0000-4000-8000-000000000001');
@@ -217,7 +217,7 @@ test('eleventh expansion: living heritage, crafts and architecture',async({page}
 });
 
 test('twelfth expansion: geologic provinces and aquifers',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a2500000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a2500000-0000-4000-8000-000000000001');
@@ -236,7 +236,7 @@ test('twelfth expansion: geologic provinces and aquifers',async({page})=>{
 });
 
 test('thirteenth expansion: cross-continental ports and exchange',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a2600000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a2600000-0000-4000-8000-000000000001');
@@ -257,7 +257,7 @@ test('thirteenth expansion: cross-continental ports and exchange',async({page})=
 });
 
 test('fourteenth expansion: archaeology and cross-category map anchors',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a2700000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a2700000-0000-4000-8000-000000000001');
@@ -278,7 +278,7 @@ test('fourteenth expansion: archaeology and cross-category map anchors',async({p
 });
 
 test('article visuals and focused map network use released article anchors',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByLabel('الإصدار المعرفي').selectOption('a2700000-0000-4000-8000-000000000001');
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  const panel=page.getByRole('complementary',{name:'الموسوعة'});
@@ -299,7 +299,7 @@ test('article visuals and focused map network use released article anchors',asyn
 });
 
 test('chronological reading filters milestones and opens their released articles',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByLabel('الإصدار المعرفي').selectOption('a2700000-0000-4000-8000-000000000001');
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  const panel=page.getByRole('complementary',{name:'الموسوعة'});
@@ -320,7 +320,7 @@ test('chronological reading filters milestones and opens their released articles
 });
 
 test('deep chronology separates ages, calendar periods and uncertain dating',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByLabel('الإصدار المعرفي').selectOption('a2700000-0000-4000-8000-000000000001');
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  const panel=page.getByRole('complementary',{name:'الموسوعة'});
@@ -344,7 +344,7 @@ test('deep chronology separates ages, calendar periods and uncertain dating',asy
 });
 
 test('deep history expansion extends the age scale and opens fossil articles',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByLabel('الإصدار المعرفي').selectOption('a2800000-0000-4000-8000-000000000001');
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  const panel=page.getByRole('complementary',{name:'الموسوعة'});
@@ -360,7 +360,7 @@ test('deep history expansion extends the age scale and opens fossil articles',as
 });
 
 test('Bronze Age oasis water management and chronology',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByLabel('الإصدار المعرفي').selectOption('a2900000-0000-4000-8000-000000000001');
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  const panel=page.getByRole('complementary',{name:'الموسوعة'});
@@ -376,7 +376,7 @@ test('Bronze Age oasis water management and chronology',async({page})=>{
 });
 
 test('ancient polities connect Arabia and neighboring civilizations',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByLabel('الإصدار المعرفي').selectOption('a3000000-0000-4000-8000-000000000001');
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  const panel=page.getByRole('complementary',{name:'الموسوعة'});
@@ -392,7 +392,7 @@ test('ancient polities connect Arabia and neighboring civilizations',async({page
 });
 
 test('watersheds and coasts connect scientific topics',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByLabel('الإصدار المعرفي').selectOption('a3200000-0000-4000-8000-000000000001');
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  const panel=page.getByRole('complementary',{name:'الموسوعة'});

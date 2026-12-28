@@ -13,9 +13,22 @@ ROOT = Path(__file__).resolve().parents[1]
 ART = ({f"category-{i}.svg" for i in range(13)}
        | {f"{name}.svg" for name in ("tomb","rock","oasis","port","route","fort","globe","dam","terrace","dune","industry")}
        | {f"gaz-{name}.svg" for name in ("metropoles","capitals","towns","waystations","villages","regions","sites","waters")})
+MAPS = {"arabia-detail.webp", "world-relief.webp"}
+JS_CHUNKS = ("index", "maplibre", "react-vendor", "atlas-data")
+CSS_CHUNKS = ("index", "maplibre")
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def _match_chunks(app, prefixes, ext):
+    matched = set()
+    counts = {}
+    for prefix in prefixes:
+        pat = re.compile(rf"assets/{re.escape(prefix)}-[A-Za-z0-9_-]+[.]{re.escape(ext)}")
+        hits = {p for p in app if pat.fullmatch(p)}
+        counts[prefix] = len(hits)
+        matched |= hits
+    return matched, counts
 
 def inventory(root, public):
     entries=list(root.rglob("*"))
@@ -24,12 +37,16 @@ def inventory(root, public):
     actual={p.relative_to(root).as_posix() for p in entries if p.is_file()}
     manifest=json.loads((root/"physical/manifest.json").read_text(encoding="utf-8"))
     physical={f"physical/{name}" for name in manifest["files"]}|{"physical/manifest.json"}
-    tracked={"land.geojson"}|{f"legacy-art/{name}" for name in ART}
+    tracked={"land.geojson"}|{f"legacy-art/{name}" for name in ART}|{f"maps/{name}" for name in MAPS}
     app=actual-(physical|tracked)
     expected={"index.html","assets/maplibre-gl-worker.mjs"}
-    scripts={p for p in app if re.fullmatch(r"assets/index-[A-Za-z0-9_-]+[.]js",p)}
-    styles={p for p in app if re.fullmatch(r"assets/index-[A-Za-z0-9_-]+[.]css",p)}
-    if len(scripts)!=1 or len(styles)!=1 or app!=expected|scripts|styles or not physical|tracked<=actual:
+    scripts, js_counts = _match_chunks(app, JS_CHUNKS, "js")
+    styles, css_counts = _match_chunks(app, CSS_CHUNKS, "css")
+    if (js_counts["index"] != 1 or css_counts["index"] != 1
+            or any(c > 1 for c in js_counts.values())
+            or any(c > 1 for c in css_counts.values())
+            or app != expected | scripts | styles
+            or not (physical | tracked) <= actual):
         raise ValueError("unexpected or missing distribution file; classify before serving")
     for name in tracked:
         if digest(root/name)!=digest(public/name):

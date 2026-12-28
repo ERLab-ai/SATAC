@@ -95,6 +95,8 @@ jobs:
         run: python -m unittest discover -s apps/api/tests -p test_h3_display.py -v
       - name: Encyclopedia staging contract (all expansion importers)
         run: python -m unittest discover -s apps/api/tests -p test_article_staging_contract.py -v
+      - name: Articles cursor pagination HTTP contract
+        run: python -m unittest discover -s apps/api/tests -p test_articles_pagination.py -v
       - name: HTTP integration tests
         env:
           SATAC_READER_DSN: postgresql://satac_api_test:disposable-api-ci-only@127.0.0.1:${{ job.services.db.ports[5432] }}/satac
@@ -216,6 +218,10 @@ jobs:
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0026_taxon_habitat.sql
       - name: Install scoped stratigraphic age migration
         run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0027_stratigraphic_age.sql
+      - name: Install maps static asset access migration
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/migrations/0028_maps_asset_access.sql
+      - name: Maps static asset access SQL regression
+        run: docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1 < db/tests/maps_asset_access.sql
       - name: D11-e disposable observation integration rehearsal (rollback only)
         run: |
           (printf "SET satac.observation_rehearsal='on';\n"; cat db/tests/observation_rehearsal.sql) | docker exec -i ${{ job.services.db.id }} psql -U satac -d satac -v ON_ERROR_STOP=1

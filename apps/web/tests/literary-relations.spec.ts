@@ -29,7 +29,7 @@ test('literary relation cards navigate both ways, pin the release and reject a m
   await r.fulfill({json:{release_id:mismatch?'a3600000-0000-4000-8000-000000000001':release,next_after:null,claims:u.searchParams.get('predicate')==='AUTHORED'?[{claim_id:rc,version_id:rc,subject_id:person,object_id:work,predicate:'AUTHORED',references:[{source_version_id:rc,title:'مصدر تجريبي',locator:'ص 1',stance:'supports'}]}]:[]}});
  });
  await page.setViewportSize({width:390,height:844});
- await page.goto('/?release='+release);
+ await page.goto('/?view=gis&release='+release);
  await page.locator('#search').fill('مؤلف تجريبي');
  await page.locator('.search').getByRole('button',{name:'بحث',exact:true}).click();
  await page.getByRole('region',{name:'نتائج البحث',exact:true}).getByRole('button',{name:/مؤلف تجريبي/}).click();

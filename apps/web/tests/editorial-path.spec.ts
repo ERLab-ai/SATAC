@@ -23,7 +23,7 @@ test('released maritime cross references support navigation beyond the Arabian P
  const data:EditorialNetwork=await response.json();
  expect(data.articles.find(a=>a.id==='darin_port')?.related).toContain('siraf_port');
  expect(editorialPath(data,'darin_port','quanzhou_port',3)).not.toBeNull();
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByLabel('الإصدار المعرفي').selectOption(release);
  await page.getByRole('button',{name:'العلاقات',exact:true}).click();

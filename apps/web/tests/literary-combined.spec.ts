@@ -125,7 +125,7 @@ test('real concept remains readable without fabricated relationship, date or loc
 
 test('real manuscript is distinct from the authored work and searchable in the same release',async({page})=>{
  await page.setViewportSize({width:390,height:844});
- await page.goto('/?release='+release);
+ await page.goto('/?view=gis&release='+release);
  await page.locator('#search').fill('البكري الأندلسي');
  await page.locator('.search').getByRole('button',{name:'بحث',exact:true}).click();
  await page.getByRole('region',{name:'نتائج البحث',exact:true}).getByRole('button',{name:/البكري الأندلسي/}).click();

@@ -6,7 +6,7 @@ test('wide world and wrapped extents stay within the geometry API domain',()=>{
 });
 
 test('optional H3 reference overlay starts off and follows map extent',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'الطبقات',exact:true}).click();
  const toggle=page.getByRole('checkbox',{name:'الشبكة متعددة المقاييس (تجريبية)',exact:true});
@@ -28,7 +28,7 @@ test('optional H3 reference overlay starts off and follows map extent',async({pa
 });
 
 test('H3 center selection opens release-scoped card and preserves chosen lens',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await expect(page.getByLabel('الإصدار المعرفي')).not.toHaveValue('');
  await page.getByRole('button',{name:'الطبقات',exact:true}).click();
@@ -62,7 +62,7 @@ test('H3 reference article lookup follows actual H3 and released catalog',async(
 });
 
 test('dated H3 context is opt-in and keeps the selected year',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await expect(page.getByLabel('الإصدار المعرفي')).not.toHaveValue('');
  await page.getByLabel('السنة التاريخية').fill('550');

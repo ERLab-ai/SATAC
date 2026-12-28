@@ -7,7 +7,7 @@ test('map startup diagnostic and mandatory readiness',async({page})=>{
  page.on('response',r=>{if(r.status()>=400)events.push('HTTP '+r.status()+': '+new URL(r.url()).pathname);});
  await page.addInitScript(()=>document.addEventListener('securitypolicyviolation',e=>console.error('CSP violation: '+e.violatedDirective+' '+e.blockedURI)));
  try{
- await page.goto('/');
+ await page.goto('/?view=gis');
  const worker=await page.request.get('/assets/maplibre-gl-worker.mjs');
  expect(worker.status()).toBe(200);
  expect(worker.headers()['content-type']).toMatch(/javascript/);

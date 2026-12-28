@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 
 test('A05 actual release: independent alternatives and masked references',async({page})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
- await page.goto('/');
+ await page.goto('/?view=gis');
  const release=page.getByLabel('الإصدار المعرفي');
  await expect(release.locator('option[value="a0500000-0000-4000-8000-000000000001"]')).toHaveCount(1);
  await release.selectOption('a0500000-0000-4000-8000-000000000001');
