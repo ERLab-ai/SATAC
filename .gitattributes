@@ -1,0 +1,20 @@
+# Enforce LF line endings across platforms to preserve deterministic Git blob
+# hashes, migration ledger SHA-256 digests, and POSIX shell scripts.
+* text=auto eol=lf
+
+# Explicit binary formats
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.mp4 binary
+*.webm binary
+*.wav binary
+*.mp3 binary
+*.zip binary
+*.gz binary
+*.dump binary

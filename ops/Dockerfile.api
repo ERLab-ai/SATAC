@@ -9,10 +9,10 @@ COPY pipelines/requirements-h3-ci.lock.txt /tmp/requirements-h3-ci.lock.txt
 RUN python -m pip install --no-cache-dir --require-hashes --no-deps --only-binary=:all: -r /tmp/requirements-h3-ci.lock.txt
 COPY pipelines/h3_display.py pipelines/h3_coverage.py pipelines/h3_viewport.py pipelines/h3_foundation.py pipelines/audit_spatial_foundation.py pipelines/audit_article_catalog.py pipelines/article_catalog.py pipelines/
 COPY ontology/h3_grid.v1.json ontology/h3_grid.v1.json
-COPY apps/api/main.py apps/api/main.py
+COPY apps/api/main.py apps/api/article_timeline.py apps/api/article_periods.py apps/api/h3_extents.py apps/api/observation_projection.py apps/api/
 COPY contracts/route_graph.py contracts/route_graph.py
 USER 10001:10001
-RUN python -c 'from apps.api.main import app; from contracts.route_graph import shortest; assert app and callable(shortest)'
+RUN python -c 'from apps.api.main import app; from apps.api.article_timeline import article_milestones; from apps.api.article_periods import article_periods; from apps.api.h3_extents import match_extents; from contracts.route_graph import shortest; assert all((app, callable(article_milestones), callable(article_periods), callable(match_extents), callable(shortest)))'
 EXPOSE 8000
 CMD ["python","-m","uvicorn","apps.api.main:app","--host","0.0.0.0","--port","8000","--no-proxy-headers","--no-access-log","--limit-concurrency","32","--timeout-keep-alive","5"]
 FROM base AS administration
