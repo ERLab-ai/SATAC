@@ -1,0 +1,998 @@
+{
+  "format": "satac-encyclopedia-growth-manifest-v1",
+  "baseline_catalog_articles": 500,
+  "tiers": {
+    "curated_thematic": {
+      "description": "Named thematic encyclopedia collections staged for immediate release alongside the 500-article baseline catalog (1,161 total).",
+      "batches": 12,
+      "articles": 661
+    },
+    "multilane_staging": {
+      "description": "Multilane growth batches held in staging tier pending deterministic curation, taxonomy normalization, and anchor re-anchoring before public release.",
+      "batches": 184,
+      "articles": 23247
+    }
+  },
+  "batches": [
+    {
+      "file": "early_islam_people_events_places.v1.json",
+      "articles": 77,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_built_heritage.v1.json",
+      "articles": 41,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_local_geography.v1.json",
+      "articles": 80,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "arabian_literature_learning.v1.json",
+      "articles": 66,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "arabian_tribes_markets_polities.v1.json",
+      "articles": 73,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_biodiversity_species.v1.json",
+      "articles": 88,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_geology_minerals_fossils.v1.json",
+      "articles": 92,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_protected_landscapes.v1.json",
+      "articles": 16,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_crafts_tools_materials.v1.json",
+      "articles": 32,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_agriculture_tools_irrigation_harvest.v1.json",
+      "articles": 32,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_coastal_fisheries_navigation.v1.json",
+      "articles": 32,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "saudi_archaeology_inscriptions_surveys.v1.json",
+      "articles": 32,
+      "tier": "curated_thematic"
+    },
+    {
+      "file": "satac_multilane_013_001.v1.json",
+      "articles": 50,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_002.v1.json",
+      "articles": 107,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_003.v1.json",
+      "articles": 18,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_004.v1.json",
+      "articles": 30,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_005.v1.json",
+      "articles": 40,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_006.v1.json",
+      "articles": 12,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_007.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_008.v1.json",
+      "articles": 29,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_009.v1.json",
+      "articles": 36,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_010.v1.json",
+      "articles": 52,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_011.v1.json",
+      "articles": 24,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_012.v1.json",
+      "articles": 10,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_013.v1.json",
+      "articles": 17,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_014.v1.json",
+      "articles": 12,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_015.v1.json",
+      "articles": 11,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_016.v1.json",
+      "articles": 10,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_017.v1.json",
+      "articles": 10,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_018.v1.json",
+      "articles": 8,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_019.v1.json",
+      "articles": 8,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_020.v1.json",
+      "articles": 11,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_021.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_022.v1.json",
+      "articles": 7,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_023.v1.json",
+      "articles": 11,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_024.v1.json",
+      "articles": 14,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_025.v1.json",
+      "articles": 16,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_026.v1.json",
+      "articles": 19,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_027.v1.json",
+      "articles": 21,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_028.v1.json",
+      "articles": 23,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_029.v1.json",
+      "articles": 20,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_030.v1.json",
+      "articles": 16,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_031.v1.json",
+      "articles": 17,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_032.v1.json",
+      "articles": 35,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_033.v1.json",
+      "articles": 56,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_034.v1.json",
+      "articles": 62,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_035.v1.json",
+      "articles": 57,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_036.v1.json",
+      "articles": 61,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_037.v1.json",
+      "articles": 60,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_038.v1.json",
+      "articles": 68,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_039.v1.json",
+      "articles": 65,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_040.v1.json",
+      "articles": 64,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_041.v1.json",
+      "articles": 62,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_042.v1.json",
+      "articles": 62,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_043.v1.json",
+      "articles": 53,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_044.v1.json",
+      "articles": 54,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_045.v1.json",
+      "articles": 53,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_046.v1.json",
+      "articles": 52,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_047.v1.json",
+      "articles": 56,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_048.v1.json",
+      "articles": 53,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_049.v1.json",
+      "articles": 55,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_050.v1.json",
+      "articles": 56,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_051.v1.json",
+      "articles": 58,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_052.v1.json",
+      "articles": 61,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_053.v1.json",
+      "articles": 58,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_054.v1.json",
+      "articles": 61,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_055.v1.json",
+      "articles": 55,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_056.v1.json",
+      "articles": 56,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_057.v1.json",
+      "articles": 53,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_058.v1.json",
+      "articles": 57,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_059.v1.json",
+      "articles": 56,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_060.v1.json",
+      "articles": 51,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_061.v1.json",
+      "articles": 51,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_062.v1.json",
+      "articles": 52,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_063.v1.json",
+      "articles": 55,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_064.v1.json",
+      "articles": 51,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_065.v1.json",
+      "articles": 48,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_066.v1.json",
+      "articles": 49,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_067.v1.json",
+      "articles": 50,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_068.v1.json",
+      "articles": 52,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_069.v1.json",
+      "articles": 39,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_070.v1.json",
+      "articles": 60,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_071.v1.json",
+      "articles": 58,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_072.v1.json",
+      "articles": 58,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_073.v1.json",
+      "articles": 48,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_074.v1.json",
+      "articles": 46,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_075.v1.json",
+      "articles": 50,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_076.v1.json",
+      "articles": 54,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_077.v1.json",
+      "articles": 52,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_078.v1.json",
+      "articles": 57,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_079.v1.json",
+      "articles": 58,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_080.v1.json",
+      "articles": 61,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_081.v1.json",
+      "articles": 55,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_082.v1.json",
+      "articles": 62,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_083.v1.json",
+      "articles": 59,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_084.v1.json",
+      "articles": 58,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_085.v1.json",
+      "articles": 56,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_086.v1.json",
+      "articles": 56,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_087.v1.json",
+      "articles": 61,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_088.v1.json",
+      "articles": 61,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_089.v1.json",
+      "articles": 55,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_090.v1.json",
+      "articles": 54,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_091.v1.json",
+      "articles": 57,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_092.v1.json",
+      "articles": 58,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_093.v1.json",
+      "articles": 60,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_094.v1.json",
+      "articles": 94,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_095.v1.json",
+      "articles": 86,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_096.v1.json",
+      "articles": 79,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_097.v1.json",
+      "articles": 79,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_098.v1.json",
+      "articles": 67,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_099.v1.json",
+      "articles": 82,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_100.v1.json",
+      "articles": 81,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_101.v1.json",
+      "articles": 91,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_102.v1.json",
+      "articles": 82,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_103.v1.json",
+      "articles": 76,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_104.v1.json",
+      "articles": 80,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_105.v1.json",
+      "articles": 83,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_106.v1.json",
+      "articles": 74,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_107.v1.json",
+      "articles": 71,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_108.v1.json",
+      "articles": 65,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_109.v1.json",
+      "articles": 51,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_110.v1.json",
+      "articles": 58,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_111.v1.json",
+      "articles": 62,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_112.v1.json",
+      "articles": 47,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_113.v1.json",
+      "articles": 49,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_114.v1.json",
+      "articles": 48,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_115.v1.json",
+      "articles": 8,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_116.v1.json",
+      "articles": 17,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_117.v1.json",
+      "articles": 19,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_118.v1.json",
+      "articles": 20,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_119.v1.json",
+      "articles": 16,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_120.v1.json",
+      "articles": 16,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_121.v1.json",
+      "articles": 14,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_122.v1.json",
+      "articles": 5,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_123.v1.json",
+      "articles": 7,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_124.v1.json",
+      "articles": 5,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_125.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_126.v1.json",
+      "articles": 5,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_127.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_128.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_129.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_130.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_131.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_132.v1.json",
+      "articles": 5,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_133.v1.json",
+      "articles": 5,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_134.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_135.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_136.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_137.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_138.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_139.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_140.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_141.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_142.v1.json",
+      "articles": 6,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_143.v1.json",
+      "articles": 8,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_144.v1.json",
+      "articles": 8,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_145.v1.json",
+      "articles": 8,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_146.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_147.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_148.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_149.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_150.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_151.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_152.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_153.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_154.v1.json",
+      "articles": 9,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_155.v1.json",
+      "articles": 10,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_156.v1.json",
+      "articles": 149,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_157.v1.json",
+      "articles": 168,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_158.v1.json",
+      "articles": 219,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_159.v1.json",
+      "articles": 275,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_160.v1.json",
+      "articles": 275,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_161.v1.json",
+      "articles": 249,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_162.v1.json",
+      "articles": 326,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_163.v1.json",
+      "articles": 431,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_164.v1.json",
+      "articles": 479,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_165.v1.json",
+      "articles": 711,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_166.v1.json",
+      "articles": 795,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_167.v1.json",
+      "articles": 679,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_168.v1.json",
+      "articles": 730,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_169.v1.json",
+      "articles": 776,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_170.v1.json",
+      "articles": 1039,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_171.v1.json",
+      "articles": 1083,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_172.v1.json",
+      "articles": 1085,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_173.v1.json",
+      "articles": 1081,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_174.v1.json",
+      "articles": 1088,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_175.v1.json",
+      "articles": 1047,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_176.v1.json",
+      "articles": 407,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_177.v1.json",
+      "articles": 537,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_178.v1.json",
+      "articles": 470,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_179.v1.json",
+      "articles": 598,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_180.v1.json",
+      "articles": 473,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_181.v1.json",
+      "articles": 441,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_182.v1.json",
+      "articles": 569,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_183.v1.json",
+      "articles": 546,
+      "tier": "multilane_staging"
+    },
+    {
+      "file": "satac_multilane_013_184.v1.json",
+      "articles": 544,
+      "tier": "multilane_staging"
+    }
+  ]
+}
