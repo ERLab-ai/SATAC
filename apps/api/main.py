@@ -635,10 +635,11 @@ def search(q: str=Query(...,min_length=1,max_length=120),lang: Literal["ar","en"
 @app.get("/api/v1/articles")
 def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
              era: Literal["all","deep","ancient","islamic","states","modern"]="all",
-             after: str | None=Query(None,max_length=120),limit: int=Query(500,ge=1,le=500),
+             after: str | None=Query(None,max_length=120),limit: int | None=Query(None,ge=1,le=500),
              include_timeline: bool=False,include_periods: bool=False):
     if after is not None and release is None:
         raise HTTPException(422,"pagination_requires_release")
+    effective_limit=500 if limit is None else limit
     with reader() as conn:
         rid=resolve_release(conn,release)
         filters=["release_id=%s"];args=[rid]
@@ -650,12 +651,15 @@ def articles(release: UUID | None=None,q: str | None=Query(None,max_length=120),
             key=conn.execute("SELECT public_read.search_key(%s) AS key",(q,)).fetchone()["key"]
             if not key: raise HTTPException(422,"empty_search")
             filters.append("strpos(public_read.search_key(concat_ws(' ',article->>'title',article->>'subtitle',article->>'summary',article->>'keywords',article->>'sections')),%s)>0");args.append(key)
-        rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(filters)+" ORDER BY article->>'id' LIMIT %s",[*args,limit+1]).fetchall()
-    page=rows[:limit]
-    truncated=len(rows)>limit
+        rows=conn.execute("SELECT article FROM public_read.articles WHERE "+" AND ".join(filters)+" ORDER BY article->>'id' LIMIT %s",[*args,effective_limit+1]).fetchall()
+    page=rows[:effective_limit]
+    truncated=len(rows)>effective_limit
     next_after=page[-1]["article"]["id"] if truncated else None
     keys=("id","title","subtitle","category","art","eras","location","summary","short_name","heritage_status")
-    result={"release_id":str(rid),"articles":[{k:r["article"][k] for k in keys if k in r["article"]} for r in page],"next_after":next_after,"truncated":truncated}
+    result={"release_id":str(rid),"articles":[{k:r["article"][k] for k in keys if k in r["article"]} for r in page]}
+    if limit is not None or after is not None or truncated:
+        result["next_after"]=next_after
+        result["truncated"]=truncated
     if include_timeline:
         from apps.api.article_timeline import article_milestones
         result["timeline"]=article_milestones([r["article"] for r in page])
