@@ -2320,6 +2320,7 @@ export default function IllustratedHexAtlas({
     };
 
     let rafId = 0;
+    let lastFrameTs = 0;
     const requestFrame = () => {
       if (!rafId) {
         rafId = requestAnimationFrame(render);
@@ -2328,11 +2329,18 @@ export default function IllustratedHexAtlas({
     scheduleRenderRef.current = requestFrame;
     const render = () => {
       const frameStart = performance.now();
+      const dt = lastFrameTs > 0 ? Math.min(0.25, Math.max(0.008, (frameStart - lastFrameTs) / 1000)) : 1 / 60;
+      lastFrameTs = frameStart;
       const cam = camRef.current;
       const {vw, vh, dpr} = viewportRef.current;
-      cam.x += (cam.tx - cam.x) * 0.12;
-      cam.y += (cam.ty - cam.y) * 0.12;
-      cam.zoom += (cam.tz - cam.zoom) * 0.12;
+      const reducedMotion = Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
+      const lerp = reducedMotion ? 1 : 1 - Math.exp(-7.8 * dt);
+      cam.x += (cam.tx - cam.x) * lerp;
+      cam.y += (cam.ty - cam.y) * lerp;
+      cam.zoom += (cam.tz - cam.zoom) * lerp;
+      if (Math.abs(cam.tx - cam.x) <= 0.35) cam.x = cam.tx;
+      if (Math.abs(cam.ty - cam.y) <= 0.35) cam.y = cam.ty;
+      if (Math.abs(cam.tz - cam.zoom) <= 0.002) cam.zoom = cam.tz;
 
       const eraId = activeEraRef.current;
       const layerId = activeLayerRef.current;
@@ -3300,11 +3308,13 @@ export default function IllustratedHexAtlas({
 
       rafId = 0;
       const cameraMoving =
-        Math.abs(cam.tx - cam.x) > 0.08 ||
-        Math.abs(cam.ty - cam.y) > 0.08 ||
-        Math.abs(cam.tz - cam.zoom) > 0.0005;
+        Math.abs(cam.tx - cam.x) > 0.35 ||
+        Math.abs(cam.ty - cam.y) > 0.35 ||
+        Math.abs(cam.tz - cam.zoom) > 0.002;
       if (cameraMoving || Boolean(activeBeatRef.current) || Boolean(activeWorldlineRef.current)) {
         requestFrame();
+      } else {
+        lastFrameTs = 0;
       }
     };
 
