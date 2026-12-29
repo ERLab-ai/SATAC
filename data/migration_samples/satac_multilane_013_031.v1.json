@@ -1,0 +1,607 @@
+{
+  "anchor_note": "علامات الخريطة معالم عامة للسياق وليست مواضع أخذ العينات أو محطات القياس أو مباني المنشآت أو الأسواق.",
+  "articles": [
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "rock",
+        "category": "جيولوجيا المكاشف",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_eastern_dam_lidam_miocene_section",
+        "keywords": "مكاشف تكوين الدام عند اللدام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وبلغ سمك الجزء المدروس نحو 15 إلى 26.3 مترًا، وشمل طبقات طينية ورملية وجيرية. ولم يظهر في موقع الدراسة سوى الجزء الأوسط من التكوين. تشير علامة الخريطة إلى المنطقة الشرقية، لا إلى موقع المكاشف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_eastern_dam_lidam_miocene_section_ref"
+        ],
+        "subtitle": "جيولوجيا المكاشف",
+        "summary": "درست ورقة منشورة عام 2021م مكاشف تكوين الدام من الميوسين المبكر قرب جرف اللدام في المنطقة الشرقية.",
+        "title": "مكاشف تكوين الدام عند اللدام"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "rock",
+        "category": "جيومورفولوجيا الرمال",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_eastern_sentinel_sand_surface_changes",
+        "keywords": "الشرقية: تتبّع تغير سطح الرمال بالرادار",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "ورصدت ارتفاعًا موضعيًا لسطح الأرض بلغ نحو أربعة سنتيمترات في السنة في بعض المواقع الشمالية المدروسة، وربطته بتراكم الرمال الذي يتوافق مع اتجاه الرياح الشمالية الغربية. هذا تقدير للتغير الرأسي في تلك المواقع، وليس سرعة زحف الكثبان أفقيًا. تشير علامة الخريطة إلى المنطقة لا إلى موضع القياس.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_eastern_sentinel_sand_surface_changes_ref"
+        ],
+        "subtitle": "جيومورفولوجيا الرمال",
+        "summary": "حللت دراسة للمنطقة الشرقية 213 صورة رادارية من سنتينل-1 التُقطت بين 2016 و2023م.",
+        "title": "الشرقية: تتبّع تغير سطح الرمال بالرادار"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "rock",
+        "category": "أحافير الأوردوفيشي",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_qassim_hanadir_trilobite_diversity",
+        "keywords": "الحنادر: عينات وسّعت قائمة ثلاثيات الفصوص",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim",
+          "hanadir_microfossils"
+        ],
+        "sections": [
+          {
+            "text": "ووصفا نوعًا جديدًا باسم نينغكيانوليثوس حناديرينسيس، وأشارا إلى وجود أحافير أخرى منها ذراعيات الأرجل وذوات المصراعين. تشير علامة الخريطة إلى منطقة القصيم، لا إلى مواضع جمع الأحافير.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_qassim_hanadir_trilobite_diversity_ref"
+        ],
+        "subtitle": "أحافير الأوردوفيشي",
+        "summary": "أظهرت عينات درسها باحثان ونشرا وصفها عام 1985م تنوعًا أكبر لثلاثيات الفصوص في صخور الحنادر مما كان معروفًا من قبل.",
+        "title": "الحنادر: عينات وسّعت قائمة ثلاثيات الفصوص"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "rock",
+        "category": "أحافير الأوردوفيشي",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_qassim_hanadirella_problematic_fossil",
+        "keywords": "القصيم: أحفورة هناديريلا أصغر من مليمتر",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim",
+          "hanadir_microfossils"
+        ],
+        "sections": [
+          {
+            "text": "يقل قطرها عن مليمتر واحد، وهي بيضوية ومقسّمة ويشبه شكلها القبعة. رجّح الباحث صلةً بمفصليات الأرجل، لكنه لم يحسم التصنيف. تشير علامة الخريطة إلى منطقة القصيم، لا إلى موقع جمع العينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_qassim_hanadirella_problematic_fossil_ref"
+        ],
+        "subtitle": "أحافير الأوردوفيشي",
+        "summary": "وصف بحث نُشر في المجلد المؤرّخ بعام 1985م أحفورة هناديريلا من صخور الحنادر في القصيم.",
+        "title": "القصيم: أحفورة هناديريلا أصغر من مليمتر"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "جيومورفولوجيا الأودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_riyadh_dawasir_sulayil_buried_channels_radar",
+        "keywords": "كيف كشف الرادار مجاري قديمة قرب وادي الدواسر والسليل؟",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وأظهرت صور الرادار آثار مجارٍ قديمة لروافد تحت غطاء رملي، بينما كانت هذه الآثار بالكاد تظهر في الصور البصرية المحسّنة. تكشف المقارنة شكل المجاري القديمة، ولا تثبت أنها تنقل المياه الآن. تشير علامة الخريطة إلى منطقة الرياض، لا إلى موقع رافد بعينه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_riyadh_dawasir_sulayil_buried_channels_radar_ref"
+        ],
+        "subtitle": "جيومورفولوجيا الأودية",
+        "summary": "قارن باحثون في دراسة منشورة عام 2020م صور الرادار بصور لاندسات البصرية قرب وادي الدواسر والسليل.",
+        "title": "كيف كشف الرادار مجاري قديمة قرب وادي الدواسر والسليل؟"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ المؤسسات الثقافية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_historic_crafts_company_memorandum",
+        "keywords": "اتفاق لدعم الصناعات الحرفية في جدة التاريخية",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وربط الإعلان المذكرة بفتح فرص اقتصادية للحرفيين وتمكين روّاد الأعمال في جدة التاريخية. يثبت ذلك توقيع مذكرة التعاون والغاية المعلنة منها، لا عدد المشاريع التي نُفّذت أو أثرها المالي. وتشير الخريطة إلى جدة التاريخية بوصفها نطاق المبادرة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_historic_crafts_company_memorandum_ref"
+        ],
+        "subtitle": "تاريخ المؤسسات الثقافية",
+        "summary": "أعلن برنامج جدة التاريخية التابع لوزارة الثقافة توقيع مذكرة تفاهم مع شركة حرف السعودية لدعم الصناعات الحرفية.",
+        "title": "اتفاق لدعم الصناعات الحرفية في جدة التاريخية"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ تعليم الفلك",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_kau_astronomy_teaching_1396",
+        "keywords": "بدايات تدريس الفلك في جامعة الملك عبدالعزيز",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتشير الجامعة إلى إتاحة دراسة الفلك في البكالوريوس كتخصص مستقل في الخطة أو كتخصص فرعي. ويؤرخ هذا السجل لبدء الشعبة التعليمية، لا لافتتاح قبة فلكية أو مرصد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_kau_astronomy_teaching_1396_ref"
+        ],
+        "subtitle": "تاريخ تعليم الفلك",
+        "summary": "بدأ تدريس الفلك في جامعة الملك عبدالعزيز في الفصل الدراسي الثاني من عام 1396هـ كشعبة داخل قسم الفيزياء.",
+        "title": "بدايات تدريس الفلك في جامعة الملك عبدالعزيز"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الحرف التقليدية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_zawiya97_handcraft_demonstrations",
+        "keywords": "من إعداد الخامة إلى التشطيب في زاوية 97 بجدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وشملت التجارب زخرفة الخشب وصناعة الصابون والعطور وتنفيذ الفسيفساء. وركّزت العروض على متابعة مراحل العمل من تجهيز المادة وتشكيلها إلى إتمام التفاصيل، بدل الاكتفاء بمشاهدة المنتج الجاهز. لا يؤرّخ التقرير لبداية هذه الحرف في جدة، وتشير الخريطة إلى سياق الحي التاريخي لا إلى عنوان المعرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_zawiya97_handcraft_demonstrations_ref"
+        ],
+        "subtitle": "الحرف التقليدية",
+        "summary": "تابعت وكالة الأنباء السعودية تجارب حرفية في زاوية 97 بجدة التاريخية، قرب بيت نصيف.",
+        "title": "من إعداد الخامة إلى التشطيب في زاوية 97 بجدة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "الحرف التقليدية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_madinah_liwan_craft_demonstrations",
+        "keywords": "عروض الحرف اليدوية في ليوان المدينة المنورة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وسأل الزوار عن مكونات الأزياء القديمة وطرق صناعة الخصف وحياكة السدو ونسج الصوف الذي تصنع منه المفارش والسجاد. توثّق التغطية لقاءً مباشرًا بين ممارسي الحرف والزوار، ولا تحدد بداية أي حرفة في المدينة. تشير الخريطة إلى سياق المدينة المنورة، لا إلى مقر ورشة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_liwan_craft_demonstrations_ref"
+        ],
+        "subtitle": "الحرف التقليدية",
+        "summary": "تابعت وكالة الأنباء السعودية عروضًا قدّمها حرفيون في فعالية الليوان التي نظمتها وزارة الثقافة بالمدينة المنورة.",
+        "title": "عروض الحرف اليدوية في ليوان المدينة المنورة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ المكتبات الجامعية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_madinah_taibah_library_automation_1424",
+        "keywords": "نشأة إدارة مكتبات جامعة طيبة والفهرسة الآلية",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وبدأت الإدارة منذ تأسيسها تجهيز المكتبات للعمل بالفهرسة الآلية، وتذكر الجامعة أنها استعانت في السنة نفسها بخبير في الفهرسة الآلية لتدريب العاملين. ويصف السجل إطلاق هذا العمل ونقل الخبرة، لا موعد اكتمال تحويل جميع الفهارس إلى صيغة رقمية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_taibah_library_automation_1424_ref"
+        ],
+        "subtitle": "تاريخ المكتبات الجامعية",
+        "summary": "أُنشئت إدارة شؤون المكتبات بجامعة طيبة مع نشأة الجامعة في المدينة المنورة عام 1424هـ.",
+        "title": "نشأة إدارة مكتبات جامعة طيبة والفهرسة الآلية"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم الطبي والبحث",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_kfshrc_academic_research_affairs_1983",
+        "keywords": "تأسيس الشؤون الأكاديمية والبحثية في مستشفى الملك فيصل التخصصي",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويذكر في السنة نفسها تأسيس برنامج ابتعاث للأطباء وإرسال عدد من الأطباء المؤهلين إلى الخارج للتدريب. ويخص تاريخ 1983 هاتين الخطوتين في تنظيم النشاط الأكاديمي والتدريب، لا تاريخ افتتاح المستشفى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_kfshrc_academic_research_affairs_1983_ref"
+        ],
+        "subtitle": "تاريخ التعليم الطبي والبحث",
+        "summary": "يضع السجل التاريخي لمستشفى الملك فيصل التخصصي تأسيس الشؤون الأكاديمية والبحثية في عام 1983م.",
+        "title": "تأسيس الشؤون الأكاديمية والبحثية في مستشفى الملك فيصل التخصصي"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ أدوات التعليم الفلكي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_ksu_astronomy_unit_instruments",
+        "keywords": "القبة السماوية والمراصد في وحدة الفلك بجامعة الملك سعود",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وذكر الدليل أن للوحدة مرصدين، أحدهما يحوي تلسكوبًا بقطر خمسة عشر سنتيمترًا والآخر تلسكوبًا بقطر خمسين سنتيمترًا. يبيّن الدليل الفرق بين قبة لشرح الظواهر ومراصد لمشاهدتها، ولا يؤرّخ لافتتاح القبة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_ksu_astronomy_unit_instruments_ref"
+        ],
+        "subtitle": "تاريخ أدوات التعليم الفلكي",
+        "summary": "وصف دليل قسم الفيزياء والفلك بجامعة الملك سعود قبة تعليمية صغيرة تتسع لنحو عشرة إلى خمسة عشر متفرجًا، وتستقبل زيارات من مدارس في مدن المملكة، وخصوصًا مدارس منطقة الرياض وضواحيها.",
+        "title": "القبة السماوية والمراصد في وحدة الفلك بجامعة الملك سعود"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ المتاحف العلمية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_ksu_zoology_museum_1390",
+        "keywords": "نشأة متحف علم الحيوان بجامعة الملك سعود",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وكانت مجموعته الأولى محدودة، واشتملت على عينات من الطيور وبعض صغار الثدييات. وتوسعت المجموعة لاحقًا بعينات جمعها منسوبو القسم خلال رحلات ميدانية وبعينات قدّمها أفراد من الجامعة والمجتمع. يوضح هذا السجل كيف نما المتحف من مجموعة تعليمية صغيرة إلى مجموعة تغذّيها مصادر متعددة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_ksu_zoology_museum_1390_ref"
+        ],
+        "subtitle": "تاريخ المتاحف العلمية",
+        "summary": "تأسس متحف علم الحيوان بكلية العلوم في جامعة الملك سعود في شوال 1390هـ، بحسب سجل الكلية.",
+        "title": "نشأة متحف علم الحيوان بجامعة الملك سعود"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "globe",
+        "category": "الحياة الفطرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_al_baha_sarah_tihama_insect_turnover_2013",
+        "keywords": "اختلاف حشرات السراة وتهامة في الباحة",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "وسجّل في السراة 465 نوعًا، منها 408 لم يسجلها في تهامة، وفي تهامة 174 نوعًا، منها 117 لم يسجلها في السراة. ويصف هذا الفرق ما وثّقه المسح في القطاعين، ولا يعني أن الأنواع غير المسجّلة غائبة عنهما.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_al_baha_sarah_tihama_insect_turnover_2013_ref"
+        ],
+        "subtitle": "الحياة الفطرية",
+        "summary": "قارن مسح منشور عام 2013 بين حشرات السراة وتهامة في منطقة الباحة.",
+        "title": "اختلاف حشرات السراة وتهامة في الباحة"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "globe",
+        "category": "الحياة الفطرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_al_baha_shada_fly_biogeography_2016",
+        "keywords": "الصلات الجغرافية لذباب جبل شدا الأعلى",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "وقدّر الباحثون أن 46٪ من الأنواع المسجّلة ذات صلة بالإقليم الإفريقي المداري، مقابل 23.5٪ بالإقليم القطبي القديم. وتخص النسب قائمة الدراسة، لا جميع حشرات المنطقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_al_baha_shada_fly_biogeography_2016_ref"
+        ],
+        "subtitle": "الحياة الفطرية",
+        "summary": "سجّلت دراسة منشورة عام 2016 في محمية جبل شدا الأعلى بالباحة 119 سجلًا تصنيفيًا لثنائيات الأجنحة من 30 فصيلة، ولم يُعرّف بعضُها إلا إلى مستوى الجنس.",
+        "title": "الصلات الجغرافية لذباب جبل شدا الأعلى"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "dune",
+        "category": "الحياة الفطرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_farasan_beetles_dune_limestone_habitats",
+        "keywords": "خنافس الكثبان والمناطق الجيرية في فرسان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وفي الموائل التي شملها المسح، ظهر 92 نوعًا في مناطق الكثبان وحدها، و20 في المناطق الجيرية المرتبطة بمناطق رملية وحدها، بينما سُجّل 16 نوعًا في جميع الموائل المدروسة. وتصف الأعداد نتائج المسح، لا الحدود النهائية لانتشار كل نوع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_farasan_beetles_dune_limestone_habitats_ref"
+        ],
+        "subtitle": "الحياة الفطرية",
+        "summary": "سجّل مسح منشور عام 2020 في أرخبيل فرسان 179 نوعًا من الخنافس.",
+        "title": "خنافس الكثبان والمناطق الجيرية في فرسان"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الحياة الفطرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_saudi_carrion_beetle_dna_2018",
+        "keywords": "بصمات وراثية لخنافس الجيف في ثلاث مدن سعودية",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh",
+          "region_jazan",
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وحدّد الباحثون تسعة أنواع إجمالًا باستخدام مقطع من جين ميتوكوندري، وسجلوا ستة أنواع في عينة الرياض وخمسة في كل من عينتي جازان وعرعر. وتصف الأعداد تلك العينات، لا مجموع الأنواع في المدن الثلاث.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_saudi_carrion_beetle_dna_2018_ref"
+        ],
+        "subtitle": "الحياة الفطرية",
+        "summary": "حللت دراسة منشورة عام 2018 عيّنات من 819 خنفساء بالغة من الرياض وجازان وعرعر، جُمعت من جيف أغنام في مرحلة الجفاف.",
+        "title": "بصمات وراثية لخنافس الجيف في ثلاث مدن سعودية"
+      }
+    }
+  ],
+  "collection": "دراسات البيئات السعودية وتاريخها المحلي",
+  "sources": {
+    "geo_eastern_dam_lidam_miocene_section_ref": [
+      "Springer: الدراسة الطبقية لمكاشف الدام",
+      "https://link.springer.com/article/10.1007/s13202-021-01181-7"
+    ],
+    "geo_eastern_sentinel_sand_surface_changes_ref": [
+      "Geomatics: قياس تغيرات سطح الرمال بسنتينل-1",
+      "https://www.mdpi.com/2673-7418/6/2/38"
+    ],
+    "geo_qassim_hanadir_trilobite_diversity_ref": [
+      "Palaeontology: دراسة أحافير ثلاثيات الفصوص في الحنادر",
+      "https://palass.circle-interactive.co.uk/product/970"
+    ],
+    "geo_qassim_hanadirella_problematic_fossil_ref": [
+      "Naturalis: الوصف الأصلي لأحفورة هناديريلا",
+      "https://repository.naturalis.nl/pub/317413"
+    ],
+    "geo_riyadh_dawasir_sulayil_buried_channels_radar_ref": [
+      "Water: رصد معالم التصريف القديمة بالاستشعار عن بعد",
+      "https://www.mdpi.com/2073-4441/12/2/417"
+    ],
+    "hist_jeddah_historic_crafts_company_memorandum_ref": [
+      "وكالة الأنباء السعودية، برنامج جدة التاريخية يوقّع مذكرة تفاهم مع شركة حرف السعودية لدعم الصناعات الحرفية",
+      "https://www.spa.gov.sa/N2269672"
+    ],
+    "hist_jeddah_kau_astronomy_teaching_1396_ref": [
+      "جامعة الملك عبدالعزيز، قسم علوم الفلك والفضاء، نبذة عن البدايات",
+      "https://www.kau.edu.sa/faculty/ar/science/page/astronomy-and-space-department"
+    ],
+    "hist_jeddah_zawiya97_handcraft_demonstrations_ref": [
+      "وكالة الأنباء السعودية، زاوية 97 تبرز مراحل صناعة المنتجات اليدوية في جدة التاريخية",
+      "https://www.spa.gov.sa/N2705194"
+    ],
+    "hist_madinah_liwan_craft_demonstrations_ref": [
+      "وكالة الأنباء السعودية، حرفيون ينقلون لمرتادي ليوان المدينة المنورة تجاربهم في الصناعات والحرف اليدوية",
+      "https://www.spa.gov.sa/w1858826"
+    ],
+    "hist_madinah_taibah_library_automation_1424_ref": [
+      "جامعة طيبة، نبذة الإدارة العامة لشؤون المكتبات، النشأة والفهرسة الآلية",
+      "https://www.taibahu.edu.sa/general-administration-of-library-affairs/the-administration/about"
+    ],
+    "hist_riyadh_kfshrc_academic_research_affairs_1983_ref": [
+      "مستشفى الملك فيصل التخصصي ومركز الأبحاث، الخط الزمني، قسم عام 1983",
+      "https://www.kfshrc.edu.sa/en/faqs/journey-of-excellence"
+    ],
+    "hist_riyadh_ksu_astronomy_unit_instruments_ref": [
+      "جامعة الملك سعود، دليل قسم الفيزياء والفلك، القبة السماوية والمراصد",
+      "https://set.ksu.edu.sa/sites/sciences.ksu.edu.sa/files/imce_images/dlyl_qsm_lfyzy_wlflk.pdf#page=9"
+    ],
+    "hist_riyadh_ksu_zoology_museum_1390_ref": [
+      "جامعة الملك سعود، متحف علم الحيوان، النشأة وتكوين المجموعة",
+      "https://sciences.ksu.edu.sa/ar/node/14412"
+    ],
+    "nat_al_baha_sarah_tihama_insect_turnover_2013_ref": [
+      "ZooKeys، المسح الأولي لحشرات الباحة (2013)",
+      "https://zookeys.pensoft.net/article_preview.php?id=3722"
+    ],
+    "nat_al_baha_shada_fly_biogeography_2016_ref": [
+      "ZooKeys، مسح ثنائيات الأجنحة في جبل شدا الأعلى (2016)",
+      "https://zookeys.pensoft.net/article_preview.php?id=9905"
+    ],
+    "nat_farasan_beetles_dune_limestone_habitats_ref": [
+      "ZooKeys، المسح الأول لخنافس أرخبيل فرسان (2020)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7442752/"
+    ],
+    "nat_saudi_carrion_beetle_dna_2018_ref": [
+      "Journal of Medical Entomology، الدراسة الأصلية (2018)",
+      "https://pubmed.ncbi.nlm.nih.gov/30020505/"
+    ]
+  }
+}

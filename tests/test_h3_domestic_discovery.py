@@ -34,14 +34,15 @@ class DomesticDiscoveryTests(unittest.TestCase):
     def test_active_cycle_does_not_repeat_recorded_seed_queries(self):
         r=next_cycle()
         self.assertEqual(r,active_report())
-        self.assertEqual([p["seed_id"] for p in r["selected"]],
-            ["kufa-pilgrimage","san-francisco-diplomacy"])
-        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade","asir-juniper-change","shamal-weather","shield-earth-history","wajid-palaeolandscape","habawnah-watercourses","jazan-tectonics","qassim-rock-units","falah-education","hejaz-manuscripts","wolf-fauna","falconry-living-heritage","sadu-crafts","baljurashi-settlement","census-population","hejaz-migration","khawlani-agriculture","tabuk-landforms","wajh-maritime"})
+        self.assertEqual([p["seed_id"] for p in r["selected"]],["saudi-freshwater-fish-distribution"])
+        self.assertEqual(r["recorded_external_runs"],2)
+        self.assertEqual(r["recorded_external_query_texts"],2)
+        self.assertEqual({p["seed_id"] for p in r["recorded_topic_queries"]},{"rabigh-coasts","tayma-palaeoclimate","ahsa-water","jeddah-architecture","rabadhah-archaeology","lunayyir-volcanism","tuwaiq-fossils","farasan-habitats","saffaqah-archaeology","dadan-scripts","najran-archaeology","raydah-flora","saq-groundwater","mahd-minerals","duma-archaeology","salwa-polities","rail-infrastructure","arar-urban-development","rijal-architecture","kharj-water","thaj-trade","asir-juniper-change","shamal-weather","shield-earth-history","wajid-palaeolandscape","habawnah-watercourses","jazan-tectonics","qassim-rock-units","falah-education","hejaz-manuscripts","wolf-fauna","falconry-living-heritage","sadu-crafts","baljurashi-settlement","census-population","hejaz-migration","khawlani-agriculture","tabuk-landforms","wajh-maritime","kufa-pilgrimage","san-francisco-diplomacy","yamama-asha-work","najran-abraha-attestations","north-arabia-jazm-writing","dadan-palm-archaeobotany"})
         self.assertTrue(all(p["local_coverage"]["status"]=="not_explored" for p in r["recorded_topic_queries"]))
-        self.assertEqual(r["recorded_domestic_runs"],39)
+        self.assertEqual(r["recorded_domestic_runs"],43)
         self.assertEqual(len(r["budget_deferred"]),0)
-        self.assertEqual([p["seed_id"] for p in r["selected"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
-        self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),41)
+        self.assertEqual([p["seed_id"] for p in r["recorded_topic_queries"][-2:]],["kufa-pilgrimage","san-francisco-diplomacy"])
+        self.assertEqual(len(r["selected"])+len(r["budget_deferred"])+len(r["recorded_topic_queries"]),46)
         self.assertEqual(r["new_searches_executed"],0)
         self.assertEqual(next_cycle(limit=2)["selected"],r["selected"][:2])
         self.assertEqual([p["seed_id"] for p in next_cycle(resolution=15)["selected"]],
@@ -189,7 +190,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
         path=policy_for_blob("5b28dedaa8d6636fb75fe839556f92bb599e3a00")
         with patch("pipelines.h3_domestic_discovery.active_policy_path",return_value=path):
             queue=next_cycle()
-            self.assertEqual([x["scope"] for x in queue["selected"]],["regional","global"])
+            self.assertEqual(queue["selected"],[])
             self.assertEqual(queue["budget_deferred"],[])
             self.assertEqual(next_cycle(limit=1)["budget_deferred"],queue["selected"][1:])
 
@@ -323,7 +324,7 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(r["local_tasks_completed"],0)
 
     def test_thirteenth_batch_completes_v3_domestic_sample(self):
-        r=history()
+        r=history(paths=MANIFESTS[:13])
         self.assertEqual(r["recorded_runs"],39)
         self.assertEqual(r["distinct_query_texts"],62)
         self.assertEqual(len(r["batches"]),13)
@@ -346,5 +347,65 @@ class DomesticDiscoveryTests(unittest.TestCase):
         self.assertEqual(r["canonical_writes"],0)
         self.assertEqual(r["local_tasks_completed"],0)
         queue=next_cycle()
-        self.assertEqual([x["scope"] for x in queue["selected"]],["regional","global"])
+        self.assertEqual([p["seed_id"] for p in queue["selected"]],["saudi-freshwater-fish-distribution"])
         self.assertEqual(queue["budget_deferred"],[])
+
+    def test_v4_literary_epigraphic_batch(self):
+        r=history(paths=MANIFESTS[:14])
+        old=history(paths=MANIFESTS[:13])
+        self.assertEqual(r["results"][:39],old["results"])
+        self.assertEqual((r["recorded_runs"],len(r["batches"]),len(r["policy_blobs"])),(42,14,4))
+        rows=r["results"][39:]
+        self.assertEqual([x["target_article"] for x in rows],["hajr_yamama","region_najran","early_arabic_writing"])
+        self.assertEqual([x["new_source_count"] for x in rows],[3,2,3])
+        self.assertTrue(all(x["sections_after"]==5 and x["publication_decision"] is None and x["local_coverage"]["status"]=="not_explored" for x in rows))
+        self.assertEqual(r["canonical_writes"],0)
+
+    def test_d24_dadan_new_scope_is_not_research_or_local_presence(self):
+        from pipelines.h3_scoped_growth import authorize, report as scope_report
+        r=scope_report(limit=24)
+        p=next(p for p in r["selected"]+r["budget_deferred"] if p["seed_id"]=="dadan-palm-archaeobotany")
+        self.assertEqual(p["anchor_article_id"],"dadan_early_date_palms")
+        self.assertEqual(p["plan"]["definition_id"],"agriculture")
+        self.assertEqual(p["scope"],"domestic")
+        self.assertEqual(p["path"],[])
+        self.assertEqual(p["plan"]["coverage"]["status"],"not_explored")
+        self.assertFalse(p["executed"])
+        self.assertFalse(p["local_presence_asserted"])
+        self.assertFalse(p["temporal_extent_asserted"])
+        self.assertIsNone(p["publication_decision"])
+        self.assertEqual(authorize(p),p["scope_authorization_id"])
+        self.assertEqual(r["new_searches_executed"],0)
+
+    def test_d24_dadan_recorded_research_reuses_existing_source(self):
+        old=history(paths=MANIFESTS[:14])
+        r=history()
+        self.assertEqual(r["results"][:42],old["results"])
+        self.assertEqual((r["recorded_runs"],len(r["batches"]),len(r["policy_blobs"])),(43,15,5))
+        result=r["results"][-1]
+        self.assertEqual(result["target_article"],"dadan_early_date_palms")
+        self.assertEqual(result["source_bibliography_keys"]["excavation"],"dadan")
+        self.assertEqual(result["new_source_count"],1)
+        self.assertEqual((result["sections_before"],result["sections_after"]),(3,5))
+        self.assertIn("1215 و1015 ق.م.",result["article_preview"]["sections"][-1]["text"])
+        self.assertEqual(result["local_coverage"]["status"],"not_explored")
+        self.assertEqual(result["regional_coverage"]["status"],"partial")
+        self.assertIsNone(result["publication_decision"])
+        self.assertEqual(r["canonical_writes"],0)
+        self.assertNotIn("dadan-palm-archaeobotany",[p["seed_id"] for p in next_cycle()["selected"]])
+
+    def test_d25_freshwater_fish_scope_does_not_assert_presence(self):
+        from pipelines.h3_scoped_growth import authorize
+        r=next_cycle()
+        p,=r["selected"]
+        self.assertEqual(p["anchor_article_id"],"saudi_freshwater_fish")
+        self.assertEqual(p["plan"]["definition_id"],"fauna")
+        self.assertEqual(p["scope"],"domestic")
+        self.assertEqual(p["path"],[])
+        self.assertEqual(p["plan"]["coverage"]["status"],"not_explored")
+        self.assertFalse(p["executed"])
+        self.assertFalse(p["local_presence_asserted"])
+        self.assertFalse(p["temporal_extent_asserted"])
+        self.assertIsNone(p["publication_decision"])
+        self.assertEqual(authorize(p),p["scope_authorization_id"])
+        self.assertEqual(r["new_searches_executed"],0)

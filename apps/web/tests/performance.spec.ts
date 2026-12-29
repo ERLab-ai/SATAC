@@ -8,7 +8,7 @@ test('record atlas load and cell panel performance baseline',async({browser})=>{
   try{
    const page=await context.newPage();
    const start=Date.now();
-   await page.goto('/');
+   await page.goto('/?view=gis');
    await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
    const mapReady=Date.now()-start;
    await expect(page.getByTestId('feature-count')).toHaveText('3 مواضع');

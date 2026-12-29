@@ -1,0 +1,49 @@
+name: Discovery-first S1 prototype
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/prototypes/discovery-first-s1.html'
+      - 'docs/prototypes/discovery-phenomenon-d11g.*'
+      - 'apps/web/tests/discovery-d11g-check.mjs'
+      - 'pipelines/census_measurement_candidate.py'
+      - 'pipelines/census_editorial_review.py'
+      - 'pipelines/article_catalog.py'
+      - 'data/migration_samples/contemporary_saudi.v1.json'
+      - 'tests/test_census_editorial_review.py'
+      - 'pipelines/measurement_candidate.py'
+      - 'pipelines/census_transformation_review.py'
+      - 'data/discovery/transformation-census-1974-1992.v1.json'
+      - 'data/discovery/h3-domestic-baljurashi-census-hejaz.v1.json'
+      - 'data/discovery/satac-scope-*.json'
+      - 'data/migration_samples/foundation_knowledge.v1.json'
+      - 'ontology/knowledge_definitions.v1.json'
+      - 'apps/web/tests/discovery-s1-check.mjs'
+      - 'data/migration_samples/heritage_connections.v1.json'
+      - 'data/migration_samples/landscape_prehistory.v1.json'
+      - 'data/migration_samples/late_antiquity_early_islam.v1.json'
+      - '.github/workflows/discovery-s1-prototype.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prototype:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/discovery-s1-check.mjs
+      - run: node tests/discovery-d11g-check.mjs

@@ -1,0 +1,2143 @@
+{
+  "anchor_note": "علامات الخريطة للسياق العام، لا لمواقع أخذ العينات أو مباني المنشآت.",
+  "articles": [
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "rock",
+        "category": "المظاهر الصخرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_aseer_bishah_white_sayirah_quartz_landmark",
+        "keywords": "المرو الأبيض في جبل صايرة ببيشة",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "ويصف التقرير كتلته بأنها تضم أحجار المرو، ولا يقدم تعيينًا مخبريًا لعمر الصخور.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_aseer_bishah_white_sayirah_quartz_landmark_ref"
+        ],
+        "subtitle": "المظاهر الصخرية",
+        "summary": "يُعرف جبل صايرة في بيشة بلونه الأبيض، وتسمّيه التغطية الميدانية الجبل الجليدي على سبيل التشبيه.",
+        "title": "المرو الأبيض في جبل صايرة ببيشة"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "oasis",
+        "category": "الجريان السطحي في الجبال",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_baha_jadar_rain_waterfalls",
+        "keywords": "شلالات المطر في نطاق جدر بالباحة",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "وتتدفق مياهها في موسم الأمطار من الجبال والصدوع الصخرية المحيطة، ولا يثبت الوصف تدفقها طوال العام.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_baha_jadar_rain_waterfalls_ref"
+        ],
+        "subtitle": "الجريان السطحي في الجبال",
+        "summary": "يرصد تقرير ميداني شلالات طبيعية في نطاق متنزه جدر بمحافظة بني حسن في الباحة.",
+        "title": "شلالات المطر في نطاق جدر بالباحة"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "oasis",
+        "category": "جغرافية الأودية الجبلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jazan_addayer_jinniyah_valley_terraces",
+        "keywords": "المدرجات على سفوح وادي الجنيّة بالداير",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وتوثّق التغطية الميدانية وجود مزارع للبن السعودي والمانجو في الوادي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jazan_addayer_jinniyah_valley_terraces_ref"
+        ],
+        "subtitle": "جغرافية الأودية الجبلية",
+        "summary": "تتوزع في وادي الجنيّة بمحافظة الداير في جازان مدرجات زراعية وقرى جبلية وسط غطاء نباتي يظهر اخضراره بعد الأمطار.",
+        "title": "المدرجات على سفوح وادي الجنيّة بالداير"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "rock",
+        "category": "التضاريس البركانية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jazan_alrayth_black_mountain_volcanic_appearance",
+        "keywords": "المظهر الصخري الداكن للجبل الأسود في الريث",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "ويعزو التقرير الميداني مظهره الداكن إلى صخوره البركانية، من غير أن يحدد عمرها أو نوعها المعدني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jazan_alrayth_black_mountain_volcanic_appearance_ref"
+        ],
+        "subtitle": "التضاريس البركانية",
+        "summary": "يقع الجبل الأسود في نطاق جبال تهامة الجنوبية بمحافظة الريث في منطقة جازان.",
+        "title": "المظهر الصخري الداكن للجبل الأسود في الريث"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "oasis",
+        "category": "جغرافية الأودية الجبلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jazan_shahdan_rock_pools",
+        "keywords": "البرك الصخرية الطبيعية في وادي شهدان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "ويصف الرصد الميداني بركًا طبيعية تتجمع فيها المياه قرب منحدر مجرى الوادي الرئيس.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jazan_shahdan_rock_pools_ref"
+        ],
+        "subtitle": "جغرافية الأودية الجبلية",
+        "summary": "ينحدر وادي شهدان من أعالي جبال هروب في منطقة جازان ويمر بالقرب من جبال المكحلات.",
+        "title": "البرك الصخرية الطبيعية في وادي شهدان"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "rock",
+        "category": "المظاهر الصخرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_madinah_sela_gabbro_foundation",
+        "keywords": "قاعدة الجابرو في جبل سلع بالمدينة المنورة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "ويصف تقرير عن جيولوجية المنطقة قاعدته بأنها من صخر الجابرو الصلب الذي يتدرج لونه من الرمادي الداكن إلى الأسود.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_madinah_sela_gabbro_foundation_ref"
+        ],
+        "subtitle": "المظاهر الصخرية",
+        "summary": "يقع جبل سلع شمال غربي المسجد النبوي في المدينة المنورة.",
+        "title": "قاعدة الجابرو في جبل سلع بالمدينة المنورة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "rock",
+        "category": "التضاريس الصخرية والرملية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_makkah_moon_mountain_dark_rock_white_sand",
+        "keywords": "الصخور الداكنة والرمال الفاتحة عند جبل القمر",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وينسب التقرير الميداني اسم الجبل إلى تشبيه هذا التباين وتنوع التضاريس ببعض ملامح سطح القمر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_makkah_moon_mountain_dark_rock_white_sand_ref"
+        ],
+        "subtitle": "التضاريس الصخرية والرملية",
+        "summary": "يقع جبل القمر قرب عسفان، ويجاور الصخور الداكنة في محيطه رمل فاتح اللون.",
+        "title": "الصخور الداكنة والرمال الفاتحة عند جبل القمر"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "oasis",
+        "category": "جغرافية الأودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_riyadh_mushqar_tuwaiq_drainage",
+        "keywords": "مجرى وادي المشقر من طويق إلى الخفيسة",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويعبر جبال المجزّل قبل أن ينتهي إلى روضة الخفيسة عند جبال العرمة، وفق الوصف الميداني المنشور.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_riyadh_mushqar_tuwaiq_drainage_ref"
+        ],
+        "subtitle": "جغرافية الأودية",
+        "summary": "ينحدر وادي المشقر شرقًا من جبال طويق، ويمر بالمجمعة وحرمة في سدير.",
+        "title": "مجرى وادي المشقر من طويق إلى الخفيسة"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_electronic_medical_record_rollout_2024",
+        "keywords": "تدشين السجل الطبي الإلكتروني في مستشفيات ومراكز الأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "ويوثق الإعلان نطاق التدشين بين نوعين من المرافق، ولا يورد عدد السجلات التي جرى ترحيلها أو نسبة استخدامها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_electronic_medical_record_rollout_2024_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "في يناير 2024 أعلنت وزارة الصحة تدشين مشروعات السجل الطبي الإلكتروني في 11 مستشفى و62 مركزًا صحيًا بمحافظة الأحساء.",
+        "title": "تدشين السجل الطبي الإلكتروني في مستشفيات ومراكز الأحساء"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_king_faisal_obgyn_emergency_open_2021",
+        "keywords": "افتتاح طوارئ النساء والولادة في مستشفى الملك فيصل بالأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وذكر التقرير 27 سريرًا وثلاث غرف عمليات لقسم النساء والولادة، وهي تجهيزات لا تُنسب إلى قسم الطوارئ وحده.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_king_faisal_obgyn_emergency_open_2021_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "افتتح مستشفى الملك فيصل العام بالأحساء قسمًا لطوارئ النساء والولادة مطلع 2021 بسعة 14 سريرًا، وفق تقرير وزارة الصحة في يونيو.",
+        "title": "افتتاح طوارئ النساء والولادة في مستشفى الملك فيصل بالأحساء"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_arar_roads_arabia_virtual_museum_launch_2018",
+        "keywords": "إطلاق المتحف الافتراضي لروائع الآثار في عرعر",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وأتاح التطبيق استعراض القطع من زوايا متعددة، فيما أُرفق بكتاب صور يتيح فتح العروض الرقمية عبر رموز مطبوعة. وتشير العلامة إلى السياق الإقليمي، لا إلى إحداثية المبنى أو الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_arar_roads_arabia_virtual_museum_launch_2018_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أطلقت هيئة السياحة والتراث الوطني في عرعر عام 2018 نسخة افتراضية لمعرض روائع آثار المملكة بمناسبة اليوم الوطني الثامن والثمانين.",
+        "title": "إطلاق المتحف الافتراضي لروائع الآثار في عرعر"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_aseer_central_hospital_critical_care_day_surgery_2018",
+        "keywords": "تطوير العناية المركزة وجراحة اليوم الواحد بمستشفى عسير المركزي",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وتضمنت حزمة المشاريع المعلنة أيضًا تطوير البنية التحتية للمستشفى، وهي أعمال منفصلة عن تجهيز مركز القلب الذي ورد في الحزمة نفسها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_aseer_central_hospital_critical_care_day_surgery_2018_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "دُشنت في مايو 2018 أعمال تطوير في مستشفى عسير المركزي شملت إضافة 23 سريرًا للعناية المركزة وافتتاح قسم لجراحة اليوم الواحد.",
+        "title": "تطوير العناية المركزة وجراحة اليوم الواحد بمستشفى عسير المركزي"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_dareen_tarout_house_maritime_decor_2026",
+        "keywords": "زخرفة البيوت التاريخية في دارين وتاروت",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وربط التقرير هذه السمات بحرفية السكان وذائقتهم، في بيئة ارتبطت بالزراعة والغوص على اللؤلؤ وصيد السمك. وتشير العلامة إلى السياق الإقليمي، لا إلى إحداثية المبنى أو الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dareen_tarout_house_maritime_decor_2026_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "وثقت واس عام 2026 الزخارف والنقوش في البيوت التاريخية في دارين وتاروت بالمنطقة الشرقية.",
+        "title": "زخرفة البيوت التاريخية في دارين وتاروت"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jawf_alsudairy_center_sixtieth_anniversary_photo_exhibit",
+        "keywords": "المعرض المصور في ذكرى ستة عقود على مركز السديري بالجوف",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "وشمل البرنامج معرض صور عن تاريخ المركز وندوتين شارك فيهما مديرون سابقون، وتشير العلامة إلى المنطقة لا مسرح دار العلوم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jawf_alsudairy_center_sixtieth_anniversary_photo_exhibit_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "نظم مركز عبدالرحمن السديري الثقافي بالجوف احتفالًا في ديسمبر 2023 بمرور ستين عامًا على تأسيسه.",
+        "title": "المعرض المصور في ذكرى ستة عقود على مركز السديري بالجوف"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jazan_founding_day_thirty_artworks_2023",
+        "keywords": "معرض فنون جازان ليوم التأسيس عام 2023",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وضم المعرض ثلاثين لوحة لخمسة وعشرين فنانًا وفنانة حول موروث المملكة ومعالمها، وتشير العلامة إلى المنطقة لا القاعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jazan_founding_day_thirty_artworks_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أقامت جمعية الثقافة والفنون بجازان معرضًا تشكيليًا في فبراير 2023 بمناسبة يوم التأسيس.",
+        "title": "معرض فنون جازان ليوم التأسيس عام 2023"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jazan_mural_painting_workshop_plan_2023",
+        "keywords": "إعلان ورشة رسم الجداريات في فنون جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وحدد الإعلان مقهى في مدينة جيزان مقرًا للورشة دون توثيق تنفيذها، وتشير العلامة إلى المنطقة لا الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jazan_mural_painting_workshop_plan_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلن فرع جمعية الثقافة والفنون بجازان في أغسطس 2023 نيته تنظيم ورشة لرسم الجداريات ضمن برنامجه الصيفي.",
+        "title": "إعلان ورشة رسم الجداريات في فنون جازان"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jazan_nuqush_castle_heritage_winter_2023",
+        "keywords": "القلعة الدوسرية في فعاليات «نقوش» بجازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وتعرّف الزوار على سمات بنائها المربع وأبراجها الأسطوانية الأربعة، وتشير العلامة إلى المنطقة لا إحداثية القلعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jazan_nuqush_castle_heritage_winter_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أتاحت فعاليات «نقوش» في شتاء جازان عام 2023 للزوار التعرف على القلعة الدوسرية التي استُخدمت حصنًا في الماضي.",
+        "title": "القلعة الدوسرية في فعاليات «نقوش» بجازان"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_desalination_plant_museum_design_agreement_2023",
+        "keywords": "خطة تحويل محطة التحلية إلى متحف ثقافي في جدة",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "ويرصد الخبر عقد التصاميم الهندسية والمعمارية لا افتتاح المتحف، وتشير العلامة إلى المنطقة لا المحطة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_desalination_plant_museum_design_agreement_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلن مشروع وسط جدة خطة تحويل محطة تحلية المياه إلى متحف يعرض تاريخ تحلية المياه المالحة وجوانبها العلمية.",
+        "title": "خطة تحويل محطة التحلية إلى متحف ثقافي في جدة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_historic_waterfront_first_phase_disclosure_2023",
+        "keywords": "الإعلان عن المرحلة الأولى لتطوير الواجهة البحرية في جدة التاريخية",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وربط البرنامج المشروع بإعادة الصلة بين البحر والمنطقة التاريخية وإحياء الميناء، وتشير العلامة إلى المنطقة لا حدود الأعمال.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_historic_waterfront_first_phase_disclosure_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "كشف برنامج جدة التاريخية في أغسطس 2023 عن أعمال المرحلة الأولى لتطوير واجهتها البحرية.",
+        "title": "الإعلان عن المرحلة الأولى لتطوير الواجهة البحرية في جدة التاريخية"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_jamal_alrouh_exhibition_2023",
+        "keywords": "معرض «جمال الروح» للفنون التشكيلية في جدة",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتجاوز عدد الفنانين المشاركين ثلاثين، وعرضوا لوحات في الفن التشكيلي، وتشير العلامة إلى المنطقة لا مقر العرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_jamal_alrouh_exhibition_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أقيم معرض «جمال الروح» للفنون التشكيلية في جدة في أغسطس 2023.",
+        "title": "معرض «جمال الروح» للفنون التشكيلية في جدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_north_engineering_branch_independence_1434",
+        "keywords": "تحول فرع الهندسة في شمال جدة إلى كلية مستقلة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وفي 16 ربيع الأول 1434هـ صدر قرار تحويل الفرع إلى كلية مستقلة شملت أقسامًا منها العمارة والهندسة المدنية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_north_engineering_branch_independence_1434_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أُنشئ في شمال جدة فرع لكلية الهندسة بجامعة الملك عبدالعزيز بقرار مؤرخ في 15 رمضان 1431هـ.",
+        "title": "تحول فرع الهندسة في شمال جدة إلى كلية مستقلة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_tareq_abdulhakim_center_inauguration_2023",
+        "keywords": "تدشين مركز طارق عبدالحكيم بجدة التاريخية",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "واستند المركز إلى إرث الموسيقار الراحل لتوثيق جانب من التراث الموسيقي، وتشير العلامة إلى منطقة مكة المكرمة لا مبنى المركز.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_tareq_abdulhakim_center_inauguration_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "دشنت هيئة المتاحف مركز طارق عبدالحكيم بجدة التاريخية في 28 ديسمبر 2023.",
+        "title": "تدشين مركز طارق عبدالحكيم بجدة التاريخية"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_uj_software_engineering_department_1439",
+        "keywords": "تأسيس قسم هندسة البرمجيات بجامعة جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "ويربط دليل القسم إنشاءه باتساع استخدام البرمجيات في المجالات الاقتصادية والصناعية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_uj_software_engineering_department_1439_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس قسم هندسة البرمجيات في كلية علوم وهندسة الحاسب بجامعة جدة في العام 1439–1440هـ.",
+        "title": "تأسيس قسم هندسة البرمجيات بجامعة جدة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_madinah_taibah_clinical_nutrition_department_1431",
+        "keywords": "تأسيس قسم التغذية السريرية بجامعة طيبة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وخصص لتأهيل أخصائيي التغذية السريرية بالمهارات الإكلينيكية والبحثية والعملية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_taibah_clinical_nutrition_department_1431_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس قسم التغذية السريرية بكلية العلوم الطبية التطبيقية بجامعة طيبة عام 1431هـ.",
+        "title": "تأسيس قسم التغذية السريرية بجامعة طيبة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_madinah_taibah_family_community_medicine_1425",
+        "keywords": "تأسيس قسم طب الأسرة والمجتمع بجامعة طيبة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وتشمل أنشطته إعداد الطلاب للتعرف ميدانيًا على مشكلات الصحة في المجتمع ودراستها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_taibah_family_community_medicine_1425_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس قسم طب الأسرة والمجتمع بكلية الطب بجامعة طيبة عام 1425هـ.",
+        "title": "تأسيس قسم طب الأسرة والمجتمع بجامعة طيبة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_madinah_taibah_physical_therapy_department_1432",
+        "keywords": "تأسيس قسم العلاج الطبيعي بجامعة طيبة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "ويمنح بكالوريوس من 136 ساعة معتمدة تمتد على أربع سنوات دراسية تليها سنة امتياز.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_taibah_physical_therapy_department_1432_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس قسم العلاج الطبيعي في كلية علوم التأهيل الطبي بجامعة طيبة عام 1432هـ.",
+        "title": "تأسيس قسم العلاج الطبيعي بجامعة طيبة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_madinah_taibah_special_education_department_1426",
+        "keywords": "إنشاء قسم التربية الخاصة بجامعة طيبة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وجاء إنشاء القسم ضمن إعادة الهيكلة الأكاديمية التي وافق عليها مجلس التعليم العالي في 13 ربيع الأول من العام نفسه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_taibah_special_education_department_1426_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس قسم التربية الخاصة في جامعة طيبة في 18 جمادى الأولى 1426هـ.",
+        "title": "إنشاء قسم التربية الخاصة بجامعة طيبة"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_majmaah_ruasaa_mosque_najdi_1365_1370",
+        "keywords": "الطراز النجدي لمسجد الروساء بالمجمعة",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وأعلن مشروع تطوير المساجد التاريخية في مارس 2025 إدراجه ضمن المرحلة الثانية، مع خطط لتوظيف البناء بالطين والمواد الطبيعية. وتشير العلامة إلى السياق الإقليمي، لا إلى إحداثية المبنى أو الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_majmaah_ruasaa_mosque_najdi_1365_1370_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "بُني مسجد الروساء بمحافظة المجمعة بين عامي 1365 و1370هـ على الطراز النجدي.",
+        "title": "الطراز النجدي لمسجد الروساء بالمجمعة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_makkah_darah_four_maqamat_study",
+        "keywords": "دراسة المقامات الأربعة في المسجد الحرام",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتتناول الدراسة تعدد الجماعات المصلية قبل توحيد الصلاة خلف إمام واحد بأمر الملك عبدالعزيز. وتشير العلامة إلى السياق الإقليمي، لا إلى إحداثية المبنى أو الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_makkah_darah_four_maqamat_study_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أصدرت دارة الملك عبدالعزيز دراسة عن المقامات الأربعة في المسجد الحرام ودورها في الحياة العامة بين عامي 1517 و1924.",
+        "title": "دراسة المقامات الأربعة في المسجد الحرام"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_muzahimiyah_tvtc_tourism_hospitality_2021",
+        "keywords": "تأسيس كلية السياحة والفندقة التقنية في المزاحمية",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتمنح الكلية الشهادة الجامعية المتوسطة في إطار برامج التدريب التقني والمهني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_muzahimiyah_tvtc_tourism_hospitality_2021_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسست الكلية التقنية للسياحة والفندقة في المزاحمية بمنطقة الرياض عام 2021م.",
+        "title": "تأسيس كلية السياحة والفندقة التقنية في المزاحمية"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_cardiac_center_icu_expansion_1439",
+        "keywords": "إضافة أسرّة للعناية المركزة بمركز القلب في نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وذكر التقرير أن المركز يضم أربع غرف لجراحات القلب والقسطرة، وهو مرفق تخصصي منفصل في الوصف عن سعة العناية المركزة في المستشفى عمومًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_cardiac_center_icu_expansion_1439_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "وثّقت وزارة الصحة في أبريل 2018 إضافة ستة أسرّة للعناية المركزة في مركز الأمير سلطان للقلب بمستشفى الملك خالد في نجران، ليصبح إجمالي أسرّة العناية المركزة فيه 15 سريرًا.",
+        "title": "إضافة أسرّة للعناية المركزة بمركز القلب في نجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_king_khalid_oncology_center_open_2019",
+        "keywords": "افتتاح مركز الأورام في مستشفى الملك خالد بنجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "ووثّق التقرير إدخال إجراء يجمع التنظير وتوصيل العلاج الكيميائي على هيئة رذاذ مضغوط داخل التجويف البطني، ضمن خدمات المركز التخصصية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_king_khalid_oncology_center_open_2019_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "افتُتح مركز الأورام بمستشفى الملك خالد في نجران في أوائل 2019 وفق تقرير وزارة الصحة المنشور في يوليو من العام نفسه.",
+        "title": "افتتاح مركز الأورام في مستشفى الملك خالد بنجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_maternity_pediatric_endoscopy_unit_2021",
+        "keywords": "افتتاح وحدة مناظير الأطفال في مستشفى الولادة بنجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وجُهزت الوحدة للمناظير التشخيصية والعلاجية، وكان تقديمهما محليًا بدل الإحالة خارج المنطقة من أهدافها المعلنة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_maternity_pediatric_endoscopy_unit_2021_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "أفادت الشؤون الصحية بنجران في أغسطس 2021 بافتتاح وحدة المناظير في مستشفى الولادة والأطفال ضمن توسيع الخدمات التخصصية للأطفال بالمنطقة.",
+        "title": "افتتاح وحدة مناظير الأطفال في مستشفى الولادة بنجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_museums_commission_history_civilization_forum_exhibit_2023",
+        "keywords": "معروضات هيئة المتاحف من الأخدود وحِمى في ملتقى نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "واستهدف المعرض التعريف بهوية المنطقة وشرح دور المتاحف في صون التراث المادي وغير المادي، وتشير العلامة إلى المنطقة لا مقر الملتقى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_museums_commission_history_civilization_forum_exhibit_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "عرضت هيئة المتاحف مكتشفات أثرية من الأخدود وحِمى، وصفها التقرير بأنها تعود إلى ما قبل الميلاد، ضمن ملتقى «نجران تاريخ وحضارة» في فبراير 2023.",
+        "title": "معروضات هيئة المتاحف من الأخدود وحِمى في ملتقى نجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_mushabbab_mansour_collection_2015",
+        "keywords": "الأواني والمصنوعات الجلدية في مجموعة آل منصور بنجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وشملت أمثلة المقتنيات أواني تقديم الطعام وحفظ التمر والذرة، إلى جانب أدوات جلدية منها الميزب لحمل الرضيع. وتشير العلامة إلى السياق الإقليمي، لا إلى إحداثية المبنى أو الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_mushabbab_mansour_collection_2015_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "وثقت واس عام 2015 المتحف الشخصي لعبدالله مشبب آل منصور في نجران، الذي قال إن مجموعته تضم أكثر من 500 قطعة تراثية.",
+        "title": "الأواني والمصنوعات الجلدية في مجموعة آل منصور بنجران"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_qassim_qu_clothing_embroidery_phd_1437",
+        "keywords": "إقرار دكتوراه تصميم الملابس والمنسوجات وتطريزها في القصيم",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وشمل قرار الجلسة الخامسة إقرار الخطة الدراسية للبرنامج.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_qassim_qu_clothing_embroidery_phd_1437_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أقر مجلس جامعة القصيم برنامج دكتوراه الفلسفة في تصميم الملابس والمنسوجات وتطريزها في 30 ربيع الآخر 1437هـ.",
+        "title": "إقرار دكتوراه تصميم الملابس والمنسوجات وتطريزها في القصيم"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_qassim_qu_linguistics_phd_1433",
+        "keywords": "اعتماد دكتوراه الدراسات اللغوية بجامعة القصيم",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "ويقدم البرنامج قسم اللغة العربية وآدابها، بعد موافقة سابقة من مجلس الدراسات العليا في ذي الحجة 1432هـ.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_qassim_qu_linguistics_phd_1433_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "وافق مجلس جامعة القصيم على برنامج دكتوراه الفلسفة في الدراسات اللغوية في 6 ربيع الأول 1433هـ.",
+        "title": "اعتماد دكتوراه الدراسات اللغوية بجامعة القصيم"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "route",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_qatif_oasis_festival_6_maritime_displays_2015",
+        "keywords": "العروض البحرية في مهرجان واحتنا فرحانة السادس",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وشمل برنامج هذه الدورة عروضًا بحرية وتراثية، إلى جانب أنشطة الفنون التشكيلية والتصوير. وتشير العلامة إلى السياق الإقليمي، لا إلى إحداثية المبنى أو الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_qatif_oasis_festival_6_maritime_displays_2015_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "افتتح محافظ القطيف مهرجان واحتنا فرحانة السادس في يوليو 2015.",
+        "title": "العروض البحرية في مهرجان واحتنا فرحانة السادس"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "route",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_alwan_eastern_historic_port_images_2016",
+        "keywords": "صور المرافئ الشرقية في ملتقى ألوان السعودية الخامس",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتضمنت الصور ميناء الدمام وفرضة الخبر وساحة البضائع بميناء العقير، إلى جانب معالم عمرانية أخرى من المنطقة. وتشير العلامة إلى المنطقة الشرقية موضوع الصور، لا إلى موقع الملتقى بالرياض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_alwan_eastern_historic_port_images_2016_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "عرض مجلس التنمية السياحية بالمنطقة الشرقية صورًا تاريخية ضمن مشاركته في ملتقى ألوان السعودية الخامس بالرياض عام 2016.",
+        "title": "صور المرافئ الشرقية في ملتقى ألوان السعودية الخامس"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_darah_ghulam_rasul_letter_1925_receipt",
+        "keywords": "تسلم خطاب الملك عبدالعزيز إلى غلام رسول مهر",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وقدم الوثيقة نادر أكرم، حفيد صاحب الخطاب المرسل إليه. وتشير العلامة إلى سياق تسليم الخطاب في الرياض، لا إلى موطن المرسل إليه أو موقع تحريره.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_darah_ghulam_rasul_letter_1925_receipt_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "تسلم رئيس مجلس إدارة دارة الملك عبدالعزيز في الرياض في فبراير 2025 خطابًا أصليًا يعود إلى عام 1925، وجهه الملك عبدالعزيز إلى الصحفي والسياسي الهندي غلام رسول مهر.",
+        "title": "تسلم خطاب الملك عبدالعزيز إلى غلام رسول مهر"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_darin_postal_stamp_2025",
+        "keywords": "الطابع التذكاري لقلعة محمد الفيحاني في دارين",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "ويذكر تقرير الإصدار أن الفيحاني رمم المبنى بين عامي 1884 و1885، في جزيرة ارتبط مرفؤها بتجارة اللؤلؤ والعطور. وتشير العلامة إلى منطقة القلعة موضوع الطابع، لا إلى مكان إصداره أو طباعته.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_darin_postal_stamp_2025_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أعلن البريد السعودي في ديسمبر 2025 إصدار طابع تذكاري من فئة ثلاثة ريالات لقلعة محمد الفيحاني في دارين بمحافظة القطيف.",
+        "title": "الطابع التذكاري لقلعة محمد الفيحاني في دارين"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_hospitals_cpr_training_network_2017",
+        "keywords": "افتتاح خمسة مراكز تدريب على الإنعاش القلبي الرئوي بالرياض",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ووثقت الوزارة اعتماد المراكز من جمعية القلب السعودية وزيادة السعة الإجمالية المعلنة للتدريب من 72 إلى 192 مقعدًا شهريًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_hospitals_cpr_training_network_2017_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "في فبراير 2017 أعلنت وزارة الصحة افتتاح خمسة مراكز لتدريب الكوادر الصحية على الإنعاش القلبي الرئوي بمنطقة الرياض، منها مراكز في مستشفيات المجمعة والخرج والدوادمي.",
+        "title": "افتتاح خمسة مراكز تدريب على الإنعاش القلبي الرئوي بالرياض"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_huraymala_glaucoma_clinic_2020",
+        "keywords": "افتتاح عيادة تشخيص المياه الزرقاء في حريملاء",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وجاء ذلك ضمن تطوير خدمات العيون بالمحافظات، وشمل تجهيز المستشفى بجهاز ليزر للمياه الزرقاء وأجهزة لجراحات المياه البيضاء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_huraymala_glaucoma_clinic_2020_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "أعلنت الشؤون الصحية بالرياض في سبتمبر 2020 افتتاح عيادة لتشخيص المياه الزرقاء وعلاجها في مستشفى حريملاء العام.",
+        "title": "افتتاح عيادة تشخيص المياه الزرقاء في حريملاء"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_kharj_mental_and_maternity_hospital_opening_2017",
+        "keywords": "افتتاح منشأتي الصحة النفسية والولادة في الخرج عام 2017",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وضمت منشأة الصحة النفسية عيادات خارجية ورعاية نهارية، بينما ضم مستشفى الولادة والأطفال عشر غرف عمليات وفق خبر الافتتاح.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_kharj_mental_and_maternity_hospital_opening_2017_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "افتُتح مجمع الأمل للصحة النفسية ومستشفى الولادة والأطفال في محافظة الخرج في 20 أبريل 2017، بسعة معلنة تبلغ 200 سرير لكل منشأة.",
+        "title": "افتتاح منشأتي الصحة النفسية والولادة في الخرج عام 2017"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_tabuk_national_dish_traveling_exhibit_closure",
+        "keywords": "معرض الجريش والمقشوش في المحطة الرابعة بتبوك",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وهدف البرنامج إلى تعريف الزوار بالجريش بوصفه الطبق الوطني والمقشوش بوصفه الحلوى الوطنية وصلتهما بتراث المائدة السعودية، وتشير العلامة إلى المحطة الإقليمية لا جميع مواقع الجولة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_tabuk_national_dish_traveling_exhibit_closure_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "اختتم معرض هيئة فنون الطهي المتنقل محطته الرابعة في تبوك في يناير 2024.",
+        "title": "معرض الجريش والمقشوش في المحطة الرابعة بتبوك"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_king_faisal_nuclear_medicine_launch_2018",
+        "keywords": "إدخال الطب النووي إلى مجمع الملك فيصل الطبي بالطائف",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتستخدم خدمة التصوير مواد مشعة يمكن تتبّع توزيعها بالكاميرا، خلافًا للتصوير بالأشعة السينية من مصدر خارجي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_king_faisal_nuclear_medicine_launch_2018_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "تضمنت مشاريع الطائف الصحية في فبراير 2018 إدخال وحدة الطب النووي إلى مجمع الملك فيصل الطبي بتكلفة 13 مليون ريال وفق إعلان وزارة الصحة.",
+        "title": "إدخال الطب النووي إلى مجمع الملك فيصل الطبي بالطائف"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "industry",
+        "category": "البنية الصحية",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_mahani_hospital_first_phase_2018",
+        "keywords": "افتتاح المرحلة الأولى من مستشفى المحاني بالطائف",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وشملت المرحلة الأولى عيادات خارجية لعدة تخصصات، منها الجراحة والأطفال والعظام، فيما بقي التشغيل الكامل موزعًا على مراحل لاحقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_mahani_hospital_first_phase_2018_ref"
+        ],
+        "subtitle": "البنية الصحية",
+        "summary": "أعلنت وزارة الصحة في فبراير 2018 افتتاح المرحلة الأولى من مستشفى المحاني ضمن مشاريع الطائف الصحية، وذكرت أن سعة المستشفى 50 سريرًا.",
+        "title": "افتتاح المرحلة الأولى من مستشفى المحاني بالطائف"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "industry",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_tarout_dirah_asalah_traditional_tools_2025",
+        "keywords": "المقتنيات الحرفية في متحف أصالة الديرة بتاروت",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وتعرض أجنحته أدوات للحدادة وصناعة النحاس، إلى جانب فخار يدوي ومخطوطات ترتبط بتاريخ القطيف الثقافي. وتشير العلامة إلى السياق الإقليمي، لا إلى إحداثية المبنى أو الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_tarout_dirah_asalah_traditional_tools_2025_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "وثقت واس عام 2025 متحف أصالة الديرة في تاروت، وذكرت أنه يضم أكثر من سبعة آلاف قطعة مسجلة لدى وزارة الثقافة.",
+        "title": "المقتنيات الحرفية في متحف أصالة الديرة بتاروت"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_yanbu_industrial_cultural_center_renewed_opening_2023",
+        "keywords": "تدشين المركز الثقافي المجدّد في ينبع الصناعية",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وأرجع تقرير التدشين نشأة المرفق إلى تأسيس المكتبة المركزية للمدينة في 1987، وتشير العلامة إلى المنطقة لا إلى موقع المبنى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_yanbu_industrial_cultural_center_renewed_opening_2023_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "دشنت الهيئة الملكية في ينبع المركز الثقافي بحلته الجديدة في مدينة ينبع الصناعية في ديسمبر 2023.",
+        "title": "تدشين المركز الثقافي المجدّد في ينبع الصناعية"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "industry",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_yanbu_royal_commission_quran_print_exhibit",
+        "keywords": "عرض مراحل طباعة المصحف في ينبع",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وتناول المعرض مراحل الطباعة ونشر المصحف، وجمع في برنامجه بين المخطوطات القديمة وتقنيات الطباعة الحديثة. وتشير العلامة إلى السياق الإقليمي، لا إلى إحداثية المبنى أو الموقع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_yanbu_royal_commission_quran_print_exhibit_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "دشنت وزارة الشؤون الإسلامية بالتعاون مع الهيئة الملكية بمحافظة ينبع معرضًا للمصحف الشريف في مجمع الدانة لمدة عشرة أيام.",
+        "title": "عرض مراحل طباعة المصحف في ينبع"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_yanbu_taibah_management_information_systems_1433",
+        "keywords": "تفعيل قسم نظم المعلومات الإدارية في ينبع",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وبدأ تفعيله في مطلع العام 1433–1434هـ لتقديم بكالوريوس العلوم في إدارة الأعمال بتخصص نظم المعلومات الإدارية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_yanbu_taibah_management_information_systems_1433_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس قسم نظم المعلومات الإدارية بكلية إدارة الأعمال في ينبع في العام الجامعي 1430–1431هـ.",
+        "title": "تفعيل قسم نظم المعلومات الإدارية في ينبع"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "الإصحاح البيئي",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_hail_al_salaf_cleanup_volunteers_2025",
+        "keywords": "مبادرة الإصحاح البيئي التطوعية في وادي السلف",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "وأفادت أمانة المنطقة بأن المشاركين أزالوا 1,125 كيلوجرامًا من المخلفات في هذه المبادرة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_hail_al_salaf_cleanup_volunteers_2025_ref"
+        ],
+        "subtitle": "الإصحاح البيئي",
+        "summary": "شاركت أمانة حائل في مبادرة نفّذتها هيئة محمية الملك سلمان في وادي السلف في ديسمبر 2025 بمشاركة أكثر من 200 متطوع.",
+        "title": "مبادرة الإصحاح البيئي التطوعية في وادي السلف"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "اختيار نباتات التشجير",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_hail_local_plant_greening_guide_2025",
+        "keywords": "أكثر من 37 نوعًا نباتيًا محليًا ملائمًا لتشجير حائل",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "العدد يصف الأنواع التي تناولها البرنامج، ولا يمثل جردًا لكل نباتات المنطقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_hail_local_plant_greening_guide_2025_ref"
+        ],
+        "subtitle": "اختيار نباتات التشجير",
+        "summary": "ذكر البرنامج الوطني للتشجير في ديسمبر 2025 انتشار أكثر من 37 نوعًا محليًا ملائمًا للتشجير في حائل، منها الطلح النجدي والقيصوم والعوسج والسوسن البري.",
+        "title": "أكثر من 37 نوعًا نباتيًا محليًا ملائمًا لتشجير حائل"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "استعادة الغطاء النباتي",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_hail_private_farms_seed_scattering_service_2025",
+        "keywords": "تجربة نثر البذور الرعوية في المزارع الخاصة بحائل",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "الإعلان يحدد منطقة التجربة الأولى، ولا يورد تقييمًا ميدانيًا لنجاح الإنبات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_hail_private_farms_seed_scattering_service_2025_ref"
+        ],
+        "subtitle": "استعادة الغطاء النباتي",
+        "summary": "أطلق مركز الغطاء النباتي في ديسمبر 2025 تجربة لنثر بذور نباتات رعوية محلية في مزارع حائل الخاصة مع تقديم الطلبات عبر منصة نباتي.",
+        "title": "تجربة نثر البذور الرعوية في المزارع الخاصة بحائل"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "تنظيف السواحل",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jeddah_environment_fund_two_beaches_cleanup_2025",
+        "keywords": "إطلاق مبادرة حماية ومعالجة الشواطئ في جدة",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "يخص الرقم مستهدف مساحة التنظيف المعلن، وليس كمية النفايات المجمعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jeddah_environment_fund_two_beaches_cleanup_2025_ref"
+        ],
+        "subtitle": "تنظيف السواحل",
+        "summary": "أطلق صندوق البيئة مع برنامج لنبادر في جدة مبادرة ساحلية في أبريل 2025 تستهدف تنظيف شاطئين بمساحة إجمالية تبلغ مئة ألف متر مربع.",
+        "title": "إطلاق مبادرة حماية ومعالجة الشواطئ في جدة"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تأهيل مجاري الأودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_ghudwanah_wadi_restoration_open_2024",
+        "keywords": "افتتاح شعيب غذوانة بعد التأهيل والتشجير",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يثبت الخبر افتتاح موقع التأهيل، ولا يبين أثره المقيس في جريان الوادي أو جودة المياه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_ghudwanah_wadi_restoration_open_2024_ref"
+        ],
+        "subtitle": "تأهيل مجاري الأودية",
+        "summary": "أعلن برنامج الرياض الخضراء افتتاح شعيب غذوانة، أحد روافد وادي حنيفة، بعد أعمال لتأهيله وتشجيره في 2024.",
+        "title": "افتتاح شعيب غذوانة بعد التأهيل والتشجير"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تنظيم تربية النحل",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_ka_reserve_apiary_protection_rules_2025",
+        "keywords": "ضوابط بيئية لتصاريح تربية النحل في محمية الملك عبدالعزيز",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "حظرت الضوابط المعلنة إضرار النباتات المحلية واستخدام المبيدات داخل نطاق النشاط، ولا تتضمن إحصاءً لإنتاج العسل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_ka_reserve_apiary_protection_rules_2025_ref"
+        ],
+        "subtitle": "تنظيم تربية النحل",
+        "summary": "بدأت هيئة تطوير محمية الملك عبدالعزيز إصدار تصاريح تربية النحل وفق ضوابط جديدة في يونيو 2025.",
+        "title": "ضوابط بيئية لتصاريح تربية النحل في محمية الملك عبدالعزيز"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تأهيل الموائل الموسمية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_summan_khabari_restoration_launch_2024",
+        "keywords": "بدء مبادرة تأهيل خباري الصمان في محمية الملك عبدالعزيز",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يوثق الخبر مشروعًا محليًا ضمن مبادرة الفياض والرياض، دون قياس نتائج التأهيل أو تحديد مواضع المراقبة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_summan_khabari_restoration_launch_2024_ref"
+        ],
+        "subtitle": "تأهيل الموائل الموسمية",
+        "summary": "دشّنت هيئة محمية الملك عبدالعزيز في فبراير 2024 مبادرة لإحياء خباري الصمان بالتعاون مع مؤسسة عبدالقادر المهيدب لخدمة المجتمع.",
+        "title": "بدء مبادرة تأهيل خباري الصمان في محمية الملك عبدالعزيز"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "غرس الأشجار والشجيرات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_two_reserves_1_5m_trees_2024",
+        "keywords": "غرس أكثر من 1.5 مليون شجرة وشجيرة في محميتين تديرهما هيئة واحدة",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "الرقم حصيلة غرس مشتركة لا يبيّن حصة كل محمية أو نسبة البقاء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_two_reserves_1_5m_trees_2024_ref"
+        ],
+        "subtitle": "غرس الأشجار والشجيرات",
+        "summary": "أعلنت هيئة تطوير محمية الإمام عبدالعزيز بن محمد في ديسمبر 2024 غرس أكثر من 1.5 مليون شجرة وشجيرة في محميتها ومحمية الملك خالد.",
+        "title": "غرس أكثر من 1.5 مليون شجرة وشجيرة في محميتين تديرهما هيئة واحدة"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تأهيل الغطاء النباتي",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_sa_rawdas_wet_depressions_restoration_launch_2023",
+        "keywords": "إطلاق المرحلة الأولى من تأهيل الفياض والرياض",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "هذه أهداف الخطة عند التدشين، والعلامة لمقر الإعلان الوطني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_sa_rawdas_wet_depressions_restoration_launch_2023_ref"
+        ],
+        "subtitle": "تأهيل الغطاء النباتي",
+        "summary": "دُشنت في أكتوبر 2023 مبادرة لتأهيل مئة فيضة وروضة في مناطق المملكة وغرس أكثر من 12 مليون شجرة وشجيرة برية خلال المرحلة الأولى.",
+        "title": "إطلاق المرحلة الأولى من تأهيل الفياض والرياض"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "خدمات تربية النحل",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_sa_reef_bee_mobile_clinics_2024",
+        "keywords": "تشغيل أربع عيادات متنقلة لخدمة النحالين",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يفرق الإعلان بين عدد العيادات العاملة وعدد العيادات الموردة، ولا يقدم تقديرًا لأثرها على إنتاج العسل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_sa_reef_bee_mobile_clinics_2024_ref"
+        ],
+        "subtitle": "خدمات تربية النحل",
+        "summary": "أفاد برنامج ريف السعودية في أغسطس 2024 بإكمال صيانة وتشغيل أربع عيادات نحل متنقلة وتوريد سبع أخرى.",
+        "title": "تشغيل أربع عيادات متنقلة لخدمة النحالين"
+      }
+    }
+  ],
+  "collection": "دراسات البيئات السعودية وتاريخها المحلي",
+  "sources": {
+    "geo_aseer_bishah_white_sayirah_quartz_landmark_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1694997"
+    ],
+    "geo_baha_jadar_rain_waterfalls_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/w442232?lang=ar&newsid=1646109"
+    ],
+    "geo_jazan_addayer_jinniyah_valley_terraces_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/en/N2680088"
+    ],
+    "geo_jazan_alrayth_black_mountain_volcanic_appearance_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2361168"
+    ],
+    "geo_jazan_shahdan_rock_pools_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2187087"
+    ],
+    "geo_madinah_sela_gabbro_foundation_ref": [
+      "وكالة الأنباء السعودية",
+      "https://spa.gov.sa/en/N2363688"
+    ],
+    "geo_makkah_moon_mountain_dark_rock_white_sand_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/2179393"
+    ],
+    "geo_riyadh_mushqar_tuwaiq_drainage_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/w377041?lang=ar&newsid=1615436"
+    ],
+    "hist_ahsa_electronic_medical_record_rollout_2024_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2024-01-20-001.aspx"
+    ],
+    "hist_ahsa_king_faisal_obgyn_emergency_open_2021_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2021-06-17-004.aspx"
+    ],
+    "hist_arar_roads_arabia_virtual_museum_launch_2018_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/w754834"
+    ],
+    "hist_aseer_central_hospital_critical_care_day_surgery_2018_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2018-05-03-009.aspx"
+    ],
+    "hist_dareen_tarout_house_maritime_decor_2026_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/en/N2627630"
+    ],
+    "hist_jawf_alsudairy_center_sixtieth_anniversary_photo_exhibit_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2020199"
+    ],
+    "hist_jazan_founding_day_thirty_artworks_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/w1858341"
+    ],
+    "hist_jazan_mural_painting_workshop_plan_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/d4d58c03b4y"
+    ],
+    "hist_jazan_nuqush_castle_heritage_winter_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/w1839754"
+    ],
+    "hist_jeddah_desalination_plant_museum_design_agreement_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/w1847900"
+    ],
+    "hist_jeddah_historic_waterfront_first_phase_disclosure_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/0417d888bez"
+    ],
+    "hist_jeddah_jamal_alrouh_exhibition_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/e1e14c57aer"
+    ],
+    "hist_jeddah_north_engineering_branch_independence_1434_ref": [
+      "جامعة جدة",
+      "https://eng.uj.edu.sa/ar/%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9?programId=67"
+    ],
+    "hist_jeddah_tareq_abdulhakim_center_inauguration_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2021336"
+    ],
+    "hist_jeddah_uj_software_engineering_department_1439_ref": [
+      "جامعة جدة",
+      "https://cs.uj.edu.sa/sites/cse.uoj.com.sa/files/2025-04/SWE-AR.pdf#page=2"
+    ],
+    "hist_madinah_taibah_clinical_nutrition_department_1431_ref": [
+      "جامعة طيبة",
+      "https://www.taibahu.edu.sa/college-of-applied-medical-sciences-in-al-madinah-al-munawwarah/department-of-clinical-nutrition"
+    ],
+    "hist_madinah_taibah_family_community_medicine_1425_ref": [
+      "جامعة طيبة",
+      "https://www.taibahu.edu.sa/college-of-medicine-in-al-madinah-al-munawwarah/department-of-family-and-community-medicine-and-medical-education"
+    ],
+    "hist_madinah_taibah_physical_therapy_department_1432_ref": [
+      "جامعة طيبة",
+      "https://www.taibahu.edu.sa/college-of-medical-rehabilitation-sciences-in-al-madinah-al-munawwarah/department-of-physical-therapy?_wrapper_format=stelios"
+    ],
+    "hist_madinah_taibah_special_education_department_1426_ref": [
+      "جامعة طيبة",
+      "https://www.taibahu.edu.sa/college-of-education-in-al-madinah-al-munawwarah/department-of-special-education"
+    ],
+    "hist_majmaah_ruasaa_mosque_najdi_1365_1370_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2281426"
+    ],
+    "hist_makkah_darah_four_maqamat_study_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2334383"
+    ],
+    "hist_muzahimiyah_tvtc_tourism_hospitality_2021_ref": [
+      "المؤسسة العامة للتدريب التقني والمهني",
+      "https://tvtc.gov.sa/ar/Training-Units/boys-colleges/mutc/Pages/AboutCollege.aspx"
+    ],
+    "hist_najran_cardiac_center_icu_expansion_1439_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2018-04-18-003.aspx"
+    ],
+    "hist_najran_king_khalid_oncology_center_open_2019_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2019-07-30-007.aspx"
+    ],
+    "hist_najran_maternity_pediatric_endoscopy_unit_2021_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2021-08-03-003.aspx"
+    ],
+    "hist_najran_museums_commission_history_civilization_forum_exhibit_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/w1851456"
+    ],
+    "hist_najran_mushabbab_mansour_collection_2015_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/1393059"
+    ],
+    "hist_qassim_qu_clothing_embroidery_phd_1437_ref": [
+      "جامعة القصيم",
+      "https://www.qu.edu.sa/colleges/dhe/programs/phd-in-clothing-and-textile-design-and-embroidery/"
+    ],
+    "hist_qassim_qu_linguistics_phd_1433_ref": [
+      "جامعة القصيم",
+      "https://www.qu.edu.sa/wp-content/uploads/2026/01/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%8A-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A7%D9%87-%D8%A7%D9%84%D9%84%D8%BA%D9%88%D9%8A%D8%A9-%D9%85%D8%AD%D8%AF%D8%AB.pdf#page=9"
+    ],
+    "hist_qatif_oasis_festival_6_maritime_displays_2015_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/1381941"
+    ],
+    "hist_riyadh_alwan_eastern_historic_port_images_2016_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/w288829"
+    ],
+    "hist_riyadh_darah_ghulam_rasul_letter_1925_receipt_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2259786"
+    ],
+    "hist_riyadh_darin_postal_stamp_2025_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/en/N2473965"
+    ],
+    "hist_riyadh_hospitals_cpr_training_network_2017_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2017-02-13-002.aspx"
+    ],
+    "hist_riyadh_huraymala_glaucoma_clinic_2020_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2020-09-06-002.aspx"
+    ],
+    "hist_riyadh_kharj_mental_and_maternity_hospital_opening_2017_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2017-04-21-001.aspx"
+    ],
+    "hist_tabuk_national_dish_traveling_exhibit_closure_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2025161"
+    ],
+    "hist_taif_king_faisal_nuclear_medicine_launch_2018_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2018-02-14-001.aspx"
+    ],
+    "hist_taif_mahani_hospital_first_phase_2018_ref": [
+      "وزارة الصحة، خبر المشروع",
+      "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2018-02-14-001.aspx"
+    ],
+    "hist_tarout_dirah_asalah_traditional_tools_2025_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/en/N2367138"
+    ],
+    "hist_yanbu_industrial_cultural_center_renewed_opening_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/ar/N2018122?type=news&uuid=N2018122"
+    ],
+    "hist_yanbu_royal_commission_quran_print_exhibit_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/2340485"
+    ],
+    "hist_yanbu_taibah_management_information_systems_1433_ref": [
+      "جامعة طيبة: دليل القسم بينبع",
+      "https://www.taibahu.edu.sa/sites/default/files/2026-02/miscbay2024ar.pdf#page=6"
+    ],
+    "nat_hail_al_salaf_cleanup_volunteers_2025_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2456931"
+    ],
+    "nat_hail_local_plant_greening_guide_2025_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/en/N2472144"
+    ],
+    "nat_hail_private_farms_seed_scattering_service_2025_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2463631"
+    ],
+    "nat_jeddah_environment_fund_two_beaches_cleanup_2025_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2306664"
+    ],
+    "nat_riyadh_ghudwanah_wadi_restoration_open_2024_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2175039"
+    ],
+    "nat_riyadh_ka_reserve_apiary_protection_rules_2025_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2332652"
+    ],
+    "nat_riyadh_summan_khabari_restoration_launch_2024_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2046115"
+    ],
+    "nat_riyadh_two_reserves_1_5m_trees_2024_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2218237"
+    ],
+    "nat_sa_rawdas_wet_depressions_restoration_launch_2023_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N1978876"
+    ],
+    "nat_sa_reef_bee_mobile_clinics_2024_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/N2161708"
+    ]
+  }
+}

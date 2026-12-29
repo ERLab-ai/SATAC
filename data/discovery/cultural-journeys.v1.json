@@ -1,0 +1,87 @@
+{
+  "format": "satac-curated-journeys-v1",
+  "journeys": [
+    {
+      "key": "witness-text-transmission",
+      "ordinal": 8,
+      "record": {
+        "title": "من الشاهد إلى النص",
+        "subtitle": "كيف نقرأ النقش والكتابة والشعر والمخطوط؟ محطات معرفية لا تسلسل زمني أو مسار سفر.",
+        "art": "rock",
+        "ids": [
+          "region_najran",
+          "early_arabic_writing",
+          "hajr_yamama",
+          "hejaz_waqf_libraries"
+        ]
+      },
+      "sections": [
+        "تمييز الشواهد النقشية",
+        "خط الجزم والتصنيف النقشي",
+        "الأعشى ومعلقة ودّع هريرة",
+        "المكتبة المحمودية وانتقال المؤلفات"
+      ]
+    },
+    {
+      "key": "knowledge-across-generations",
+      "ordinal": 9,
+      "record": {
+        "title": "كيف تنتقل المعرفة بين الأجيال؟",
+        "subtitle": "المكتبات وإعارة الكتب والتعليم الأهلي ومهارات الصقارة؛ مقارنة تحريرية لا دعوى اتصال مؤسسي.",
+        "art": "fort",
+        "ids": [
+          "hejaz_waqf_libraries",
+          "hejaz_manuscript_lending",
+          "al_falah_schools",
+          "falconry_heritage"
+        ]
+      },
+      "sections": [
+        "المكتبة المحمودية وانتقال المؤلفات",
+        "ضمان الإعارة وتنظيم الكتب",
+        "التأسيس واستمرار المؤسسة الوقفية",
+        "المؤسسات وانتقال الخبرة بين الأجيال"
+      ]
+    },
+    {
+      "key": "reading-ancient-seas",
+      "ordinal": 10,
+      "record": {
+        "title": "قراءة البحار القديمة في الصخور",
+        "subtitle": "الأحافير الأثرية والمجهرية والبيئات البحرية؛ مقارنة شواهد من أزمنة مختلفة، لا إعادة بناء جغرافية موحدة.",
+        "art": "rock",
+        "ids": [
+          "qasim_formation_ordinal",
+          "hanadir_microfossils",
+          "jurassic_tuwaiq_fossils"
+        ]
+      },
+      "sections": [
+        "آثار الكائنات وتفسير بيئات الترسيب",
+        "المنهج",
+        "تعاقب البيئات البحرية في الصخور"
+      ]
+    },
+    {
+      "key": "pilgrimage-stations-and-settlement",
+      "ordinal": 11,
+      "record": {
+        "title": "محطات الحج: الماء والمؤن والعمران",
+        "subtitle": "درب زبيدة وفيد ومعدن النقرة والربذة؛ مقارنة تحريرية للوظائف والشواهد، لا مسار ملاحي أو رحلة تاريخية لشخص بعينه.",
+        "art": "route",
+        "ids": [
+          "zub",
+          "fayd_station",
+          "naqira_station",
+          "rabadhah_station"
+        ]
+      },
+      "sections": [
+        "الطريق بوصفه تراثًا",
+        "المحطة والمدينة",
+        "المعدن",
+        "العمران"
+      ]
+    }
+  ]
+}

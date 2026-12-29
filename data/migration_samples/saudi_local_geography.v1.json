@@ -1,0 +1,3223 @@
+{
+  "collection": "saudi-local-geography-v1",
+  "anchor_note": "المواقع المرجعية موروثة من مقالات المناطق لتصفح الموضوعات، وليست إحداثيات المدن أو حدود المحافظات أو مواضع المعالم الطبيعية. المصادر المدرجة مراجع تعريفية؛ بعض التفاصيل من المعرفة العامة وتحتاج تحققًا مستقلًا.",
+  "sources": {
+    "dawadmi": [
+      "سعوديبيديا — list of rock art and inscriptions in ad dawadimi",
+      "https://saudipedia.com/en/list-of-rock-art-and-inscriptions-in-ad-dawadimi"
+    ],
+    "uni": [
+      "سعوديبيديا — shaqra university",
+      "https://saudipedia.com/en/shaqra-university"
+    ],
+    "shaqra": [
+      "سعوديبيديا — shaqra governorate",
+      "https://saudipedia.com/en/shaqra-governorate"
+    ],
+    "quwaiyah": [
+      "سعوديبيديا — quwaiyah governorate",
+      "https://saudipedia.com/en/quwaiyah-governorate"
+    ],
+    "riyadh": [
+      "سعوديبيديا — riyadh province",
+      "https://saudipedia.com/en/riyadh-province"
+    ],
+    "zulfi": [
+      "سعوديبيديا — where is al kasr lake located",
+      "https://saudipedia.com/en/where-is-al-kasr-lake-located"
+    ],
+    "ghat": [
+      "سعوديبيديا — al ghat governorate",
+      "https://saudipedia.com/en/al-ghat-governorate"
+    ],
+    "najd": [
+      "سعوديبيديا — list of four heritage villages and towns in riyadh province",
+      "https://saudipedia.com/en/list-of-four-heritage-villages-and-towns-in-riyadh-province"
+    ],
+    "afif": [
+      "سعوديبيديا — afif governorate",
+      "https://saudipedia.com/en/afif-governorate"
+    ],
+    "hawtah": [
+      "سعوديبيديا — hawtat bani tamim governorate",
+      "https://saudipedia.com/en/hawtat-bani-tamim-governorate"
+    ],
+    "valleys": [
+      "سعوديبيديا — valleys in saudi arabia",
+      "https://saudipedia.com/en/valleys-in-saudi-arabia"
+    ],
+    "dhurma": [
+      "سعوديبيديا — dhurma governorate",
+      "https://saudipedia.com/en/dhurma-governorate"
+    ],
+    "ramah": [
+      "سعوديبيديا — ramah governorate",
+      "https://saudipedia.com/en/ramah-governorate"
+    ],
+    "thadiq": [
+      "سعوديبيديا — thadiq governorate",
+      "https://saudipedia.com/en/thadiq-governorate"
+    ],
+    "huraymila": [
+      "سعوديبيديا — huraymila governorate",
+      "https://saudipedia.com/en/huraymila-governorate"
+    ],
+    "lith": [
+      "سعوديبيديا — al lith governorate",
+      "https://saudipedia.com/en/al-lith-governorate"
+    ],
+    "sarawat": [
+      "سعوديبيديا — sarawat mountains",
+      "https://saudipedia.com/en/sarawat-mountains"
+    ],
+    "jumum": [
+      "سعوديبيديا — al jumum governorate",
+      "https://saudipedia.com/en/al-jumum-governorate"
+    ],
+    "khurmah": [
+      "سعوديبيديا — al khurmah governorate",
+      "https://saudipedia.com/en/al-khurmah-governorate"
+    ],
+    "ranyah": [
+      "سعوديبيديا — ranyah governorate",
+      "https://saudipedia.com/en/ranyah-governorate"
+    ],
+    "turbah": [
+      "سعوديبيديا — turbah governorate",
+      "https://saudipedia.com/en/turbah-governorate"
+    ],
+    "muwayh": [
+      "سعوديبيديا — al muwayh governorate",
+      "https://saudipedia.com/en/al-muwayh-governorate"
+    ],
+    "bahrah": [
+      "سعوديبيديا — bahrah governorate",
+      "https://saudipedia.com/en/bahrah-governorate"
+    ],
+    "makkahgov": [
+      "سعوديبيديا — emirate of makkah al mukarramah province",
+      "https://saudipedia.com/en/emirate-of-makkah-al-mukarramah-province"
+    ],
+    "jeddahmun": [
+      "سعوديبيديا — jeddah municipality",
+      "https://saudipedia.com/en/jeddah-municipality"
+    ],
+    "taifmun": [
+      "سعوديبيديا — taif municipality",
+      "https://saudipedia.com/en/taif-municipality"
+    ],
+    "hanak": [
+      "سعوديبيديا — al hanakiyyah governorate",
+      "https://saudipedia.com/en/al-hanakiyyah-governorate"
+    ],
+    "madinah": [
+      "سعوديبيديا — antiquities in al madinah al munawwarah province",
+      "https://saudipedia.com/en/antiquities-in-al-madinah-al-munawwarah-province"
+    ],
+    "provinces": [
+      "سعوديبيديا — provinces of saudi arabia",
+      "https://saudipedia.com/en/provinces-of-saudi-arabia"
+    ],
+    "haql": [
+      "سعوديبيديا — haql governorate",
+      "https://saudipedia.com/en/haql-governorate"
+    ],
+    "tabuksites": [
+      "سعوديبيديا — antiquities in tabuk province",
+      "https://saudipedia.com/en/antiquities-in-tabuk-province"
+    ],
+    "duba": [
+      "سعوديبيديا — duba governorate",
+      "https://saudipedia.com/en/duba-governorate"
+    ],
+    "tabuk": [
+      "سعوديبيديا — emirate of tabuk province",
+      "https://saudipedia.com/en/emirate-of-tabuk-province"
+    ],
+    "tabarjal": [
+      "سعوديبيديا — tabarjal governorate",
+      "https://saudipedia.com/en/tabarjal-governorate"
+    ],
+    "jawfcenters": [
+      "سعوديبيديا — list of administrative centers in al jawf province",
+      "https://saudipedia.com/en/list-of-administrative-centers-in-al-jawf-province"
+    ],
+    "jawf": [
+      "سعوديبيديا — al jawf province",
+      "https://saudipedia.com/en/al-jawf-province"
+    ],
+    "qassim": [
+      "سعوديبيديا — qassim province",
+      "https://saudipedia.com/en/qassim-province"
+    ],
+    "unaizah": [
+      "سعوديبيديا — unaizah governorate",
+      "https://saudipedia.com/en/unaizah-governorate"
+    ],
+    "bukayriyah": [
+      "سعوديبيديا — al bukayriyyah governorate",
+      "https://saudipedia.com/en/al-bukayriyyah-governorate"
+    ],
+    "qassimadmin": [
+      "سعوديبيديا — emirate of qassim province",
+      "https://saudipedia.com/en/emirate-of-qassim-province"
+    ],
+    "qassimmun": [
+      "سعوديبيديا — qassim municipality",
+      "https://saudipedia.com/en/qassim-municipality"
+    ],
+    "asyah": [
+      "سعوديبيديا — al asyah governorate",
+      "https://saudipedia.com/en/al-asyah-governorate"
+    ],
+    "nabhaniyah": [
+      "سعوديبيديا — an nabhaniyyah governorate",
+      "https://saudipedia.com/en/an-nabhaniyyah-governorate"
+    ],
+    "east": [
+      "سعوديبيديا — eastern province",
+      "https://saudipedia.com/en/eastern-province"
+    ],
+    "khobar": [
+      "سعوديبيديا — al khobar governorate",
+      "https://saudipedia.com/en/al-khobar-governorate"
+    ],
+    "dhahran": [
+      "سعوديبيديا — dhahran city",
+      "https://saudipedia.com/en/dhahran-city"
+    ],
+    "rastanura": [
+      "سعوديبيديا — ras tanura governorate",
+      "https://saudipedia.com/en/ras-tanura-governorate"
+    ],
+    "jubail": [
+      "سعوديبيديا — jubail governorate",
+      "https://saudipedia.com/en/jubail-governorate"
+    ],
+    "eastgov": [
+      "سعوديبيديا — emirate of the eastern province",
+      "https://saudipedia.com/en/emirate-of-the-eastern-province"
+    ],
+    "khamis": [
+      "سعوديبيديا — khamis mushait governorate",
+      "https://saudipedia.com/en/khamis-mushait-governorate"
+    ],
+    "dhahransouth": [
+      "سعوديبيديا — dhahran al janub governorate",
+      "https://saudipedia.com/en/dhahran-al-janub-governorate"
+    ],
+    "education": [
+      "سعوديبيديا — education in saudi arabia",
+      "https://saudipedia.com/en/education-in-saudi-arabia"
+    ],
+    "mountains": [
+      "سعوديبيديا — saudi mountains",
+      "https://saudipedia.com/en/saudi-mountains"
+    ],
+    "water": [
+      "سعوديبيديا — natural resources in saudi arabia",
+      "https://saudipedia.com/en/natural-resources-in-saudi-arabia"
+    ],
+    "geography": [
+      "سعوديبيديا — geography of saudi arabia",
+      "https://saudipedia.com/en/geography-of-saudi-arabia"
+    ],
+    "aja": [
+      "سعوديبيديا — aja and salma mountains",
+      "https://saudipedia.com/en/aja-and-salma-mountains"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "dawadmi_governorate",
+        "title": "محافظة الدوادمي",
+        "subtitle": "الآثار — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تقع الدوادمي في القسم الغربي من منطقة الرياض، وتعد مركزًا للخدمات في مجال نجد الواقع على الطريق بين الرياض والطائف.",
+        "sections": [
+          {
+            "title": "الآثار",
+            "text": "تضم المحافظة مواضع رسوم ونقوش صخرية، ومنها نطاق صفاقه الذي عُثر فيه على أدوات حجرية من عصور ما قبل التاريخ. وتختلف شواهد الاستيطان القديم عن تاريخ المدينة الحديثة."
+          },
+          {
+            "title": "العمران",
+            "text": "يوضح نمو المؤسسات التعليمية والخدمات في الدوادمي دور المراكز الإقليمية في خدمة البلدات والقرى المحيطة بها."
+          }
+        ],
+        "sources": [
+          "dawadmi",
+          "uni"
+        ],
+        "related": [
+          "saffaqah_acheulean",
+          "afif_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة الدوادمي الآثار العمران"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "shaqra_governorate",
+        "title": "محافظة شقراء",
+        "subtitle": "الوشم — التعليم",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "شقراء مركز إقليم الوشم في شمال غرب الرياض، وتقع بين محافظات المجمعة والدوادمي ومرات.",
+        "sections": [
+          {
+            "title": "الوشم",
+            "text": "تاريخ شقراء مرتبط بشبكة بلدات نجد الزراعية والتجارية، ومن جيرانها أشيقر ذات التراث العمراني والعلمي."
+          },
+          {
+            "title": "التعليم",
+            "text": "تحمل جامعة شقراء اسم المحافظة، وتمتد خدماتها التعليمية إلى محافظات أخرى في وسط الجزيرة؛ وهو مثال على انتشار التعليم العالي خارج العاصمة."
+          }
+        ],
+        "sources": [
+          "shaqra",
+          "uni"
+        ],
+        "related": [
+          "ushaiqer_knowledge",
+          "marat_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة شقراء الوشم التعليم"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "quwayiyah_governorate",
+        "title": "محافظة القويعية",
+        "subtitle": "المجال الطبيعي — الاتصال",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "محافظة واسعة غربي منطقة الرياض بين الدوادمي ومرات شمالًا وعفيف غربًا والرين جنوبًا.",
+        "sections": [
+          {
+            "title": "المجال الطبيعي",
+            "text": "يختلف مشهد القويعية عن الهضاب الرسوبية شرق نجد بسبب قربها من نطاق صخور الدرع العربي. وتوجد في إقليمها مواضع ذات أهمية معدنية."
+          },
+          {
+            "title": "الاتصال",
+            "text": "تقع على محور الطريق البري الواصل من الرياض إلى غرب المملكة، وتربط مراكز سكانية متباعدة في القسم الغربي من المنطقة."
+          }
+        ],
+        "sources": [
+          "quwaiyah"
+        ],
+        "related": [
+          "arabian_shield",
+          "rayn_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة القويعية المجال الطبيعي الاتصال"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "zulfi_governorate",
+        "title": "محافظة الزلفي",
+        "subtitle": "البيئة — الاقتصاد المحلي",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "الزلفي محافظة في شمال منطقة الرياض قريبة من حدود القصيم، ويجاور عمرانها مجال الكثبان الرملية والهضاب النجدية.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "تُعد بحيرة الكسر من المعالم الطبيعية المرتبطة بالمحافظة، وتساعد دراسة البحيرات الموسمية في فهم تجمع مياه الأمطار في المنخفضات الرملية."
+          },
+          {
+            "title": "الاقتصاد المحلي",
+            "text": "نشأت الزراعة والاستقرار في مواضع توفر المياه، ثم اتسعت الخدمات والأسواق مع الاتصال بشبكة الطرق بين نجد الشمالية والقصيم."
+          }
+        ],
+        "sources": [
+          "riyadh",
+          "zulfi"
+        ],
+        "related": [
+          "ghat_governorate",
+          "region_qassim",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة الزلفي البيئة الاقتصاد المحلي"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "ghat_governorate",
+        "title": "محافظة الغاط",
+        "subtitle": "البلدة القديمة — المجال الإقليمي",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "الغاط محافظة في شمال غرب منطقة الرياض، وتتميز بوجود بلدة تراثية ذات مبان طينية وأزقة.",
+        "sections": [
+          {
+            "title": "البلدة القديمة",
+            "text": "يمثل عمران الغاط التقليدي جانبًا من عمارة نجد، وتربط مساكنه ومساجده بين الحياة الأسرية والوظائف العامة للبلدة."
+          },
+          {
+            "title": "المجال الإقليمي",
+            "text": "تقع الغاط بين مجال سدير والقصيم، ويتيح موقعها دراسة الصلات بين بلدات الزلفي والمجمعة وشقراء."
+          }
+        ],
+        "sources": [
+          "ghat",
+          "najd"
+        ],
+        "related": [
+          "majmaah_local",
+          "ghat_old_village",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة الغاط البلدة القديمة المجال الإقليمي"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "afif_governorate",
+        "title": "محافظة عفيف",
+        "subtitle": "الجغرافيا — المدينة",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عفيف محافظة في غرب منطقة الرياض، تقع في مجال نجد الداخلي بين المراكز الواقعة على طرق الرياض والطائف.",
+        "sections": [
+          {
+            "title": "الجغرافيا",
+            "text": "تتميز بيئتها بطبيعة الهضبة الجافة وتباعد التجمعات العمرانية، مما يجعل طرق النقل والخدمات الإقليمية عاملًا مهمًا في اتصال المراكز."
+          },
+          {
+            "title": "المدينة",
+            "text": "تؤدي مدينة عفيف وظائف إدارية وتعليمية تخدم محيطها؛ وتضم المحافظة مرافق تعليم عالٍ تابعة لجامعة شقراء."
+          }
+        ],
+        "sources": [
+          "afif",
+          "uni"
+        ],
+        "related": [
+          "dawadmi_governorate",
+          "quwayiyah_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة عفيف الجغرافيا المدينة"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "hawtat_tamim_governorate",
+        "title": "محافظة حوطة بني تميم",
+        "subtitle": "العمران الزراعي — المجال المحلي",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تقع حوطة بني تميم جنوب الرياض ضمن مجال الأودية التي تتخلل مرتفعات طويق.",
+        "sections": [
+          {
+            "title": "العمران الزراعي",
+            "text": "يرتبط استقرار البلدات التاريخية في جنوب نجد بأودية توفر أرضًا للزراعة وبآبار تمد المساكن والبساتين بالمياه."
+          },
+          {
+            "title": "المجال المحلي",
+            "text": "تتصل الحوطة بالحريق والخرج وطرق جنوب نجد، ويتيح موقعها فهم التبادل بين الواحات الزراعية ومراكز الأسواق والخدمات."
+          }
+        ],
+        "sources": [
+          "hawtah"
+        ],
+        "related": [
+          "hariq_governorate",
+          "tuwaiq_geography",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة حوطة بني تميم العمران الزراعي المجال المحلي"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "sulayyil_governorate",
+        "title": "محافظة السليل",
+        "subtitle": "الأودية — الاستقرار",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "السليل محافظة في جنوب منطقة الرياض، تقع شرقي وادي الدواسر وعلى مقربة من نطاق الصحارى الجنوبية.",
+        "sections": [
+          {
+            "title": "الأودية",
+            "text": "يمتد وادي الدواسر إلى مجال السليل حيث يتصل بوادي الغر؛ ويفسر ذلك وجود مجارٍ موسمية وسهول رسوبية في منطقة شديدة الجفاف."
+          },
+          {
+            "title": "الاستقرار",
+            "text": "تتميز المحافظة باتساع المسافات بين المراكز، وترتبط الزراعة فيها بموارد المياه المتاحة والتقنيات الحديثة للري."
+          }
+        ],
+        "sources": [
+          "riyadh",
+          "valleys"
+        ],
+        "related": [
+          "wadi_dawasir_local",
+          "wadi_dawasir_channel",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة السليل الأودية الاستقرار"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "dhurma_governorate",
+        "title": "محافظة ضرماء",
+        "subtitle": "الطرق — الاستقرار",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ضرماء محافظة تقع إلى الغرب من الرياض ضمن المجال التاريخي لبلدات نجد قرب طويق.",
+        "sections": [
+          {
+            "title": "الطرق",
+            "text": "يربط موقعها مراكز غرب العاصمة بالمجال الداخلي، ويختلف الوصول بين جانبي طويق باختلاف الممرات والطرق الحديثة."
+          },
+          {
+            "title": "الاستقرار",
+            "text": "تشكل الزراعة والمساكن الطينية القديمة جزءًا من تاريخ بلدات هذه الجهة، بينما أسهم الاتصال بالعاصمة في توسع الخدمات والأنشطة الحديثة."
+          }
+        ],
+        "sources": [
+          "dhurma"
+        ],
+        "related": [
+          "tuwaiq_geography",
+          "muzahmiyah_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة ضرماء الطرق الاستقرار"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "muzahmiyah_governorate",
+        "title": "محافظة المزاحمية",
+        "subtitle": "التضاريس — الخدمات",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "المزاحمية محافظة غربي الرياض على محور الاتصال بين العاصمة ووسط نجد الغربي.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "يتميز محيطها بتجاور الحافات الصخرية والمجالات الرملية، ما يجعلها نقطة قراءة للانتقال بين أشكال سطح نجد."
+          },
+          {
+            "title": "الخدمات",
+            "text": "أصبحت طرق النقل والتعليم جزءًا من نمو المحافظة واتصالها بالعاصمة؛ وتوجد فيها مرافق تابعة لجامعة شقراء."
+          }
+        ],
+        "sources": [
+          "riyadh",
+          "uni"
+        ],
+        "related": [
+          "dhurma_governorate",
+          "quwayiyah_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة المزاحمية التضاريس الخدمات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "ramah_governorate",
+        "title": "محافظة رماح",
+        "subtitle": "الطبيعة — المواصلات",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تقع رماح شمال شرقي الرياض، وتمتد بين محافظات وسط نجد والحد الإداري للمنطقة الشرقية.",
+        "sections": [
+          {
+            "title": "الطبيعة",
+            "text": "تجاور نطاقات السهول والرمال التي تمتد نحو الدهناء، وتظهر فيها أهمية الروضات الموسمية في حياة السكان والرعي."
+          },
+          {
+            "title": "المواصلات",
+            "text": "يمثل موقعها جهة اتصال برية بين نجد والمجال الشرقي، وتختلف خصائص مراكزها عن المراكز الزراعية القريبة من وادي حنيفة."
+          }
+        ],
+        "sources": [
+          "ramah"
+        ],
+        "related": [
+          "dahna_geography",
+          "thadiq_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة رماح الطبيعة المواصلات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "thadiq_governorate",
+        "title": "محافظة ثادق",
+        "subtitle": "المجال الطبيعي — الصلات",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تقع ثادق شمال غرب الرياض بين المجمعة ورماح وحريملاء وشقراء ومرات.",
+        "sections": [
+          {
+            "title": "المجال الطبيعي",
+            "text": "تقع بلداتها في مشهد تتخلله الهضاب والشعاب، وتساعد دراسة مصادر الماء في فهم توزع الاستقرار التقليدي في المحمل."
+          },
+          {
+            "title": "الصلات",
+            "text": "تشكل المحافظة حلقة بين بلدات المحمل وسدير والوشم، وقد أضافت الطرق الحديثة والتعليم وظائف جديدة إلى أسواقها وخدماتها."
+          }
+        ],
+        "sources": [
+          "thadiq"
+        ],
+        "related": [
+          "huraymila_governorate",
+          "shaqra_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة ثادق المجال الطبيعي الصلات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "huraymila_governorate",
+        "title": "محافظة حريملاء",
+        "subtitle": "البيئة — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تقع حريملاء شمال غرب مدينة الرياض، وتجاورها ثادق ورماح ومرات والدرعية وضرماء.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "يرتبط المشهد المحلي بالشعاب والأودية التي تنحت الهضبة، وتتركز المواضع الزراعية في الأراضي المناسبة لتجمع الرواسب والمياه."
+          },
+          {
+            "title": "العمران",
+            "text": "تتيح البلدة قراءة تاريخ الاستقرار في إقليم المحمل، وصلات القرى بالطرق المؤدية إلى الدرعية والرياض عبر الزمن."
+          }
+        ],
+        "sources": [
+          "huraymila"
+        ],
+        "related": [
+          "thadiq_governorate",
+          "diriyah",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة حريملاء البيئة العمران"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "hariq_governorate",
+        "title": "محافظة الحريق",
+        "subtitle": "الزراعة — الطرق",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "الحريق محافظة جنوب غربي الرياض قرب حوطة بني تميم في مجال الأودية جنوب طويق.",
+        "sections": [
+          {
+            "title": "الزراعة",
+            "text": "يتصل تاريخ الاستقرار بأرض الوادي والموارد المائية، وتتيح البساتين مقارنة زراعة جنوب نجد بالواحات الأخرى."
+          },
+          {
+            "title": "الطرق",
+            "text": "يربط الموقع بين البلدات الجبلية ومحور الخرج والحوطة، وقد تغير الوصول إليها بتطور الطرق عبر الحافات الصخرية."
+          }
+        ],
+        "sources": [
+          "riyadh",
+          "hawtah"
+        ],
+        "related": [
+          "hawtat_tamim_governorate",
+          "tuwaiq_geography",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة الحريق الزراعة الطرق"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "marat_governorate",
+        "title": "محافظة مرات",
+        "subtitle": "الوشم — التمييز",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "مرات محافظة تقع في وسط نجد إلى الجنوب من شقراء، وإلى الشرق من نطاق الدوادمي.",
+        "sections": [
+          {
+            "title": "الوشم",
+            "text": "تتقاطع في هذا المجال الطرق المحلية التي تصل بلدات الوشم بوسط نجد، وتوضح التجمعات القديمة صلة المسكن بالموارد الزراعية."
+          },
+          {
+            "title": "التمييز",
+            "text": "مرات هنا اسم محافظة وبلدة؛ وهو مختلف عن تكوين مرات الجيولوجي الذي يحمل الاسم المكاني نفسه، ويختص بدراسة الصخور الجوراسية."
+          }
+        ],
+        "sources": [
+          "riyadh",
+          "shaqra"
+        ],
+        "related": [
+          "marrat_formation",
+          "shaqra_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة مرات الوشم التمييز"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "dilam_governorate",
+        "title": "محافظة الدلم",
+        "subtitle": "الزراعة — الإدارة",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تقع الدلم جنوب مدينة السيح في منطقة الرياض، وتعد من مراكز الاستقرار التاريخية في إقليم الخرج.",
+        "sections": [
+          {
+            "title": "الزراعة",
+            "text": "تتصل زراعة الدلم بسهول الخرج وموارد المياه الجوفية، وتضم بيئتها تجمعات عمرانية وبساتين متجاورة."
+          },
+          {
+            "title": "الإدارة",
+            "text": "تميز المحافظة الحديثة بين مدينة الدلم ونطاقها الإداري الأوسع، كما يجب فصلها عن محافظة الخرج المجاورة رغم اشتراكهما في المجال الجغرافي القديم."
+          }
+        ],
+        "sources": [
+          "riyadh"
+        ],
+        "related": [
+          "al_kharj_local",
+          "hawtat_tamim_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة الدلم الزراعة الإدارة"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "rayn_governorate",
+        "title": "محافظة الرين",
+        "subtitle": "البيئة — الاتصال",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "الرين محافظة في جنوب غرب منطقة الرياض، تقع إلى الجنوب من القويعية ضمن المجال الداخلي لنجد.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "تغلب على الإقليم الصخور والهضاب والمجاري الموسمية، وتساعد دراسة موارد المياه في تفسير انتشار التجمعات الصغيرة المتباعدة."
+          },
+          {
+            "title": "الاتصال",
+            "text": "تتصل مراكز المحافظة بطرق تقود نحو القويعية والبلدات الجنوبية؛ ولا تتطابق حدودها الإدارية مع حدود أحواض التصريف المحلية."
+          }
+        ],
+        "sources": [
+          "riyadh",
+          "quwaiyah"
+        ],
+        "related": [
+          "quwayiyah_governorate",
+          "sulayyil_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "محافظة الرين البيئة الاتصال"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "lith_governorate",
+        "title": "محافظة الليث",
+        "subtitle": "الساحل والوادي — التاريخ",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "الليث محافظة ساحلية جنوب مكة تمتد من سهل تهامة نحو المرتفعات التي تغذي مجاري الأودية المتجهة للبحر الأحمر.",
+        "sections": [
+          {
+            "title": "الساحل والوادي",
+            "text": "تجمع المحافظة بين مجال الصيد والملاحة الساحلية ومجاري السيول الوافدة من الجبال، وهو تدرج يختلف عن أقاليم نجد الداخلية."
+          },
+          {
+            "title": "التاريخ",
+            "text": "تقع جنوبها وشمالها مواضع على طرق ساحل الحجاز، وترتبط بها آثار ميناء السرين الذي يشهد على قدم الاتصال البحري."
+          }
+        ],
+        "sources": [
+          "lith",
+          "sarawat"
+        ],
+        "related": [
+          "sirrayn_harbour",
+          "al_qunfudhah_local",
+          "region_makkah"
+        ],
+        "keywords": "محافظة الليث الساحل والوادي التاريخ"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "jumum_governorate",
+        "title": "محافظة الجموم",
+        "subtitle": "الوادي — التراث",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "الجموم محافظة شمال مكة تقع ضمن مجال وادي فاطمة وطرق الحجاز الداخلية.",
+        "sections": [
+          {
+            "title": "الوادي",
+            "text": "تساعد الأراضي الغرينية ومصادر المياه على تفسير انتشار المزارع والبلدات في هذا المجال. وهو غير المجال الجبلي المحيط بالحرم مباشرة."
+          },
+          {
+            "title": "التراث",
+            "text": "ترتبط طرق المحافظة بعسفان وغيرها من محطات الاتصال بين مكة والمدينة، مما يجعلها حلقة مهمة في تاريخ الحركة البرية."
+          }
+        ],
+        "sources": [
+          "jumum"
+        ],
+        "related": [
+          "wadi_fatimah_aquifers",
+          "usfan_castle",
+          "region_makkah"
+        ],
+        "keywords": "محافظة الجموم الوادي التراث"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "khurmah_governorate",
+        "title": "محافظة الخرمة",
+        "subtitle": "البيئة — الصلات",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "الخرمة محافظة في القسم الشرقي من منطقة مكة المكرمة، ضمن المجال الانتقالي بين جبال الحجاز ونجد.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "يرتبط الاستقرار المحلي بمجاري الأودية والسهول الرملية، وتختلف ظروف الماء والزراعة فيها عن الساحل التهامي."
+          },
+          {
+            "title": "الصلات",
+            "text": "تتصل الخرمة بمحافظتي تربة ورنية وطرق داخل الجزيرة، وتساعد هذه الشبكة في فهم التبادل بين الحجاز ونجد."
+          }
+        ],
+        "sources": [
+          "khurmah"
+        ],
+        "related": [
+          "turbah_governorate",
+          "ranyah_governorate",
+          "region_makkah"
+        ],
+        "keywords": "محافظة الخرمة البيئة الصلات"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "ranyah_governorate",
+        "title": "محافظة رنية",
+        "subtitle": "الوادي — المجال المحلي",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "رنية محافظة في جنوب شرق منطقة مكة، تتصل ببيئات الأودية الداخلية التي تنحدر من المرتفعات الغربية.",
+        "sections": [
+          {
+            "title": "الوادي",
+            "text": "يمثل وادي رنية عنصرًا من عناصر الاستقرار الزراعي، إذ تنقل السيول الرواسب من مناطق أعلى وتغذي الأراضي المنخفضة."
+          },
+          {
+            "title": "المجال المحلي",
+            "text": "تتصل المحافظة بطرق إلى تربة والخرمة والباحة، وتتباين بيئات مراكزها بين مجرى الوادي والمجالات الجافة المحيطة."
+          }
+        ],
+        "sources": [
+          "ranyah"
+        ],
+        "related": [
+          "wadi_ranyah_channel",
+          "turbah_governorate",
+          "region_makkah"
+        ],
+        "keywords": "محافظة رنية الوادي المجال المحلي"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "turbah_governorate",
+        "title": "محافظة تربة",
+        "subtitle": "الجغرافيا — الاتصال",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "تربة محافظة إلى الجنوب الشرقي من الطائف ضمن مجال وادٍ ينحدر من المرتفعات إلى داخل الجزيرة.",
+        "sections": [
+          {
+            "title": "الجغرافيا",
+            "text": "ارتبط الاستقرار بالأرض الزراعية ومجاري المياه الموسمية؛ وتشكل التربة الغرينية موردًا مهمًا في بيئة تتباين فيها الأمطار."
+          },
+          {
+            "title": "الاتصال",
+            "text": "ترتبط تربة بالطرق المؤدية إلى الطائف والخرمة ورنية والباحة، وهي نقطة اتصال بين أقاليم المرتفعات ونجد."
+          }
+        ],
+        "sources": [
+          "turbah"
+        ],
+        "related": [
+          "khurmah_governorate",
+          "wadi_turbah_channel",
+          "region_makkah"
+        ],
+        "keywords": "محافظة تربة الجغرافيا الاتصال"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "muwayh_governorate",
+        "title": "محافظة المويه",
+        "subtitle": "الاستقرار — التراث",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "المويه محافظة شرق الطائف على محور الطريق بين الحجاز ونجد، وتشمل مراكز متباعدة في بيئة جافة.",
+        "sections": [
+          {
+            "title": "الاستقرار",
+            "text": "تعكس المويه أهمية موارد المياه والطرق في نشوء مواضع السكن والخدمة على المسافات الطويلة بين مدن الداخل والمرتفعات."
+          },
+          {
+            "title": "التراث",
+            "text": "يرتبط تاريخها الحديث بمبان ومحطات خدمت حركة الدولة والمسافرين، ويتميز المويه القديم عن العمران الذي نما قرب الطرق الحديثة."
+          }
+        ],
+        "sources": [
+          "muwayh"
+        ],
+        "related": [
+          "taif_society",
+          "afif_governorate",
+          "region_makkah"
+        ],
+        "keywords": "محافظة المويه الاستقرار التراث"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "bahrah_governorate",
+        "title": "محافظة بحرة",
+        "subtitle": "البيئة — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "بحرة محافظة في المجال الواقع بين مكة وجدة، ترتبط بمحور النقل البري بين الحرم والساحل.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "تنتقل التضاريس في محيطها من السهل الساحلي إلى التلال والأودية التي تسبق مكة، مما يؤثر في توزيع المنشآت والطرق."
+          },
+          {
+            "title": "العمران",
+            "text": "أسهم اتصالها بمدينتين كبيرتين في نمو الأنشطة الخدمية والعمرانية. ويتميز نطاق المحافظة عن حدود مكة وجدة الإدارية."
+          }
+        ],
+        "sources": [
+          "bahrah"
+        ],
+        "related": [
+          "jeddah",
+          "makkah",
+          "region_makkah"
+        ],
+        "keywords": "محافظة بحرة البيئة العمران"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "kamil_governorate",
+        "title": "محافظة الكامل",
+        "subtitle": "المياه — الاتصال",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "الكامل محافظة في شمال شرق منطقة مكة، تقع ضمن مجالات الأودية والجبال الداخلية للحجاز.",
+        "sections": [
+          {
+            "title": "المياه",
+            "text": "تحدد الشعاب ومجاري السيول مواقع الأراضي الزراعية وتوزع التجمعات، وتختلف بيئة الداخل عن مرافئ البحر الأحمر."
+          },
+          {
+            "title": "الاتصال",
+            "text": "ترتبط المحافظة بالطرق المؤدية إلى مكة والبلدات الشمالية، ويتيح موقعها قراءة العلاقة بين الاستقرار الجبلي ومحور الحجاز الساحلي."
+          }
+        ],
+        "sources": [
+          "makkahgov",
+          "jeddahmun"
+        ],
+        "related": [
+          "jumum_governorate",
+          "khulays_heritage",
+          "region_makkah"
+        ],
+        "keywords": "محافظة الكامل المياه الاتصال"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "adham_governorate",
+        "title": "محافظة أضم",
+        "subtitle": "التضاريس — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "أضم محافظة جنوب منطقة مكة في المجال الجبلي والتهامي المتصل بسراة الحجاز.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "تؤثر الفروق الكبيرة في الارتفاع في توزيع القرى ومجاري السيول وفي ملاءمة الأراضي للزراعة."
+          },
+          {
+            "title": "العمران",
+            "text": "تتصل مراكز الاستقرار بطرق تعبر الأودية والجبال نحو الليث والباحة، ولذلك يرتبط نمو الخدمات بقدرة الطرق على تجاوز التضاريس."
+          }
+        ],
+        "sources": [
+          "makkahgov"
+        ],
+        "related": [
+          "lith_governorate",
+          "region_baha",
+          "region_makkah"
+        ],
+        "keywords": "محافظة أضم التضاريس العمران"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "maysan_governorate",
+        "title": "محافظة ميسان",
+        "subtitle": "الزراعة — المجتمع",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "ميسان محافظة في مرتفعات جنوب الطائف، وتشمل بلدات وقرى ذات مشهد جبلي متصل بالسروات.",
+        "sections": [
+          {
+            "title": "الزراعة",
+            "text": "تشكل المدرجات ومجاري الأودية جزءًا من المشهد الزراعي في المناطق المرتفعة، وتختلف موارد المطر من موضع إلى آخر."
+          },
+          {
+            "title": "المجتمع",
+            "text": "يتيح موقعها دراسة استمرار العمران القروي في جنوب الحجاز وعلاقته بالأسواق والخدمات في الطائف والمراكز المجاورة."
+          }
+        ],
+        "sources": [
+          "makkahgov",
+          "taifmun"
+        ],
+        "related": [
+          "taif_society",
+          "sarawat_terrace_hydrology",
+          "region_makkah"
+        ],
+        "keywords": "محافظة ميسان الزراعة المجتمع"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "aradiyat_governorate",
+        "title": "محافظة العرضيات",
+        "subtitle": "البيئة — الروابط",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "العرضيات محافظة جنوب منطقة مكة، في مجال الانتقال بين المرتفعات وتهامة.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "تتخلل جبالها وأوديتها مواضع زراعية وقرى، وتساعد فروق الارتفاع على تنوع أنماط استخدام الأراضي."
+          },
+          {
+            "title": "الروابط",
+            "text": "تتصل بطرق نحو القنفذة والباحة وعسير، وتبرز أهميتها في دراسة الحياة المحلية خارج المدن الساحلية الكبرى."
+          }
+        ],
+        "sources": [
+          "makkahgov",
+          "jeddahmun"
+        ],
+        "related": [
+          "al_qunfudhah_local",
+          "region_aseer",
+          "region_makkah"
+        ],
+        "keywords": "محافظة العرضيات البيئة الروابط"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "hanakiyah_governorate",
+        "title": "محافظة الحناكية",
+        "subtitle": "الآثار — الطرق",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "الحناكية محافظة شرق المدينة المنورة، تقع على أحد محاور الربط بين الساحل الغربي ووسط الجزيرة.",
+        "sections": [
+          {
+            "title": "الآثار",
+            "text": "ترد مواضع في المحافظة ضمن سجلات النقوش القديمة؛ وتوضح هذه الشواهد أهمية دراسة حركة البشر قبل نشوء شبكة الطرق الحديثة."
+          },
+          {
+            "title": "الطرق",
+            "text": "يمر بها طريق رئيس يصل ينبع بوسط المملكة وشرقها، فتؤدي مراكزها دورًا في خدمة الاتصال عبر المسافات الطويلة."
+          }
+        ],
+        "sources": [
+          "hanak",
+          "madinah"
+        ],
+        "related": [
+          "rabadhah_station",
+          "region_qassim",
+          "region_madinah"
+        ],
+        "keywords": "محافظة الحناكية الآثار الطرق"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "al_is_governorate",
+        "title": "محافظة العيص",
+        "subtitle": "التضاريس — التاريخ المحلي",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "العيص محافظة في شمال غرب منطقة المدينة المنورة، ضمن مجال المرتفعات والحرات والطرق المتصلة بالساحل.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "تجاور السهول والأودية حقولًا بركانية، فتتباين قابلية الأراضي للزراعة والسكن بحسب الصخور والمياه."
+          },
+          {
+            "title": "التاريخ المحلي",
+            "text": "تُدرس بلداتها ضمن شبكة الاستقرار في الحجاز الشمالي والاتصال بين الواحات والموانئ. وتختلف حدود المحافظة عن حدود الحقول البركانية."
+          }
+        ],
+        "sources": [
+          "provinces"
+        ],
+        "related": [
+          "region_madinah",
+          "stones_lunayyir"
+        ],
+        "keywords": "محافظة العيص التضاريس التاريخ المحلي"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "wadi_far_governorate",
+        "title": "محافظة وادي الفرع",
+        "subtitle": "المياه — السياق",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "وادي الفرع محافظة جنوب المدينة، تحمل اسم المجال الوادي الذي نشأت فيه تجمعات سكنية وزراعية.",
+        "sections": [
+          {
+            "title": "المياه",
+            "text": "تمثل مصادر الماء والأراضي الرسوبية عناصر مهمة في توزيع القرى، وتتباين شروط الزراعة على امتداد الوادي وروافده."
+          },
+          {
+            "title": "السياق",
+            "text": "يساعد موقع المحافظة في دراسة الطرق بين المدينة والحجاز الجنوبي، ويفصل الاسم الإداري الحديث عن الامتداد الطبيعي لمجرى الوادي."
+          }
+        ],
+        "sources": [
+          "provinces"
+        ],
+        "related": [
+          "wadi_aqiq_local",
+          "yathrib_oasis",
+          "region_madinah"
+        ],
+        "keywords": "محافظة وادي الفرع المياه السياق"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "yanbu_nakhl_towns",
+        "title": "ينبع النخل",
+        "subtitle": "الماء والنخيل — التراث",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "ينبع النخل مجموعة بلدات داخلية مرتبطة بواحات غرب المدينة المنورة، وتختلف عن مدينة ينبع الساحلية.",
+        "sections": [
+          {
+            "title": "الماء والنخيل",
+            "text": "ارتبط الاستقرار الزراعي بالعيون ومجاري المياه؛ ويعكس اسم المكان حضور النخيل في الحياة المحلية."
+          },
+          {
+            "title": "التراث",
+            "text": "تذكر سجلات الآثار مواقع نقوش صخرية في ينبع النخل، مما يتيح دراسة تاريخ الاستيطان والطرق قبل نمو الميناء الحديث."
+          }
+        ],
+        "sources": [
+          "madinah"
+        ],
+        "related": [
+          "yanbu_industry",
+          "jar_harbour",
+          "region_madinah"
+        ],
+        "keywords": "ينبع النخل الماء والنخيل التراث"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "haql_governorate",
+        "title": "محافظة حقل",
+        "subtitle": "الساحل — التراث والاتصال",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "تقع حقل في أقصى شمال غرب المملكة على الساحل الشرقي لخليج العقبة قرب الأردن.",
+        "sections": [
+          {
+            "title": "الساحل",
+            "text": "يجمع محيط المدينة بين البحر والجبال القريبة، وتوضح بيئتها ضيق السهل الساحلي في أجزاء من خليج العقبة."
+          },
+          {
+            "title": "التراث والاتصال",
+            "text": "توجد في حقل آثار عمران قديم، ويشكل موقعها الحدودي صلة برية وبحرية بين شمال الحجاز والأقاليم المجاورة."
+          }
+        ],
+        "sources": [
+          "haql",
+          "tabuksites"
+        ],
+        "related": [
+          "aqaba_deep_water",
+          "duba_governorate",
+          "region_tabuk"
+        ],
+        "keywords": "محافظة حقل الساحل التراث والاتصال"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "duba_governorate",
+        "title": "محافظة ضباء",
+        "subtitle": "المجال البحري — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "ضباء محافظة وميناء على ساحل البحر الأحمر في شمال غرب المملكة.",
+        "sections": [
+          {
+            "title": "المجال البحري",
+            "text": "أدى اتصال البلدة بالبحر وبطرق تبوك الداخلية إلى تكوين وظائف للصيد والتجارة والنقل البحري."
+          },
+          {
+            "title": "العمران",
+            "text": "تتضمن المدينة معالم من تاريخ أحيائها الساحلية؛ ويمكن مقارنتها بالوجه وأملج لفهم تفاوت وظائف المرافئ الصغيرة عبر الزمن."
+          }
+        ],
+        "sources": [
+          "duba",
+          "tabuksites"
+        ],
+        "related": [
+          "al_wajh_local",
+          "umluj_governorate",
+          "region_tabuk"
+        ],
+        "keywords": "محافظة ضباء المجال البحري العمران"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "umluj_governorate",
+        "title": "محافظة أملج",
+        "subtitle": "البيئة البحرية — التراث",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "أملج محافظة ساحلية جنوب منطقة تبوك، يقع عمرانها على البحر الأحمر وتجاورها مجالات جزر وشعاب مرجانية.",
+        "sections": [
+          {
+            "title": "البيئة البحرية",
+            "text": "يتصل تاريخ الصيد والملاحة المحلية بتوزع الموائل الساحلية، وتختلف مياه الجزر الضحلة عن مياه البحر المفتوح."
+          },
+          {
+            "title": "التراث",
+            "text": "ترتبط أملج ومحيطها بمرافئ تاريخية، ومنها الحوراء، وتوضح هذه الصلات تحول النشاط البحري والعمران عبر العصور."
+          }
+        ],
+        "sources": [
+          "tabuk",
+          "tabuksites"
+        ],
+        "related": [
+          "hawra_harbour",
+          "red_sea_coral",
+          "region_tabuk"
+        ],
+        "keywords": "محافظة أملج البيئة البحرية التراث"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "bad_governorate",
+        "title": "محافظة البدع",
+        "subtitle": "البيئة — الهوية",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "البدع محافظة في شمال غرب تبوك ضمن مجال مدين التاريخي، وتتصل بخليج العقبة والجبال الداخلية.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "ينتشر العمران على مواضع ملائمة من الأودية بين المرتفعات، وتظهر في هذا المجال أهمية مصادر الماء للطرق القديمة."
+          },
+          {
+            "title": "الهوية",
+            "text": "تُدرس آثار البدع في إطار تاريخ شمال غرب الجزيرة، مع التمييز بين المواقع المادية والأسماء التاريخية وارتباطاتها الدينية."
+          }
+        ],
+        "sources": [
+          "tabuk"
+        ],
+        "related": [
+          "haql_governorate",
+          "jabal_lawz",
+          "region_tabuk"
+        ],
+        "keywords": "محافظة البدع البيئة الهوية"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "tabarjal_governorate",
+        "title": "محافظة طبرجل",
+        "subtitle": "الزراعة — المراكز",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "طبرجل محافظة في منطقة الجوف ضمن مجال وادي السرحان في شمال المملكة.",
+        "sections": [
+          {
+            "title": "الزراعة",
+            "text": "تتصل الزراعة الحديثة في الإقليم بموارد المياه الجوفية وسهول الاستقرار، ويختلف اتساع الحقول عن أنماط الزراعة في الواحات القديمة."
+          },
+          {
+            "title": "المراكز",
+            "text": "تتبعها مراكز منها بسيطاء والنبك أبو قصر؛ ويكشف توزيعها عن العلاقة بين الاستقرار الحديث واستغلال الموارد والأراضي."
+          }
+        ],
+        "sources": [
+          "tabarjal",
+          "jawfcenters"
+        ],
+        "related": [
+          "sirhan_basin",
+          "busayta_center",
+          "region_jawf"
+        ],
+        "keywords": "محافظة طبرجل الزراعة المراكز"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "sakaka_city",
+        "title": "مدينة سكاكا",
+        "subtitle": "التاريخ — الاقتصاد",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "سكاكا مقر إمارة منطقة الجوف، تقع في مجال الواحات الشمالية وتعد مركزًا إداريًا وخدميًا للمنطقة.",
+        "sections": [
+          {
+            "title": "التاريخ",
+            "text": "توجد في محيطها شواهد أثرية من مراحل متعددة، ومنها أعمدة الرجاجيل، مما يتيح فصل تاريخ الاستقرار القديم عن تاريخ المدينة المعاصرة."
+          },
+          {
+            "title": "الاقتصاد",
+            "text": "تتصل سكاكا بالزراعة في الجوف وبطرق القريات ودومة الجندل، وتؤدي وظائف تعليمية وإدارية تخدم الإقليم."
+          }
+        ],
+        "sources": [
+          "jawf"
+        ],
+        "related": [
+          "stones_rajajil",
+          "oasis_duma",
+          "region_jawf"
+        ],
+        "keywords": "مدينة سكاكا التاريخ الاقتصاد"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "busayta_center",
+        "title": "مركز بسيطاء",
+        "subtitle": "الزراعة — المجال",
+        "category": "الجغرافيا السعودية — قرى ومراكز",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "بسيطاء مركز إداري في محافظة طبرجل بمنطقة الجوف، ويقع ضمن المجال الزراعي في شمال غرب الجزيرة.",
+        "sections": [
+          {
+            "title": "الزراعة",
+            "text": "توضح المشاريع الزراعية واسعة المساحة في هذه الجهة تحول استعمال الأراضي بفعل الآبار وتقنيات الري الحديثة."
+          },
+          {
+            "title": "المجال",
+            "text": "لا يختزل مركز بسيطاء في رقعة زراعية واحدة، ويجب التمييز بين حدوده الإدارية وبين الحقول المتصلة به ومصادر مياهها."
+          }
+        ],
+        "sources": [
+          "jawfcenters"
+        ],
+        "related": [
+          "tabarjal_governorate",
+          "jouf_olive_agrosystems",
+          "region_jawf"
+        ],
+        "keywords": "مركز بسيطاء الزراعة المجال"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "nabk_abu_qasr_center",
+        "title": "مركز النبك أبو قصر",
+        "subtitle": "الموقع المحلي — التسمية",
+        "category": "الجغرافيا السعودية — قرى ومراكز",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "النبك أبو قصر أحد المراكز التابعة لمحافظة طبرجل في منطقة الجوف.",
+        "sections": [
+          {
+            "title": "الموقع المحلي",
+            "text": "ينتمي إلى شبكة التجمعات في مجال وادي السرحان، التي تتصل بالخدمات في طبرجل وطرق شمال الجزيرة."
+          },
+          {
+            "title": "التسمية",
+            "text": "يمثل الاسم معلمًا إداريًا مستقلًا، ولا يصح مساواته بموضع آخر يحمل اسم النبك أو افتراض تاريخ للقلعة من لفظ أبو قصر وحده."
+          }
+        ],
+        "sources": [
+          "jawfcenters"
+        ],
+        "related": [
+          "tabarjal_governorate",
+          "sirhan_basin",
+          "region_jawf"
+        ],
+        "keywords": "مركز النبك أبو قصر الموقع المحلي التسمية"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "buraydah_city",
+        "title": "مدينة بريدة",
+        "subtitle": "التجارة والزراعة — الخدمات",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "بريدة مقر إمارة القصيم، وهي من المراكز الحضرية الرئيسية في نجد الشمالية.",
+        "sections": [
+          {
+            "title": "التجارة والزراعة",
+            "text": "ترتبط أسواق المدينة بالمزارع المحيطة وبشبكات التجارة بين بلدات القصيم؛ وتعد تجارة التمور من الأنشطة المرتبطة بهوية الإقليم."
+          },
+          {
+            "title": "الخدمات",
+            "text": "تؤدي بريدة وظائف إدارية وتعليمية ونقل تخدم المجال الأوسع، وتختلف حدود المدينة عن مجموع محافظات المنطقة."
+          }
+        ],
+        "sources": [
+          "qassim"
+        ],
+        "related": [
+          "unaizah_governorate",
+          "region_qassim"
+        ],
+        "keywords": "مدينة بريدة التجارة والزراعة الخدمات"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "unaizah_governorate",
+        "title": "محافظة عنيزة",
+        "subtitle": "الواحة — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "عنيزة محافظة في وسط القصيم على مقربة من بريدة، وترتبط بتقاليد زراعية وتجارية قديمة.",
+        "sections": [
+          {
+            "title": "الواحة",
+            "text": "تساعد الأراضي المنخفضة وموارد المياه في تفسير قيام المزارع والبساتين حول المدينة وتداخل العمران الزراعي والسكني."
+          },
+          {
+            "title": "العمران",
+            "text": "تطورت المدينة بوصفها سوقًا ومركزًا للخدمات، وتتيح مقارنتها ببريدة والرس فهم التباين بين بلدات الإقليم الواحد."
+          }
+        ],
+        "sources": [
+          "unaizah"
+        ],
+        "related": [
+          "buraydah_city",
+          "al_rass_local",
+          "region_qassim"
+        ],
+        "keywords": "محافظة عنيزة الواحة العمران"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "bukayriyah_governorate",
+        "title": "محافظة البكيرية",
+        "subtitle": "العمران والزراعة — الطرق",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "البكيرية محافظة غرب عنيزة وجنوب غرب بريدة في منطقة القصيم.",
+        "sections": [
+          {
+            "title": "العمران والزراعة",
+            "text": "تتصل بلدات المحافظة بالمجال الزراعي لوسط القصيم، وتتيح مراكزها المقارنة بين النواة العمرانية والأراضي المزروعة المحيطة."
+          },
+          {
+            "title": "الطرق",
+            "text": "تتصل بالبنية الإقليمية للنقل والخدمات بين بريدة وعنيزة والرس؛ وتضم مراكز منها الهلالية والفويلق."
+          }
+        ],
+        "sources": [
+          "bukayriyah"
+        ],
+        "related": [
+          "unaizah_governorate",
+          "al_rass_local",
+          "region_qassim"
+        ],
+        "keywords": "محافظة البكيرية العمران والزراعة الطرق"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "midhnab_governorate",
+        "title": "محافظة المذنب",
+        "subtitle": "العمران — الموارد",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "المذنب محافظة في جنوب القصيم، تتصل بلداتها بمناطق الزراعة وطرق نجد الوسطى.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "يحفظ النسيج القديم في المذنب جوانب من عمارة بلدات القصيم الطينية، ويمكن تمييزها عن الأحياء التي نشأت مع التوسع الحديث."
+          },
+          {
+            "title": "الموارد",
+            "text": "تشكل المياه والأراضي الزراعية جزءًا من تاريخ الاقتصاد المحلي، فيما تربط الطرق المحافظة بأسواق عنيزة والبلدات المجاورة."
+          }
+        ],
+        "sources": [
+          "qassimadmin",
+          "qassimmun"
+        ],
+        "related": [
+          "unaizah_governorate",
+          "region_qassim"
+        ],
+        "keywords": "محافظة المذنب العمران الموارد"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "badai_governorate",
+        "title": "محافظة البدائع",
+        "subtitle": "الزراعة — الاتصال",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "البدائع محافظة في القصيم بين مجال الرس وعنيزة، وتمثل أحد مراكز الزراعة والاستقرار في الإقليم.",
+        "sections": [
+          {
+            "title": "الزراعة",
+            "text": "ارتبط نمو البلدات بالانتفاع بالأراضي الملائمة للزراعة، ثم تغيرت أساليب الري والإنتاج مع التقنيات الحديثة."
+          },
+          {
+            "title": "الاتصال",
+            "text": "تتيح الطرق المحلية تبادل المحاصيل والخدمات بين المراكز الزراعية والمدن الكبرى، ويختلف نطاق المحافظة عن امتداد الأراضي المزروعة."
+          }
+        ],
+        "sources": [
+          "qassimadmin",
+          "qassimmun"
+        ],
+        "related": [
+          "al_rass_local",
+          "unaizah_governorate",
+          "region_qassim"
+        ],
+        "keywords": "محافظة البدائع الزراعة الاتصال"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "asyah_governorate",
+        "title": "محافظة الأسياح",
+        "subtitle": "المياه — الطرق",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "الأسياح محافظة في شمال شرق القصيم، تشمل مراكز متفرقة على طرف المجال الزراعي للمنطقة.",
+        "sections": [
+          {
+            "title": "المياه",
+            "text": "يمر مجال وادي الرمة في نطاق المحافظة، وتساعد دراسة الأودية والروضات في تفسير تباين توزيع السكن والغطاء النباتي."
+          },
+          {
+            "title": "الطرق",
+            "text": "تتصل مراكزها ببريدة وطرق شمال نجد، وتؤدي الخدمات المحلية دورًا في ربط تجمعات متباعدة نسبيًا."
+          }
+        ],
+        "sources": [
+          "asyah",
+          "valleys"
+        ],
+        "related": [
+          "wadi_rummah",
+          "buraydah_city",
+          "region_qassim"
+        ],
+        "keywords": "محافظة الأسياح المياه الطرق"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "nabhaniyah_governorate",
+        "title": "محافظة النبهانية",
+        "subtitle": "البيئة — المواصلات",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "تقع النبهانية في غرب القصيم، قرب محافظات عقلة الصقور ورياض الخبراء وضرية.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "يختلف المشهد غرب القصيم عن نطاق البساتين المتصل ببريدة وعنيزة، مع حضور المساحات المفتوحة ومجاري الأودية."
+          },
+          {
+            "title": "المواصلات",
+            "text": "تشكل المحافظة جزءًا من الاتصال البري نحو الحجاز، وتربط مراكزها المحلية بالأسواق والخدمات داخل القصيم."
+          }
+        ],
+        "sources": [
+          "nabhaniyah"
+        ],
+        "related": [
+          "uqla_suqur_governorate",
+          "riyadh_khabra_governorate",
+          "region_qassim"
+        ],
+        "keywords": "محافظة النبهانية البيئة المواصلات"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "riyadh_khabra_governorate",
+        "title": "محافظة رياض الخبراء",
+        "subtitle": "الجغرافيا — الاقتصاد",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "رياض الخبراء محافظة في القسم الغربي من القصيم، تقع ضمن مجال وادي الرمة.",
+        "sections": [
+          {
+            "title": "الجغرافيا",
+            "text": "يمثل الوادي عنصرًا مهمًا في قراءة السهول الرسوبية والمواضع التي تتجمع فيها المياه، دون اعتباره مجرى دائم الجريان."
+          },
+          {
+            "title": "الاقتصاد",
+            "text": "تتصل المحافظة بأسواق الرس والبكيرية وطرق وسط نجد، وتجمع بين وظائف المراكز الزراعية والخدمات المحلية."
+          }
+        ],
+        "sources": [
+          "qassim",
+          "valleys"
+        ],
+        "related": [
+          "wadi_rummah",
+          "bukayriyah_governorate",
+          "region_qassim"
+        ],
+        "keywords": "محافظة رياض الخبراء الجغرافيا الاقتصاد"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "uqla_suqur_governorate",
+        "title": "محافظة عقلة الصقور",
+        "subtitle": "المجال الطبيعي — الربط",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "عقلة الصقور محافظة غرب القصيم في المجال الذي يعبره وادي الرمة، وتتصل بالطريق نحو المدينة المنورة.",
+        "sections": [
+          {
+            "title": "المجال الطبيعي",
+            "text": "تتجاور فيها المجاري الموسمية والأراضي المفتوحة، وهو ما يساعد على تفسير تباعد مراكز الاستقرار."
+          },
+          {
+            "title": "الربط",
+            "text": "يمثل موقعها صلة بين غرب القصيم والبلدات الداخلية في منطقة المدينة، وتختلف حدود المحافظة عن حدود حوض الوادي."
+          }
+        ],
+        "sources": [
+          "qassimmun",
+          "valleys"
+        ],
+        "related": [
+          "nabhaniyah_governorate",
+          "hanakiyah_governorate",
+          "region_qassim"
+        ],
+        "keywords": "محافظة عقلة الصقور المجال الطبيعي الربط"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "dammam_city",
+        "title": "مدينة الدمام",
+        "subtitle": "العمران — الاتصال",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "الدمام مقر إمارة المنطقة الشرقية، تقع على ساحل الخليج العربي وتشكل مع الخبر والظهران مجالًا حضريًا متصلًا.",
+        "sections": [
+          {
+            "title": "العمران",
+            "text": "تسارع نمو المدينة مع تطور الصناعة النفطية والنقل البحري والبري، وظهرت أحياء ومرافق تخدم الإقليم الصناعي والتجاري."
+          },
+          {
+            "title": "الاتصال",
+            "text": "يربط ميناؤها وسكة الحديد والطرق البرية شرق المملكة بالعاصمة وبالأسواق الخارجية، ويختلف مجالها الحضري عن حدود المحافظة أو المنطقة."
+          }
+        ],
+        "sources": [
+          "east"
+        ],
+        "related": [
+          "damman_riyadh_rail",
+          "khobar_governorate",
+          "region_eastern"
+        ],
+        "keywords": "مدينة الدمام العمران الاتصال"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "khobar_governorate",
+        "title": "محافظة الخبر",
+        "subtitle": "الاقتصاد — البحر",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "الخبر مدينة ومحافظة ساحلية في المنطقة الشرقية بين الدمام والظهران ضمن نطاق عمراني متصل.",
+        "sections": [
+          {
+            "title": "الاقتصاد",
+            "text": "ارتبط نمو المدينة بقطاع النفط وبالخدمات والتجارة التي تخدم التجمعات الصناعية والسكنية القريبة."
+          },
+          {
+            "title": "البحر",
+            "text": "يمثل الساحل جزءًا من المجال الحضري للخبر، كما يربط جسر الملك فهد المنطقة بالبحرين، وتبقى الخبر كيانًا مستقلًا عن الدمام والظهران."
+          }
+        ],
+        "sources": [
+          "khobar"
+        ],
+        "related": [
+          "dammam_city",
+          "dhahran_city",
+          "region_eastern"
+        ],
+        "keywords": "محافظة الخبر الاقتصاد البحر"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "dhahran_city",
+        "title": "مدينة الظهران",
+        "subtitle": "النفط — العلم",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "الظهران مدينة في المنطقة الشرقية تتصل عمرانيًا بالدمام والخبر، وترتبط بتاريخ اكتشاف النفط والمؤسسات التقنية.",
+        "sections": [
+          {
+            "title": "النفط",
+            "text": "شكلت مرافق شركة النفط والعمران المرتبط بها عنصرًا أساسيًا في نمو الظهران في القرن العشرين."
+          },
+          {
+            "title": "العلم",
+            "text": "تقع فيها جامعة الملك فهد للبترول والمعادن، ويتيح ذلك دراسة الصلة بين الصناعة وتكوين التعليم الهندسي والتقني في المملكة."
+          }
+        ],
+        "sources": [
+          "dhahran"
+        ],
+        "related": [
+          "oil_well",
+          "oil_university",
+          "region_eastern"
+        ],
+        "keywords": "مدينة الظهران النفط العلم"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "ras_tanura_governorate",
+        "title": "محافظة رأس تنورة",
+        "subtitle": "الموقع — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "رأس تنورة محافظة على ساحل الخليج العربي، اشتهرت بمرافق تكرير النفط وتصديره.",
+        "sections": [
+          {
+            "title": "الموقع",
+            "text": "ساعد امتداد اليابسة داخل الخليج على إقامة مرافق بحرية تخدم السفن، وأصبح الساحل جزءًا من سلسلة نقل النفط من الحقول إلى الأسواق."
+          },
+          {
+            "title": "العمران",
+            "text": "نشأت المساكن والخدمات بالقرب من مرافق الصناعة، وتتيح دراسة المحافظة فهم التحولات العمرانية والبيئية المرتبطة بالطاقة."
+          }
+        ],
+        "sources": [
+          "rastanura",
+          "east"
+        ],
+        "related": [
+          "oil_economy",
+          "dhahran_city",
+          "region_eastern"
+        ],
+        "keywords": "محافظة رأس تنورة الموقع العمران"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "jubail_governorate",
+        "title": "محافظة الجبيل",
+        "subtitle": "المدينة القديمة — التمييز",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "الجبيل محافظة ساحلية شمال القطيف، تشمل مجالًا عمرانيًا تاريخيًا وآخر صناعيًا حديثًا.",
+        "sections": [
+          {
+            "title": "المدينة القديمة",
+            "text": "ارتبطت الجبيل الساحلية بالصيد والأنشطة البحرية قبل التوسع الصناعي الكبير، وبقيت لها وظيفة سكنية وتجارية."
+          },
+          {
+            "title": "التمييز",
+            "text": "الجبيل الصناعية مشروع ومجال عمراني متخصص داخل نطاق أوسع؛ وتختلف دراسة المحافظة عن دراسة المصانع والبنية الصناعية وحدها."
+          }
+        ],
+        "sources": [
+          "jubail"
+        ],
+        "related": [
+          "jubail_industry",
+          "ras_tanura_governorate",
+          "region_eastern"
+        ],
+        "keywords": "محافظة الجبيل المدينة القديمة التمييز"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "hafr_batin_governorate",
+        "title": "محافظة حفر الباطن",
+        "subtitle": "المياه — النقل",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "حفر الباطن محافظة شمال شرق المملكة تقع في المجال الذي يتصل بوادي الباطن وطرق الكويت والعراق ونجد.",
+        "sections": [
+          {
+            "title": "المياه",
+            "text": "يرتبط اسم الحفر في الذاكرة الجغرافية بالآبار التي خدمت مسالك العبور في البيئة الصحراوية، ويمثل الوادي محورًا للاستقرار."
+          },
+          {
+            "title": "النقل",
+            "text": "توسعت المدينة مع نمو الطرق والخدمات في شمال شرق الجزيرة، وتعد مركزًا إقليميًا مختلفًا عن المدن النفطية الساحلية."
+          }
+        ],
+        "sources": [
+          "east",
+          "eastgov"
+        ],
+        "related": [
+          "wadi_batin_channel",
+          "region_northern_borders",
+          "region_eastern"
+        ],
+        "keywords": "محافظة حفر الباطن المياه النقل"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "khafji_governorate",
+        "title": "محافظة الخفجي",
+        "subtitle": "الاقتصاد — الساحل",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "الخفجي محافظة في أقصى شمال الساحل السعودي للخليج قرب الحدود الكويتية.",
+        "sections": [
+          {
+            "title": "الاقتصاد",
+            "text": "يرتبط تاريخ العمران الحديث بتطور أنشطة النفط في المنطقة الحدودية، إلى جانب الوظائف السكنية والتجارية."
+          },
+          {
+            "title": "الساحل",
+            "text": "يشكل الخليج والمجال الحدودي عنصرين في دراسة حركة السكان والعمل، وتختلف الخفجي عن حفر الباطن ذات الموقع الداخلي."
+          }
+        ],
+        "sources": [
+          "east",
+          "eastgov"
+        ],
+        "related": [
+          "hafr_batin_governorate",
+          "ras_tanura_governorate",
+          "region_eastern"
+        ],
+        "keywords": "محافظة الخفجي الاقتصاد الساحل"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "abqaiq_governorate",
+        "title": "محافظة بقيق",
+        "subtitle": "الطاقة — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "بقيق محافظة داخلية في المنطقة الشرقية بين نطاق الأحساء والمراكز الساحلية، اشتهرت بمرافق معالجة النفط.",
+        "sections": [
+          {
+            "title": "الطاقة",
+            "text": "تمثل مرافق المعالجة مرحلة بين إنتاج الخام ونقله، وتوضح أهمية المواقع الداخلية في سلسلة الطاقة بجانب الموانئ."
+          },
+          {
+            "title": "العمران",
+            "text": "ارتبط نمو البلدة بخدمات الصناعة والعمل، وتختلف خصائصها العمرانية عن الواحات القديمة في الأحساء وعن الدمام الساحلية."
+          }
+        ],
+        "sources": [
+          "east",
+          "eastgov"
+        ],
+        "related": [
+          "oil_economy",
+          "ahsa",
+          "region_eastern"
+        ],
+        "keywords": "محافظة بقيق الطاقة العمران"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "nuaayriyah_governorate",
+        "title": "محافظة النعيرية",
+        "subtitle": "البيئة — المواصلات",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "النعيرية محافظة داخلية في شمال المنطقة الشرقية، تتصل بالطرق بين المدن الساحلية والمجال الصحراوي.",
+        "sections": [
+          {
+            "title": "البيئة",
+            "text": "تغلب المساحات المفتوحة والمراعي الموسمية على أجزاء من الإقليم، وتتأثر ظروف الرعي بحالة الأمطار والغطاء النباتي."
+          },
+          {
+            "title": "المواصلات",
+            "text": "تعمل المدينة مركزًا للأسواق والخدمات في مجال متباعد التجمعات، وتربطها طرق بالجبيل والخفجي وحفر الباطن."
+          }
+        ],
+        "sources": [
+          "east",
+          "eastgov"
+        ],
+        "related": [
+          "khafji_governorate",
+          "jubail_governorate",
+          "region_eastern"
+        ],
+        "keywords": "محافظة النعيرية البيئة المواصلات"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "khamis_mushait_governorate",
+        "title": "محافظة خميس مشيط",
+        "subtitle": "السوق — العمران",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "خميس مشيط محافظة ومدينة في وسط عسير قرب أبها، اشتهرت بوظيفتها التجارية ضمن المرتفعات الجنوبية.",
+        "sections": [
+          {
+            "title": "السوق",
+            "text": "يحمل اسم المدينة ذكرى السوق الأسبوعي يوم الخميس، وتوضح هذه التسمية العلاقة بين التجارة وتجمع سكان القرى المجاورة."
+          },
+          {
+            "title": "العمران",
+            "text": "اتصل توسع المدينة بأبها ومحاور النقل في المرتفعات، وتشكلان مجالًا متجاورًا مع بقاء كل منهما مركزًا مستقلًا."
+          }
+        ],
+        "sources": [
+          "khamis"
+        ],
+        "related": [
+          "abha_local",
+          "region_aseer"
+        ],
+        "keywords": "محافظة خميس مشيط السوق العمران"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "dhahran_janub_governorate",
+        "title": "محافظة ظهران الجنوب",
+        "subtitle": "الموقع — التراث",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "ظهران الجنوب محافظة في أقصى جنوب عسير قرب الحدود اليمنية، وتختلف عن الظهران الواقعة في المنطقة الشرقية.",
+        "sections": [
+          {
+            "title": "الموقع",
+            "text": "تمر بها طرق تربط مرتفعات عسير بجنوب الجزيرة، وتتنوع تضاريسها بين الجبال والأودية والمجالات المفتوحة."
+          },
+          {
+            "title": "التراث",
+            "text": "تتيح آثار الاستيطان والبلدات المحلية دراسة حركة الإنسان على طرق الجنوب؛ ولا يُنقل تاريخ مدينة الظهران النفطية إلى هذه المحافظة المتشابهة الاسم."
+          }
+        ],
+        "sources": [
+          "dhahransouth"
+        ],
+        "related": [
+          "dhahran_city",
+          "region_najran",
+          "region_aseer"
+        ],
+        "keywords": "محافظة ظهران الجنوب الموقع التراث"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "mahayil_governorate",
+        "title": "محافظة محايل عسير",
+        "subtitle": "الأودية — المناخ",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "محايل عسير محافظة في تهامة إلى الغرب من مرتفعات أبها، تقع على طرق الاتصال بين الجبل والسهل.",
+        "sections": [
+          {
+            "title": "الأودية",
+            "text": "يتصل المجال بحوض وادي حلي، وتؤثر السيول والتدرج في الارتفاع في توزع الأراضي الزراعية والتجمعات."
+          },
+          {
+            "title": "المناخ",
+            "text": "تختلف محايل المنخفضة عن مدن السراة المرتفعة في درجات الحرارة وظروف الزراعة، وهو مثال على تنوع بيئات عسير."
+          }
+        ],
+        "sources": [
+          "education",
+          "valleys"
+        ],
+        "related": [
+          "wadi_hali_channel",
+          "abha_local",
+          "region_aseer"
+        ],
+        "keywords": "محافظة محايل عسير الأودية المناخ"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "tathlith_governorate",
+        "title": "محافظة تثليث",
+        "subtitle": "التصريف — المجال",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "تثليث محافظة شرق عسير ضمن مجال وادٍ طويل يتجه نحو داخل الجزيرة.",
+        "sections": [
+          {
+            "title": "التصريف",
+            "text": "يربط وادي تثليث أجزاء من جنوب غرب المملكة بمجرى وادي الدواسر، وتمثل مجاري الأودية عناصر رئيسية في تفسير الاستقرار."
+          },
+          {
+            "title": "المجال",
+            "text": "تختلف بيئتها الداخلية عن الجبال الرطبة نسبيا غرب عسير، وتنتشر فيها مراكز سكنية متصلة بالطرق الطويلة."
+          }
+        ],
+        "sources": [
+          "education",
+          "valleys"
+        ],
+        "related": [
+          "wadi_dawasir_channel",
+          "wadi_bishah_hydrology",
+          "region_aseer"
+        ],
+        "keywords": "محافظة تثليث التصريف المجال"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "turayf_governorate",
+        "title": "محافظة طريف",
+        "subtitle": "الاقتصاد — البيئة",
+        "category": "الجغرافيا السعودية — مدن ومحافظات",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "summary": "طريف محافظة في غرب منطقة الحدود الشمالية قرب الحدود الأردنية، ضمن المجال الصحراوي الشمالي.",
+        "sections": [
+          {
+            "title": "الاقتصاد",
+            "text": "تتصل بتاريخ النقل البري وخط التابلاين، ثم أصبحت جزءًا من مجال أنشطة التعدين في شمال المملكة."
+          },
+          {
+            "title": "البيئة",
+            "text": "تختلف درجات الحرارة الموسمية في شمال الجزيرة عن المناطق الجنوبية، ويساعد موقع طريف على دراسة أثر المناخ والموارد في نشوء المدن."
+          }
+        ],
+        "sources": [
+          "provinces",
+          "education"
+        ],
+        "related": [
+          "oil_tapline",
+          "phosphate_resources",
+          "region_northern_borders"
+        ],
+        "keywords": "محافظة طريف الاقتصاد البيئة"
+      },
+      "anchor": "article:region_northern_borders"
+    },
+    {
+      "article": {
+        "id": "ghat_old_village",
+        "title": "قرية الغاط التراثية",
+        "subtitle": "المساكن — الوظائف",
+        "category": "الجغرافيا السعودية — قرى ومراكز",
+        "art": "fort",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "القرية التراثية بالغاط نواة عمرانية قديمة تضم مباني طينية تعكس نمط البناء النجدي.",
+        "sections": [
+          {
+            "title": "المساكن",
+            "text": "يبرز في نسيجها استعمال الطين في الجدران، والتقارب بين البيوت والأزقة بما يلائم البيئة المحلية."
+          },
+          {
+            "title": "الوظائف",
+            "text": "تضم البلدة معالم دينية وإدارية وتحصينية، وتساعد على دراسة التحول من القرية التقليدية إلى المحافظة الحديثة دون الخلط بينهما."
+          }
+        ],
+        "sources": [
+          "najd"
+        ],
+        "related": [
+          "ghat_governorate",
+          "najdi_house",
+          "region_riyadh"
+        ],
+        "keywords": "قرية الغاط التراثية المساكن الوظائف"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "wadi_dawasir_channel",
+        "title": "مجرى وادي الدواسر",
+        "subtitle": "التصريف — التمييز",
+        "category": "الجغرافيا السعودية — أودية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "وادي الدواسر مجرى مائي موسمي يمتد من جنوب غرب الجزيرة نحو الداخل، متصلًا بمجال تثليث والسليل.",
+        "sections": [
+          {
+            "title": "التصريف",
+            "text": "يصب في نطاق وادي الغر شرق السليل، وتؤدي الرواسب التي تنقلها السيول دورًا في تكوين السهول والأراضي الزراعية."
+          },
+          {
+            "title": "التمييز",
+            "text": "يمثل المجرى عنصرًا طبيعيًا مختلفًا عن محافظة وادي الدواسر الإدارية، ويتجاوز حوض التصريف حدودها."
+          }
+        ],
+        "sources": [
+          "valleys"
+        ],
+        "related": [
+          "wadi_dawasir_local",
+          "sulayyil_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "مجرى وادي الدواسر التصريف التمييز"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "wadi_hali_channel",
+        "title": "وادي حلي",
+        "subtitle": "التضاريس — الزراعة",
+        "category": "الجغرافيا السعودية — أودية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "وادي حلي من المجاري المنحدرة من مرتفعات عسير نحو البحر الأحمر عبر مجال محايل والقنفذة.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "يتميز انتقاله من المرتفعات إلى السهل الساحلي بتغير الانحدار وقدرة المياه على نقل الرواسب."
+          },
+          {
+            "title": "الزراعة",
+            "text": "تدعم الرواسب الغرينية وموارد المياه في أجزاء الحوض الزراعة، بينما تتغير شدة الجريان مع المطر والموسم."
+          }
+        ],
+        "sources": [
+          "valleys",
+          "sarawat"
+        ],
+        "related": [
+          "mahayil_governorate",
+          "al_qunfudhah_local",
+          "region_aseer"
+        ],
+        "keywords": "وادي حلي التضاريس الزراعة"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "wadi_jazan_channel",
+        "title": "وادي جازان",
+        "subtitle": "الحوض — التغير الموسمي",
+        "category": "الجغرافيا السعودية — أودية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "وادي جازان مجرى يتصل بالمرتفعات شرقي السهل الساحلي ويمتد باتجاه البحر الأحمر عبر منطقة جازان.",
+        "sections": [
+          {
+            "title": "الحوض",
+            "text": "ينقل الماء والرواسب من التضاريس المرتفعة إلى الأراضي المنخفضة، بما يفسر وجود مواضع زراعية في السهل."
+          },
+          {
+            "title": "التغير الموسمي",
+            "text": "تختلف كمية المياه بين فترات الأمطار والجفاف، ولا يفيد امتداد المجرى وجود تدفق دائم على طوله."
+          }
+        ],
+        "sources": [
+          "valleys",
+          "sarawat"
+        ],
+        "related": [
+          "tihama_plant_communities",
+          "region_jazan"
+        ],
+        "keywords": "وادي جازان الحوض التغير الموسمي"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "wadi_damad_channel",
+        "title": "وادي ضمد",
+        "subtitle": "التضاريس — الاستقرار",
+        "category": "الجغرافيا السعودية — أودية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "وادي ضمد من المجاري المائية المنحدرة من مرتفعات جازان نحو سهل تهامة، ويجاور جبال فيفاء.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "يتغير شكل المجرى من الشعاب الجبلية إلى السهول الأقل انحدارًا، حيث تترسب أجزاء من المواد المنقولة بالمياه."
+          },
+          {
+            "title": "الاستقرار",
+            "text": "تتصل الزراعة والقرى بمواضع الوصول إلى المياه والأراضي المناسبة، ويختلف مجال الحوض الطبيعي عن محافظة ضمد."
+          }
+        ],
+        "sources": [
+          "sarawat",
+          "mountains"
+        ],
+        "related": [
+          "jabal_fayfa",
+          "wadi_jazan_channel",
+          "region_jazan"
+        ],
+        "keywords": "وادي ضمد التضاريس الاستقرار"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "wadi_sirhan_channel",
+        "title": "وادي السرحان",
+        "subtitle": "التصريف — الجغرافيا البشرية",
+        "category": "الجغرافيا السعودية — أودية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "وادي السرحان منخفض ومجرى داخلي في شمال غرب الجزيرة، يمتد ضمن مجال طبرجل ويتجه نحو مناطق تجمع المياه والسبخات.",
+        "sections": [
+          {
+            "title": "التصريف",
+            "text": "يتكون المجرى من روافد أصغر، وتختلف طبيعة الجريان عن الأودية التي تنتهي إلى البحر الأحمر."
+          },
+          {
+            "title": "الجغرافيا البشرية",
+            "text": "يمثل المجال ممرًا بين الواحات الشمالية ومناطق الاستقرار الصحراوي، وهو مختلف عن الحوض الجيولوجي الأوسع تحت السطح."
+          }
+        ],
+        "sources": [
+          "valleys"
+        ],
+        "related": [
+          "sirhan_basin",
+          "tabarjal_governorate",
+          "region_jawf"
+        ],
+        "keywords": "وادي السرحان التصريف الجغرافيا البشرية"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "wadi_batin_channel",
+        "title": "وادي الباطن",
+        "subtitle": "المشهد — الاستقرار",
+        "category": "الجغرافيا السعودية — أودية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "وادي الباطن مجرى في شمال شرق الجزيرة يتصل بمجال حفر الباطن ويتجه نحو الحدود العراقية والكويتية.",
+        "sections": [
+          {
+            "title": "المشهد",
+            "text": "يمثل منخفض الوادي أحد عناصر تضاريس الصحراء، وتظهر في مجراه رواسب نُقلت بفعل الجريان خلال ظروف مناخية مختلفة."
+          },
+          {
+            "title": "الاستقرار",
+            "text": "ساعدت موارد المياه والآبار في نشوء مواضع على مسالك العبور القديمة، ولا يعني ذلك أن الوادي يحمل مياهًا جارية بصورة دائمة."
+          }
+        ],
+        "sources": [
+          "water"
+        ],
+        "related": [
+          "hafr_batin_governorate",
+          "wadi_rummah",
+          "region_eastern"
+        ],
+        "keywords": "وادي الباطن المشهد الاستقرار"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "wadi_ranyah_channel",
+        "title": "وادي رنية",
+        "subtitle": "السطح — الماء",
+        "category": "الجغرافيا السعودية — أودية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "وادي رنية من مجاري غرب الجزيرة التي تتجه من نطاق المرتفعات نحو الأراضي الداخلية، ويرتبط بمحافظة رنية.",
+        "sections": [
+          {
+            "title": "السطح",
+            "text": "ينتقل المجرى من التضاريس الجبلية إلى السهول الأكثر اتساعًا، وتؤثر الرواسب في خصائص الأراضي على امتداده."
+          },
+          {
+            "title": "الماء",
+            "text": "تتغير موارد الحوض مع الأمطار والتخزين الجوفي واستخدام المياه، ولا تتطابق حدوده مع حدود المحافظة الإدارية."
+          }
+        ],
+        "sources": [
+          "geography"
+        ],
+        "related": [
+          "ranyah_governorate",
+          "wadi_turbah_channel",
+          "region_makkah"
+        ],
+        "keywords": "وادي رنية السطح الماء"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "wadi_turbah_channel",
+        "title": "وادي تربة",
+        "subtitle": "التضاريس — الزراعة",
+        "category": "الجغرافيا السعودية — أودية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "وادي تربة مجرى موسمي ينحدر من جبال الحجاز إلى مجال داخلي من الجزيرة ويرتبط بمدينة تربة.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "تتباين روافده في الانحدار والأراضي التي تمر بها، وتنقل السيول الرواسب نحو الأجزاء الأقل ارتفاعًا."
+          },
+          {
+            "title": "الزراعة",
+            "text": "ارتبطت المزارع بمواضع توافر الماء والتربة على ضفاف الوادي، ولا يصح استنتاج المساحة المزروعة في كل زمن من مجرى الوادي وحده."
+          }
+        ],
+        "sources": [
+          "turbah",
+          "geography"
+        ],
+        "related": [
+          "turbah_governorate",
+          "wadi_ranyah_channel",
+          "region_makkah"
+        ],
+        "keywords": "وادي تربة التضاريس الزراعة"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "jabal_aja",
+        "title": "جبال أجا",
+        "subtitle": "الصخور — العمران",
+        "category": "الجغرافيا السعودية — جبال",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "جبال أجا كتلة جبلية جرانيتية غرب مدينة حائل، تتميز بتضاريس صخرية ووديان وشعاب.",
+        "sections": [
+          {
+            "title": "الصخور",
+            "text": "تختلف صخورها البلورية عن الطبقات الرسوبية في شرق نجد، وتؤثر التجوية والتشققات في شكل القمم والأودية."
+          },
+          {
+            "title": "العمران",
+            "text": "شكل قربها من حائل ومعالمها المائية جزءًا من المشهد التاريخي للمدينة، وتمثل كتلة مستقلة عن جبال سلمى."
+          }
+        ],
+        "sources": [
+          "aja"
+        ],
+        "related": [
+          "hail",
+          "jabal_salma",
+          "region_hail"
+        ],
+        "keywords": "جبال أجا الصخور العمران"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "jabal_salma",
+        "title": "جبال سلمى",
+        "subtitle": "التضاريس — المقارنة",
+        "category": "الجغرافيا السعودية — جبال",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "جبال سلمى كتلة جرانيتية جنوب شرق حائل، تضم قممًا وشعابًا متصلة.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "يساعد تباين السطوح الجرانيتية والوديان المحيطة على دراسة أثر التعرية في تشكيل المشهد الطبيعي."
+          },
+          {
+            "title": "المقارنة",
+            "text": "تقترن سلمى بأجا في الجغرافيا الثقافية لحائل، لكن لكل كتلة موقعها وتضاريسها ومواردها؛ وهي ليست مرادفة للمنتزه الجيولوجي المسمى باسمها."
+          }
+        ],
+        "sources": [
+          "aja"
+        ],
+        "related": [
+          "jabal_aja",
+          "salma_geopark",
+          "region_hail"
+        ],
+        "keywords": "جبال سلمى التضاريس المقارنة"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "jabal_lawz",
+        "title": "جبال اللوز",
+        "subtitle": "المناخ — الآثار",
+        "category": "الجغرافيا السعودية — جبال",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "جبال اللوز في شمال غرب تبوك، تنتمي إلى سلسلة مدين وتتميز بقمم جرانيتية مرتفعة.",
+        "sections": [
+          {
+            "title": "المناخ",
+            "text": "تتعرض القمم أحيانًا للثلوج في الشتاء بسبب الارتفاع وموقعها الشمالي، ولا تعمم هذه الظاهرة على جميع أجزاء المنطقة."
+          },
+          {
+            "title": "الآثار",
+            "text": "توجد في المجال الجبلي رسوم ونقوش صخرية تدل على تاريخ استخدامه البشري. ولا تثبت هذه الآثار وحدها هوية حدث تاريخي بعينه."
+          }
+        ],
+        "sources": [
+          "mountains"
+        ],
+        "related": [
+          "bad_governorate",
+          "haql_governorate",
+          "region_tabuk"
+        ],
+        "keywords": "جبال اللوز المناخ الآثار"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "jabal_fayfa",
+        "title": "جبال فيفاء",
+        "subtitle": "المدرجات — الأودية",
+        "category": "الجغرافيا السعودية — جبال",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "جبال فيفاء كتلة جبلية وعرة شرق سهل جازان، ترتبط بامتداد السروات في جنوب غرب المملكة.",
+        "sections": [
+          {
+            "title": "المدرجات",
+            "text": "توضح المدرجات الزراعية على السفوح تكيف الإنسان مع الانحدار وضيق الأراضي القابلة للزراعة."
+          },
+          {
+            "title": "الأودية",
+            "text": "تحيط بالمجال مجارٍ منها ضمد وجورا، وتنتقل مياه الأمطار عبر شعاب ضيقة نحو الأودية الأوسع."
+          }
+        ],
+        "sources": [
+          "mountains"
+        ],
+        "related": [
+          "wadi_damad_channel",
+          "sarawat_terrace_hydrology",
+          "region_jazan"
+        ],
+        "keywords": "جبال فيفاء المدرجات الأودية"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "jabal_hashr",
+        "title": "جبال الحشر",
+        "subtitle": "الغطاء النباتي — الاستقرار",
+        "category": "الجغرافيا السعودية — جبال",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "تقع جبال الحشر في شمال شرق جازان قرب الدائر، وتعد جزءًا من مرتفعات السروات الجنوبية.",
+        "sections": [
+          {
+            "title": "الغطاء النباتي",
+            "text": "تساعد الأمطار الموسمية على نمو النباتات والأشجار في مواضع متفاوتة، وتتغير خصائص الغطاء مع الارتفاع والتعرض للرياح."
+          },
+          {
+            "title": "الاستقرار",
+            "text": "تتطلب الحركة والزراعة في هذا المجال التكيف مع الانحدار والوديان، وتختلف إمكانات الأراضي بين القمم والسفوح."
+          }
+        ],
+        "sources": [
+          "mountains"
+        ],
+        "related": [
+          "jabal_fayfa",
+          "khawlani_coffee",
+          "region_jazan"
+        ],
+        "keywords": "جبال الحشر الغطاء النباتي الاستقرار"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "jabal_qarah",
+        "title": "جبل القارة",
+        "subtitle": "الصخور — الواحة",
+        "category": "الجغرافيا السعودية — جبال",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "جبل القارة معلم صخري في واحة الأحساء قرب الهفوف، تحيط به بلدات ومزارع نخيل.",
+        "sections": [
+          {
+            "title": "الصخور",
+            "text": "تظهر فيه طبقات رسوبية متمايزة ونحت طبيعي أدى إلى تشكيل ممرات وتجاويف بين الصخور."
+          },
+          {
+            "title": "الواحة",
+            "text": "يمثل الجبل اختلافًا طبوغرافيًا في المشهد الزراعي المنخفض، ويساعد على فهم العلاقة بين التراث الطبيعي والسكان والواحة."
+          }
+        ],
+        "sources": [
+          "mountains"
+        ],
+        "related": [
+          "ahsa",
+          "ibrahim_ahsa_palace",
+          "region_eastern"
+        ],
+        "keywords": "جبل القارة الصخور الواحة"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "jabal_misma",
+        "title": "جبال المسمى",
+        "subtitle": "التضاريس — المجال",
+        "category": "الجغرافيا السعودية — جبال",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "جبال المسمى نطاق جبلي في شمال غرب حائل قرب امتداد النفود الكبير ومجال تبوك.",
+        "sections": [
+          {
+            "title": "التضاريس",
+            "text": "تتميز بتتابع القمم الصخرية بجوار المناطق الرملية، ويتيح هذا التماس دراسة أثر الرياح والتعرية في تشكيل المشهد."
+          },
+          {
+            "title": "المجال",
+            "text": "تختلف السلسلة عن جبال أجا وسلمى، وتمثل معلمًا في جغرافيا الطرق الصحراوية بين شمال نجد وشمال غرب الجزيرة."
+          }
+        ],
+        "sources": [
+          "mountains"
+        ],
+        "related": [
+          "great_nafud",
+          "jabal_aja",
+          "region_hail"
+        ],
+        "keywords": "جبال المسمى التضاريس المجال"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "jabal_yatib",
+        "title": "جبل ياطب",
+        "subtitle": "الفنون الصخرية — الزمن",
+        "category": "الجغرافيا السعودية — جبال",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "جبل ياطب معلم صخري شرق مدينة حائل تحيط به مجالات رملية.",
+        "sections": [
+          {
+            "title": "الفنون الصخرية",
+            "text": "تحفظ بعض أسطحه نقوشًا ورسومًا لحيوانات وبشر، وتوفر مادة لدراسة الحياة والرموز في شمال الجزيرة."
+          },
+          {
+            "title": "الزمن",
+            "text": "لا تحمل جميع الرسوم بالضرورة التاريخ نفسه، إذ يلزم تمييز أنماطها وطبقات تنفيذها وقراءتها مع المواقع الأخرى."
+          }
+        ],
+        "sources": [
+          "mountains"
+        ],
+        "related": [
+          "hail",
+          "jubbah_rock_art_sequence",
+          "region_hail"
+        ],
+        "keywords": "جبل ياطب الفنون الصخرية الزمن"
+      },
+      "anchor": "article:region_hail"
+    }
+  ]
+}

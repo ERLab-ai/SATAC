@@ -1,0 +1,80 @@
+{
+  "format": "satac-ancient-polity-witnesses-v1",
+  "checked": "2026-12-09",
+  "base_commit": "194318cb5a6b62eb1dc20c77f55154f2df810851",
+  "sources": {
+    "frahm": {
+      "title": "Eckart Frahm — Assyria and the Far South: The Arabian Peninsula and the Persian Gulf",
+      "url": "https://www.academia.edu/34269158/_Assyria_and_the_Far_South_The_Arabian_Peninsula_and_the_Persian_Gulf_in_E_Frahm_ed_A_Companion_to_Assyria_Blackwell_Companions_to_the_Ancient_World_Hoboken_NJ_John_Wiley_2017_299_310",
+      "published": "2017; A Companion to Assyria, chapter 16, pp. 299–310",
+      "locator": "HTML proof transcription, p. 305; treaty SAA 2, no. 10; p. 301 for alternative queen count",
+      "access": "Relevant paragraphs of public HTML proof transcription read; final publisher PDF, primary tablet and critical edition not examined"
+    },
+    "queens": {
+      "title": "Eleanor Bennett — The Queens of the Arabs During the Neo-Assyrian Period",
+      "url": "https://researchportal.helsinki.fi/en/publications/the-queens-of-the-arabs-during-the-neo-assyrian-period-2/",
+      "published": "2024-05-14; Eisenbrauns, State Archives of Assyria Studies 33; ISBN 978-951-51-9582-2 as displayed by portal",
+      "locator": "University of Helsinki research portal; Abstract, paragraphs 1–3",
+      "access": "Public abstract and bibliographic metadata read; full monograph and underlying inscriptions not examined"
+    },
+    "minaic": {
+      "title": "Grasso, Davitashvili and Abuhussein — Introduction. Epigraphy, the Qurʾān, and the Religious Landscape of Arabia",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/mill-2023-0002/html",
+      "doi": "10.1515/mill-2023-0002",
+      "published": "2023; Millennium 20(1), 1–14",
+      "locator": "Indexed publisher HTML paragraph on Minaic epigraphic evidence in Dedan, Hegra and Egypt",
+      "access": "English and German indexed publisher extracts read; direct HTML opening failed for both; no PDF or individual inscriptions examined"
+    },
+    "bosra": {
+      "title": "UNESCO — Ancient City of Bosra",
+      "url": "https://whc.unesco.org/en/list/22",
+      "published": "World Heritage List entry 22; description date not stated",
+      "locator": "Outstanding Universal Value; Brief synthesis, paragraph on Nabataean and Roman phases",
+      "access": "Public HTML description and Brief synthesis read; no nomination dossier, archaeological data or images imported"
+    }
+  },
+  "entities": [
+    {
+      "key": "qedar-assyrian-treaty-abiyate-saa2-10",
+      "kind": "Concept",
+      "name": "معاهدة أبي ياتع مع آشور في سياق العلاقات القيدارية",
+      "article": "qedar_polity",
+      "section": "العلاقات السياسية",
+      "source": "frahm",
+      "locator": "Chapter 16, p. 305; reference to SAA 2, no. 10",
+      "note": "يذكر فراهم (2017) لوحًا من نينوى يحفظ معاهدة أبي ياتع (Abiyate) مع آشوربانيبال عقب إحلاله محل يوتع في المرحلة الأولى من الصراع مع قيدار. يحيل إلى SAA 2، رقم 10. يوضح الشاهد أداة للارتباط السياسي في سياق محدد، ولا يثبت امتداد سيادة آشورية مستمرة أو حدودًا إقليمية. لم يفحص اللوح أو نص المعاهدة في طبعته النقدية."
+    },
+    {
+      "key": "arabian-queens-neo-assyrian-title-source-criticism",
+      "kind": "Concept",
+      "name": "لقب ملكة العرب في النصوص الآشورية وحدود دلالته",
+      "article": "arabian_queens",
+      "section": "لغة المصدر",
+      "source": "queens",
+      "locator": "Abstract, paragraphs 1–3; title and source perspective",
+      "note": "يذكر ملخص كتاب بينيت (2024) خمس نساء يحملن اللقب في النصوص الآشورية خلال 738 إلى نحو 651 ق.م، ويناقش الأدوار السياسية والدينية وتأثير منظور كتّاب النصوص. ويعد فراهم (2017، ص 301) ست نساء ضمن عرضه للملكات العربيات؛ لا يحسم هذا السجل اختلاف الحصر أو معاييره، إذ لم يفحص الكتاب الكامل أو النصوص الأصلية. لا يعمم اللقب على جميع مجتمعات الجزيرة."
+    },
+    {
+      "key": "minaic-inscriptions-dedan-hegra-trade-context",
+      "kind": "Concept",
+      "name": "النقوش المعينية في دادان والحِجر بوصفها شواهد اتصال تجاري",
+      "article": "minaic_dedan",
+      "section": "النقوش",
+      "source": "minaic",
+      "locator": "Indexed publisher HTML paragraph; Minaic epigraphic evidence in Dedan, Hegra and Egypt",
+      "note": "تورد مقدمة دراسة 2023 شواهد كتابية معينية في شمال غرب الجزيرة، ولا سيما دادان والحِجر، وكذلك مصر، وتربطها بنشاط التجارة المعينية. هذا تفسير منسوب للمؤلفين، لا إثبات لسيادة معين على الواحات أو لغة جميع السكان أو طريق قافلة محدد. اقتصر التحقق على النص المفهرس؛ لم تفحص النقوش الفردية أو طبعاتها."
+    },
+    {
+      "key": "bosra-nabataean-roman-incorporation-106",
+      "kind": "Concept",
+      "name": "انتقال بصرى من المجال النبطي إلى الإدارة الرومانية",
+      "article": "bosra_city",
+      "section": "التحول السياسي",
+      "source": "bosra",
+      "locator": "Outstanding Universal Value; Brief synthesis; Nabataean phase and AD 106",
+      "note": "يصف سجل التراث العالمي بصرى بأنها كانت عاصمة شمالية للمملكة النبطية ثم أدرجت ضمن الإمبراطورية الرومانية سنة 106م، ويصفها في التعريف العام بعاصمة ولاية العربية الرومانية. العلاقة بالسياق السعودي عبر المجال النبطي المشترك مع الحِجر، لا عبر إسقاط حدود الولاية على الجزيرة الحالية. لا يثبت الشاهد حدود الولاية أو توقيت انتقال كل موقع أو مسارًا فرديًا. لم تفحص الوثائق الرومانية الأصلية."
+    }
+  ],
+  "scope": "Four retained ancient-polity article contexts: northern Arabian Assyrian relations, Minaic epigraphy in Saudi oases and Bosra's explicit Nabataean connection. Attributed source disagreement; no new geometry, sovereignty boundaries, identity equivalence, inferred route, entity temporal extent or publication decision.",
+  "publication_decision": null
+}

@@ -1,0 +1,3673 @@
+{
+  "collection": "saudi-geology-minerals-fossils-v1",
+  "anchor_note": "مواقع مرجعية إقليمية للقراءة فقط؛ ليست إحداثيات المنكشفات أو المناجم أو العينات، ولا حدود التكوينات أو المكامن. المصادر العلمية والحكومية والصناعية تسند الموضوعات المحددة، مع وصف تعريفي محرر بالمعرفة العامة؛ لا ادعاء مراجعة مستقلة لكل عبارة. الأعمار الجيولوجية مروية بحسب المصدر والتقسيم الطبقي، ولا تستنتج حالة تشغيل أو احتياطيًا راهنًا من وصف تاريخي.",
+  "sources": {
+    "pal": [
+      "Paleozoic tectono-stratigraphic framework of the Arabian Peninsula",
+      "https://jksus.org/paleozoic-tectono-stratigraphic-framework-of-the-arabian-peninsula/"
+    ],
+    "co2": [
+      "Evaluation of geological CO2 storage potential in Saudi Arabian sedimentary basins",
+      "https://www.sciencedirect.com/science/article/pii/S0012825223002283"
+    ],
+    "glacial": [
+      "Characteristics, distribution, and origin of ferruginous deposits within the Late Ordovician glaciogenic setting of Arabia",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10611803/"
+    ],
+    "provenance": [
+      "New insights into the provenance of Saudi Arabian Palaeozoic sandstones from heavy mineral analysis and single-grain geochemistry",
+      "https://www.sciencedirect.com/science/article/pii/S0037073815002675"
+    ],
+    "petro": [
+      "Paleozoic petroleum systems of Saudi Arabia: a basin modeling approach",
+      "https://pubs.geoscienceworld.org/gpl/geoarabia/article/10/3/131/566897/Paleozoic-petroleum-systems-of-Saudi-Arabia-a"
+    ],
+    "tri": [
+      "The Middle to Late Triassic of Central Saudi Arabia with emphasis on the Jilh Formation. Part I",
+      "https://doi.org/10.5802/crgeos.217"
+    ],
+    "platform": [
+      "USGS — Sedimentary geology of Saudi Arabia",
+      "https://pubs.usgs.gov/publication/pp560D"
+    ],
+    "tri2": [
+      "The Middle to Late Triassic of Central Saudi Arabia with emphasis on the Jilh Formation. Part II",
+      "https://doi.org/10.5802/crgeos.227"
+    ],
+    "dhruma": [
+      "Sedimentologic and diagenetic controls on petrophysical properties in the Middle Dhruma Formation (Jurassic), Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0264817222004135"
+    ],
+    "jur": [
+      "Biofacies and palaeoenvironments of the Jurassic Shaqra Group of Saudi Arabia",
+      "https://vjs.pgi.gov.pl/article/view/26521/0"
+    ],
+    "tuwaiq": [
+      "Microfacies, depositional environments and meter-scale cycles of the middle Jurassic Tuwaiq Mountain formation, central Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S1464343X18301006"
+    ],
+    "jur2": [
+      "Saudi Arabian Jurassic Outcrops and Reservoir Equivalents",
+      "https://www.searchanddiscovery.com/abstracts/html/2012/90142ace/abstracts/hug.htm"
+    ],
+    "cret2": [
+      "Stratigraphic aspects of the Upper Jurassic to Lower Cretaceous of Saudi Arabia",
+      "https://pubs.geoscienceworld.org/gpl/geoarabia/article/18/2/215/567127/Stratigraphic-aspects-of-the-Upper-Jurassic-to"
+    ],
+    "cret": [
+      "Review on the geology of the Cretaceous sediments of the Rub' al-Khali, Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/abs/pii/0195667182900192"
+    ],
+    "aruma": [
+      "Bioerosion traces on late Cretaceous invertebrate skeletons from the Aruma Formation, central Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1464343X25002821"
+    ],
+    "najd": [
+      "USGS — Primary and secondary faulting in the Najd fault system, Kingdom of Saudi Arabia",
+      "https://pubs.usgs.gov/publication/ofr791661"
+    ],
+    "shield": [
+      "USGS — Geology of the Arabian Peninsula: shield area of western Saudi Arabia",
+      "https://pubs.usgs.gov/publication/pp560A"
+    ],
+    "suture": [
+      "USGS — Oblique sinistral transpression in the Arabian shield: the timing and kinematics of a Neoproterozoic suture zone",
+      "https://pubs.usgs.gov/publication/70023566"
+    ],
+    "mag": [
+      "USGS — Geologic interpretation of geophysical data for Wadi al Jarir and Al Jurdhawiyah quadrangles",
+      "https://pubs.usgs.gov/publication/ofr83371"
+    ],
+    "gold": [
+      "سعوديبيديا — قائمة مناجم الذهب في السعودية",
+      "https://saudipedia.com/en/list-of-gold-mines-in-saudi-arabia"
+    ],
+    "mines": [
+      "سعوديبيديا — قائمة عشرة من أبرز المناجم في المملكة",
+      "https://saudipedia.com/en/list-of-ten-prominent-mines-in-the-kingdom"
+    ],
+    "maaden2": [
+      "سعوديبيديا — شركة التعدين العربية السعودية",
+      "https://saudipedia.com/en/saudi-arabian-mining-company-ma%22aden"
+    ],
+    "maaden": [
+      "Ma'aden — Our story",
+      "https://www.maaden.com/discover-us/our-story"
+    ],
+    "resources": [
+      "سعوديبيديا — الثروة المعدنية في السعودية",
+      "https://saudipedia.com/en/mineral-resources-in-saudi-arabia"
+    ],
+    "amak": [
+      "AMAK — Our Mines",
+      "https://amak.com.sa/?page_id=853"
+    ],
+    "amak2": [
+      "AMAK — About Us",
+      "https://amak.com.sa/?page_id=84"
+    ],
+    "industrial": [
+      "Ma'aden — Industrial minerals business unit",
+      "https://www.maaden.com/discover-us/core-business-units/industrial-minerals"
+    ],
+    "raw": [
+      "سعوديبيديا — الخامات المعدنية في السعودية",
+      "https://saudipedia.com/en/raw-materials-in-saudi-arabia"
+    ],
+    "feldspar": [
+      "سعوديبيديا — الفلسبار في السعودية",
+      "https://saudipedia.com/en/feldspar-in-saudi-arabia"
+    ],
+    "usgsminerals": [
+      "USGS — Saudi Arabia, National Minerals Information Center",
+      "https://www.usgs.gov/centers/national-minerals-information-center/saudi-arabia"
+    ],
+    "sgs": [
+      "هيئة المساحة الجيولوجية السعودية — قاعدة بيانات مواقع التمعدن",
+      "https://ngd.sgs.gov.sa/en/mineral-occurrence/"
+    ],
+    "dino": [
+      "Kear et al. (2013) — First Dinosaurs from Saudi Arabia",
+      "https://doi.org/10.1371/journal.pone.0084041"
+    ],
+    "reptiles": [
+      "Late Cretaceous (Campanian–Maastrichtian) marine reptiles from the Adaffa Formation, NW Saudi Arabia",
+      "https://www.cambridge.org/core/journals/geological-magazine/article/abs/late-cretaceous-campanianmaastrichtian-marine-reptiles-from-the-adaffa-formation-nw-saudi-arabia/F498647D310A564DF80278627327341C"
+    ],
+    "fossilfish": [
+      "An Upper Cretaceous (Campanian-Maastrichtian) actinopterygian fish assemblage from the marginal marine Adaffa Formation of Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S0195667109000548"
+    ],
+    "marrat": [
+      "Stratigraphy and macrofauna of the Lower Jurassic (Toarcian) Marrat Formation, central Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1464343X17302868"
+    ],
+    "pleistocene": [
+      "Middle Pleistocene vertebrate fossils from the Nefud Desert, Saudi Arabia",
+      "https://www.sciencedirect.com/science/article/pii/S0277379116301536"
+    ],
+    "taphonomy": [
+      "Taphonomic and zooarchaeological investigations at the middle Pleistocene site of Ti's al Ghadah",
+      "https://www.sciencedirect.com/science/article/pii/S0277379118308138"
+    ],
+    "western": [
+      "A taxonomic and taphonomic study of Pleistocene fossil deposits from the western Nefud Desert",
+      "https://www.cambridge.org/core/journals/quaternary-research/article/taxonomic-and-taphonomic-study-of-pleistocene-fossil-deposits-from-the-western-nefud-desert-saudi-arabia/EF6019E4E0159C8969BC3996DC01AB6B"
+    ],
+    "safaniya": [
+      "Aramco — Safaniyah: Aramco's first step offshore",
+      "https://www.aramco.com/en/news-media/elements-magazine/2026/safaniyah-aramcos-first-step-offshore"
+    ],
+    "eia": [
+      "US EIA — Saudi Arabia country analysis",
+      "https://www.eia.gov/international/analysis/country/SAU/"
+    ],
+    "manifa": [
+      "Aramco — Manifa offshore oil field",
+      "https://www.aramco.com/en/what-we-do/mega-projects/manifa-offshore-oil-field"
+    ],
+    "shaybah": [
+      "Aramco — Shaybah oil field and recovery plant",
+      "https://www.aramco.com/en/what-we-do/mega-projects/shaybah-oil-field-recovery-plant"
+    ],
+    "jafurah": [
+      "Aramco — Jafurah gas field development approval (2020)",
+      "https://www.aramco.com/en/news-media/news/2020/jafurah-gas-field"
+    ],
+    "gas2026": [
+      "Aramco — Gas strategy progress (2026)",
+      "https://www.aramco.com/en/news-media/news/2026/aramcos-gas-strategy-builds-momentum-with-major-progress-towards-growth-target"
+    ],
+    "gas": [
+      "Aramco — Gas production",
+      "https://www.aramco.com/en/what-we-do/energy-products/gas-production"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "formation_saq",
+        "title": "تكوين الساق",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "وحدة صخرية فتاتية من الكامبري والأردوفيشي المبكر في وسط وشمال المملكة، يغلب على صخورها الحجر الرملي.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "يحفظ التكوين سجلًا لانتقال الترسيب بين البيئات القارية والبحرية الضحلة على حافة القارة القديمة غوندوانا."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تتصل خصائص المسامية والنفاذية في بعض طبقاته بأهمية خزان الساق المائي؛ إلا أن الوحدة الطبقية والخزان الهيدرولوجي ليسا مفهومًا واحدًا."
+          }
+        ],
+        "sources": [
+          "pal",
+          "co2"
+        ],
+        "related": [
+          "saq_aquifer",
+          "hanadir_microfossils",
+          "region_qassim"
+        ],
+        "keywords": "تكوين الساق التكوينات الطبقية"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "formation_zarqa",
+        "title": "تكوين الزرقاء",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "وحدة فتاتية من أواخر الأردوفيشي ترتبط بمرحلة الجليد على أطراف غوندوانا القديمة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تساعد الرواسب الغنية بالكوارتز وتباين أحجام الحبيبات على دراسة إعادة نقل المواد الصخرية في البيئات القريبة من الجليد."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "يقارن التكوين بتكوين سارة فوقه وبصخور القصيم الأقدم، مع مراعاة اختلاف المقاطع الطبقية وعدم استنتاج سماكة واحدة للمملكة."
+          }
+        ],
+        "sources": [
+          "glacial",
+          "provenance"
+        ],
+        "related": [
+          "formation_sarah",
+          "qasim_formation_ordinal",
+          "region_qassim"
+        ],
+        "keywords": "تكوين الزرقاء التكوينات الطبقية"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "formation_sarah",
+        "title": "تكوين سارة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "وحدة أردوفيشية متأخرة تتضمن رواسب ترتبط بالنشاط الجليدي وما حوله.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تعكس الأحجار الرملية والرواسب الأدق تغيرات في نقل المواد أثناء المراحل الجليدية والانحسار اللاحق، وتظهر بعض الطبقات تغيرات محلية كبيرة."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تمثل بعض رمال سارة مكامن في شمال المملكة، لكن إثبات مكمن في موضع لا يحدد خصائص كل صخور التكوين."
+          }
+        ],
+        "sources": [
+          "glacial",
+          "petro"
+        ],
+        "related": [
+          "formation_zarqa",
+          "formation_qusaiba",
+          "region_qassim"
+        ],
+        "keywords": "تكوين سارة التكوينات الطبقية"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "formation_qusaiba",
+        "title": "عضو القصيباء",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "وحدة طفلية من تكوين القليبة ترتبط بالترسيب البحري في بداية السيلوري.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تتصل بعض الطبقات الغنية بالمادة العضوية بتراجع ظروف الأكسدة في قاع البحر، وتساعد الأحافير المجهرية على مقارنتها بين المقاطع."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تمثل بعض صخور القصيباء مصدرًا للهيدروكربونات في النظام البترولي القديم، ولا يصح تعميم غناها العضوي على كل سمكها."
+          }
+        ],
+        "sources": [
+          "co2",
+          "petro"
+        ],
+        "related": [
+          "formation_qalibah",
+          "formation_sarah",
+          "region_qassim"
+        ],
+        "keywords": "عضو القصيباء التكوينات الطبقية"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "formation_sharawra",
+        "title": "عضو الشرورة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "وحدة سيلورية من تتابع القليبة تتميز بمواد فتاتية دقيقة وطبقات رملية متفاوتة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "يساعد تتابع الطفل والسلت والرمل في قراءة تحول ظروف البحر وإمداده بالفتات خلال السيلوري."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "يُقرأ موقعها الطبقي بالمقارنة مع القصيباء الأدنى وتكوين الطويل الأعلى، ولا يساوي اسمها حدود مدينة شرورة الحديثة."
+          }
+        ],
+        "sources": [
+          "provenance",
+          "pal"
+        ],
+        "related": [
+          "formation_qalibah",
+          "formation_tawil",
+          "region_tabuk"
+        ],
+        "keywords": "عضو الشرورة التكوينات الطبقية"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "formation_qalibah",
+        "title": "تكوين القليبة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "تكوين رسوبي سيلوري يضم وحدات طفلية ورملية، منها القصيباء والشرورة في التقسيم الشائع.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تسجل طبقاته استجابة الهامش القاري لانحسار جليد الأردوفيشي وامتداد البحار، ثم تغير الإمداد بالرواسب."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تتميز صخوره الدقيقة عن رمال سارة الجليدية وعن التكوينات الديفونية الأعلى، ويختلف تقسيمها التفصيلي بين الدراسات."
+          }
+        ],
+        "sources": [
+          "co2",
+          "provenance"
+        ],
+        "related": [
+          "formation_qusaiba",
+          "formation_sharawra",
+          "region_tabuk"
+        ],
+        "keywords": "تكوين القليبة التكوينات الطبقية"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "formation_tawil",
+        "title": "تكوين الطويل",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "وحدة رسوبية من تتابع الديفوني المبكر في شمال الجزيرة، تشمل أحجارًا رملية ومواد فتاتية أدق.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تساعد البنيات الرسوبية وأحجام الحبيبات على تتبع اتجاهات النقل والانتقال بين ظروف الترسيب الساحلية والقارية."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "يقارن التكوين مع وحدات الجوف والجوبة التي تعلوه، وتظل الأعمار الدقيقة رهينة الشواهد الطبقية المحلية."
+          }
+        ],
+        "sources": [
+          "pal",
+          "provenance"
+        ],
+        "related": [
+          "formation_jauf",
+          "formation_jubah",
+          "region_jawf"
+        ],
+        "keywords": "تكوين الطويل التكوينات الطبقية"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "formation_jauf",
+        "title": "تكوين الجوف",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "تكوين ديفوني يغلب عليه الطفل وتتخلله وحدات كربوناتية ورملية في شمال وشرق الجزيرة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تدل اختلافات الصخور على تنوع ظروف الترسيب، وتتيح الأحافير والبنيات الرسوبية قراءة تاريخ البحر القديم."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تضم بعض أجزائه مكامن هيدروكربونية؛ ويجب تمييز اسم الوحدة الجيولوجية عن المنطقة الإدارية المسماة الجوف."
+          }
+        ],
+        "sources": [
+          "provenance",
+          "petro"
+        ],
+        "related": [
+          "formation_tawil",
+          "formation_jubah",
+          "region_jawf"
+        ],
+        "keywords": "تكوين الجوف التكوينات الطبقية"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "formation_jubah",
+        "title": "تكوين الجوبة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "summary": "تكوين فتاتي ديفوني يضم طبقات رملية وسلتية وطفلية.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "يمكن دراسة مصدر حبيباته وتغير سرعة النقل من خلال المعادن الثقيلة والبنيات الرسوبية، بعيدًا عن تعميم مقطع واحد."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "يمثل مع الطويل والجوف جزءًا من سجل الديفوني في المملكة، وتفيد الحدود الطبقية في تتبع آثار التعرية اللاحقة."
+          }
+        ],
+        "sources": [
+          "pal",
+          "provenance"
+        ],
+        "related": [
+          "formation_jauf",
+          "formation_unayzah",
+          "region_jawf"
+        ],
+        "keywords": "تكوين الجوبة التكوينات الطبقية"
+      },
+      "anchor": "article:region_jawf"
+    },
+    {
+      "article": {
+        "id": "formation_unayzah",
+        "title": "تكوين عنيزة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "وحدة رسوبية من أواخر الكربوني إلى البرمي في التصنيفات المتداولة، تضم صخورًا فتاتية متنوعة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تسجل بعض أجزائها ترسيبًا قاريًا في ظروف مناخية متغيرة، وتختلف خصائص المسامية بين الطبقات الرملية والمواد الدقيقة."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "توجد مكامن بترولية مرتبطة ببعض وحداتها، ولا يعني ذلك أن كل ظهور سطحي لعنيزة يدل على مكمن اقتصادي."
+          }
+        ],
+        "sources": [
+          "petro",
+          "co2"
+        ],
+        "related": [
+          "formation_jubah",
+          "khuff_permian_carbonates",
+          "region_qassim"
+        ],
+        "keywords": "تكوين عنيزة التكوينات الطبقية"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "formation_dibsiyah",
+        "title": "تكوين الدبسية",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "وحدة من مجموعة الواجد الرملية في جنوب غرب المملكة، وتتميز بصخور فتاتية غنية بالكوارتز.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تساعد دراسة حبيبات الرمل ومعادنها على تتبع مصادر الرواسب القديمة في الهامش الجنوبي للرصيف العربي."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تمثل جزءًا من التتابع الطبقي للواجد، وليست مرادفة لمجموعته كاملة أو لخزان المياه الجوفية فيها."
+          }
+        ],
+        "sources": [
+          "provenance"
+        ],
+        "related": [
+          "wajid_paleozoic_glaciation",
+          "formation_sanamah",
+          "region_aseer"
+        ],
+        "keywords": "تكوين الدبسية التكوينات الطبقية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "formation_sanamah",
+        "title": "تكوين سنامة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "وحدة من مجموعة الواجد ترتبط في الدراسات بسجل الرواسب الجليدية الأردوفيشية.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تُدرس علاقات الطبقات والبنيات الرسوبية فيها بالمناخ الجليدي القديم، وبانتقال الفتات من اليابسة إلى أحواض الترسيب."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "توفر المقارنة مع سارة والزرقاء في الوسط والشمال أساسًا لبحث امتداد الظاهرة، لا افتراض تطابق كل المقاطع."
+          }
+        ],
+        "sources": [
+          "provenance",
+          "glacial"
+        ],
+        "related": [
+          "formation_dibsiyah",
+          "formation_sarah",
+          "region_aseer"
+        ],
+        "keywords": "تكوين سنامة التكوينات الطبقية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "formation_khusayyayn",
+        "title": "تكوين الخشيعين",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "وحدة فتاتية في مجموعة الواجد في جنوب غرب المملكة، تتبعها الدراسات ضمن تتابع حقب الحياة القديمة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تعتمد دراسة أصل الرواسب فيها على تركيب حبيبات الرمل والمعادن المقاومة للتجوية، ومقارنتها بالمصادر الصخرية المحتملة."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تمثل وحدة منفصلة عن الدبسية وسنامة وجويل، وتختلف الحدود والعلاقات التفصيلية بحسب المقاطع المدروسة."
+          }
+        ],
+        "sources": [
+          "provenance"
+        ],
+        "related": [
+          "formation_sanamah",
+          "formation_juwayl",
+          "region_aseer"
+        ],
+        "keywords": "تكوين الخشيعين التكوينات الطبقية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "formation_juwayl",
+        "title": "تكوين جويل",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "وحدة عليا من مجموعة الواجد الرملية ترتبط بسجل حقب الحياة القديمة المتأخرة في جنوب غرب المملكة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "يستفاد من تنوع الرواسب في دراسة تغير المناخ ومصادر الفتات خلال المراحل المتأخرة من وجود غوندوانا."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تساعد مقارنته بتتابعات وسط الجزيرة على فهم ارتباط الوحدات الصخرية القديمة دون الخلط بين أسماء التكوينات والخزانات."
+          }
+        ],
+        "sources": [
+          "provenance",
+          "pal"
+        ],
+        "related": [
+          "formation_khusayyayn",
+          "wajid_aquifer_isotopes",
+          "region_aseer"
+        ],
+        "keywords": "تكوين جويل التكوينات الطبقية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "formation_sudair",
+        "title": "تكوين سدير",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "وحدة رسوبية ثلاثية يغلب عليها الطفل والطين المتحجر، تعلو تتابع الخف في وسط المملكة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تدل الألوان وتباين المواد الفتاتية وبعض الكربونات على تغير البيئات بين ظروف قارية وساحلية ضحلة."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "يمثل انخفاض النفاذية في بعض صخوره عنصرًا في دراسة الحواجز الطبقية، ولا يصح تعميم قدرة العزل دون قياسات."
+          }
+        ],
+        "sources": [
+          "tri",
+          "platform"
+        ],
+        "related": [
+          "khuff_permian_carbonates",
+          "formation_jilh",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين سدير التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_jilh",
+        "title": "تكوين الجله",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تكوين من الثلاثي الأوسط والمتأخر يضم رواسب كربوناتية وفتاتية ومتبخرات في أجزاء من الرصيف العربي.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "توضح التتابعات المتغيرة امتداد البحار وانحسارها وتطور البيئات الساحلية، وقد تأثرت خصائص الصخور بالتحولات اللاحقة للترسيب."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تعيد الدراسات الحديثة تقييم أعمار وحداته وترابطها، لذلك لا يكفي اعتماد عمر واحد لجميع مقاطعه."
+          }
+        ],
+        "sources": [
+          "tri",
+          "tri2"
+        ],
+        "related": [
+          "formation_sudair",
+          "formation_minjur",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين الجله التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_minjur",
+        "title": "تكوين المنجور",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تكوين رملي من أواخر الثلاثي يمثل مرحلة مهمة في التاريخ الرسوبي لوسط الجزيرة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تشير بنياته الفتاتية إلى ترسيب الرمال في بيئات نقل متغيرة، مع تداخل مواد أدق في أجزاء منه."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تساعد دراسة المسامية والاتصال بين الطبقات على فهم دوره في المياه الجوفية، ويفصل التتابع عن تكوين مرات الجوراسي الأعلى."
+          }
+        ],
+        "sources": [
+          "tri2",
+          "platform"
+        ],
+        "related": [
+          "formation_jilh",
+          "groundwater_resources",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين المنجور التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_dhruma",
+        "title": "تكوين ضرما",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تكوين من الجوراسي الأوسط يضم صخورًا كربوناتية وطبقات فتاتية، ويظهر ضمن مجموعة شقراء في وسط المملكة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تكشف دراسة النسيج الصخري والأحافير عن تغير عمق البحر القديم ونوع قاعه، وعن تأثير التحولات الصخرية بعد الترسيب."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "ترتبط بعض أجزائه بمكامن بترولية في شرق الجزيرة، وتختلف خصائص المكمن عن صفات المنكشف السطحي المناظر له."
+          }
+        ],
+        "sources": [
+          "dhruma",
+          "jur"
+        ],
+        "related": [
+          "formation_tuwaiq_limestone",
+          "dhurma_governorate",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين ضرما التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_tuwaiq_limestone",
+        "title": "تكوين الحجر الجيري لجبل طويق",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "وحدة كربوناتية جوراسية بارزة في وسط المملكة، تشكل جزءًا مهمًا من سجل مجموعة شقراء.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "توضح السحنات الجيرية بقايا بيئات بحرية ضحلة ونمو تجمعات كربوناتية قديمة، وتختلف عن تضاريس الحافة الحالية الناتجة عن التعرية."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تُدرس وحداته في سياق المكامن ومصادر الهيدروكربونات، دون مساواة اسم التكوين بجميع امتداد جبل طويق الجغرافي."
+          }
+        ],
+        "sources": [
+          "tuwaiq",
+          "jur2"
+        ],
+        "related": [
+          "tuwaiq_geography",
+          "formation_hanifa",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين الحجر الجيري لجبل طويق التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_hanifa",
+        "title": "تكوين حنيفة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تكوين من الجوراسي المتأخر يضم صخورًا جيرية متفاوتة النسيج والمحتوى الطيني.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "يعكس تغير ظروف الترسيب البحري مقارنة بالحجر الجيري لطويق الأقدم، وتساعد الأحافير الدقيقة على المقارنة الطبقية."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تتصل بعض وحداته بالنظام البترولي في الرصيف العربي، ويظل الاسم الطبقي مستقلًا عن وادي حنيفة الحالي."
+          }
+        ],
+        "sources": [
+          "jur",
+          "cret2"
+        ],
+        "related": [
+          "formation_tuwaiq_limestone",
+          "formation_jubaila",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين حنيفة التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_jubaila",
+        "title": "تكوين الجبيلة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "وحدة جيرية من الجوراسي المتأخر تقع بين حنيفة والعرب في تتابع مجموعة شقراء.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تختلف خصائص الحبيبات والمسام والتغيرات اللاحقة للترسيب بين أجزائها، ما يجعل وصفها التفصيلي مهمًا في علم الصخور الرسوبية."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تتصل بعض طبقاتها بمكمن العرب-د في الدراسات البترولية، ولا يعني ذلك امتداد المكمن المنتج في جميع أنحاء التكوين."
+          }
+        ],
+        "sources": [
+          "jur2",
+          "cret2"
+        ],
+        "related": [
+          "formation_hanifa",
+          "formation_arab",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين الجبيلة التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_arab",
+        "title": "تكوين العرب",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "تكوين جوراسي متأخر تتعاقب فيه صخور كربوناتية ومتبخرات، ومن أشهر تقسيماته الوحدات أ وب وج ود.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "يمثل التعاقب سجلًا لتغير ظروف الترسيب والملوحة في البيئات البحرية المقيدة، وتختلف قابلية الطبقات لتخزين الموائع أو عزلها."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تعد بعض وحداته مكامن رئيسة في شرق السعودية، منها العرب-د المرتبط بحقل الغوار؛ ولا تمثل الوحدة الطبقية الحقل النفطي ذاته."
+          }
+        ],
+        "sources": [
+          "jur2",
+          "cret2"
+        ],
+        "related": [
+          "formation_jubaila",
+          "ghawar_uplift",
+          "region_eastern"
+        ],
+        "keywords": "تكوين العرب التكوينات الطبقية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "formation_hith",
+        "title": "تكوين الهيث",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "وحدة متبخرات من أواخر الجوراسي تتميز بالأنهيدريت في تتابع الرصيف العربي.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تتكون المتبخرات حين يؤدي فقد الماء إلى زيادة تركيز الأملاح في بيئات ملائمة، وتحفظ طبقاتها سجلًا لتغير الاتصال البحري."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تلعب بعض طبقاته دورًا في عزل المكامن الكربوناتية تحته، وتختلف خصائصه بحسب التركيب والتشقق والموضع."
+          }
+        ],
+        "sources": [
+          "jur",
+          "cret2"
+        ],
+        "related": [
+          "formation_arab",
+          "formation_sulaiy",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين الهيث التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_sulaiy",
+        "title": "تكوين السلي",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "وحدة كربوناتية قرب الحد بين الجوراسي والطباشيري ضمن تتابع وسط وشرق الجزيرة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تسجل امتداد ظروف بحرية جديدة بعد تتابع المتبخرات السابق، وتتباين سحناتها بين البيئات الضحلة والأعمق نسبيًا."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تستخدم الأحافير الطبقية لمقارنة عمر التكوين بين المقاطع، ولا يعامل حد النظام الجيولوجي كحد واحد ثابت في كل موضع."
+          }
+        ],
+        "sources": [
+          "cret2",
+          "cret"
+        ],
+        "related": [
+          "formation_hith",
+          "formation_yamama",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين السلي التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_yamama",
+        "title": "تكوين اليمامة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تكوين كربوناتي من الطباشيري المبكر في الرصيف العربي.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تساعد الصخور الجيرية وبقايا الكائنات البحرية على دراسة اختلاف بيئات البحر الضحل خلال الطباشيري."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تمثل بعض طبقاته مكامن، ويختلف اسم الوحدة الطبقية عن إقليم اليمامة التاريخي والجغرافي."
+          }
+        ],
+        "sources": [
+          "cret2",
+          "cret"
+        ],
+        "related": [
+          "formation_sulaiy",
+          "yamama_historical_region",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين اليمامة التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_buwaib",
+        "title": "تكوين البويب",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "وحدة من التتابع الطباشيري تقع فوق تكوين اليمامة في الترتيب الإقليمي المعروف.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "توضح الكربونات والمواد الفتاتية المتداخلة تغير ظروف الترسيب البحري، وتتباين صفات الوحدة بين المقاطع."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تساعد دراسته مع البياض والشعيبة في فهم دور تغير مستوى البحر في بناء التتابع الرسوبي."
+          }
+        ],
+        "sources": [
+          "cret",
+          "platform"
+        ],
+        "related": [
+          "formation_yamama",
+          "formation_biyadh",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين البويب التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_biyadh",
+        "title": "تكوين البياض",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تكوين رملي من الطباشيري المبكر يمثل عنصرًا من التتابع الرسوبي في وسط وشرق السعودية.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "ترتبط خصائصه بتنوع أحجام الحبيبات ومواد الربط والترسيب اللاحق، وهي عوامل تتحكم في انتقال الماء داخل الصخر."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "يتميز موضوع التكوين الطبقي عن موضوع خزان البياض والوسيع الهيدرولوجي؛ فقد يشمل الخزان أكثر من وحدة صخرية."
+          }
+        ],
+        "sources": [
+          "cret",
+          "platform"
+        ],
+        "related": [
+          "wasia_biyadh_aquifer",
+          "formation_buwaib",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين البياض التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_shuaiba",
+        "title": "تكوين الشعيبة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "وحدة كربوناتية من الطباشيري المبكر في الرصيف العربي، تتداخل في ترتيب التتابع مع وحدات رملية أقدم وأحدث.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "ترتبط صخورها ببيئات بحرية كربوناتية متنوعة، وتساعد دراسة النسيج والأحافير على فهم نمو الكربونات وتوزيعها."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "تضم بعض أجزاء التكوين مكامن بترولية، وتتطلب المقارنة بين الحقول دراسة خصائص كل طبقة على حدة."
+          }
+        ],
+        "sources": [
+          "cret",
+          "platform"
+        ],
+        "related": [
+          "formation_biyadh",
+          "formation_wasia",
+          "region_eastern"
+        ],
+        "keywords": "تكوين الشعيبة التكوينات الطبقية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "formation_wasia",
+        "title": "تكوين الوسيع",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تكوين طباشيري يضم رواسب فتاتية وكربوناتية متباينة في الرصيف العربي.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "توضح اختلافات الصخور تغير الاتصال البحري ومصادر الإمداد بالرمال والطين في أجزاء الحوض."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "ترتبط بعض رماله بخزانات مائية، ويجب تمييز الوحدة الجيولوجية عن الخزان المائي الذي قد يتجاوز حدودها."
+          }
+        ],
+        "sources": [
+          "cret",
+          "platform"
+        ],
+        "related": [
+          "wasia_biyadh_aquifer",
+          "formation_shuaiba",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين الوسيع التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_aruma",
+        "title": "تكوين العرمة",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تكوين من الطباشيري المتأخر يظهر في وسط السعودية، ويتميز بصخور بحرية تحوي أحافير متنوعة.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تعطي بقايا الرودست والأمونيتات وكائنات قاعية أخرى دلائل عن الحياة البحرية القديمة وتغير السحنات."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "يساعد تحليل الأحافير والتآكل الحيوي على دراسة تاريخ الترسيب والتعرض للقاع، دون تعميم تركيب كل مقطع على كامل التكوين."
+          }
+        ],
+        "sources": [
+          "aruma",
+          "cret"
+        ],
+        "related": [
+          "formation_wasia",
+          "fossil_rudists",
+          "region_riyadh"
+        ],
+        "keywords": "تكوين العرمة التكوينات الطبقية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "structure_najd_fault",
+        "title": "نظام صدوع نجد",
+        "subtitle": "البنيات الجيولوجية في المملكة",
+        "category": "الجيولوجيا والموارد — البنيات الجيولوجية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "شبكة صدوع انزلاقية كبيرة من أواخر ما قبل الكامبري في الدرع العربي.",
+        "sections": [
+          {
+            "title": "التكوين والشواهد",
+            "text": "تعكس الصخور المشوهة ومؤشرات القص حركة كتل صخرية متجاورة، ويمتد أثر التشوه عبر أقاليم متعددة."
+          },
+          {
+            "title": "التمييز الجيولوجي",
+            "text": "يفصل النظام البنيوي القديم عن الصدوع النشطة المعاصرة؛ فوجود صدع قديم لا يعني وحده خطرًا زلزاليًا محددًا اليوم."
+          }
+        ],
+        "sources": [
+          "najd",
+          "shield"
+        ],
+        "related": [
+          "arabian_shield",
+          "structure_nabitah",
+          "region_riyadh"
+        ],
+        "keywords": "نظام صدوع نجد البنيات الجيولوجية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "structure_nabitah",
+        "title": "حزام نبيطة البنيوي",
+        "subtitle": "البنيات الجيولوجية في المملكة",
+        "category": "الجيولوجيا والموارد — البنيات الجيولوجية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "نطاق تشوه والتحام قديم في الدرع العربي ارتبط بتجمع الكتل القشرية في النيوبروتيروزوي.",
+        "sections": [
+          {
+            "title": "التكوين والشواهد",
+            "text": "تسجل الصخور المتحولة ومناطق القص مراحل التقارب بين كتل القشرة، وتساعد التأريخات الإشعاعية على ترتيب الأحداث."
+          },
+          {
+            "title": "التمييز الجيولوجي",
+            "text": "تختلف مرحلة الالتحام عن التشوهات اللاحقة المنسوبة إلى نظام صدوع نجد، ويحتاج تمييزهما إلى العلاقات الميدانية."
+          }
+        ],
+        "sources": [
+          "suture",
+          "shield"
+        ],
+        "related": [
+          "structure_najd_fault",
+          "arabian_shield",
+          "region_aseer"
+        ],
+        "keywords": "حزام نبيطة البنيوي البنيات الجيولوجية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "terrane_afif",
+        "title": "كتلة عفيف الجيولوجية",
+        "subtitle": "البنيات الجيولوجية في المملكة",
+        "category": "الجيولوجيا والموارد — البنيات الجيولوجية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "إحدى الكتل القشرية في النماذج البنيوية للدرع العربي، تختلف عن محافظة عفيف الإدارية.",
+        "sections": [
+          {
+            "title": "التكوين والشواهد",
+            "text": "تُدرس حدودها مع الكتل الغربية من خلال نطاقات القص وتركيب الصخور وأعمارها، بما يساعد في إعادة بناء تاريخ القشرة."
+          },
+          {
+            "title": "التمييز الجيولوجي",
+            "text": "لا يمثل اسم الكتلة مساحة المحافظة المعاصرة، ولا يتيح وصفها العام تعيين حدود دقيقة دون خرائط جيولوجية."
+          }
+        ],
+        "sources": [
+          "suture",
+          "shield"
+        ],
+        "related": [
+          "afif_governorate",
+          "structure_nabitah",
+          "region_riyadh"
+        ],
+        "keywords": "كتلة عفيف الجيولوجية البنيات الجيولوجية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "terrane_asir",
+        "title": "كتلة عسير الجيولوجية",
+        "subtitle": "البنيات الجيولوجية في المملكة",
+        "category": "الجيولوجيا والموارد — البنيات الجيولوجية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "كتلة صخرية قديمة في تقسيمات الدرع العربي، تشمل صخورًا قاعدية نارية ومتحولة.",
+        "sections": [
+          {
+            "title": "التكوين والشواهد",
+            "text": "تشير دراسة الصخور القديمة إلى عمليات بناء القشرة والتحول والتداخلات النارية قبل تشكل التضاريس الحديثة."
+          },
+          {
+            "title": "التمييز الجيولوجي",
+            "text": "تختلف حدود الكتلة الجيولوجية عن منطقة عسير وعن جبال السروات الناتجة جزئيًا عن الرفع والتعرية اللاحقين."
+          }
+        ],
+        "sources": [
+          "suture",
+          "shield"
+        ],
+        "related": [
+          "arabian_shield",
+          "sarawat_geography",
+          "region_aseer"
+        ],
+        "keywords": "كتلة عسير الجيولوجية البنيات الجيولوجية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "terrane_jiddah",
+        "title": "كتلة جدة الجيولوجية",
+        "subtitle": "البنيات الجيولوجية في المملكة",
+        "category": "الجيولوجيا والموارد — البنيات الجيولوجية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "إحدى الوحدات القشرية التي تستخدمها الدراسات البنيوية في وصف الدرع العربي الغربي.",
+        "sections": [
+          {
+            "title": "التكوين والشواهد",
+            "text": "تساعد العلاقات بين الصخور النارية والمتحولة ونطاقات الالتحام على تفسير تكوين القشرة قبل مئات ملايين السنين."
+          },
+          {
+            "title": "التمييز الجيولوجي",
+            "text": "الكتلة ليست حدود مدينة جدة أو ساحلها الحديث، وإنما وحدة تفسيرية في النماذج التكتونية."
+          }
+        ],
+        "sources": [
+          "suture",
+          "shield"
+        ],
+        "related": [
+          "terrane_asir",
+          "arabian_shield",
+          "region_makkah"
+        ],
+        "keywords": "كتلة جدة الجيولوجية البنيات الجيولوجية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "terrane_hijaz",
+        "title": "كتلة الحجاز الجيولوجية",
+        "subtitle": "البنيات الجيولوجية في المملكة",
+        "category": "الجيولوجيا والموارد — البنيات الجيولوجية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "وحدة قشرية في التقسيمات التكتونية للدرع العربي تشترك مع وحدات مجاورة في تاريخ التجمع القاري القديم.",
+        "sections": [
+          {
+            "title": "التكوين والشواهد",
+            "text": "توضح الأعمار الصخرية واتجاهات التشوه علاقات الكتلة بنطاقات القص ومراحل تكوين الدرع."
+          },
+          {
+            "title": "التمييز الجيولوجي",
+            "text": "لا تتطابق حدودها مع إقليم الحجاز التاريخي، وتختلف تفاصيل التقسيم وفق النموذج الجيولوجي المستخدم."
+          }
+        ],
+        "sources": [
+          "suture",
+          "shield"
+        ],
+        "related": [
+          "terrane_jiddah",
+          "structure_nabitah",
+          "region_madinah"
+        ],
+        "keywords": "كتلة الحجاز الجيولوجية البنيات الجيولوجية"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "granite_wadi_jarir",
+        "title": "جرانيت وادي الجرير",
+        "subtitle": "البنيات الجيولوجية في المملكة",
+        "category": "الجيولوجيا والموارد — البنيات الجيولوجية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "تضم منطقة وادي الجرير والجرداوية صخورًا جرانيتية درست بالمسح الجيوفيزيائي ضمن الدرع العربي الشمالي.",
+        "sections": [
+          {
+            "title": "التكوين والشواهد",
+            "text": "تكشف تغيرات الجاذبية والمغناطيسية مع المعلومات السطحية عن اختلاف الأجسام الجرانيتية وامتدادها المحتمل تحت الغطاء."
+          },
+          {
+            "title": "التمييز الجيولوجي",
+            "text": "تظل التفسيرات الجيوفيزيائية نماذج تحتاج إلى المقارنة بالخرائط والعينات، ولا تعني كل شذوذ معدني وجود خام اقتصادي."
+          }
+        ],
+        "sources": [
+          "mag"
+        ],
+        "related": [
+          "arabian_shield",
+          "structure_najd_fault",
+          "region_qassim"
+        ],
+        "keywords": "جرانيت وادي الجرير البنيات الجيولوجية"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "mine_ad_duwayhi",
+        "title": "منجم الدويحي",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "موقع تعدين للذهب في منطقة مكة المكرمة يرتبط بتطوير رواسب الدرع العربي، بدأ الإنتاج فيه سنة 2016م وفق المصادر التعريفية.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تضم دورة المنجم استخراج الخام ومعالجته لفصل الذهب عن المواد المصاحبة، وتختلف الموارد الجيولوجية عن الكميات القابلة للاستخراج."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "توجد صلات تاريخية بين التعدين الحديث وآثار استغلال الذهب القديمة في المجال؛ ويحتاج تأريخ كل أثر إلى دراسة مستقلة."
+          }
+        ],
+        "sources": [
+          "gold",
+          "mines",
+          "maaden2"
+        ],
+        "related": [
+          "mahd_gold_geology",
+          "mine_as_suq",
+          "region_makkah"
+        ],
+        "keywords": "منجم الدويحي المناجم"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "mine_bulghah",
+        "title": "منجم بلغة",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "منجم ذهب في منطقة المدينة المنورة، بدأ الإنتاج التجاري للذهب فيه سنة 2002م وفق المصادر المنشورة.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "يمثل التعدين السطحي فيه نمطًا مختلفًا عن التعدين النفقي في بعض المناجم الأخرى، وتتغير طريقة المعالجة وفق خصائص الخام."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "ترتبط دراسته بسلسلة تعدين الذهب في الدرع العربي وبمرافق الصخيبرات، ولا تُستنتج معدلات الإنتاج الراهنة من تاريخ بدء العمل."
+          }
+        ],
+        "sources": [
+          "gold",
+          "maaden2"
+        ],
+        "related": [
+          "mine_sukhaybarat",
+          "arabian_shield",
+          "region_madinah"
+        ],
+        "keywords": "منجم بلغة المناجم"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "mine_sukhaybarat",
+        "title": "منجم الصخيبرات",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "موقع تعدين ومعالجة خامات الذهب في القصيم، ضمن شبكة منشآت الذهب المرتبطة بالدرع العربي.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تتيح صلته بمواقع تعدين أخرى فهم الفرق بين موقع استخراج الخام ومكان معالجته؛ فقد تُنقل الخامات بين المنشآت."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "تحتاج دراسة حالته التشغيلية إلى سجلات مؤرخة، ولا يعني ورود الاسم في قائمة تاريخية أن نمط تشغيله لم يتغير."
+          }
+        ],
+        "sources": [
+          "gold",
+          "maaden2"
+        ],
+        "related": [
+          "mine_bulghah",
+          "arabian_shield",
+          "region_qassim"
+        ],
+        "keywords": "منجم الصخيبرات المناجم"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "mine_al_amar",
+        "title": "منجم الأمار",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "موقع تعدين للذهب والخامات الفلزية المصاحبة في الجزء الغربي من منطقة الرياض.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "يتصل تمعدن الخام بصخور الدرع العربي، وتفيد دراسة المعادن المترافقة وتوزيعها في تفسير اختلاف المنتجات الممكنة."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "يمثل الأمار موضوعًا محليًا مستقلًا عن إجمالي إنتاج الذهب السعودي، وتحتاج كميات الخام والاحتياطي إلى تقارير مؤرخة."
+          }
+        ],
+        "sources": [
+          "mines",
+          "gold"
+        ],
+        "related": [
+          "arabian_shield",
+          "mine_ad_duwayhi",
+          "region_riyadh"
+        ],
+        "keywords": "منجم الأمار المناجم"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "mine_as_suq",
+        "title": "منجم السوق",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "منجم ذهب سطحي في منطقة مكة، بدأ الإنتاج فيه سنة 2014م وفق سعوديبيديا.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تتأثر جدوى الاستخراج بشكل الجسم المعدني وتركيزه وخصائص الصخر، وتختلف هذه العوامل عن وزن الذهب المنتج."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "توضح صلته بمناجم المنطقة نمو قطاع الذهب خارج مواقع التعدين التاريخية؛ ويظل تاريخ تشغيله مستقلًا عن عمر التمعدن."
+          }
+        ],
+        "sources": [
+          "gold",
+          "maaden2"
+        ],
+        "related": [
+          "mine_ad_duwayhi",
+          "arabian_shield",
+          "region_makkah"
+        ],
+        "keywords": "منجم السوق المناجم"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "mine_mansourah_massarah",
+        "title": "منجما منصورة ومسرة",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "مشروع تعدين ومعالجة للذهب يجمع موقعين في شبكة تعدين الدرع العربي.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تعكس المنشأة المشتركة العلاقة بين مواقع الخام ومعالجته، وتستلزم دراسة موارد كل موقع تمييزه من إجمالي المشروع."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "لا يعتمد المقال على توقعات إنتاج مستقبلية لتحديد الأداء الفعلي؛ إذ تتغير معدلات التشغيل وفق التقارير المؤرخة."
+          }
+        ],
+        "sources": [
+          "maaden",
+          "mines"
+        ],
+        "related": [
+          "mine_ad_duwayhi",
+          "arabian_shield",
+          "region_makkah"
+        ],
+        "keywords": "منجما منصورة ومسرة المناجم"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "mine_al_hajar",
+        "title": "منجم الحجار",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "موقع معروف في سجل التعدين السعودي للذهب في جنوب غرب المملكة.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "يرتبط بتنوع الخامات الفلزية في الدرع العربي، وتفيد المقارنة بين مواقع التمعدن في دراسة تاريخ استغلال الموارد."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "ذكر المنجم في المصادر التاريخية لا يثبت استمرار استخراج الخام فيه؛ ويجب توثيق الحالة التشغيلية في تاريخ محدد."
+          }
+        ],
+        "sources": [
+          "resources",
+          "maaden2"
+        ],
+        "related": [
+          "arabian_shield",
+          "mahd_gold_geology",
+          "region_aseer"
+        ],
+        "keywords": "منجم الحجار المناجم"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "mine_al_masane",
+        "title": "مجمع مناجم المصانع",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "مجمع تعدين في نجران يشمل أجسامًا خامية غنية بالمعادن الأساسية، ومنها النحاس والزنك.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تتيح مرافق المعالجة فصل المكونات المعدنية المركزة قبل نقلها إلى مراحل تصنيع لاحقة. ويختلف وزن المركز عن وزن الفلز النقي."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "تذكر الشركة بدء الإنتاج التجاري لمركزات النحاس والزنك سنة 2012م، وتعد مكونات المجمع وحدات تعدين مستقلة."
+          }
+        ],
+        "sources": [
+          "amak",
+          "amak2"
+        ],
+        "related": [
+          "jabal_sayid_sulfides",
+          "mine_moyeath",
+          "region_najran"
+        ],
+        "keywords": "مجمع مناجم المصانع المناجم"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "mine_saadah",
+        "title": "جسم خام سعدة",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "جسم خامي داخل مجمع المصانع في نجران يرد ضمن المواقع التي تستغلها عمليات التعدين تحت السطحي.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تختلف تركيبته وتوزيع معادنه عن الأجسام المجاورة، ويحتاج تقدير موارده إلى عينات وبيانات محلية."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "تعامل بيانات سعدة على مستوى الجسم الخامي، لا بوصفها إجمالي إنتاج مجمع المصانع أو مجموع مناجم المنطقة."
+          }
+        ],
+        "sources": [
+          "amak"
+        ],
+        "related": [
+          "mine_al_masane",
+          "mine_al_houra",
+          "region_najran"
+        ],
+        "keywords": "جسم خام سعدة المناجم"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "mine_al_houra",
+        "title": "جسم خام الحورة",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "أحد الأجسام الخامية في مجمع المصانع المعدني بجنوب غرب المملكة.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "يساعد تمييزه عن سعدة على تتبع مصادر المواد التي تمر بمرافق المعالجة المشتركة، وتختلف تركيزات الفلزات بين مواضع الخام."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "لا يُنقل احتياطي المجمع أو إنتاجه إلى هذا الجسم من غير سجل يخصه، ويظل تاريخ استغلاله منفصلًا عن عمر التمعدن."
+          }
+        ],
+        "sources": [
+          "amak"
+        ],
+        "related": [
+          "mine_al_masane",
+          "mine_saadah",
+          "region_najran"
+        ],
+        "keywords": "جسم خام الحورة المناجم"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "mine_moyeath",
+        "title": "جسم خام مويعث",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "موقع توسع تعديني مرتبط بمجمع المصانع في نجران، وتصفه الشركة بوصفه جسمًا معدنيًا متميزًا عن سعدة والحورة.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تشمل دراسته خامات الزنك والنحاس ومعادن مصاحبة، وتحدد خصائصها مسار المعالجة المناسب."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "لا تساوي خطط التوسع إنتاجًا محققًا أو احتياطيًا مثبتًا لكل الفلزات؛ وتحتاج حالة التطوير إلى متابعة مستقلة."
+          }
+        ],
+        "sources": [
+          "amak",
+          "amak2"
+        ],
+        "related": [
+          "mine_al_masane",
+          "mine_saadah",
+          "region_najran"
+        ],
+        "keywords": "جسم خام مويعث المناجم"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "mine_al_jalamid",
+        "title": "منجم حزم الجلاميد",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "summary": "موقع تعدين الفوسفات في شمال السعودية بالقرب من مجال طريف، ويرتبط بصناعة الأسمدة.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تشمل سلسلة القيمة استخراج الصخور الفوسفاتية وتركيز الخام ونقله إلى منشآت التصنيع الكيميائي."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "يرتبط بالمواصلات الصناعية إلى رأس الخير، ويختلف خام المنجم عن كمية الأسمدة النهائية المنتجة."
+          }
+        ],
+        "sources": [
+          "resources",
+          "maaden2"
+        ],
+        "related": [
+          "phosphate_resources",
+          "north_mining_railway",
+          "region_northern_borders"
+        ],
+        "keywords": "منجم حزم الجلاميد المناجم"
+      },
+      "anchor": "article:region_northern_borders"
+    },
+    {
+      "article": {
+        "id": "mine_al_khabra",
+        "title": "منجم الخبراء للفوسفات",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "summary": "موقع لاستخراج الفوسفات مرتبط بمشروع وعد الشمال في شمال المملكة.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تساعد دراسة مواصفات الخام ونقله إلى المنشآت الصناعية على فهم توزيع مراحل إنتاج الأسمدة بين المنجم والمصنع."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "لا يُخلط بين الخبراء في الشمال ورياض الخبراء في القصيم، أو بين الموارد الجيولوجية والطاقة السنوية للمصنع."
+          }
+        ],
+        "sources": [
+          "maaden",
+          "resources"
+        ],
+        "related": [
+          "mine_al_jalamid",
+          "phosphate_resources",
+          "region_northern_borders"
+        ],
+        "keywords": "منجم الخبراء للفوسفات المناجم"
+      },
+      "anchor": "article:region_northern_borders"
+    },
+    {
+      "article": {
+        "id": "mine_al_baitha",
+        "title": "منجم البعيثة",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "موقع تعدين خام البوكسيت ضمن سلسلة صناعة الألومنيوم في المملكة.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تتحدد جودة الخام بمحتوى الألومينا والشوائب المعدنية، ويُنقل الخام إلى مراحل التكرير والصهر في سلسلة إنتاج منفصلة."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "يمثل موقعًا محددًا في سلسلة البوكسيت، وليس مرادفًا لمصانع رأس الخير أو جميع رواسب البوكسيت في السعودية."
+          }
+        ],
+        "sources": [
+          "maaden2",
+          "resources"
+        ],
+        "related": [
+          "bauxite_resources",
+          "north_mining_railway",
+          "region_qassim"
+        ],
+        "keywords": "منجم البعيثة المناجم"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "mine_az_zabirah",
+        "title": "رواسب الزبيرة",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "منطقة رواسب معدنية معروفة بالبوكسيت والكاولين، في المجال الواقع جنوب غرب حائل.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "تختلف الخامات في خواصها الكيميائية والمعدنية، ويؤثر ذلك في ملاءمتها لصناعة الألومنيوم أو الاستعمالات الصناعية الأخرى."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "يجب الفصل بين أجزاء الرواسب ومواقع الاستخراج، وعدم تعميم خصائص خام البعيثة على الزبيرة بأكملها."
+          }
+        ],
+        "sources": [
+          "maaden2",
+          "industrial"
+        ],
+        "related": [
+          "mine_al_baitha",
+          "bauxite_resources",
+          "region_hail"
+        ],
+        "keywords": "رواسب الزبيرة المناجم"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "mine_zarghat",
+        "title": "منجم ضرغط للمغنسيت",
+        "subtitle": "المناجم في المملكة",
+        "category": "الجيولوجيا والموارد — المناجم",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "موقع لاستخراج المغنسيت في مجال الغزالة جنوب حائل.",
+        "sections": [
+          {
+            "title": "الخام والاستخراج",
+            "text": "يمثل الخام مصدرًا لكربونات المغنيسيوم التي تدخل في سلسلة تصنيع المواد الصناعية بعد عمليات المعالجة الحرارية."
+          },
+          {
+            "title": "السياق الصناعي",
+            "text": "تختلف خصائص الخام ومخرجات المعالجة، ولا يستنتج من وجود المنجم حجم احتياطي المغنسيت في كامل المنطقة."
+          }
+        ],
+        "sources": [
+          "maaden2",
+          "industrial"
+        ],
+        "related": [
+          "mineral_magnesite",
+          "arabian_shield",
+          "region_hail"
+        ],
+        "keywords": "منجم ضرغط للمغنسيت المناجم"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "mineral_gold",
+        "title": "الذهب في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "فلز نفيس رمزه Au، توجد خاماته في عدد من مناطق الدرع العربي.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "قد يوجد في عروق معدنية أو مع معادن كبريتيدية؛ وتتفاوت طريقة فصله حسب طبيعة الخام وتركيزه."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تمثل الدويحي والأمار وبلغة أمثلة لمواقع استغلاله، ويختلف الذهب الجيولوجي في الخام عن السبائك والاحتياطي النقدي."
+          }
+        ],
+        "sources": [
+          "resources",
+          "gold"
+        ],
+        "related": [
+          "mahd_gold_geology",
+          "mine_ad_duwayhi",
+          "region_madinah"
+        ],
+        "keywords": "الذهب في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "mineral_copper",
+        "title": "النحاس في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "فلز رمزه Cu، ترتبط بعض خاماته السعودية برواسب الكبريتيدات في الدرع العربي.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "يدخل في التوصيل الكهربائي والسبائك والصناعات المعدنية، ويعالج الخام للحصول على مركزات قبل إنتاج الفلز النقي."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تمثل رواسب جبل صايد والمصانع أمثلة سعودية، ولا تكفي إشارة التمعدن لتحديد جدوى استخراج النحاس."
+          }
+        ],
+        "sources": [
+          "resources",
+          "amak"
+        ],
+        "related": [
+          "jabal_sayid_sulfides",
+          "mine_al_masane",
+          "region_madinah"
+        ],
+        "keywords": "النحاس في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "mineral_zinc",
+        "title": "الزنك في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "فلز رمزه Zn، يوجد ضمن خامات معدنية مشتركة في أجزاء من الدرع العربي.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "يستعمل في طلاء الفولاذ لمقاومة التآكل وفي السبائك، ويعد السفاليريت من أهم خاماته عالميًا."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "يمثل مجمع المصانع مثالًا سعوديًا لإنتاج مركزات الزنك. ويختلف مقدار الزنك في المركز عن الوزن الكلي للمركز."
+          }
+        ],
+        "sources": [
+          "resources",
+          "amak"
+        ],
+        "related": [
+          "mine_al_masane",
+          "mine_moyeath",
+          "region_najran"
+        ],
+        "keywords": "الزنك في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "mineral_silver",
+        "title": "الفضة في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "summary": "فلز نفيس رمزه Ag قد يترافق مع خامات الذهب والمعادن الأساسية.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "تدخل الفضة في التطبيقات الكهربائية والزينة، وقد تُستخلص بوصفها منتجًا مصاحبًا أثناء معالجة خامات متعددة المعادن."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكر المصادر السعودية مواقع تمعدن للفضة، وتورد شركة المصانع الفضة ضمن منتجاتها؛ ولا يعني ذلك وجود منجم فضة مستقل لكل سجل."
+          }
+        ],
+        "sources": [
+          "resources",
+          "amak2"
+        ],
+        "related": [
+          "mineral_gold",
+          "mine_al_masane",
+          "region_najran"
+        ],
+        "keywords": "الفضة في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_najran"
+    },
+    {
+      "article": {
+        "id": "mineral_iron_ore",
+        "title": "خامات الحديد في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "صخور تحوي معادن حاملة للحديد، تختلف في تركيز الفلز وتركيبه الكيميائي.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "يمثل الهيماتيت والمغنتيت مثالين لمعادن حاملة للحديد، وتتحدد قابلية الخام للمعالجة بحسب خصائصه وشوائبه."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تسجل المصادر السعودية خامات حديد مختلفة، ولا ينبغي مساواة إنتاج الحديد والصلب الصناعي بإنتاج خام الحديد المحلي."
+          }
+        ],
+        "sources": [
+          "resources",
+          "raw"
+        ],
+        "related": [
+          "arabian_shield",
+          "geology_mineral_occurrence",
+          "region_riyadh"
+        ],
+        "keywords": "خامات الحديد في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "mineral_magnesite",
+        "title": "المغنسيت في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "معدن كربونات المغنيسيوم MgCO3، من المعادن الصناعية المعروفة في المملكة.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "تنتج من معالجته الحرارية درجات مختلفة من أكسيد المغنيسيوم، وتحدد خصائص المنتج استخداماته الصناعية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكر المصادر منطقة الغزالة ومنجم ضرغط ضمن سلسلة إنتاج المغنسيت، دون تعميم درجة نقاء الخام على كامل الرواسب."
+          }
+        ],
+        "sources": [
+          "industrial",
+          "maaden2"
+        ],
+        "related": [
+          "mine_zarghat",
+          "arabian_shield",
+          "region_hail"
+        ],
+        "keywords": "المغنسيت في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "mineral_kaolin",
+        "title": "الكاولين في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "خام طيني غني بمعادن مجموعة الكاولين، ومن أبرزها الكاولينيت.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "تؤثر درجة البياض وحجم الحبيبات والشوائب في ملاءمته للسيراميك وغيره من التطبيقات الصناعية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ترد الزبيرة ضمن مواقع خام الكاولين في المملكة؛ ويختلف الخام المحلي المعالج عن الكاولينيت النقي بوصفه معدنًا."
+          }
+        ],
+        "sources": [
+          "industrial",
+          "maaden2"
+        ],
+        "related": [
+          "mine_az_zabirah",
+          "mineral_feldspar",
+          "region_hail"
+        ],
+        "keywords": "الكاولين في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "mineral_feldspar",
+        "title": "الفلسبار في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "مجموعة معادن سيليكاتية تضم أنواعًا غنية بالبوتاسيوم أو الصوديوم أو الكالسيوم.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "تدخل في تركيب الصخور النارية ومنها الجرانيت، وتستخدم بعض خاماتها في خفض درجة انصهار خلطات الزجاج والسيراميك."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ترتبط مواقع الفلسبار السعودية بصخور الدرع العربي، وتختلف درجة نقاء الخام وخواصه من موقع لآخر."
+          }
+        ],
+        "sources": [
+          "feldspar",
+          "raw"
+        ],
+        "related": [
+          "arabian_shield",
+          "mineral_kaolin",
+          "region_riyadh"
+        ],
+        "keywords": "الفلسبار في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "mineral_silica_sand",
+        "title": "رمال السيليكا في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "رمال غنية بالكوارتز تختلف عن رمال البناء بحسب النقاء والحجم والشوائب.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "تدخل الدرجات الصناعية المناسبة في تصنيع الزجاج وبعض المنتجات الكيميائية والمسابك، وتحتاج إلى ضبط تركيبها."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكر المصادر رواسب جبل برم وجبل الدغم شمال شرق الرياض. لا يعني اتساع الصحارى أن جميع رمالها مناسبة للصناعة."
+          }
+        ],
+        "sources": [
+          "resources",
+          "raw"
+        ],
+        "related": [
+          "formation_saq",
+          "mineral_quartz",
+          "region_riyadh"
+        ],
+        "keywords": "رمال السيليكا في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "mineral_quartz",
+        "title": "الكوارتز في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "معدن ثاني أكسيد السيليكون SiO2، شائع في الصخور النارية والرسوبية والعروق.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "يتميز بمقاومة نسبية للتجوية، ولذلك قد يتركز في الرواسب الرملية بعد تفكك الصخور ونقلها."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تتصل أهميته بالدرع العربي ورمال السيليكا، وتختلف قيمة عروق الكوارتز الصناعية عن مجرد وجوده في الصخر."
+          }
+        ],
+        "sources": [
+          "raw",
+          "shield"
+        ],
+        "related": [
+          "mineral_silica_sand",
+          "arabian_shield",
+          "region_riyadh"
+        ],
+        "keywords": "الكوارتز في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "mineral_gypsum",
+        "title": "الجبس في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "معدن كبريتات الكالسيوم المائية، يتكون في ظروف ترسيب أو تحول معدني ملائمة.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "يختلف عن الأنهيدريت بخضوع تركيبه للماء البلوري، ويستعمل في صناعة الجص ومنتجات البناء."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تندرج خاماته ضمن الموارد الصناعية السعودية؛ ولا تعني كل طبقة متبخرات وجود جبس قابل للاستخراج."
+          }
+        ],
+        "sources": [
+          "raw",
+          "usgsminerals"
+        ],
+        "related": [
+          "formation_hith",
+          "mineral_anhydrite",
+          "region_riyadh"
+        ],
+        "keywords": "الجبس في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "mineral_anhydrite",
+        "title": "الأنهيدريت في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "معدن كبريتات الكالسيوم اللامائية CaSO4، يرتبط بالصخور المتبخرة في الرصيف العربي.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "قد يتحول إلى الجبس عند التفاعل مع الماء وفق الظروف المناسبة، ويختلف عنه في التركيب والخصائص الفيزيائية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "يظهر في وحدات مثل الهيث والجله؛ وتؤثر طبقات الأنهيدريت في خصائص العزل في بعض الأنظمة البترولية."
+          }
+        ],
+        "sources": [
+          "jur",
+          "platform"
+        ],
+        "related": [
+          "formation_hith",
+          "formation_jilh",
+          "region_riyadh"
+        ],
+        "keywords": "الأنهيدريت في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "rock_limestone",
+        "title": "الحجر الجيري في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "صخر رسوبي يتكون غالبًا من كربونات الكالسيوم، ويمثل جزءًا واسعًا من التتابع الرسوبي في المملكة.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "تختلف أنواعه باختلاف الحبيبات والأحافير والمسامية والتحولات اللاحقة، وتستخدم بعض الخامات في صناعة الأسمنت."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تظهر أمثلة جيولوجية في تتابع طويق واليمامة والعرمة. ولا تعني وفرة الحجر الجيري أن جميع منكشفاته مناسبة للمحاجر."
+          }
+        ],
+        "sources": [
+          "raw",
+          "usgsminerals"
+        ],
+        "related": [
+          "formation_tuwaiq_limestone",
+          "formation_aruma",
+          "region_riyadh"
+        ],
+        "keywords": "الحجر الجيري في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "rock_dolostone",
+        "title": "الصخر الدولوميتي في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "صخر كربوناتي يتكون بنسبة كبيرة من معدن الدولوميت، CaMg(CO3)2.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "قد ينشأ عبر تغير صخر جيري بتفاعله مع سوائل غنية بالمغنيسيوم، وتختلف أثر هذه العملية في مساميته."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تضم بعض التكوينات السعودية مثل الجله وحدات دولوميتية، وتختلف خصائصها الاقتصادية والهيدرولوجية باختلاف بنيتها."
+          }
+        ],
+        "sources": [
+          "tri2",
+          "raw"
+        ],
+        "related": [
+          "formation_jilh",
+          "rock_limestone",
+          "region_riyadh"
+        ],
+        "keywords": "الصخر الدولوميتي في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "rock_marble",
+        "title": "الرخام في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "صخر كربوناتي متحول تنمو فيه بلورات جديدة بفعل الحرارة والضغط أثناء التحول.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "يتمايز الرخام الجيولوجي عن الحجر الجيري، وقد تستخدم الأسواق اسم الرخام لبعض أحجار الزينة الكربوناتية غير المتحولة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تسجل المملكة موارد وإنتاجًا لأحجار الزينة ومنها الرخام؛ ويحتاج اختيار حجر بعينه إلى اختبارات مقاومة وجودة."
+          }
+        ],
+        "sources": [
+          "raw",
+          "usgsminerals"
+        ],
+        "related": [
+          "arabian_shield",
+          "rock_limestone",
+          "region_aseer"
+        ],
+        "keywords": "الرخام في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "rock_basalt",
+        "title": "البازلت في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "summary": "صخر ناري بركاني داكن يتكون عادة من تبريد اللابة ذات التركيب البازلتي.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "تتغير بنيته بين الصخور الكثيفة والفقاعية بحسب الغازات ومعدل التبريد، وتؤثر هذه البنية في ملاءمته للإنشاءات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تضم الحرات السعودية تدفقات بازلتية من أعمار ومراحل مختلفة؛ ولا يُنقل عمر تدفق محدد إلى جميع صخور الحقل."
+          }
+        ],
+        "sources": [
+          "shield",
+          "raw"
+        ],
+        "related": [
+          "harrat_rahat_volcanism",
+          "harrat_kishb_geology",
+          "region_madinah"
+        ],
+        "keywords": "البازلت في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_madinah"
+    },
+    {
+      "article": {
+        "id": "rock_granite",
+        "title": "الجرانيت في السعودية",
+        "subtitle": "المعادن والصخور في المملكة",
+        "category": "الجيولوجيا والموارد — المعادن والصخور",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "صخر ناري جوفي حبيبي يتكون أساسًا من الكوارتز والفلسبار ومعادن أخرى.",
+        "sections": [
+          {
+            "title": "الخصائص والاستخدام",
+            "text": "يؤدي تبريد الصهارة ببطء في الأعماق إلى نمو البلورات، وتختلف خصائص الأجسام الجرانيتية بتكوينها وتاريخها."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "توجد كتل جرانيتية واسعة في الدرع العربي مثل بعض جبال حائل؛ وتتطلب صلاحيتها كحجر زينة اختبارات خاصة."
+          }
+        ],
+        "sources": [
+          "shield",
+          "raw"
+        ],
+        "related": [
+          "jabal_aja",
+          "granite_wadi_jarir",
+          "region_hail"
+        ],
+        "keywords": "الجرانيت في السعودية المعادن والصخور"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "geology_mineral_occurrence",
+        "title": "مواقع التمعدن في السعودية",
+        "subtitle": "البنيات الجيولوجية في المملكة",
+        "category": "الجيولوجيا والموارد — البنيات الجيولوجية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "موقع التمعدن موضع سجلت فيه شواهد على وجود معادن أو تركيزات معدنية، وقد يكون معروفًا بالعينات أو الخرائط.",
+        "sections": [
+          {
+            "title": "التكوين والشواهد",
+            "text": "تجمع قاعدة بيانات مواقع التمعدن السعودية معلومات عن المعادن والصخور والعلاقات البنيوية والدراسات الجيولوجية."
+          },
+          {
+            "title": "التمييز الجيولوجي",
+            "text": "يفصل المصطلح عن المنجم العامل وعن الاحتياطي الاقتصادي، إذ تحتاج الجدوى إلى مراحل استكشاف وقياس وتقييم مستقلة."
+          }
+        ],
+        "sources": [
+          "sgs",
+          "resources"
+        ],
+        "related": [
+          "arabian_shield",
+          "mineral_iron_ore",
+          "region_riyadh"
+        ],
+        "keywords": "مواقع التمعدن في السعودية البنيات الجيولوجية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "formation_adaffa",
+        "title": "تكوين أضافا",
+        "subtitle": "التكوينات الطبقية في المملكة",
+        "category": "الجيولوجيا والموارد — التكوينات الطبقية",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "وحدة رسوبية من الطباشيري المتأخر في شمال غرب السعودية، تحوي بقايا فقاريات بحرية وبرية.",
+        "sections": [
+          {
+            "title": "الصخور والترسيب",
+            "text": "تدل مجموعات الأحافير وتنوع الرواسب على بيئات قريبة من الساحل، وتساعد على فهم التبادل بين البيئات البرية والمائية."
+          },
+          {
+            "title": "العلاقات الطبقية والأهمية",
+            "text": "يعد التكوين سياقًا طبقيًا للسجل الأول المنشور القابل للتعيين التصنيفي للديناصورات السعودية، وليس نوعًا أحفوريًا بحد ذاته."
+          }
+        ],
+        "sources": [
+          "dino",
+          "reptiles"
+        ],
+        "related": [
+          "fossil_titanosauria",
+          "fossil_abelisauridae",
+          "region_tabuk"
+        ],
+        "keywords": "تكوين أضافا التكوينات الطبقية"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "fossil_titanosauria",
+        "title": "أحافير التيتانوصورات في السعودية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "تيتانوصورات مجموعة من الديناصورات طويلة العنق ضمن صوروبودا، وردت لها بقايا في تكوين أضافا.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "اعتمد البحث المنشور سنة 2013 على صفات فقرات ذيلية جزئية من الطباشيري المتأخر لربطها بالمجموعة."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "لا تمثل البقايا هيكلًا مكتملًا أو نوعًا مسمى جديدًا؛ وتظل هوية أكثر تحديدًا بحاجة إلى مواد أحفورية إضافية."
+          }
+        ],
+        "sources": [
+          "dino"
+        ],
+        "related": [
+          "formation_adaffa",
+          "fossil_abelisauridae",
+          "region_tabuk"
+        ],
+        "keywords": "أحافير التيتانوصورات في السعودية الأحافير"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "fossil_abelisauridae",
+        "title": "أحافير الأبيليصوريات في السعودية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "الأبيليصوريات فصيلة من الديناصورات اللاحمة المنقرضة، نسبت إليها أسنان معزولة في دراسة سعودية.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "قارن البحث أشكال الأسنان وقياساتها بعينات من ثيروبودات أخرى في الطباشيري المتأخر."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "يقدم السجل دليلًا على المجموعة التصنيفية لا على نوع كامل أو عدد الأفراد الذين عاشوا في المنطقة."
+          }
+        ],
+        "sources": [
+          "dino"
+        ],
+        "related": [
+          "formation_adaffa",
+          "fossil_titanosauria",
+          "region_tabuk"
+        ],
+        "keywords": "أحافير الأبيليصوريات في السعودية الأحافير"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "fossil_mosasaurs",
+        "title": "الموزاصورات في سجل السعودية الأحفوري",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "الموزاصورات زواحف بحرية منقرضة عاشت في الطباشيري المتأخر، وليست ديناصورات.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "تشير بقايا الأسنان والعظام إلى وجود مجموعات من الموزاصورات في المياه الساحلية القديمة."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "وصفت دراسة تكوين أضافا عينات من مجموعات تشمل Prognathodon؛ ولا تعني كل قطعة أنها تمثل النوع نفسه."
+          }
+        ],
+        "sources": [
+          "reptiles"
+        ],
+        "related": [
+          "formation_adaffa",
+          "fossil_plesiosaurs",
+          "region_tabuk"
+        ],
+        "keywords": "الموزاصورات في سجل السعودية الأحفوري الأحافير"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "fossil_plesiosaurs",
+        "title": "البليزيوصورات في سجل السعودية الأحفوري",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "زواحف بحرية منقرضة من مجموعة البليزيوصوريا، تتميز بتكيفات للسباحة بأطراف تشبه الزعانف.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "تختلف المجموعات داخلها في نسب العنق والجسم، وتساعد العظام المحفوظة في التعيين التصنيفي."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "تذكر دراسة أضافا بقايا من الإلاسموصوريات في الطباشيري المتأخر؛ ولا تكفي البقايا الجزئية لإعادة بناء هيئة فرد كامل."
+          }
+        ],
+        "sources": [
+          "reptiles"
+        ],
+        "related": [
+          "formation_adaffa",
+          "fossil_mosasaurs",
+          "region_tabuk"
+        ],
+        "keywords": "البليزيوصورات في سجل السعودية الأحفوري الأحافير"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "fossil_dyrosaurids",
+        "title": "التماسيح الديروسورية الأحفورية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "مجموعة من أقارب التماسيح المنقرضة عاشت في بيئات مائية وساحلية في أزمنة جيولوجية قديمة.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "تختلف عن التماسيح الحديثة في التاريخ التطوري وبعض تفاصيل الهيكل، وتُعرف من بقايا الأسنان والعظام."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "وردت ضمن فقاريات تكوين أضافا السعودي، ولا يدل السجل على وجود التماسيح الحديثة نفسها في الموقع اليوم."
+          }
+        ],
+        "sources": [
+          "reptiles"
+        ],
+        "related": [
+          "formation_adaffa",
+          "fossil_bothremydids",
+          "region_tabuk"
+        ],
+        "keywords": "التماسيح الديروسورية الأحفورية الأحافير"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "fossil_bothremydids",
+        "title": "السلاحف البوثرميدية الأحفورية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "مجموعة من السلاحف المنقرضة ذات الصلة بسلاحف الرقبة الجانبية.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "تسمح صفات القوقعة والعظام بمقارنة العينات الأحفورية مع المجموعات التصنيفية القريبة."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "ترد في دراسة الزواحف من أضافا، مع تحديد بعض العينات على مستوى مجموعة محتملة لا نوع مؤكد."
+          }
+        ],
+        "sources": [
+          "reptiles"
+        ],
+        "related": [
+          "formation_adaffa",
+          "marine_turtles",
+          "region_tabuk"
+        ],
+        "keywords": "السلاحف البوثرميدية الأحفورية الأحافير"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "fossil_enchodus",
+        "title": "أسماك إنكودوس الأحفورية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "جنس من الأسماك العظمية المنقرضة معروف بأسنان بارزة في السجل الأحفوري للبحار القديمة.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "تحتفظ الأسنان الصلبة ببعض صفات التعريف حتى حين لا تبقى هياكل الأسماك كاملة."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "ترد بقايا من الجنس في سياق تكوين أضافا السعودي؛ ولا يجوز تعيين النوع أو حجمه الكلي من الاسم العام دون العينة."
+          }
+        ],
+        "sources": [
+          "fossilfish",
+          "dino"
+        ],
+        "related": [
+          "formation_adaffa",
+          "fossil_mosasaurs",
+          "region_tabuk"
+        ],
+        "keywords": "أسماك إنكودوس الأحفورية الأحافير"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "fossil_rudists",
+        "title": "الرودست في صخور السعودية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "رخويات بحرية منقرضة ثنائية المصراع ازدهرت خلال الطباشيري، وامتلكت أشكالًا صدفية متنوعة.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "كانت بعض تجمعاتها جزءًا مهمًا من البيئات الكربوناتية القديمة، وتساعد أشكال الأصداف على فهم نمو المجتمعات القاعية."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "وثقت دراسات تكوين العرمة رودست ضمن الأحافير اللافقارية؛ ولا يعني وجودها أن الصخر كله كان شعابًا حية مماثلة للشعاب الحالية."
+          }
+        ],
+        "sources": [
+          "aruma"
+        ],
+        "related": [
+          "formation_aruma",
+          "fossil_ammonites",
+          "region_riyadh"
+        ],
+        "keywords": "الرودست في صخور السعودية الأحافير"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "fossil_ammonites",
+        "title": "الأمونيتات في السعودية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "رخويات رأسيات قدم منقرضة ذات أصداف خارجية مقسمة إلى حجرات، اشتهرت بأشكالها الملتفة.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "يتيح تغير سلالاتها عبر الزمن استخدامها في المضاهاة الحيوية للطبقات، مع مراعاة حفظ الصدفة وإعادة نقلها."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "سجلت في تكوينات سعودية منها مرات والعرمة، وتختلف دلالاتها الزمنية باختلاف النوع والموضع الطبقي."
+          }
+        ],
+        "sources": [
+          "marrat",
+          "aruma",
+          "cret2"
+        ],
+        "related": [
+          "formation_aruma",
+          "formation_hanifa",
+          "region_riyadh"
+        ],
+        "keywords": "الأمونيتات في السعودية الأحافير"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "fossil_foraminifera",
+        "title": "المنخربات الأحفورية في السعودية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "كائنات وحيدة الخلية تنتج كثير من أنواعها أصدافًا دقيقة محفوظة في الرواسب البحرية.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "تساعد دراسة تجمعاتها على تقدير تغير بيئات الترسيب والمقارنة العمرية بين الطبقات، ولا يعمل كل نوع مؤشرًا للظروف نفسها."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "تستخدم في دراسة تتابعات ضرما والعرمة وغيرها من الصخور الكربوناتية السعودية؛ وتحتاج التعريفات إلى عينات مجهرية."
+          }
+        ],
+        "sources": [
+          "dhruma",
+          "cret2",
+          "aruma"
+        ],
+        "related": [
+          "formation_dhruma",
+          "hanadir_microfossils",
+          "region_riyadh"
+        ],
+        "keywords": "المنخربات الأحفورية في السعودية الأحافير"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "fossil_tis_al_ghadah",
+        "title": "أحافير تيس الغضا",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "موقع أحفوري في غرب النفود الكبير حفظ بقايا ثدييات وطيور وزواحف من البليستوسين الأوسط.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "تدل تجمعات الحيوانات ومحيط الرواسب البحيرية على وجود موارد مائية وبيئات تختلف عن الصحراء الراهنة، وتورد الدراسة المنشورة سنة 2016 عمرًا تقريبيًا يبلغ نصف مليون سنة لبعض المواد."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "تختلف مراحل تراكم الأحافير داخل الحوض؛ ولا يمثل تأريخ مجموعة بعينها جميع رواسب الموقع."
+          }
+        ],
+        "sources": [
+          "pleistocene",
+          "taphonomy"
+        ],
+        "related": [
+          "great_nafud",
+          "green_arabia",
+          "region_hail"
+        ],
+        "keywords": "أحافير تيس الغضا الأحافير"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "fossil_hippopotamus",
+        "title": "أحافير أفراس النهر في الجزيرة السعودية",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "تحفظ بعض رواسب البليستوسين في السعودية بقايا من أفراس النهر، وهي حيوانات مرتبطة بالموائل المائية.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "تساعد هذه البقايا مع الرواسب والمؤشرات النباتية على دراسة تغير توفر المياه في الجزيرة، ولا تكفي منفردة لتحديد منسوب بحيرة أو مدتها."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "تورد دراسة غرب النفود سجلات أفراس نهر ضمن الأدبيات والمواقع المحيطة؛ ويختلف تاريخ كل عينة عن تاريخ الإقليم العام."
+          }
+        ],
+        "sources": [
+          "western",
+          "pleistocene"
+        ],
+        "related": [
+          "fossil_tis_al_ghadah",
+          "green_arabia",
+          "region_hail"
+        ],
+        "keywords": "أحافير أفراس النهر في الجزيرة السعودية الأحافير"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "fossil_pleistocene_elephants",
+        "title": "أحافير الفيلة في النفود",
+        "subtitle": "الأحافير في المملكة",
+        "category": "الجيولوجيا والموارد — الأحافير",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "تضم رواسب البليستوسين في النفود بقايا فيلة منقرضة تشهد على وجود حيوانات كبيرة في الجزيرة القديمة.",
+        "sections": [
+          {
+            "title": "التعريف والشواهد",
+            "text": "يساعد تحليل الأسنان ودرجة تآكلها على دراسة الغذاء والغطاء النباتي الذي كانت تستفيد منه الحيوانات."
+          },
+          {
+            "title": "السجل الأحفوري في السعودية",
+            "text": "تختلف العينات والأعمار بين مواقع النفود، ولا يدل وجود الفيلة في الماضي على استمرارها إلى العصر الحديث أو على مناخ واحد لكل فترة."
+          }
+        ],
+        "sources": [
+          "pleistocene",
+          "taphonomy"
+        ],
+        "related": [
+          "fossil_tis_al_ghadah",
+          "green_arabia",
+          "region_hail"
+        ],
+        "keywords": "أحافير الفيلة في النفود الأحافير"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "field_safaniya",
+        "title": "حقل السفانية",
+        "subtitle": "حقول الطاقة في المملكة",
+        "category": "الجيولوجيا والموارد — حقول الطاقة",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "حقل نفطي بحري في الخليج العربي ضمن تاريخ توسع الصناعة النفطية السعودية إلى البحر.",
+        "sections": [
+          {
+            "title": "الجيولوجيا والتطوير",
+            "text": "تؤرخ أرامكو أول بئر استكشافية بحرية في السفانية بسنة 1951م، وهي محطة في انتقال المسح الجيولوجي إلى المكامن البحرية."
+          },
+          {
+            "title": "السياق والتوثيق",
+            "text": "تختلف المساحة الجيولوجية للحقل عن منشآته البحرية والبرية، ولا تعتمد المقالة على تقديرات الإنتاج غير المؤرخة."
+          }
+        ],
+        "sources": [
+          "safaniya",
+          "eia"
+        ],
+        "related": [
+          "region_eastern",
+          "oil_well"
+        ],
+        "keywords": "حقل السفانية حقول الطاقة"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "field_manifa",
+        "title": "حقل منيفة",
+        "subtitle": "حقول الطاقة في المملكة",
+        "category": "الجيولوجيا والموارد — حقول الطاقة",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "حقل نفطي في المجال البحري الساحلي بالمنطقة الشرقية، ارتبط بمشروع تطوير يجمع مرافق بحرية وبرية.",
+        "sections": [
+          {
+            "title": "الجيولوجيا والتطوير",
+            "text": "يوضح المشروع التحديات الهندسية التي يفرضها موقع المكامن في مياه ضحلة، واختلاف مواقع استخراج النفط عن موقع معالجته."
+          },
+          {
+            "title": "السياق والتوثيق",
+            "text": "تضمنت دراسات المشروع متابعة بيئته البحرية، ولا يعد وصف الشركة تقييمًا مستقلا لجميع آثاره البيئية."
+          }
+        ],
+        "sources": [
+          "manifa",
+          "eia"
+        ],
+        "related": [
+          "field_safaniya",
+          "arabian_gulf_water_exchange",
+          "region_eastern"
+        ],
+        "keywords": "حقل منيفة حقول الطاقة"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "field_shaybah",
+        "title": "حقل الشيبة",
+        "subtitle": "حقول الطاقة في المملكة",
+        "category": "الجيولوجيا والموارد — حقول الطاقة",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "حقل نفط في الربع الخالي، يمثل استغلال المكامن في بيئة رملية بعيدة عن مراكز العمران الساحلية.",
+        "sections": [
+          {
+            "title": "الجيولوجيا والتطوير",
+            "text": "تتطلب دراسة الحقل التمييز بين الصخور الحاملة للنفط تحت السطح والكثبان المتحركة فوقها، وتؤثر البيئة في ترتيبات النقل والخدمات."
+          },
+          {
+            "title": "السياق والتوثيق",
+            "text": "يرتبط بتطوير منشآت معالجة الغاز والسوائل، ويختلف الحقل عن الحوض الرسوبي الكبير الذي يقع ضمنه."
+          }
+        ],
+        "sources": [
+          "shaybah"
+        ],
+        "related": [
+          "rub_khali_basin",
+          "rub_al_khali",
+          "region_eastern"
+        ],
+        "keywords": "حقل الشيبة حقول الطاقة"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "field_jafurah",
+        "title": "حقل الجافورة",
+        "subtitle": "حقول الطاقة في المملكة",
+        "category": "الجيولوجيا والموارد — حقول الطاقة",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "حقل غاز غير تقليدي في المنطقة الشرقية، صدر إعلان الموافقة على تطويره سنة 2020م.",
+        "sections": [
+          {
+            "title": "الجيولوجيا والتطوير",
+            "text": "تختلف خصائص استخراج الغاز من الصخور منخفضة النفاذية عن استخراج الموائع من مكامن تقليدية أكثر نفاذية، ويحتاج المشروع إلى منشآت معالجة."
+          },
+          {
+            "title": "السياق والتوثيق",
+            "text": "أعلنت أرامكو خلال 2026 بدء الإنتاج؛ ولا يساوي ذلك بلوغ كل الأهداف المستقبلية للمشروع أو إثبات معدل ثابت للإنتاج."
+          }
+        ],
+        "sources": [
+          "jafurah",
+          "gas2026"
+        ],
+        "related": [
+          "formation_tuwaiq_limestone",
+          "ghawar_uplift",
+          "region_eastern"
+        ],
+        "keywords": "حقل الجافورة حقول الطاقة"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "field_marjan",
+        "title": "حقل مرجان",
+        "subtitle": "حقول الطاقة في المملكة",
+        "category": "الجيولوجيا والموارد — حقول الطاقة",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "حقل نفطي بحري في الخليج العربي يرتبط أيضًا بإنتاج الغاز المصاحب.",
+        "sections": [
+          {
+            "title": "الجيولوجيا والتطوير",
+            "text": "تتصل عمليات فصل الغاز ومعالجته بتطوير الحقول النفطية البحرية، وتحتاج المقارنة بين النفط والغاز إلى وحدات قياس مستقلة."
+          },
+          {
+            "title": "السياق والتوثيق",
+            "text": "أشارت أرامكو في إعلان 2026 إلى معالجة الغاز المصاحب من مرجان وظلوف في معمل تناجيب؛ ولا تساوي طاقة المعمل إنتاج مرجان وحده."
+          }
+        ],
+        "sources": [
+          "eia",
+          "gas2026"
+        ],
+        "related": [
+          "field_zuluf",
+          "field_safaniya",
+          "region_eastern"
+        ],
+        "keywords": "حقل مرجان حقول الطاقة"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "field_zuluf",
+        "title": "حقل ظلوف",
+        "subtitle": "حقول الطاقة في المملكة",
+        "category": "الجيولوجيا والموارد — حقول الطاقة",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "أحد الحقول النفطية البحرية السعودية في الخليج العربي، يرد ضمن مشروعات تطوير الإنتاج والمعالجة.",
+        "sections": [
+          {
+            "title": "الجيولوجيا والتطوير",
+            "text": "ترتبط منشآت الحقل بشبكات نقل النفط والغاز المصاحب، وتختلف حدود المكمن عن نطاق المرافق المخصصة لخدمته."
+          },
+          {
+            "title": "السياق والتوثيق",
+            "text": "يُقرأ موقعه مع مرجان والسفانية لفهم شبكة الحقول البحرية، دون تعميم خصائص أحد المكامن على الآخر."
+          }
+        ],
+        "sources": [
+          "eia",
+          "gas2026"
+        ],
+        "related": [
+          "field_marjan",
+          "field_safaniya",
+          "region_eastern"
+        ],
+        "keywords": "حقل ظلوف حقول الطاقة"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "field_berri",
+        "title": "حقل بري",
+        "subtitle": "حقول الطاقة في المملكة",
+        "category": "الجيولوجيا والموارد — حقول الطاقة",
+        "art": "rock",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "حقل نفطي ضمن شبكة الحقول السعودية في المنطقة الشرقية، وترد تسميته أيضًا في منظومة مرافق الغاز.",
+        "sections": [
+          {
+            "title": "الجيولوجيا والتطوير",
+            "text": "يرتبط استخراج النفط بإدارة الغاز المصاحب ومعالجته، وتختلف طاقة مرافق المعالجة عن كمية الخام المستخرج من الحقل."
+          },
+          {
+            "title": "السياق والتوثيق",
+            "text": "تشير تقارير الطاقة إلى مشروعات تطوير مرتبطة به؛ ولا يحول المقال خطة توسعة إلى مقدار إنتاج محقق."
+          }
+        ],
+        "sources": [
+          "eia",
+          "gas"
+        ],
+        "related": [
+          "field_marjan",
+          "field_manifa",
+          "region_eastern"
+        ],
+        "keywords": "حقل بري حقول الطاقة"
+      },
+      "anchor": "article:region_eastern"
+    }
+  ]
+}

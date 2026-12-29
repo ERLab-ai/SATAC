@@ -1,0 +1,3240 @@
+{
+  "collection": "saudi-biodiversity-species-v1",
+  "anchor_note": "الإحداثيات مراجع قراءة إقليمية موروثة وليست سجلات رصد أو نطاق توزيع أو مواقع أفراد. الاسم العلمي في العنوان الفرعي كما في المصدر (أو اسم شائع في الاستعمال مع ذكر المرادف). القائمة القطرية لا تثبت وجودًا محليًا راهنًا أو وفرة أو تكاثرًا، وتُميز الأنواع الدخيلة والثانوية. الأسماء العربية الوصفية ليست اعتمادًا رسميًا.",
+  "sources": {
+    "mam": [
+      "Mammals of the World — Mammals of Saudi Arabia (country list based on MDD)",
+      "https://www.mammalsoftheworld.com/country/saudi-arabia"
+    ],
+    "carn": [
+      "Diversity and Conservation of Carnivores in Saudi Arabia (2025)",
+      "https://www.mdpi.com/1424-2818/17/1/6"
+    ],
+    "bird": [
+      "Avibase — Saudi Arabia bird checklist, eBird 2025 taxonomy",
+      "https://avibase.bsc-eoc.org/checklist.jsp?lang=EN&list=ebird&region=sa"
+    ],
+    "rep": [
+      "Rune Midtgaard — RepFocus: Reptiles of Saudi Arabia, compilation 14 April 2023",
+      "https://repfocus.dk/GEO/Saudi_Arabia.html"
+    ],
+    "rep2": [
+      "Reptiles from 'Uruq Bani Ma'arid and Harat al Harrah protected areas in Saudi Arabia",
+      "https://www.biotaxa.org/hn/article/view/73430"
+    ],
+    "amp": [
+      "Al-Qahtani & Al-Johany (2018) — Amphibians distribution and habitats in the southwestern region of Saudi Arabia",
+      "https://doi.org/10.1016/j.sjbs.2018.05.004"
+    ],
+    "fish": [
+      "Alharthi, Cowx & Harvey (2024) — Geographical distribution of freshwater fishes in Saudi Arabia",
+      "https://doi.org/10.1371/journal.pone.0311743"
+    ],
+    "grouper": [
+      "KSAFISH — Serranidae, records based on Saudi Red Sea survey",
+      "https://ksafish.com/ar/families/serranidae"
+    ],
+    "surgeon": [
+      "KSAFISH — Acanthuridae, records based on Saudi Red Sea survey",
+      "https://ksafish.com/ar/families/acanthuridae"
+    ],
+    "check": [
+      "Plant Diversity of Saudi Arabia — Flora checklist",
+      "https://plantdiversityofsaudiarabia.info/flora-checklist-2/"
+    ],
+    "plant": [
+      "Plant Diversity of Saudi Arabia — Vegetation",
+      "https://plantdiversityofsaudiarabia.info/vegetation/"
+    ],
+    "flora": [
+      "Plant Diversity of Saudi Arabia — Flora in brief",
+      "https://plantdiversityofsaudiarabia.info/flora/"
+    ],
+    "phyto": [
+      "Plant Diversity of Saudi Arabia — Phytogeography",
+      "https://plantdiversityofsaudiarabia.info/phytogeography/"
+    ],
+    "commun": [
+      "Plant Diversity of Saudi Arabia — Plant Communities",
+      "https://plantdiversityofsaudiarabia.info/vegetation-map/"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "taxon_capra_nubiana",
+        "title": "الوعل النوبي",
+        "subtitle": "Capra nubiana",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ماعز بري جبلي ذو حوافر ملائمة للتضاريس الصخرية، ويتميز الذكر بقرون طويلة مقوسة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يرعى الأعشاب والأوراق والشجيرات، ويستفيد من المنحدرات الصخرية في الحركة والاحتماء."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة ثدييات المملكة، وتمثل حماية الموائل الجبلية عاملًا مهمًا لاستمرار تجمعاته. ولا تثبت تسمية محمية الوعول وجوده في كل جزء منها."
+          }
+        ],
+        "sources": [
+          "mam",
+          "carn"
+        ],
+        "related": [
+          "ibex_reserve",
+          "region_riyadh"
+        ],
+        "keywords": "الوعل النوبي Capra nubiana الثدييات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_gazella_marica",
+        "title": "غزال الريم",
+        "subtitle": "Gazella marica",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "غزال صحراوي خفيف اللون من ذوات الحوافر، يختلف عن الغزال العربي Gazella arabica.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على النباتات ويستفيد من توفرها المتغير بعد الأمطار في البيئات الجافة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "النوع مدرج ضمن ثدييات السعودية، وتجب التفرقة بين سجلات التجمعات البرية والإطلاقات وإحصاءات الإكثار."
+          }
+        ],
+        "sources": [
+          "mam"
+        ],
+        "related": [
+          "conservation_reintroduction",
+          "region_riyadh"
+        ],
+        "keywords": "غزال الريم Gazella marica الثدييات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_caracal_caracal",
+        "title": "الوشق الصحراوي (الكاراكال)",
+        "subtitle": "Caracal caracal",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "سنور متوسط الحجم يتميز بخصل شعر سوداء على أطراف الأذنين.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يفترس حيوانات صغيرة وطيورًا، ويعتمد على السمع والحركة الخفية في البحث عن الغذاء."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد في دراسة اللواحم السعودية المنشورة سنة 2025؛ وتختلف فرص رصده باختلاف الموئل والجهد الميداني."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "arabian_leopard",
+          "region_aseer"
+        ],
+        "keywords": "الوشق الصحراوي (الكاراكال) Caracal caracal الثدييات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_felis_margarita",
+        "title": "قط الرمال",
+        "subtitle": "Felis margarita",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سنور صغير متكيف مع البيئات الصحراوية الرملية، وله أذنان واسعتان نسبيًا.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يساعد الشعر على باطن القدمين في الحركة على الرمل، ويستعمل الجحور ويقتات على الفرائس الصغيرة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه دراسة اللواحم السعودية؛ لا يعني ذلك وجوده في كل نفود أو كثيب رملي."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "قط الرمال Felis margarita الثدييات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_felis_lybica",
+        "title": "القط البري الأفريقي",
+        "subtitle": "Felis lybica",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سنور بري قريب الشبه بالقط المنزلي، ويختلف عنه في الأصل والتاريخ التطوري.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على القوارض والفقاريات الصغيرة، ويمكن أن يتداخل مع القطط المنزلية في بعض المجالات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد في مراجعة اللواحم السعودية، ويحتاج تمييزه عن القطط المنزلية والهجن إلى شواهد تتجاوز اللون العام."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "arabian_leopard",
+          "region_riyadh"
+        ],
+        "keywords": "القط البري الأفريقي Felis lybica الثدييات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_hyaena_hyaena",
+        "title": "الضبع المخطط",
+        "subtitle": "Hyaena hyaena",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "ثديي لاحم ذو خطوط داكنة على الجسم وعرف من الشعر على الظهر.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يستفيد من الجيف كما يتناول أغذية أخرى، ويسهم في إزالة البقايا العضوية من البيئة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد ضمن اللواحم السعودية في مراجعة 2025، وتتطلب معرفة تجمعاته المحلية بيانات رصد حديثة."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_aseer"
+        ],
+        "keywords": "الضبع المخطط Hyaena hyaena الثدييات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_mellivora_capensis",
+        "title": "غرير العسل",
+        "subtitle": "Mellivora capensis",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "ثديي من فصيلة العرسيات، يتميز ببنية قوية ومخالب تساعده على الحفر.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتناول غذاءً متنوعًا من الفقاريات واللافقاريات، ويبحث عن فرائسه في التربة والشقوق."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه دراسة اللواحم السعودية؛ لا يدل سجل النوع على كثافته أو استمرار وجوده في كل موضع تاريخي."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_aseer"
+        ],
+        "keywords": "غرير العسل Mellivora capensis الثدييات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_ichneumia_albicauda",
+        "title": "النمس أبيض الذيل",
+        "subtitle": "Ichneumia albicauda",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "ثديي من فصيلة النمسيات يحمل ذيلًا كثيف الشعر فاتح اللون في العادة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "ينشط غالبًا في الليل ويبحث عن الحشرات والحيوانات الصغيرة في الموائل المناسبة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد في دراسة اللواحم بالمملكة؛ وتعتمد معرفة انتشاره المحلي على الرصد الفعلي لا على تشابه البيئة."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "النمس أبيض الذيل Ichneumia albicauda الثدييات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_vulpes_vulpes",
+        "title": "الثعلب الأحمر",
+        "subtitle": "Vulpes vulpes",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ثعلب واسع الانتشار عالميًا ذو ذيل كثيف، وتتباين ألوانه وأحجامه بين البيئات.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "غذاؤه مرن يشمل القوارض والحشرات والثمار، ويستطيع الاستفادة من موائل متغيرة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تؤكد مراجعة اللواحم السعودية إدراجه؛ ولا يعني ذلك أن الثعالب المشاهدة كلها من هذا النوع."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_riyadh"
+        ],
+        "keywords": "الثعلب الأحمر Vulpes vulpes الثدييات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_vulpes_rueppellii",
+        "title": "ثعلب روبل",
+        "subtitle": "Vulpes rueppellii",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ثعلب متكيف مع المناطق الجافة، له أذنان كبيرتان نسبيًا وفراء فاتح.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يلجأ إلى الجحور ويخرج للبحث عن الغذاء، وقد يساعد نشاطه الليلي على تجنب حرارة النهار."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكره مراجعة اللواحم السعودية، ويتميز عن الثعلب الأحمر وثعلب بلانفورد بتراكيب وصفات تحتاج تحديدًا دقيقًا."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "ثعلب روبل Vulpes rueppellii الثدييات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_vulpes_cana",
+        "title": "ثعلب بلانفورد",
+        "subtitle": "Vulpes cana",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "ثعلب صغير طويل الذيل يرتبط بالموائل الصخرية والجبلية الجافة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تساعده خفة الحركة على التنقل بين الصخور، ويستهلك الحشرات وبعض الثمار والفرائس الصغيرة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أدرجته دراسة اللواحم السعودية؛ وليس كل سجل في بيئة جبلية دليلًا على وجود هذا النوع تحديدًا."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_tabuk"
+        ],
+        "keywords": "ثعلب بلانفورد Vulpes cana الثدييات"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "taxon_canis_lupus_arabs",
+        "title": "الذئب الرمادي (السلالة العربية)",
+        "subtitle": "Canis lupus arabs",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "الذئب العربي نويع من الذئب الرمادي، واسمه العلمي هنا وفق التسمية الواردة في مراجعة اللواحم السعودية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على فرائس متعددة وقد يتناول الجيف، ويتأثر نشاطه بتوافر الغذاء والماء والاضطراب البشري."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تتطلب دراسة وضعه في المملكة التمييز بين التسجيل التاريخي والمشاهدة الحديثة؛ ولا تفترض الموسوعة كثافة أو نطاقًا راهنًا بلا بيانات."
+          }
+        ],
+        "sources": [
+          "carn"
+        ],
+        "related": [
+          "conservation_reintroduction",
+          "region_riyadh"
+        ],
+        "keywords": "الذئب الرمادي (السلالة العربية) Canis lupus arabs الثدييات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_procavia_capensis",
+        "title": "الوبر الصخري",
+        "subtitle": "Procavia capensis",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "ثديي صغير نسبيًا من رتبة الوبريات، يتميز بملاءمته للحركة على الصخور.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يستفيد من الشقوق كملاجئ ويتغذى على مواد نباتية، ويعيش في مجموعات اجتماعية في الموائل المناسبة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكره دراسة اللواحم السعودية ضمن الحيوانات الموجودة في البيئات الغنية بالفرائس؛ ولا يثبت ذلك وجوده في جميع الجبال."
+          }
+        ],
+        "sources": [
+          "carn",
+          "mam"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_aseer"
+        ],
+        "keywords": "الوبر الصخري Procavia capensis الثدييات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_papio_hamadryas",
+        "title": "الرباح (البابون المقدس)",
+        "subtitle": "Papio hamadryas",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "رئيسي من فصيلة قردة العالم القديم، توجد منه تجمعات في جنوب غرب الجزيرة العربية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على أغذية متنوعة ويعيش في وحدات اجتماعية؛ ويتميز الذكر البالغ بعرف كثيف من الشعر."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة ثدييات السعودية. ويجب الفصل بين وجوده الطبيعي والمشاهدات القريبة من العمران المتأثرة بتوفر غذاء بشري."
+          }
+        ],
+        "sources": [
+          "mam"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "الرباح (البابون المقدس) Papio hamadryas الثدييات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_paraechinus_aethiopicus",
+        "title": "القنفذ الصحراوي",
+        "subtitle": "Paraechinus aethiopicus",
+        "category": "التنوع الحيوي — الثدييات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ثديي صغير يغطي الأشواك ظهره، وينتمي إلى القنافذ التي تتكيف مع البيئات الجافة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "ينشط في الغالب ليلًا بحثًا عن الحشرات واللافقاريات، ويلتف دفاعًا عند التعرض للخطر."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "وروده في القائمة القطرية للثدييات لا يمثل حصرًا للمواقع التي يعيش فيها أو تقديرًا لأعداده."
+          }
+        ],
+        "sources": [
+          "mam"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_riyadh"
+        ],
+        "keywords": "القنفذ الصحراوي Paraechinus aethiopicus الثدييات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_alectoris_melanocephala",
+        "title": "الحجل العربي",
+        "subtitle": "Alectoris melanocephala",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "طائر أرضي من فصيلة التدرج، يميزه الرأس الداكن وتباين لون الحلق والجوانب.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتحرك بين الصخور والشجيرات بحثًا عن البذور والنباتات واللافقاريات، ويستطيع الطيران عند الحاجة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة طيور السعودية ضمن السجلات القطرية؛ وتحتاج بيانات التكاثر والوفرة إلى سجلات محلية مؤرخة."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "الحجل العربي Alectoris melanocephala الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_alectoris_philbyi",
+        "title": "حجل فيلبي",
+        "subtitle": "Alectoris philbyi",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "حجل جبلي يرتبط بمرتفعات جنوب غرب الجزيرة، متميز عن الحجل العربي.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يقتات على مواد نباتية ولافقاريات في البيئات الصخرية، ويقضي جانبًا كبيرًا من الوقت على الأرض."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "النوع مدرج في Avibase للسعودية؛ لا تُنقل الإحداثيات المرجعية للمنطقة إلى موقع عش أو تجمع."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_aseer"
+        ],
+        "keywords": "حجل فيلبي Alectoris philbyi الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_ammoperdix_heyi",
+        "title": "الحجل الرملي",
+        "subtitle": "Ammoperdix heyi",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "طائر أرضي صغير من الحجليات متكيف مع الأودية والمنحدرات الجافة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يساعده لون الريش الترابي على الاندماج مع الصخور، ويبحث عن بذور ومواد غذائية صغيرة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة طيور السعودية، ولا يعني اشتراكه مع الحجل العربي في الاسم تطابق موائلهما."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_tabuk"
+        ],
+        "keywords": "الحجل الرملي Ammoperdix heyi الطيور"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "taxon_coturnix_coturnix",
+        "title": "السمان الشائع",
+        "subtitle": "Coturnix coturnix",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "طائر صغير من التدرجيات يتميز بريشه المموه، وتهاجر تجمعات منه موسميًا.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يختبئ بين الأعشاب ويبحث عن الحبوب والحشرات، ويعتمد رصده كثيرًا على الصوت والمشاهدة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد في قائمة السعودية؛ ولا يميز السجل القطري وحده بين المرور الموسمي والتكاثر المحلي."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "migratory_birds",
+          "region_riyadh"
+        ],
+        "keywords": "السمان الشائع Coturnix coturnix الطيور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_chlamydotis_macqueenii",
+        "title": "الحبارى الآسيوية",
+        "subtitle": "Chlamydotis macqueenii",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "طائر كبير نسبيًا من فصيلة الحباريات يرتبط بالبيئات المفتوحة وشبه الصحراوية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على النباتات واللافقاريات وحيوانات صغيرة، وتختلف حركته باختلاف الموسم والتجمع."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة طيور المملكة، ويجب تمييزه عن الحبارى العربية وعن تجمعات الإكثار والإطلاق."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "conservation_reintroduction",
+          "region_riyadh"
+        ],
+        "keywords": "الحبارى الآسيوية Chlamydotis macqueenii الطيور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_ardeotis_arabs",
+        "title": "الحبارى العربية",
+        "subtitle": "Ardeotis arabs",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "طائر أرضي من الحباريات يختلف في تصنيفه وهيئته عن الحبارى الآسيوية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يبحث عن الغذاء في المساحات المفتوحة، ويتناول مواد نباتية وحيوانات صغيرة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "وروده في قائمة السعودية سجل على مستوى الدولة، وليس إثباتًا لوجود تجمع بري قائم الآن في موضع محدد."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "migratory_birds",
+          "region_jazan"
+        ],
+        "keywords": "الحبارى العربية Ardeotis arabs الطيور"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_dendrocoptes_dorae",
+        "title": "نقار الخشب العربي",
+        "subtitle": "Dendrocoptes dorae",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "طائر من نقارات الخشب يرتبط بالغطاء الشجري في جنوب غرب الجزيرة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يبحث عن الحشرات ويرقاتها على الجذوع والأغصان، ويستفيد من تجاويف الأشجار في حياته."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة السعودية بالاسم العلمي المذكور. وللموائل الشجرية أهمية في دراسة انتشاره، دون تعيين أعشاش أو تقدير وفرة."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "نقار الخشب العربي Dendrocoptes dorae الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_argya_squamiceps",
+        "title": "الثرثار العربي",
+        "subtitle": "Argya squamiceps",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "طائر اجتماعي ذو ذيل طويل وريش بني رمادي، يرتبط بالموائل الشجيرية الجافة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتعاون أفراد المجموعة في بعض أنشطة البحث عن الغذاء والحراسة، وتقتات على الحشرات ومواد نباتية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة طيور السعودية؛ وتفيد دراسة المجموعات في فهم السلوك الاجتماعي بدل تعميم أعدادها على المملكة."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_riyadh"
+        ],
+        "keywords": "الثرثار العربي Argya squamiceps الطيور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_oenanthe_lugentoides",
+        "title": "الأبلق العربي",
+        "subtitle": "Oenanthe lugentoides",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "طائر من جنس الأبلق، ويرتبط بالموائل الصخرية المفتوحة في جنوب الجزيرة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يبحث عن الحشرات على الأرض أو من نقاط مراقبة قصيرة، وتساعد صفات الريش في التمييز بين الأنواع."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه Avibase كنوع مستقل وفق تصنيف eBird 2025؛ وقد تختلف معالجته في مراجع تصنيفية أقدم."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_aseer"
+        ],
+        "keywords": "الأبلق العربي Oenanthe lugentoides الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_merops_cyanophrys",
+        "title": "آكل النحل الأخضر العربي",
+        "subtitle": "Merops cyanophrys",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "طائر صغير زاهي الخضرة ذو منقار رفيع، من فصيلة آكلات النحل.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يلتقط الحشرات الطائرة أثناء الطيران، ويستخدم الأغصان المكشوفة كنقاط للانطلاق."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة السعودية منفصلًا عن آكل النحل الأخضر الآسيوي في التصنيف المعتمد بالقائمة."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "tihama_plant_communities",
+          "region_jazan"
+        ],
+        "keywords": "آكل النحل الأخضر العربي Merops cyanophrys الطيور"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_halcyon_leucocephala",
+        "title": "الرفراف الرمادي الرأس",
+        "subtitle": "Halcyon leucocephala",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "رفراف ملون ذو رأس رمادي نسبيًا وأجنحة زرقاء ومنقار قوي.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "على خلاف بعض الرفاريف المائية، يلتقط هذا النوع حشرات وحيوانات صغيرة من اليابسة أيضًا."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد في قائمة طيور السعودية؛ ووجوده في القائمة لا يفيد أن جميع تجمعاته مقيمة على مدار العام."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "migratory_birds",
+          "region_aseer"
+        ],
+        "keywords": "الرفراف الرمادي الرأس Halcyon leucocephala الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_merops_apiaster",
+        "title": "الوروار الأوروبي",
+        "subtitle": "Merops apiaster",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "طائر مهاجر ملون ذو أجنحة مدببة ومنقار منحني نسبيًا.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على الحشرات التي يصيدها في الهواء، وقد يتحرك في أسراب أثناء الهجرة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة السعودية ضمن الأنواع المسجلة؛ ويتطلب تحديد مواسم مروره ومساراته المحلية رصدًا زمنيًا مستقلًا."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "migratory_birds",
+          "region_riyadh"
+        ],
+        "keywords": "الوروار الأوروبي Merops apiaster الطيور"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_onychognathus_tristramii",
+        "title": "زرزور ترسترام",
+        "subtitle": "Onychognathus tristramii",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "زرزور داكن اللون يتميز ببقع بنية محمرة على الأجنحة تظهر أثناء الطيران.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على الثمار والحشرات وغيرها ويستفيد من الجروف والمواضع الصخرية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تسجله قائمة السعودية؛ ولا يمكن استنتاج نطاق تكاثره أو أعداد مجموعاته من القائمة القطرية فقط."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "migratory_birds",
+          "region_tabuk"
+        ],
+        "keywords": "زرزور ترسترام Onychognathus tristramii الطيور"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "taxon_estrilda_rufibarba",
+        "title": "شمعي المنقار العربي",
+        "subtitle": "Estrilda rufibarba",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "طائر صغير من فصيلة الشمعيات، يرتبط بالغطاء النباتي في جنوب غرب الجزيرة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يقتات على البذور الصغيرة ويبحث عن الغذاء قرب النباتات العشبية والشجيرات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "مدرج في قائمة السعودية، ويظل اختيار الاسم العربي وصفيا عند اختلاف الأسماء المتداولة."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "شمعي المنقار العربي Estrilda rufibarba الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_crithagra_rothschildi",
+        "title": "الكناري العربي",
+        "subtitle": "Crithagra rothschildi",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "طائر صغير من فصيلة الشرشوريات، من الأنواع المرتبطة بجنوب غرب الجزيرة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على البذور وأجزاء نباتية صغيرة، ويستفيد من الموائل المفتوحة والشجيرية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه Avibase باسم Arabian Serin، ولا يتعين من ذلك وجوده في جميع مناطق السروات."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "baha_vegetation_gradient",
+          "region_aseer"
+        ],
+        "keywords": "الكناري العربي Crithagra rothschildi الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_crithagra_menachensis",
+        "title": "الكناري اليمني",
+        "subtitle": "Crithagra menachensis",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "طائر من الشرشوريات يرتبط بمرتفعات جنوب غرب شبه الجزيرة، متميز عن الكناري العربي.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يبحث عن البذور في الموائل المفتوحة والجبلية ويستخدم الغطاء النباتي أثناء الحركة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "الاسم اليمني لا يحصر النوع في اليمن؛ إذ تدرجه قائمة السعودية كذلك. ولا تعني القائمة وجوده في كل مرتفع."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_aseer"
+        ],
+        "keywords": "الكناري اليمني Crithagra menachensis الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_zosterops_abyssinicus",
+        "title": "أبيض العين الحبشي",
+        "subtitle": "Zosterops abyssinicus",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "طائر صغير من فصيلة بيض العيون، يميزه إطار فاتح حول العين.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتحرك بين الأوراق والأغصان ويتناول الحشرات والثمار الصغيرة والرحيق بحسب التوفر."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد في قائمة السعودية بالاسم المذكور، والأسماء الوصفية لا تثبت قربه التصنيفي من البلابل الحقيقية."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "أبيض العين الحبشي Zosterops abyssinicus الطيور"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_acridotheres_tristis",
+        "title": "المينا الشائعة",
+        "subtitle": "Acridotheres tristis",
+        "category": "التنوع الحيوي — الطيور",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "طائر من الزرازير له جسم بني ورأس داكن وجلد أصفر حول العين.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتناول غذاءً متنوعًا ويستطيع استخدام البيئات الحضرية والأراضي المعدلة بشريًا."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تضعه Avibase في قائمة السعودية بصفة نوع دخيل. ولا ينبغي اعتباره نوعًا محلي الأصل لمجرد شيوع مشاهدته."
+          }
+        ],
+        "sources": [
+          "bird"
+        ],
+        "related": [
+          "migratory_birds",
+          "region_makkah"
+        ],
+        "keywords": "المينا الشائعة Acridotheres tristis الطيور"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_uromastyx_aegyptia",
+        "title": "الضب المصري",
+        "subtitle": "Uromastyx aegyptia",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سحلية من الحرذونيات ذات ذيل شوكي قوي وجسم متين، ترتبط بالبيئات الصحراوية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تعتمد غالبًا على الغذاء النباتي، وتستخدم الجحور لتنظيم الحرارة والاحتماء."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "وثقته دراسة الزواحف في محميتين سعوديتين، وورد في القائمة القطرية. لا يستنتج من ذلك وجوده في كل صحارى المملكة."
+          }
+        ],
+        "sources": [
+          "rep",
+          "rep2"
+        ],
+        "related": [
+          "uruq",
+          "region_riyadh"
+        ],
+        "keywords": "الضب المصري Uromastyx aegyptia الزواحف"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_uromastyx_ornata",
+        "title": "الضب المزخرف",
+        "subtitle": "Uromastyx ornata",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "summary": "سحلية شوكية الذيل ذات ألوان ونقوش متباينة، تختلف تصنيفيًا عن الضب المصري.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تعيش في موائل صخرية جافة، وتستفيد من أشعة الشمس لتنظيم حرارة الجسم."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها RepFocus ضمن زواحف السعودية، وتحتاج سجلاتها المحلية إلى تمييز النوع من الأنواع القريبة."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_tabuk"
+        ],
+        "keywords": "الضب المزخرف Uromastyx ornata الزواحف"
+      },
+      "anchor": "article:region_tabuk"
+    },
+    {
+      "article": {
+        "id": "taxon_varanus_griseus",
+        "title": "الورل الصحراوي",
+        "subtitle": "Varanus griseus",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سحلية كبيرة نسبيًا طويلة الذيل من جنس الورل، تتكيف مع المناطق الجافة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يفترس حيوانات صغيرة وبيضًا ولافقاريات، ويستعمل حاسة الشم في تتبع الغذاء."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه القائمة المرجعية لزواحف السعودية؛ ولا يعني وجود الموئل الصحراوي ملاءمة كل أجزائه للنوع."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "الورل الصحراوي Varanus griseus الزواحف"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_scincus_scincus",
+        "title": "السقنقور الرملي",
+        "subtitle": "Scincus scincus",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سحلية رملية ملساء معروفة بقدرتها على الحركة داخل الرمل، وليست سمكة رغم اسمها الإنجليزي Sand Fish.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يساعد شكل الجسم والقشور على الانسياب داخل الرمل والبحث عن اللافقاريات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تسجله القائمة القطرية؛ وتختلف أنواع السقنقور المتشابهة، ولذلك يحافظ المقال على الاسم العلمي."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "السقنقور الرملي Scincus scincus الزواحف"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_cerastes_gasperettii",
+        "title": "الأفعى المقرنة العربية",
+        "subtitle": "Cerastes gasperettii",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "أفعى صحراوية سامة من فصيلة الأفاعي، وقد تحمل بعض أفرادها بروزات فوق العينين.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تستعمل الرمل للتمويه وتفترس حيوانات صغيرة؛ وهي جزء من الشبكات الغذائية الصحراوية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها RepFocus للسعودية، ويجب تمييزها عن الأنواع المقرنة الأخرى وعدم الاقتراب من الأفاعي أو إمساكها."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "الأفعى المقرنة العربية Cerastes gasperettii الزواحف"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_bitis_arietans",
+        "title": "الأفعى النفاثة",
+        "subtitle": "Bitis arietans",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "أفعى سامة ذات جسم غليظ ونقوش مموهة تساعدها على الاندماج مع البيئة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تعتمد على التمويه والترصد لفرائس صغيرة، وهي نوع معروف من الأفاعي الأفريقية العربية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ترد في قائمة زواحف السعودية؛ ولا يدل الاسم أو الموئل على مكان وجودها في الحقل. ينبغي عدم التعامل معها مباشرة."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "tihama_plant_communities",
+          "region_jazan"
+        ],
+        "keywords": "الأفعى النفاثة Bitis arietans الزواحف"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_diplometopon_zarudnyi",
+        "title": "السحلية الدودية العربية المرقطة",
+        "subtitle": "Diplometopon zarudnyi",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "زاحف حفار من السحالي الدودية، له جسم مستطيل بلا أطراف ظاهرة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يقضي معظم وقته تحت السطح ويقتات على كائنات صغيرة في التربة، مما يجعل رصده مختلفًا عن السحالي السطحية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة RepFocus القطرية، ولا يساوي عدم مشاهدته على السطح غيابه عن الموئل."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "السحلية الدودية العربية المرقطة Diplometopon zarudnyi الزواحف"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_acanthocercus_adramitanus",
+        "title": "حرذون حضرموت محدب الظهر",
+        "subtitle": "Acanthocercus adramitanus",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "سحلية من الحرذونيات يميزها شكل الرأس والجسم والقشور، وترتبط بجنوب الجزيرة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تنشط في النهار وتستخدم الصخور أو المواضع المرتفعة للمراقبة وتنظيم حرارة الجسم."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها قائمة زواحف السعودية، والاسم الجغرافي لا يعني حصر النوع في حضرموت."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_aseer"
+        ],
+        "keywords": "حرذون حضرموت محدب الظهر Acanthocercus adramitanus الزواحف"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_acanthocercus_yemenensis",
+        "title": "حرذون اليمن محدب الظهر",
+        "subtitle": "Acanthocercus yemenensis",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "سحلية حرذونية من جنوب شبه الجزيرة، منفصلة في القائمة التصنيفية عن حرذون حضرموت.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "ترتبط حياتها بالبيئات الجبلية أو الصخرية المناسبة، وتحتاج إلى حرارة خارجية للنشاط."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "النوع مدرج في قائمة السعودية، ويحتاج الفصل بين سجلاته وسجلات الأنواع الشبيهة إلى تعريف متخصص."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_aseer"
+        ],
+        "keywords": "حرذون اليمن محدب الظهر Acanthocercus yemenensis الزواحف"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_trachylepis_brevicollis",
+        "title": "السقنقور قصير العنق",
+        "subtitle": "Trachylepis brevicollis",
+        "category": "التنوع الحيوي — الزواحف",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "سحلية من السقنقوريات لها قشور ملساء نسبيًا وأطراف واضحة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتحرك بين الصخور والغطاء الأرضي وتبحث عن حشرات ولافقاريات صغيرة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها RepFocus في السعودية؛ ويُفهم الاسم العربي هنا على أنه ترجمة وصفية لا اسم محلي معتمد."
+          }
+        ],
+        "sources": [
+          "rep"
+        ],
+        "related": [
+          "tihama_plant_communities",
+          "region_jazan"
+        ],
+        "keywords": "السقنقور قصير العنق Trachylepis brevicollis الزواحف"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_sclerophrys_arabica",
+        "title": "العلجوم العربي",
+        "subtitle": "Sclerophrys arabica",
+        "category": "التنوع الحيوي — البرمائيات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "علجوم من فصيلة العلجوميات، تتطلب مراحل تكاثره ماءً مناسبًا رغم قدرة البالغ على الحركة فوق اليابسة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يسهم في افتراس اللافقاريات، وتختلف فرص رصده مع توفر الماء وموسم التكاثر."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "سجلته دراسة 2018 في جنوب غرب السعودية عبر أنواع متعددة من الموائل الرطبة. وهذا وصف للدراسة لا حصر راهن لتوزيعه."
+          }
+        ],
+        "sources": [
+          "amp"
+        ],
+        "related": [
+          "wadi_habawnah_water",
+          "region_aseer"
+        ],
+        "keywords": "العلجوم العربي Sclerophrys arabica البرمائيات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_sclerophrys_tihamica",
+        "title": "علجوم تهامة",
+        "subtitle": "Sclerophrys tihamica",
+        "category": "التنوع الحيوي — البرمائيات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "علجوم عربي يرتبط اسمه بتهامة ويتميز عن العلجوم العربي في التصنيف المستعمل بالدراسة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تحتاج البيوض واليرقات إلى بيئة مائية، بينما تتحرك البالغات خارج الماء في ظروف مناسبة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "وثقته دراسة 2018 ضمن برمائيات جنوب غرب المملكة، ولا تستنتج منها مواضع التكاثر الحالية دون رصد جديد."
+          }
+        ],
+        "sources": [
+          "amp"
+        ],
+        "related": [
+          "tihama_plant_communities",
+          "region_jazan"
+        ],
+        "keywords": "علجوم تهامة Sclerophrys tihamica البرمائيات"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_duttaphrynus_dhufarensis",
+        "title": "علجوم ظفار",
+        "subtitle": "Duttaphrynus dhufarensis",
+        "category": "التنوع الحيوي — البرمائيات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "علجوم من برمائيات شبه الجزيرة، ورد في دراسة جنوب غرب المملكة بالاسم العلمي المذكور.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يمكنه قضاء فترات بعيدًا عن الماء، لكن التكاثر يظل مرتبطًا بموارد المياه وظروفها الموسمية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "سجلته دراسة 2018 في السعودية؛ وقد تختلف التسمية التصنيفية في المراجع الأحدث، ولا تُحسم هنا دون مراجعة مستقلة."
+          }
+        ],
+        "sources": [
+          "amp"
+        ],
+        "related": [
+          "wadi_habawnah_water",
+          "region_aseer"
+        ],
+        "keywords": "علجوم ظفار Duttaphrynus dhufarensis البرمائيات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_bufotes_viridis",
+        "title": "العلجوم الأخضر",
+        "subtitle": "Bufotes viridis",
+        "category": "التنوع الحيوي — البرمائيات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "علجوم يتميز عادة ببقع خضراء غير منتظمة على خلفية فاتحة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يقتات على اللافقاريات ويتكاثر في مواضع مائية، وقد تختلف خصائص التجمعات المسماة بهذا الاسم."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أوردته دراسة 2018 في مرتفعات عسير بالاسم المذكور؛ ويُحفظ الاسم كما في البحث دون حسم المراجعات التصنيفية اللاحقة."
+          }
+        ],
+        "sources": [
+          "amp"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_aseer"
+        ],
+        "keywords": "العلجوم الأخضر Bufotes viridis البرمائيات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_hyla_savignyi",
+        "title": "ضفدع الأشجار لسافيني",
+        "subtitle": "Hyla savignyi",
+        "category": "التنوع الحيوي — البرمائيات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "ضفدع صغير من ضفادع الأشجار، له أقراص على الأصابع تساعد على التعلق بالسطوح.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يعيش قرب النباتات والموائل الرطبة، ويتغذى على اللافقاريات ويحتاج الماء للتكاثر."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أدرجته دراسة 2018 ضمن برمائيات جنوب غرب السعودية، ولا تساوي سجلات البحث تأكيدًا لبقائه في كل موقع."
+          }
+        ],
+        "sources": [
+          "amp"
+        ],
+        "related": [
+          "wadi_bishah_hydrology",
+          "region_aseer"
+        ],
+        "keywords": "ضفدع الأشجار لسافيني Hyla savignyi البرمائيات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_pelophylax_ridibundus",
+        "title": "ضفدع المستنقعات",
+        "subtitle": "Pelophylax ridibundus",
+        "category": "التنوع الحيوي — البرمائيات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "ضفدع مائي نسبيًا من الضفادع الحقيقية، يكثر نشاطه قرب المسطحات المائية المناسبة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يعتمد في غذائه على كائنات صغيرة، ويتميز بمرحلة يرقية تعيش في الماء."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ذكرته دراسة 2018 ضمن نتائجها بالاسم العلمي المذكور؛ ويحتاج تعيين الهوية التصنيفية الحديثة للسجلات إلى مراجعة مستقلة."
+          }
+        ],
+        "sources": [
+          "amp"
+        ],
+        "related": [
+          "wadi_bishah_hydrology",
+          "region_aseer"
+        ],
+        "keywords": "ضفدع المستنقعات Pelophylax ridibundus البرمائيات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_euphlyctis_ehrenbergii",
+        "title": "الضفدع العربي المتزلق",
+        "subtitle": "Euphlyctis ehrenbergii",
+        "category": "التنوع الحيوي — البرمائيات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "ضفدع مرتبط بالمياه في شبه الجزيرة العربية، يمتاز بقدرته على السباحة والحركة قرب سطح الماء.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على اللافقاريات وغيرها من الفرائس الصغيرة، وتظل جودة المياه عاملًا مهمًا في حياة يرقاته."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "سجلته دراسة جنوب غرب السعودية المنشورة سنة 2018. ولا يدل السجل على توفر المياه في كل موسم لاحق."
+          }
+        ],
+        "sources": [
+          "amp"
+        ],
+        "related": [
+          "wadi_baysh_sediments",
+          "region_jazan"
+        ],
+        "keywords": "الضفدع العربي المتزلق Euphlyctis ehrenbergii البرمائيات"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_carasobarbus_apoensis",
+        "title": "كاراسوباربوس أبونِسِس",
+        "subtitle": "Carasobarbus apoensis",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "سمكة مياه داخلية من مجموعة أسماك الشبوط، يُستخدم الاسم العلمي في غياب اسم عربي محلي متحقق.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تعيش في المياه الملائمة من الأحواض الداخلية، وترتبط دراسة بيئتها بتوفر الماء والاتصال بين الموائل."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أوردها بحث 2024 ضمن مجموعة التصريف الشرقي نحو الربع الخالي، وذكر رواية أدبية لوجودها في التصريفين الشرقي والغربي؛ لم يحسم المقال الاختلاف."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_aseer"
+        ],
+        "keywords": "كاراسوباربوس أبونِسِس Carasobarbus apoensis أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_cyprinion_mhalense",
+        "title": "سيبرينيون مهالنس",
+        "subtitle": "Cyprinion mhalense",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "نوع من أسماك المياه العذبة في جنس Cyprinion، معروض بالاسم العلمي الوارد في البحث.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتأثر موائله بتغير جريان الأودية واستمرار المياه في المواضع المناسبة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أدرجه بحث 2024 ضمن أنواع التصريف الداخلي الشرقي في المرتفعات الجنوبية الغربية. لا يفيد ذلك حضوره في كل مجرى أو حوض."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_aseer"
+        ],
+        "keywords": "سيبرينيون مهالنس Cyprinion mhalense أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_garra_buettikeri",
+        "title": "جارا بوتيكري",
+        "subtitle": "Garra buettikeri",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "سمكة من جنس Garra، تتميز المجموعة بتكيفات للمعيشة قرب القاع في المجاري المائية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "ترتبط ملاءمة الموئل بخصائص الجريان والقاع وجودة الماء، وتحتاج دراسة غذائها إلى بيانات تخص النوع."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أدرجها البحث المنشور في 2024 في مجموعة أحواض التصريف الشرقي، بالاسم الوارد في الدراسة. لا يحدد المقال مواقع العينات الفردية."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_aseer"
+        ],
+        "keywords": "جارا بوتيكري Garra buettikeri أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_garra_tibanica",
+        "title": "جارا تبانية",
+        "subtitle": "Garra tibanica",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "نوع من أسماك Garra المسجلة في مياه شبه الجزيرة، ويُعرض الاسم العلمي كما في دراسة التوزيع.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تمتاز أسماك الجنس بتكيفات للبحث عن الغذاء على السطوح المغمورة؛ وقد تتباين خصائص الموئل بين الأنواع."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ذكرها بحث 2024 ضمن الأسماك المحلية البارزة في مجموعة التصريف الغربي للبحر الأحمر. لا تعني المجموعة وجودها في كل وادٍ غربي."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_aseer"
+        ],
+        "keywords": "جارا تبانية Garra tibanica أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_garra_sahilia",
+        "title": "جارا ساحلية",
+        "subtitle": "Garra sahilia",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "سمكة مياه داخلية من جنس Garra، منفصلة في الدراسة عن جارا تبانية وجارا بوتيكري.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتيح دراسة النوع مقارنة الأسماك القاعية بين أنظمة المياه المتقطعة، مع مراعاة اختلاف الظروف من موقع لآخر."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أوردها بحث 2024 ضمن أسماك التصريف الغربي في جنوب غرب السعودية. وتظل العينات الميدانية متميزة عن الأخبار الأدبية المجمعة."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_jazan"
+        ],
+        "keywords": "جارا ساحلية Garra sahilia أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_cyprinion_acinaces",
+        "title": "سيبرينيون أسيناسِس",
+        "subtitle": "Cyprinion acinaces",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "سمكة من جنس Cyprinion وردت في الدراسة ضمن الأسماك المحلية للمملكة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتأثر الحياة في مجاري الأودية بتغير الجريان وبالاتصال بين المسطحات المائية عبر الفصول."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أدرجها البحث المنشور عام 2024 ضمن مجموعة الأنواع المحلية البارزة في التصريف الغربي. ولا يثبت السجل بقاء النوع في موقع بعينه الآن."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_aseer"
+        ],
+        "keywords": "سيبرينيون أسيناسِس Cyprinion acinaces أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_arabibarbus_arabicus",
+        "title": "باربل الجزيرة العربية",
+        "subtitle": "Arabibarbus arabicus",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "سمكة مياه عذبة من مجموعة الشبوط، متميزة عن الأسماك الأخرى الواردة في الدراسة بأسمائها العلمية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تمثل جزءًا من تنوع الأسماك المحلية الذي يرتبط باستمرار الموائل المائية الملائمة والاتصال بينها."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ذكرها البحث المنشور عام 2024 ضمن الأنواع المحلية البارزة في التصريف الغربي. ولا تُستنتج أعدادها من عدد المواقع المدروسة."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_aseer"
+        ],
+        "keywords": "باربل الجزيرة العربية Arabibarbus arabicus أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_aphaniops_dispar",
+        "title": "أفانيوبس ديسبار",
+        "subtitle": "Aphaniops dispar",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "سمكة صغيرة تتحمل تغيرات الملوحة، ويمكن أن توجد في المياه الداخلية المناسبة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تختلف عن أسماك المياه العذبة الأولية في قدرتها على تحمل نطاق من الملوحة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "عاملتها دراسة 2024 باعتبارها سمكة مياه عذبة ثانوية، وذكرتها ضمن تجمعات التصريف الغربي؛ ولا ينبغي وصفها بأنها محصورة في المياه العذبة."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_jazan"
+        ],
+        "keywords": "أفانيوبس ديسبار Aphaniops dispar أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_aphaniops_stoliczkanus",
+        "title": "أفانيوبس ستوليتشكانوس",
+        "subtitle": "Aphaniops stoliczkanus",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "سمكة صغيرة من جنس Aphaniops تتحمل مستويات متفاوتة من الملوحة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يساعد اختلاف الملوحة والاتصال بالمياه الساحلية على تفسير بعض سجلات الأسماك الثانوية في الداخل."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أدرجها بحث 2024 ضمن أنواع المياه العذبة الثانوية، لا ضمن الأنواع الدخيلة التي استقدمت لأغراض الاستزراع."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_eastern"
+        ],
+        "keywords": "أفانيوبس ستوليتشكانوس Aphaniops stoliczkanus أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "taxon_oreochromis_niloticus",
+        "title": "البلطي النيلي",
+        "subtitle": "Oreochromis niloticus",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سمكة من البلطي واسعة الاستخدام في الاستزراع المائي، أصلها خارج المملكة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تستطيع الاستفادة من أغذية متنوعة وتتكاثر في ظروف مناسبة، ولذلك تحتاج إدارتها في المياه المفتوحة إلى متابعة بيئية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أوردها بحث 2024 ضمن الأسماك المدخلة في المملكة، ولا تعني سجلاتها أنها محلية الأصل أو أنها موجودة في جميع السدود."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_riyadh"
+        ],
+        "keywords": "البلطي النيلي Oreochromis niloticus أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_carassius_auratus",
+        "title": "السمكة الذهبية",
+        "subtitle": "Carassius auratus",
+        "category": "التنوع الحيوي — أسماك المياه الداخلية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "سمكة من مجموعة الشبوط، معروفة في التربية والزينة، وقد توجد تجمعات منها خارج موطنها الأصلي.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتحمل طيفًا من ظروف المياه، ويمكن أن يؤثر إدخالها في النظم المائية على المجتمعات المحلية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ذكر بحث 2024 إدخالها في بعض سدود جنوب غرب المملكة؛ لا يُفهم ذلك على أنه إثبات لحضورها في كل سد أو في الوقت الراهن."
+          }
+        ],
+        "sources": [
+          "fish"
+        ],
+        "related": [
+          "saudi_freshwater_fish",
+          "region_aseer"
+        ],
+        "keywords": "السمكة الذهبية Carassius auratus أسماك المياه الداخلية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_plectropomus_pessuliferus",
+        "title": "الناجل",
+        "subtitle": "Plectropomus pessuliferus",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "سمكة من الوقاريات المرجانية، يرد اسم الناجل لهذا النوع ضمن الأسماء المحلية المسجلة للبحر الأحمر.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يرتبط بالموائل المرجانية ويفترس أسماكًا صغيرة، ويدخل ضمن تنوع الأسماك المرتبطة بالشعاب."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه KSAFISH استنادًا إلى مسح المياه السعودية بالبحر الأحمر؛ والاسم المحلي غير معتمد وطنيًا حسب المصدر."
+          }
+        ],
+        "sources": [
+          "grouper"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "الناجل Plectropomus pessuliferus الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_cephalopholis_miniata",
+        "title": "أبو نوارة",
+        "subtitle": "Cephalopholis miniata",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "وقار مرجاني ذو لون مائل إلى الأحمر أو البرتقالي ونقاط زرقاء صغيرة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يعيش قرب الشعاب ويبحث عن الأسماك والقشريات الصغيرة، ويمثل جزءًا من شبكة الفرائس والمفترسات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "مدرج ضمن مسح البحر الأحمر السعودي في KSAFISH. وذكر اسم محلي للخليج لا يكفي وحده لإثبات وجود النوع فيه."
+          }
+        ],
+        "sources": [
+          "grouper"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "أبو نوارة Cephalopholis miniata الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_epinephelus_coioides",
+        "title": "الهامور برتقالي النقاط",
+        "subtitle": "Epinephelus coioides",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "سمكة وقارية تمتاز بنقاط برتقالية ونقوش يتغير وضوحها بحسب الفرد والعمر.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تستعمل موائل ساحلية متنوعة خلال حياتها وتقتات على الأسماك واللافقاريات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها قاعدة KSAFISH ضمن الأنواع الموثقة في المسح السعودي للبحر الأحمر؛ لا يمثل ذلك تقديرًا للمخزون السمكي الراهن."
+          }
+        ],
+        "sources": [
+          "grouper"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "الهامور برتقالي النقاط Epinephelus coioides الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_epinephelus_lanceolatus",
+        "title": "سمكة الوقار العملاقة",
+        "subtitle": "Epinephelus lanceolatus",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "نوع من الوقاريات يمكن أن يبلغ حجمًا كبيرًا مقارنة بكثير من الأنواع القريبة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يرتبط بالموائل الساحلية الملائمة ويقتات على فرائس حيوانية، وتتغير خصائصه الجسمية مع العمر."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد ضمن مسح البحر الأحمر السعودي في KSAFISH؛ ووجود عينة موثقة لا يحدد الحجم الأقصى في المملكة ولا وفرة النوع."
+          }
+        ],
+        "sources": [
+          "grouper"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "سمكة الوقار العملاقة Epinephelus lanceolatus الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_plectropomus_areolatus",
+        "title": "الطرادي مربع الذيل",
+        "subtitle": "Plectropomus areolatus",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "سمكة وقارية مرجانية تتميز بهيئة الذيل وتوزيع البقع على الجسم.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تقتات على الأسماك الصغيرة وتستفيد من البنية الثلاثية الأبعاد للشعاب أثناء البحث عن الغذاء."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها قاعدة KSAFISH ضمن مسح البحر الأحمر السعودي مع أسماء محلية منها الطرادي؛ وليست هذه الأسماء معايير وطنية موحدة."
+          }
+        ],
+        "sources": [
+          "grouper"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "الطرادي مربع الذيل Plectropomus areolatus الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_acanthurus_sohal",
+        "title": "السحل المخطط",
+        "subtitle": "Acanthurus sohal",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "سمكة من فصيلة أسماك الجراح، ذات خطوط طولية واضحة وتباين لوني قرب الذيل.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "ترعى الطحالب على الأسطح الصخرية والمرجانية، وتتميز الفصيلة بأشواك قرب قاعدة الذيل."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "مدرجة في قائمة KSAFISH للبحر الأحمر السعودي؛ لا ينقل المقال قياس عينة واحدة إلى متوسط حجم النوع."
+          }
+        ],
+        "sources": [
+          "surgeon"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "السحل المخطط Acanthurus sohal الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_acanthurus_gahhm",
+        "title": "سمكة الجراح السوداء",
+        "subtitle": "Acanthurus gahhm",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "سمكة جراح داكنة اللون ترتبط بالشعاب والمجالات الصخرية الساحلية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتغذى على الطحالب وتستعمل الأسنان الملائمة للرعي على السطوح المغمورة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "يسجلها مسح المياه السعودية بالبحر الأحمر في KSAFISH، مع أسماء محلية متباينة؛ ولا يحدد السجل وفرتها الحالية."
+          }
+        ],
+        "sources": [
+          "surgeon"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "سمكة الجراح السوداء Acanthurus gahhm الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_zebrasoma_xanthurum",
+        "title": "سمكة الجراح بنفسجية الجسم",
+        "subtitle": "Zebrasoma xanthurum",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "سمكة مرجانية ذات جسم أزرق بنفسجي وذيل أصفر، من فصيلة أسماك الجراح.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتغذى على الطحالب وتنشط قرب الأسطح الصخرية والشعاب، ويساعد شكلها المفلطح على الحركة بين أجزاء الموئل."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها KSAFISH ضمن الأنواع المسجلة في المسح السعودي للبحر الأحمر دون اسم محلي متحقق في ذلك المرجع."
+          }
+        ],
+        "sources": [
+          "surgeon"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "سمكة الجراح بنفسجية الجسم Zebrasoma xanthurum الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_naso_unicornis",
+        "title": "أبو قرن أزرق الشوك",
+        "subtitle": "Naso unicornis",
+        "category": "التنوع الحيوي — الأسماك البحرية",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "نوع من أسماك الجراح يمكن أن يحمل الأفراد البالغة منه بروزًا على مقدمة الرأس.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يتغذى على الطحالب، ويرتبط بالمجالات الصخرية والشعابية المناسبة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "ورد في KSAFISH ضمن مسح البحر الأحمر السعودي، وترد له أسماء محلية مثل أبو قرن ورهو لا تنحصر بالضرورة في هذا النوع وحده."
+          }
+        ],
+        "sources": [
+          "surgeon"
+        ],
+        "related": [
+          "ocean",
+          "region_makkah"
+        ],
+        "keywords": "أبو قرن أزرق الشوك Naso unicornis الأسماك البحرية"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_vachellia_tortilis",
+        "title": "السمر",
+        "subtitle": "Vachellia tortilis",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "شجرة من البقوليات ذات أشواك وأوراق مركبة دقيقة، تعرف أيضًا في المراجع باسم Acacia tortilis.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتحمل ظروف الجفاف وتستفيد من موارد الماء في التربة، وتنتج قرونًا وبذورًا تدخل في حياة الحيوانات المحلية."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "توردها مراجع نباتات السعودية ضمن الغطاء الشجري في البيئات الجافة. لا يدل ذلك على وجودها في كل وادٍ أو على تطابق جميع الأسماء المحلية."
+          }
+        ],
+        "sources": [
+          "check",
+          "plant"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_riyadh"
+        ],
+        "keywords": "السمر Vachellia tortilis النباتات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_ziziphus_spina_christi",
+        "title": "السدر",
+        "subtitle": "Ziziphus spina-christi",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "شجرة من النبقّيات لها أوراق بسيطة وأزهار صغيرة وثمار تعرف بالنبق.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تستفيد منها حشرات التلقيح والطيور، وتتحمل ظروفًا جافة مع تفاوت النمو بحسب توفر الماء."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "توردها فلورا السعودية ضمن نباتات الحجاز؛ ويختلف السدر عن سائر أنواع جنس Ziziphus التي قد تشترك معه في أسماء محلية."
+          }
+        ],
+        "sources": [
+          "flora"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_aseer"
+        ],
+        "keywords": "السدر Ziziphus spina-christi النباتات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_moringa_peregrina",
+        "title": "البان",
+        "subtitle": "Moringa peregrina",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "شجرة من المورينجيات، تتميز بقرونها المستطيلة وأوراقها المركبة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتكيف مع ظروف جافة في الموائل المناسبة، وتنتج بذورًا تحتوي على زيت."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكرها فلورا السعودية ضمن النباتات المتفرقة في بعض البيئات. ولا يُستنتج من الاستعمال التراثي فعالية طبية أو وجود محلي ثابت."
+          }
+        ],
+        "sources": [
+          "plant"
+        ],
+        "related": [
+          "sarawat_geography",
+          "region_makkah"
+        ],
+        "keywords": "البان Moringa peregrina النباتات"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_calotropis_procera",
+        "title": "العشر",
+        "subtitle": "Calotropis procera",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "شجيرة معمرة ذات أوراق كبيرة وعصارة لبنية وثمار تحمل بذورًا مزودة بشعيرات.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "يساعد انتشار البذور بالرياح على استعمار المواضع المفتوحة، وتحتوي العصارة على مركبات قد تكون سامة أو مهيجة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها مراجع نباتات السعودية ضمن عناصر الغطاء النباتي في البيئات الجافة. لا ينبغي استعمال عصارتها للعلاج دون تقييم مختص."
+          }
+        ],
+        "sources": [
+          "phyto",
+          "check"
+        ],
+        "related": [
+          "tihama_plant_communities",
+          "region_jazan"
+        ],
+        "keywords": "العشر Calotropis procera النباتات"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_juniperus_procera",
+        "title": "العرعر الأفريقي",
+        "subtitle": "Juniperus procera",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "شجرة مخروطية دائمة الخضرة من العرعريات، توجد في المرتفعات المناسبة بجنوب غرب الجزيرة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تسهم تيجانها في تكوين موائل شجرية وتختلف قدرتها على التجدد بحسب الظروف المناخية والرعي وغيرها."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "توردها مراجع فلورا السعودية ضمن نباتات المرتفعات ومنها فيفاء والسودة؛ ويظل نوع الشجرة مستقلًا عن ظاهرة تراجع حيوية الغابات."
+          }
+        ],
+        "sources": [
+          "plant",
+          "commun"
+        ],
+        "related": [
+          "juniper_dieback",
+          "region_aseer"
+        ],
+        "keywords": "العرعر الأفريقي Juniperus procera النباتات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_olea_europaea",
+        "title": "الزيتون البري (العتم)",
+        "subtitle": "Olea europaea",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "نوع من الزيتون يشمل أشكالًا برية ومزروعة، والاسم العتم يستعمل للزيتون البري في بعض المواضع.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "أوراقه جلدية نسبيًا، وتنتج الشجرة ثمارًا تستهلكها بعض الطيور والحيوانات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تورد فلورا السعودية Olea europaea في جبال الحجاز؛ لا يحسم المقال تحديد النويع أو مطابقة الاسم المحلي لكل تجمع بري."
+          }
+        ],
+        "sources": [
+          "flora"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "الزيتون البري (العتم) Olea europaea النباتات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_ficus_palmata",
+        "title": "الحماط (التين البري)",
+        "subtitle": "Ficus palmata",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "شجرة تين برية من التوتيات تحمل أوراقًا متنوعة الشكل وثمارًا تتكون داخل تراكيب زهرية خاصة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتصل دورة تكاثر التين عادة بعلاقات تلقيح متخصصة، وتوفر ثماره غذاءً للكائنات المناسبة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكر فلورا السعودية هذا النوع ضمن نباتات البيئات الجبلية المتفرقة. ويجب التمييز بينه وبين أنواع التين الأخرى ذات الأسماء الشعبية المتشابهة."
+          }
+        ],
+        "sources": [
+          "plant"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "الحماط (التين البري) Ficus palmata النباتات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_ficus_sycomorus",
+        "title": "الجميز",
+        "subtitle": "Ficus sycomorus",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "شجرة تين كبيرة نسبيًا تنتج ثمارًا على الأغصان والجذوع في كثير من الأحيان.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تدعم الثمار والحشرات المرتبطة بها شبكات غذائية، وتوفر التيجان موائل للطيور."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "توردها فلورا السعودية ضمن أنواع جبال فيفاء. ولا يستنتج من السجل وجودها في كل وادٍ أو تمييز الأصل البري من الزراعة المحلية."
+          }
+        ],
+        "sources": [
+          "plant"
+        ],
+        "related": [
+          "jabal_fayfa",
+          "region_jazan"
+        ],
+        "keywords": "الجميز Ficus sycomorus النباتات"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_dracaena_ombet",
+        "title": "شجرة الأومبت",
+        "subtitle": "Dracaena ombet",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "شجرة من جنس الدراسينا ذات أوراق ضيقة متجمعة عند نهايات الفروع.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تختلف عن أشجار النخيل في تصنيفها، وتتكيف مع موائل جبلية جافة نسبيًا."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "توردها فلورا السعودية ضمن نباتات مرتفعات فيفاء. ويستخدم الاسم العربي المنقول هنا لتجنب الخلط مع أنواع أشجار دم الأخوين الأخرى."
+          }
+        ],
+        "sources": [
+          "plant"
+        ],
+        "related": [
+          "jabal_fayfa",
+          "region_jazan"
+        ],
+        "keywords": "شجرة الأومبت Dracaena ombet النباتات"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_leptadenia_pyrotechnica",
+        "title": "المرخ",
+        "subtitle": "Leptadenia pyrotechnica",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "summary": "شجيرة صحراوية ذات فروع خضراء رفيعة وأوراق قليلة أو متساقطة في ظروف الجفاف.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تساعد الفروع الخضراء على البناء الضوئي حين تقل الأوراق، وتتكيف الشجيرة مع البيئات الرملية والجافة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها مراجع فلورا السعودية ضمن نباتات البيئات الجافة؛ ولا تُعمم ملاءمتها على جميع المواضع الرملية."
+          }
+        ],
+        "sources": [
+          "plant"
+        ],
+        "related": [
+          "tihama_plant_communities",
+          "region_jazan"
+        ],
+        "keywords": "المرخ Leptadenia pyrotechnica النباتات"
+      },
+      "anchor": "article:region_jazan"
+    },
+    {
+      "article": {
+        "id": "taxon_rhazya_stricta",
+        "title": "Rhazya stricta (الحرمل)",
+        "subtitle": "Rhazya stricta",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "شجيرة صحراوية دائمة نسبيًا ذات أوراق ضيقة، تعرف بأسماء شعبية تختلف بين المناطق.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تحتوي على مركبات نباتية فعالة وقد تكون سامة، وتستطيع النمو في بعض الأراضي الجافة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "وردت ضمن النباتات البارزة في وسط السعودية في مرجع المجتمعات النباتية. ولا ينبغي الخلط بينها وبين Peganum harmala أو استعمالها علاجيًا بلا دليل."
+          }
+        ],
+        "sources": [
+          "commun"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_riyadh"
+        ],
+        "keywords": "Rhazya stricta (الحرمل) Rhazya stricta النباتات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_lycium_shawii",
+        "title": "العوسج",
+        "subtitle": "Lycium shawii",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "شجيرة شوكية من الباذنجانيات، تحمل أوراقًا صغيرة وثمارًا لحمية عند الإثمار.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تستفيد بعض الطيور من الثمار والغطاء الذي توفره الأغصان، وتتغير كثافتها مع الرطوبة والاضطراب."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكرها فلورا السعودية ضمن نباتات المنطقة الوسطى. والاسم العوسج قد يطلق على أنواع أخرى من الجنس نفسه."
+          }
+        ],
+        "sources": [
+          "commun"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_riyadh"
+        ],
+        "keywords": "العوسج Lycium shawii النباتات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_calligonum_comosum",
+        "title": "الأرطى الرملي",
+        "subtitle": "Calligonum comosum",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "شجيرة رملية ذات أغصان دقيقة وأوراق مختزلة، تنتج ثمارًا مزودة بزوائد تساعد في الانتشار.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتكيف مع الرمال المتحركة وتوفر بنية نباتية تستفيد منها بعض الكائنات الصغيرة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجها قائمة فلورا السعودية؛ ولا يدل تسجيل النوع على وجوده في كل جزء من النفود أو الدهناء."
+          }
+        ],
+        "sources": [
+          "check"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "الأرطى الرملي Calligonum comosum النباتات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_stipagrostis_plumosa",
+        "title": "السبط (Stipagrostis plumosa)",
+        "subtitle": "Stipagrostis plumosa",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عشب صحراوي من النجيليات يحمل نورات ذات سفا ريشية تساعد في انتشار البذور.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "ينمو في الموائل الرملية والجافة المناسبة، ويختلف نموه مع الهطول وتوفر المياه."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "يُعرض بالاسم العلمي الوارد في قوائم فلورا الجزيرة؛ ولا يعامل الاسم الشعبي وحده دليلًا على تعيين النوع في الحقل."
+          }
+        ],
+        "sources": [
+          "check"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "السبط (Stipagrostis plumosa) Stipagrostis plumosa النباتات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_panicum_turgidum",
+        "title": "الثمام",
+        "subtitle": "Panicum turgidum",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "نجيلي معمر ذو خصل متفرعة، يرتبط بالتربة الرملية والبيئات الجافة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تساعد بنيته الجذرية على تثبيت أجزاء من السطح الرملي، وتوفر كتلته النباتية مأوى لبعض الكائنات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تدرجه قائمة فلورا السعودية؛ ويختلف عن الأنواع الأخرى التي يطلق عليها اسم الثمام في بعض المناطق."
+          }
+        ],
+        "sources": [
+          "check"
+        ],
+        "related": [
+          "nafud_dune_vegetation",
+          "region_riyadh"
+        ],
+        "keywords": "الثمام Panicum turgidum النباتات"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "taxon_maerua_crassifolia",
+        "title": "Maerua crassifolia (شجيرة من القباريات)",
+        "subtitle": "Maerua crassifolia",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "summary": "شجرة أو شجيرة من القباريات، ذات أوراق صغيرة نسبيًا، وليست من جنس السدر رغم تشابه بعض الأسماء الوصفية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تتحمل الجفاف وتوفر غطاءً نباتيًا في الأراضي المناسبة، وتتغير هيئتها بحسب ظروف النمو."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكرها فلورا السعودية بين عناصر الغطاء الشجري المتفرق؛ ويعتمد تحديدها على الاسم العلمي لا الاسم الوصفي."
+          }
+        ],
+        "sources": [
+          "plant",
+          "flora"
+        ],
+        "related": [
+          "desert_wadi_woodlands",
+          "region_makkah"
+        ],
+        "keywords": "Maerua crassifolia (شجيرة من القباريات) Maerua crassifolia النباتات"
+      },
+      "anchor": "article:region_makkah"
+    },
+    {
+      "article": {
+        "id": "taxon_lavandula_dentata",
+        "title": "الخزامى المسننة",
+        "subtitle": "Lavandula dentata",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "نوع من الخزامى من الفصيلة الشفوية يتميز بأوراق مسننة نسبيًا وأزهار بنفسجية.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تجذب أزهاره حشرات التلقيح، ويستفيد من الموائل المفتوحة الملائمة في المرتفعات."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "تذكره فلورا السعودية ضمن نباتات المرتفعات ومنها السودة؛ لا يخلط مع الشذاب من جنس Ruta ولا مع كل نبات عطري يسمى خزامى."
+          }
+        ],
+        "sources": [
+          "phyto",
+          "commun"
+        ],
+        "related": [
+          "baha_vegetation_gradient",
+          "region_aseer"
+        ],
+        "keywords": "الخزامى المسننة Lavandula dentata النباتات"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "taxon_dodonaea_angustifolia",
+        "title": "الدودونيا ضيقة الأوراق",
+        "subtitle": "Dodonaea angustifolia",
+        "category": "التنوع الحيوي — النباتات",
+        "art": "oasis",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "شجيرة دائمة الخضرة نسبيًا، تتميز بأوراق ضيقة وثمار مجنحة.",
+        "sections": [
+          {
+            "title": "الخصائص والبيئة",
+            "text": "تساعد الأجنحة في انتشار الثمار، ويختلف شكل النبات بين ظروف النمو المختلفة."
+          },
+          {
+            "title": "السجل في السعودية",
+            "text": "أوردها مرجع المجتمعات النباتية ضمن نباتات السودة. الاسم العلمي كما ورد في المصدر، ولا يحسم المقال اختلاف الرتب التصنيفية داخل الجنس."
+          }
+        ],
+        "sources": [
+          "commun"
+        ],
+        "related": [
+          "sarawat_forests",
+          "region_aseer"
+        ],
+        "keywords": "الدودونيا ضيقة الأوراق Dodonaea angustifolia النباتات"
+      },
+      "anchor": "article:region_aseer"
+    }
+  ]
+}

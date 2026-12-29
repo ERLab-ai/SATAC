@@ -4,3 +4,7 @@ proposal.json
 *.dump.sha256
 __pycache__/
 *.pyc
+.pytest_cache/
+Microsoft/
+artifacts/
+SATAC_H3_HydroBASINS_candidate.json

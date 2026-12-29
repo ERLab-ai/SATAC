@@ -1,0 +1,101 @@
+{
+  "format": "satac-commodity-exchange-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "4b55cccf193f08ef8755e97fde1dd5e576c40fb3",
+  "sources": {
+    "coffee": {
+      "title": "Michel Tuchscherer — Coffee in the Red Sea Area from the Sixteenth to the Nineteenth Century",
+      "url": "https://www.cambridge.org/core/books/abs/global-coffee-economy-in-africa-asia-and-latin-america-15001989/coffee-in-the-red-sea-area-from-the-sixteenth-to-the-nineteenth-century/8EDB621854C8AF5514BF39D6325171CE",
+      "doi": "10.1017/CBO9780511512193.013",
+      "published": "2003 print; 2009-09-01 online; pp. 50–66",
+      "locator": "Chapter 2; public Summary, first two paragraphs",
+      "access": "public summary read; full chapter not reviewed"
+    },
+    "mocha": {
+      "title": "Itamar Toussia Cohen — Lost in Translation: Extraterritoriality, Subjecthood, and Subjectivity in the Anglo–Yemeni Treaty of 1821",
+      "url": "https://www.cambridge.org/core/journals/law-and-history-review/article/lost-in-translation-extraterritoriality-subjecthood-and-subjectivity-in-the-angloyemeni-treaty-of-1821/74D6E4C686D80B853DCF6A2105FA8E83",
+      "doi": "10.1017/S0738248024000105",
+      "published": "2024-05-27 online; Law and History Review 42(4), 785–807",
+      "locator": "Brokering Empire: Banias and the East India Company in Mocha; paragraph with footnote 25",
+      "access": "open access CC BY 4.0; relevant paragraphs read; no direct quotation"
+    },
+    "pearls": {
+      "title": "Handbook of Arabia, Vol. I, 1917 — Qatar Digital Library",
+      "url": "https://qdl.qa/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/archive/81055/vdc_100037114036.0x00006f",
+      "doi": null,
+      "published": "1917",
+      "locator": "p. 301; Qatif trade and principal exports; digital image 310/748",
+      "access": "indexed archival English transcription; direct page and facsimile not accessible in this review; no image imported"
+    },
+    "censer": {
+      "title": "Pre-BCE Limestone Censer — Saudipedia",
+      "url": "https://saudipedia.com/en/pre-bce-limestone-censer",
+      "doi": null,
+      "published": "2023-09-25",
+      "locator": "opening paragraph; Significance of the limestone censer; inventory 24 F 10",
+      "access": "public institutional encyclopedia read; original museum inventory not opened"
+    },
+    "sirrayn": {
+      "title": "Heritage Commission announces excavation results of Saudi-Chinese Mission at Al-Serrain archaeological site during 2025 — Saudi Gazette",
+      "url": "https://saudigazette.com.sa/article/660736/saudi-arabia/heritage-commission-announces-excavation-results-of-saudi-chinese-mission-at-al-serrain-archaeological-site-during-2025",
+      "doi": null,
+      "published": "2026-04-21; excavation season 2025",
+      "locator": "paragraph on Northern Song ceramic jar fragment",
+      "access": "public report read; official SPA indexed report N2567081 corroborates announcement but full page not readable; no excavation report or images imported"
+    }
+  },
+  "entities": [
+    {
+      "key": "jeddah-yemeni-coffee-distribution",
+      "kind": "Concept",
+      "name": "تجارة البن اليمني عبر جدة",
+      "article": "jeddah_market_streets",
+      "section": "الوظيفة",
+      "source": "coffee",
+      "locator": "Chapter 2; Summary; Yemeni ports linked to Jiddah and Cairo",
+      "note": "يربط ملخص دراسة توتشرر نمو اقتصاد البن في النصف الثاني من القرن السادس عشر بشبكات تسويق تصل موانئ اليمن بجدة والقاهرة. ويصف استمرار الشبكة إلى أواخر القرن التاسع عشر مع تراجع حصة اليمن العالمية. لا يحدد منشأ كل شحنة أو خط سيرها ولا يعني أن جدة كانت موضع زراعة البن."
+    },
+    {
+      "key": "jeddah-mocha-indian-goods-redistribution",
+      "kind": "Concept",
+      "name": "إعادة توزيع البضائع الهندية عبر المخا إلى جدة",
+      "article": "jeddah_market_streets",
+      "section": "الوظيفة",
+      "source": "mocha",
+      "locator": "Brokering Empire; paragraph on Surat imports and reexports; footnote 25",
+      "note": "تصف الدراسة واردات المخا من سورات، ومنها الأغذية والمعادن والمنسوجات، وإعادة تصدير جزء كبير من البضائع إلى مراكز إقليمية بينها جدة. هذا وصف لشبكة توزيع متعددة المراكز، وليس إثباتًا لوصول كل فئة من السلع أو شحنة بعينها إلى جدة، أو لرحلة مباشرة من سورات إليها."
+    },
+    {
+      "key": "qatif-pearls-export-handbook-1917",
+      "kind": "Concept",
+      "name": "اللؤلؤ ضمن صادرات القطيف في دليل 1917",
+      "article": "gulf_pearling",
+      "section": "السوق",
+      "source": "pearls",
+      "locator": "p. 301; principal exports of Qatif; pearls",
+      "note": "تدرج الفقرة المفهرسة اللؤلؤ ضمن صادرات القطيف، وتذكر البحرين والبصرة وبلاد فارس وبومباي ضمن وجهات الصادرات إجمالًا. لا يوزع النص الوجهات على كل سلعة ولا يثبت مسار كل لؤلؤة أو حجم التجارة. استند السجل إلى نص مفهرس، ولم تُفحص صورة الصفحة."
+    },
+    {
+      "key": "faw-limestone-censer-24-f-10",
+      "kind": "Artifact",
+      "name": "مبخرة الفاو الحجرية (24 F 10)",
+      "article": "faw_intercultural_landscape",
+      "section": "التبادل",
+      "source": "censer",
+      "locator": "opening paragraph; Significance of the limestone censer; museum inventory 24 F 10",
+      "note": "تصف سعوديبيديا مبخرة من الحجر الجيري اكتُشفت في قرية الفاو وتؤرخها بين القرن الثالث قبل الميلاد والقرن الثالث الميلادي، وتذكر حفظها في متحف قسم الآثار بجامعة الملك سعود برقم 24 F 10. القطعة شاهد على استعمال البخور، لا تحليل لمادة محترقة أو إثبات لمنشئها التجاري. لم يُفحص سجل المتحف الأصلي."
+    },
+    {
+      "key": "sirrayn-northern-song-jar-fragment-2025",
+      "kind": "Artifact",
+      "name": "جزء جرة صينية من عهد سونغ الشمالية في السرين",
+      "article": "sirrayn_harbour",
+      "section": "الميناء والداخل",
+      "source": "sirrayn",
+      "locator": "2026-04-21 report; Northern Song ceramic jar fragment from the 2025 season",
+      "note": "أعلنت هيئة التراث في 21 أبريل 2026 نتائج موسم 2025 للبعثة السعودية الصينية في السرين بالليث، ومنها جزء جرة خزفية صينية من عهد سونغ الشمالية (960–1127م) يحمل أثر ختم مزخرف وكتابة صينية متضررة غير مقروءة. هذا تأريخ منسوب للقطعة وفق الإعلان، لا تاريخ وصولها أو طبقتها أو مسار نقلها. لا رقم جرد متاح في التقرير ولا إحداثيات."
+    }
+  ],
+  "scope": "Saudi-reference commodity evidence; distinguish origin, redistribution, use, findspot and source date; no route, geometry, entity dating, or production decision",
+  "publication_decision": null
+}

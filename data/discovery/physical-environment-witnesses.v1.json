@@ -1,0 +1,83 @@
+{
+  "format": "satac-physical-environment-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "b81abcdda64053a50f58722aecaa75d7a82990c5",
+  "sources": {
+    "wadi": {
+      "title": "Jadoon et al. — Anthropogenic-induced changes in the mechanism of drylands ephemeral stream recharge, Western Saudi Arabia",
+      "url": "https://pure.kfupm.edu.sa/en/publications/anthropogenic-induced-changes-in-the-mechanism-of-drylands-epheme/",
+      "doi": "10.3390/w8040136",
+      "published": "2016; Water 8(4), article 136",
+      "locator": "Abstract, paragraphs 1–3",
+      "access": "University repository HTML abstract and bibliographic metadata opened and read; MDPI direct opening failed; no PDF, data tables or raw measurements reviewed"
+    },
+    "khulais": {
+      "title": "Khan et al. — Geo-Temporal Signatures of Physicochemical and Heavy Metals Pollution in Groundwater of Khulais Region—Makkah Province, Saudi Arabia",
+      "url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2021.800517/full",
+      "doi": "10.3389/fenvs.2021.800517",
+      "published": "2022-01-11; Frontiers in Environmental Science, volume 9 (2021)",
+      "locator": "Abstract; seasonal sampling in 2021",
+      "access": "Publisher HTML metadata and abstract opened and read; supplementary files and raw data not reviewed"
+    },
+    "fog": {
+      "title": "Gandhidasan and Abualhamayel — Exploring fog water harvesting potential and quality in the Asir region, Kingdom of Saudi Arabia",
+      "url": "https://pure.kfupm.edu.sa/en/publications/exploring-fog-water-harvesting-potential-and-quality-in-the-asir-/",
+      "doi": "10.1007/s00024-011-0341-z",
+      "published": "May 2012; Pure and Applied Geophysics 169(5–6), 1019–1036",
+      "locator": "Indexed institutional abstract; two Al-Sooda field sites, 2009–2010",
+      "access": "Indexed KFUPM repository abstract and bibliographic metadata read; full paper and measurement tables not reviewed"
+    },
+    "flood": {
+      "title": "Reconstruction of flood characteristics in urbanized arid regions: case study of the flood of 25 November 2009 in Jeddah, Saudi Arabia",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/02626667.2012.665995",
+      "doi": "10.1080/02626667.2012.665995",
+      "published": "2012; Hydrological Sciences Journal 57(3), 507–516",
+      "locator": "Indexed publisher abstract; SCS curve number, unit hydrograph and HEC RAS",
+      "access": "Indexed publisher abstract read; indexed AGRIS record corroborates method and event; direct AGRIS opening failed; no full paper or model inputs reviewed"
+    }
+  },
+  "entities": [
+    {
+      "key": "wadi-qidayd-recharge-mechanism-change",
+      "kind": "Concept",
+      "name": "تغير آلية التغذية الجوفية في وادي قديد مع انخفاض المنسوب",
+      "article": "wadi_recharge_process",
+      "section": "الاستدلال",
+      "source": "wadi",
+      "locator": "Abstract; Wadi Qidayd; clay layers and fractured-rock recharge",
+      "note": "تربط دراسة 2016 انخفاض المنسوب في الوادي بالضخ الزراعي. وتشير الملاحظات والنمذجة إلى أن الطبقات الطينية والفواقد أثناء تسرب المياه قد تحول دون وصول جبهة البلل إلى المنسوب، وأن التغذية في أجزاء من النظام قد تعتمد على الصخور المتشققة عند حواف المجرى. تفسير لحالة مدروسة لا تقدير راهن للتغذية أو خريطة للخزان أو تعميم على الأودية."
+    },
+    {
+      "key": "khulais-2021-seasonal-groundwater-sampling",
+      "kind": "Concept",
+      "name": "المقارنة الموسمية لعينات المياه الجوفية في خليص سنة 2021م",
+      "article": "khulais_groundwater_quality",
+      "section": "المراقبة",
+      "source": "khulais",
+      "locator": "Abstract; nineteen sampling locations, winter and summer 2021",
+      "note": "جمعت الدراسة المنشورة في يناير 2022 عينات من 19 موقعًا في شتاء وصيف 2021، ودرست الأيونات والعناصر النزرة. ربط الباحثون تباين الأملاح بعوامل تشمل حركة المياه الجوفية والصخور والأنشطة البشرية وتداخل مياه البحر. لا تُنقل نتائج العينة إلى بئر محددة خارج الدراسة، ولا تُستنتج صلاحية الشرب أو الري حاليًا."
+    },
+    {
+      "key": "al-sooda-fog-collector-field-trial-2009-2010",
+      "kind": "Concept",
+      "name": "تجربة مجمعات مياه الضباب في السودة بين 2009 و2010م",
+      "article": "asir_fog_harvest",
+      "section": "آلية الجمع",
+      "source": "fog",
+      "locator": "Indexed abstract; 27 December 2009–9 March 2010; two 40 m² collectors",
+      "note": "اختبرت الدراسة مجمعات ضباب كبيرة بمساحة 40 مترًا مربعًا في موقعين بمنطقة السودة قرب أبها، خلال الفترة من 27 ديسمبر 2009 إلى 9 مارس 2010. أبلغت عن اختلاف إجمالي المياه المجموعة بين الموقعين. يمثل ذلك تجربة ميدانية محددة لا ضمان إنتاج مستمر أو تقدير لمورد إقليمي أو حكم بصلاحية المياه للشرب."
+    },
+    {
+      "key": "jeddah-2009-flood-hydrograph-reconstruction",
+      "kind": "Concept",
+      "name": "إعادة بناء منحنى التصريف لسيول جدة في نوفمبر 2009م",
+      "article": "jeddah_flash_flood_hydrology",
+      "section": "النمذجة",
+      "source": "flood",
+      "locator": "Indexed abstract; SCS curve number, unit hydrograph, GIS and HEC RAS scenarios",
+      "note": "استخدمت دراسة منشورة سنة 2012 طريقة رقم المنحنى ومنحنى الوحدة الهيدروغرافي ونظم المعلومات الجغرافية لتقدير خصائص حدث 25 نوفمبر 2009، ثم اختبرت انتقال التصريف في المجرى والشوارع بسيناريوهات نموذج هيدروليكي. الشاهد عن إعادة البناء والنمذجة في ظل محدودية البيانات، لا قياس مباشر لكل تصريف أو توقع لغمر معاصر أو خريطة خطر."
+    }
+  ],
+  "scope": "Bounded Saudi hydrology, hydrogeochemistry and field collection methods; no geometry, new hazard maps, current water-quality decision, temporal extent or publication decision.",
+  "publication_decision": null
+}

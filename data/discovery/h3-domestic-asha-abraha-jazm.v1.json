@@ -1,0 +1,225 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261204-literary-epigraphic-01",
+  "baseline_commit": "5e882a2cea236447897829a7ae6cffbc36835fd2",
+  "date": "2026-12-04",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "628d133268901dafde93f9ebcf089d034076445d",
+  "runs": [
+    {
+      "run_id": "h3-20261204-yamama-asha-work-01",
+      "seed_id": "yamama-asha-work",
+      "article_id": "hajr_yamama",
+      "definition_id": "manuscripts",
+      "query": "الأعشى ميمون بن قيس اليمامة معلقة ودع هريرة شرح الروايات متن طبعة محققة",
+      "additional_queries": [
+        "الأعشى ميمون بن قيس منفوحة معلقة ودع هريرة موسوعة الأدب جامعة",
+        "الأعشى منفوحة ميمون بن قيس المعلقات إثراء",
+        "site:ithra.com \"الأعشى\" \"هريرة\"",
+        "site:saudipedia.com \"الأعشى\" \"منفوحة\"",
+        "site:saudipedia.com الأعشى ميمون قيس منفوحة ودع هريرة"
+      ],
+      "collection": "medieval_late_arabia.v1.json",
+      "collection_blob": "8e124d7aa39b8acbcd06def3388a32f6e6795577",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "hajr",
+          "najd",
+          "diriyah"
+        ]
+      },
+      "sources": {
+        "poem": {
+          "title": "المعلقات العشر وأخبار شعرائها — المعلقة الثامنة",
+          "url": "https://www.safahat.org/books/39141640/11/",
+          "doi": null,
+          "published": "تاريخ الطبعة غير متحقق",
+          "locator": "المعلقة الثامنة؛ نسبة القصيدة ومطلعها",
+          "access": "readable_publisher_sections"
+        },
+        "bio": {
+          "title": "المعلقات العشر وأخبار شعرائها — الأعشى ميمون",
+          "url": "https://www.safahat.org/books/39141640/8/",
+          "doi": null,
+          "published": "تاريخ الطبعة غير متحقق",
+          "locator": "نسبه وكنيته؛ خبره في الإسلام؛ الروايات المتعلقة بمنفوحة",
+          "access": "readable_publisher_sections"
+        },
+        "ksu": {
+          "title": "عبد الله بن سليمان السعيد — الاتساق النصيّ في معلقة الأعشى: دراسة إحصائية تحليلية",
+          "url": "https://direct.ksu.edu.sa/entities/journalarticle/c1d7e480-9809-40ed-9802-690179ebe3e7/full",
+          "doi": null,
+          "published": "1442-06-28 AH",
+          "locator": "مجلة الأدب 33(1)، ملخص المقال",
+          "access": "readable_abstract"
+        }
+      },
+      "sections": [
+        {
+          "title": "الأعشى ومعلقة ودّع هريرة",
+          "text": "تنسب مجموعة المعلقات العشر وأخبار شعرائها القصيدة التي تبدأ «ودّع هريرة إن الركب مرتحل» إلى الأعشى ميمون بن قيس، أبي بصير، وتضعها ثامنة في ترتيبها. وتورد ترجمة الشاعر في المجموعة رواية تتصل بمنفوحة في أواخر حياته. هذه صلة في أخبار الأدب بموضع في اليمامة، لا تعيين لمكان إنشاء المعلقة أو لكل واقعة يذكرها الشعر.",
+          "source_ids": [
+            "poem",
+            "bio"
+          ]
+        },
+        {
+          "title": "قراءة الأدب بوصفه معرفة",
+          "text": "درس عبد الله بن سليمان السعيد المعلقة من جهة تماسكها اللغوي في بحث نشرته مجلة الأدب بجامعة الملك سعود. ويبين ملخصه دور عودة الألفاظ والعلاقات الإحالية والاقتران الدلالي في ربط أجزاء القصيدة. ويمكن للقارئ أن يتتبع ضمائر الخطاب والأسماء والتحول بين المقاطع، مع الفصل بين بناء الصورة الشعرية والخبر التاريخي. لم تُقابل هنا روايات القصيدة المختلفة أو يُحدد موضع كل اسم فيها.",
+          "source_ids": [
+            "ksu"
+          ]
+        }
+      ],
+      "scope_note": "مرجع اليمامة الأدبي، لا إثبات موضع بيت أو قبر أو طريق رحلة.",
+      "access_limits": [
+        "قُرئ مطلع المعلقة وترجمة الشاعر في النسخة الإلكترونية ولم تقابل طبعة مصورة؛ لم يُستورد المتن الكامل أو شرح حديث. اعتمد ملخص الدراسة الجامعية لا النص الكامل. تعذر فتح صفحة مكتبة الملك عبد العزيز كاملة؛ لم تعتمد في الإضافة."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261204-najran-abraha-attestations-01",
+      "seed_id": "najran-abraha-attestations",
+      "article_id": "region_najran",
+      "definition_id": "scripts",
+      "query": "Abraha inscriptions Saudi Arabia Murayghan Ry 506 epigraphy chronology edition",
+      "additional_queries": [
+        "site:dasi.cnr.it Ry 506 Murayghan Abraha",
+        "Ry 506 Abraha DASI 2447 digital archive study Murayghan 552",
+        "Christian Robin Tairan Soixante-dix ans avant Islam Arabie roi chrétien Murayghan inscription 2012 Persée"
+      ],
+      "collection": "regional_atlas.v1.json",
+      "collection_blob": "4ca445d8196f3b2bb08c492ffdfab0f7b6290bde",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "najran",
+          "najranarch",
+          "hima"
+        ]
+      },
+      "sources": {
+        "beeston": {
+          "title": "A. F. L. Beeston — Notes on the Mureighan Inscription",
+          "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/notes-on-the-mureighan-inscription/97ED8A6DAE7280D1B9513C03441A1C54",
+          "doi": "10.1017/S0041977X00106044",
+          "published": "1954-06",
+          "locator": "Extract and note 2 on p. 391; online 2009-12-24",
+          "access": "readable_publisher_sections"
+        },
+        "robin": {
+          "title": "Christian Robin & Salim Tayran — Soixante-dix ans avant l’Islam : l’Arabie toute entière dominée par un roi chrétien",
+          "url": "https://www.persee.fr/doc/crai_0065-0536_2012_num_156_1_93448",
+          "doi": "10.3406/crai.2012.93448",
+          "published": "2012",
+          "locator": "pp. 525–526, mission and nomenclature Murayghan 1 = Ry 506, Murayghan 2/3",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "أبرهة وشاهد مريغان Ry 506",
+          "text": "يدرس ألفرد بيستون نقش مريغان المعروف بالرمز Ry 506 في بحث نشر سنة 1954. وينسب النص إلى أبرهة ويناقش صيغ الألقاب والضمائر، ويقترح في حاشية التأريخ وضعه نحو سنة 552م بحسب التسلسل الزمني الذي رجحه. يتيح النقش قراءة خطاب السلطة في القرن السادس؛ وتأريخ النص ليس تأريخًا لجميع الوقائع الواردة فيه.",
+          "source_ids": [
+            "beeston"
+          ]
+        },
+        {
+          "title": "تمييز الشواهد النقشية",
+          "text": "نشر كريستيان روبان وسالم طيران سنة 2012 دراسة لنتائج المسح النقشي السعودي الفرنسي. وتوضح الدراسة اصطلاحات ترقيم نصوص مريغان، فالنقش Ry 506 يعرف أيضًا بمريغان 1، فيما يميز الباحثان نصًا آخر باسم مريغان 3 عن النقش المسمى مريغان 2. هذه معرفات لشواهد مختلفة، ولا يجوز دمجها لمجرد اشتراكها في اسم الموضع. لا تثبت هذه الإضافة مطابقة نقش بعينه لرواية عام الفيل.",
+          "source_ids": [
+            "robin"
+          ]
+        }
+      ],
+      "scope_note": "شواهد سعودية في نطاق نجران السياقي؛ لا إحداثيات أثرية أو حدود نفوذ أو مسار حملة.",
+      "access_limits": [
+        "قرئ المقتطف والحواشي المتاحة من بيستون وصفحة الدراسة ونتائج الفهرسة لصفحة 526 من Persée؛ لم تقرأ كل صفحات الدراسة أو سجل DASI الأصلي. لا نسخ صور النقوش أو ترجمات النصوص."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    },
+    {
+      "run_id": "h3-20261204-north-arabia-jazm-writing-01",
+      "seed_id": "north-arabia-jazm-writing",
+      "article_id": "early_arabic_writing",
+      "definition_id": "scripts",
+      "query": "الخط الجزم الكتابة العربية المبكرة النقوش المؤرخة شمال غرب الجزيرة العربية أصل التسمية دراسة",
+      "additional_queries": [
+        "Paleo Arabic inscriptions Saudi Arabia Al Ula Arabic script al jazm academic al Jallad",
+        "site:spa.gov.sa نقش خط الجزم 2023 حمى",
+        "site:saudipedia.com خط الجزم نقش عربي مبكر",
+        "site:spa.gov.sa \"خط الجزم\" \"نقش\" \"العلا\"",
+        "site:cambridge.org OR site:onlinelibrary.wiley.com \"Paleo-Arabic inscription on a route north\""
+      ],
+      "collection": "late_antiquity_early_islam.v1.json",
+      "collection_blob": "f5fdafbfda43b3debeeba3bf9b596b3854f6efcb",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "writing",
+          "zuhayr",
+          "birmingham"
+        ]
+      },
+      "sources": {
+        "spa": {
+          "title": "واس — المملكة تقدّم أربع وثائق توجيهية في المؤتمر الثالث عشر لوزراء الثقافة في العالم الإسلامي",
+          "url": "https://www.spa.gov.sa/N2260864",
+          "doi": null,
+          "published": "2025-02",
+          "locator": "فقرة وصف المجلد الثالث من المعجم التاريخي المصور لفن الخط العربي",
+          "access": "readable_institutional_report"
+        },
+        "ociana": {
+          "title": "OCIANA — Paleo-Arabic",
+          "url": "https://ociana.osu.edu/scripts_paleo_arabic",
+          "doi": null,
+          "published": "2024 (copyright; page date not established)",
+          "locator": "تعريف Paleo-Arabic والمراجع",
+          "access": "readable_institutional_report"
+        },
+        "aae": {
+          "title": "Ahmad Al-Jallad & Hythem Sidky — A Paleo-Arabic inscription on a route north of Ṭāʾif",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/aae.12203",
+          "doi": "10.1111/aae.12203",
+          "published": "2022 (journal issue; online 2021)",
+          "locator": "مقتطفات الناشر: التطور الخطي وشكل الكاف في جداول 2–3",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "خط الجزم والتصنيف النقشي",
+          "text": "تستخدم وثيقة تعريفية بالمعجم التاريخي المصور لفن الخط العربي، قدمت في مؤتمر وزراء الثقافة في جدة سنة 2025، تسمية خط الجزم للكتابة السابقة للإسلام ضمن عرض تطور الخطوط. وفي التصنيف النقشي الحديث يستخدم مشروع OCIANA مصطلح Paleo-Arabic للكتابات التي اكتملت فيها هيئة الخط العربي قبل الإسلام، ويشمل استعمالات غير معيارية قد تكون استمرت في العقود الأولى بعده. لا يكفي هذا التقارب لإثبات أن المصطلحين متطابقان في كل استعمال، أو أن جميع النقوش تنتمي إلى مرحلة واحدة.",
+          "source_ids": [
+            "spa",
+            "ociana"
+          ]
+        },
+        {
+          "title": "مقارنة أشكال الحروف في الحجاز",
+          "text": "يربط بحث أحمد الجلاد وهيثم صدقي المنشور في Arabian Archaeology and Epigraphy تطور الكتابة العربية بالخط الآرامي النبطي في شمال الحجاز خلال النصف الأول من الألف الأول الميلادي. ويقارن البحث شكل الكاف المتقارب في بعض نقوش حِمى وشمال الحجاز بأشكال أكثر امتدادًا في شواهد أخرى، منها دومة الجندل. المقارنة وصف لخصائص خطية، ولا تثبت وحدها مسار انتقال مباشر بين شاهدين أو تاريخًا دقيقًا لكل نقش.",
+          "source_ids": [
+            "aae"
+          ]
+        }
+      ],
+      "scope_note": "تاريخ الكتابة في النطاق السعودي؛ لا اختلاق شكل حرف أو نسبة نقش إلى اصطلاح تراثي على وجه القطع.",
+      "access_limits": [
+        "قرئ تعريف OCIANA ومقتطفات نتائج فهرسة واس والناشر؛ تعذر فتح نصي واس وWiley الكاملين. لم تستخرج رسوم الحروف أو تنقل أشكالها أو تفحص PDF. لم تثبت رواية أصل تسمية الجزم على وجه القطع."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}

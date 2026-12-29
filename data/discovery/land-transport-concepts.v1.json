@@ -1,0 +1,93 @@
+{
+  "format": "satac-land-transport-concepts-v1",
+  "checked": "2026-12-08",
+  "base_commit": "7a77e68c4f0733ff360f63dae9ce402b87df121d",
+  "sources": {
+    "muwaylih": {
+      "title": "قلعة المويلح التاريخية — سعوديبيديا",
+      "url": "https://saudipedia.com/%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D9%8A%D9%84%D8%AD-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+      "doi": null,
+      "published": "2022-12-25",
+      "locator": "الفقرتان الافتتاحيتان؛ أربع آبار وحجر تأسيسي",
+      "access": "public Arabic HTML read; original foundation inscription and architectural survey not examined"
+    },
+    "hejaz": {
+      "title": "Hejaz Railway — Saudi Arabia, UNESCO World Heritage Tentative List 6026",
+      "url": "https://whc.unesco.org/en/tentativelists/6026",
+      "doi": null,
+      "published": "2015; tentative list submission",
+      "locator": "A Brief about the Railway; Important Dates for the Project",
+      "access": "public State Party submission read; not final World Heritage inscription; original engineering plans not reviewed"
+    },
+    "museum": {
+      "title": "The Railway Museum — Saudipedia",
+      "url": "https://saudipedia.com/en/the-railway-museum",
+      "doi": null,
+      "published": "2021-02-08",
+      "locator": "Stages of the opening of the Hejaz Railway Museum",
+      "access": "public institutional encyclopedia read; no conservation project report or equipment inventory reviewed"
+    },
+    "dryport": {
+      "title": "Transportation in Riyadh City — Saudipedia",
+      "url": "https://saudipedia.com/en/transportation-in-riyadh-city",
+      "doi": null,
+      "published": "2021-09-22",
+      "locator": "Airport and dry port in Riyadh City",
+      "access": "public institutional encyclopedia read; 1981 opening corroborated by SAR Our Story; no original inauguration records or present operations assessed"
+    }
+  },
+  "entities": [
+    {
+      "key": "muwaylih-castle-wells-pilgrim-services",
+      "kind": "Concept",
+      "name": "آبار قلعة المويلح وخدمة القوافل",
+      "article": "egyptian_hajj",
+      "section": "محطات الساحل",
+      "source": "muwaylih",
+      "locator": "الفقرتان الافتتاحيتان؛ الآبار الأربع والحجر التأسيسي",
+      "note": "يصف المصدر قلعة المويلح بوصفها محطة رئيسة للحج المصري تضم مرافق لخدمة الحجاج وأربع آبار، إحداها في الفناء وثلاث في الوادي. ويذكر حجر تأسيس في إحدى الآبار ينسب تمويل بنائها إلى أمير الحج المصري. لم يفحص النقش الأصلي؛ ولا يثبت الوصف تاريخ جميع الآبار أو سعتها أو صلاحية مياهها أو مواضعها الدقيقة."
+    },
+    {
+      "key": "hejaz-railway-local-stone-bridge-construction",
+      "kind": "Concept",
+      "name": "استعمال الحجر المحلي في جسور سكة الحجاز",
+      "article": "hejaz_railway",
+      "section": "الإنشاء",
+      "source": "hejaz",
+      "locator": "A Brief about the Railway; bridges and overpasses built from local carved stone",
+      "note": "يذكر ملف الدولة الطرف أن عبور الأودية تطلب إنشاء جسور، وأن عددًا كبيرًا منها بني بالحجر المحلي المشذب في ظل صعوبات توريد الخرسانة المسلحة وتصنيعها. لا يعني الوصف أن جميع الجسور متجانسة، ولا يحدد مسارها الهندسي أو سعتها أو صلاحيتها التشغيلية. الملف ضمن القائمة التمهيدية لا إدراج نهائي."
+    },
+    {
+      "key": "tabuk-railway-accommodation-medical-quarantine",
+      "kind": "Concept",
+      "name": "مرافق الإقامة والحجر الصحي بمحطة تبوك",
+      "article": "tabuk_railway_station",
+      "section": "المحطة",
+      "source": "hejaz",
+      "locator": "Important Dates for the Project; September 1906; accommodations and a medical quarantine",
+      "note": "يذكر ملف الترشيح احتفال وصول القطار إلى تبوك في سبتمبر 1906، ويصف المحطة الرئيسة بأنها تضم مرافق للإقامة والحجر الصحي. لا يستنتج تاريخ إنشاء كل مرفق أو إجراءاته أو سعته أو وقوع مرض معين. لم تراجع سجلات المحطة الطبية أو مخططاتها."
+    },
+    {
+      "key": "madinah-railway-locomotive-workshop-museum-reuse",
+      "kind": "Concept",
+      "name": "إعادة توظيف ورشة إصلاح القاطرات في المدينة",
+      "article": "madinah_railway_museum",
+      "section": "المتحف",
+      "source": "museum",
+      "locator": "Stages of the opening of the Hejaz Railway Museum; locomotive repair workshop; first phase 2013",
+      "note": "يوثق الوصف المؤسسي تخصيص ورشة إصلاح القاطرات لمتحف سكة الحجاز ضمن المرحلة الأولى من المشروع المتحفي التي افتتحت في 9 ديسمبر 2013. يميز السجل بين الوظيفة الصناعية التاريخية وإعادة الاستخدام الثقافي، ولا يثبت أن جميع القاطرات والأدوات المعروضة أصلية في هذا الموضع أو أن المعرض متاح حاليًا."
+    },
+    {
+      "key": "riyadh-dry-port-rail-freight-customs",
+      "kind": "Concept",
+      "name": "التكامل بين الشحن الحديدي والميناء الجاف بالرياض",
+      "article": "damman_riyadh_rail",
+      "section": "الشبكات اللاحقة",
+      "source": "dryport",
+      "locator": "Airport and dry port in Riyadh City; 1981 opening and customs clearance",
+      "note": "يصف المصدر افتتاح ميناء الرياض الجاف سنة 1981 واستقباله للبضائع المستوردة بواسطة الخط الحديدي الرابط بالرياض والدمام وتقديم خدمات التخليص الجمركي. تؤيد صفحة تاريخ سار سنة الافتتاح. يمثل المفهوم مرحلة لاحقة من التكامل اللوجستي، ولا يفترض وجود الميناء عند افتتاح الخط عام 1951 أو يحدد طاقته أو هندسته أو حالته التشغيلية الراهنة."
+    }
+  ],
+  "scope": "Historical transport services, engineering materials, industrial reuse and inland logistics; no new geometry, route, entity temporal extent, operational assessment, or publication decision.",
+  "publication_decision": null
+}

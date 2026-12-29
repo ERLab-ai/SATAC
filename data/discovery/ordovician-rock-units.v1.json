@@ -1,0 +1,107 @@
+{
+  "format": "satac-ordovician-rock-units-v1",
+  "checked": "2026-12-06",
+  "calibration": {
+    "title": "International Chronostratigraphic Chart — ICS v2026/06",
+    "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+    "doi": null,
+    "published": "2026/06",
+    "locator": "p. 1; Ordovician: Dapingian base 471.3 ± 1.4 Ma; Darriwilian base 469.4 ± 0.9 Ma; Sandbian base 458.2 ± 0.7 Ma; Silurian base 443.1 ± 0.9 Ma",
+    "access": "readable_static_chart"
+  },
+  "age_ma": {
+    "wide": {
+      "older": {
+        "central": 471.3,
+        "uncertainty": 1.4
+      },
+      "younger": {
+        "central": 443.1,
+        "uncertainty": 0.9
+      }
+    },
+    "darri": {
+      "older": {
+        "central": 469.4,
+        "uncertainty": 0.9
+      },
+      "younger": {
+        "central": 458.2,
+        "uncertainty": 0.7
+      }
+    }
+  },
+  "entities": [
+    {
+      "key": "rock-unit-qasim",
+      "kind": "RockUnit",
+      "name": "تكوين القصيم",
+      "article": "qasim_formation_ordinal",
+      "section": "آثار الكائنات وتفسير بيئات الترسيب",
+      "source": "qasim",
+      "note": "تكوين صخري بحري فتاتي تناوله بحث الأحافير الأثرية المنشور سنة 2025 ضمن الأردوفيسي الأوسط والمتأخر. هويته مستقلة عن منطقة القصيم الإدارية، ولا يحدد هذا السجل حدوده الجغرافية أو عمر كل طبقاته."
+    },
+    {
+      "key": "geologic-age-middle-upper-ordovician",
+      "kind": "Concept",
+      "name": "الأردوفيسي الأوسط والمتأخر",
+      "article": "qasim_formation_ordinal",
+      "section": "آثار الكائنات وتفسير بيئات الترسيب",
+      "source": "ics",
+      "note": "تجميع مرجعي لفترتين متتاليتين، لا مرحلة طبقية رسمية واحدة. حدود المعايرة الخارجية وفق مخطط ICS يونيو 2026: 471.3 ± 1.4 إلى 443.1 ± 0.9 مليون سنة."
+    },
+    {
+      "key": "rock-unit-saq",
+      "kind": "RockUnit",
+      "name": "تكوين الساق",
+      "article": "hanadir_microfossils",
+      "section": "المنهج",
+      "source": "hanadir",
+      "note": "يتناول بحث 2017 عينات من أعلى تكوين الساق، ومنها عضو ساجر، في البئر QSIM-801. تأريخ تلك العينات ليس تأريخًا لجميع صخور الساق أو للخزان الجوفي."
+    },
+    {
+      "key": "rock-unit-hanadir-member",
+      "kind": "RockUnit",
+      "name": "عضو الحنادر من تكوين القصيم",
+      "article": "hanadir_microfossils",
+      "section": "المنهج",
+      "source": "hanadir",
+      "note": "عضو طبقي من تكوين القصيم بحسب دراسة عينات QSIM-801 المنشورة سنة 2017؛ يصف البحث الانتقال من أعلى عضو ساجر في الساق إلى الحنادر. لا يثبت السجل عمر كل العضو أو استمرارية الترسيب بين الوحدتين."
+    },
+    {
+      "key": "geologic-age-darriwilian",
+      "kind": "Concept",
+      "name": "العمر الداريويلي (Darriwilian)",
+      "article": "hanadir_microfossils",
+      "section": "المنهج",
+      "source": "ics",
+      "note": "عمر جيولوجي من الأردوفيسي الأوسط؛ حداه المرجعيان في مخطط ICS يونيو 2026: 469.4 ± 0.9 و458.2 ± 0.7 مليون سنة. نطاق الدراسة قد يكون أضيق من هذه الحدود."
+    }
+  ],
+  "relations": [
+    {
+      "subject": "rock-unit-qasim",
+      "predicate": "DEPOSITION_AGE",
+      "object": "geologic-age-middle-upper-ordovician",
+      "source": "qasim",
+      "calibration": "wide",
+      "note": "يصف بحث الأحافير الأثرية لعام 2025 تكوين القصيم ضمن الأردوفيسي الأوسط والمتأخر. الإسناد واسع بحسب المصدر؛ النافذة المرجعية ليست قياسًا لبداية الترسيب أو نهايته ولا دليلًا على استمراره طوال الفترة."
+    },
+    {
+      "subject": "rock-unit-saq",
+      "predicate": "DEPOSITION_AGE",
+      "object": "geologic-age-darriwilian",
+      "source": "hanadir",
+      "calibration": "darri",
+      "note": "أسند بحث QSIM-801 لعام 2017 عينات أعلى الساق إلى الداريويلي باستعمال نطاقات الكيتينوزوا. يقتصر هذا الادعاء على العينات المدروسة، لا عمر كل تكوين الساق. لا ينفي أعمارًا أخرى لصخوره."
+    },
+    {
+      "subject": "rock-unit-hanadir-member",
+      "predicate": "DEPOSITION_AGE",
+      "object": "geologic-age-darriwilian",
+      "source": "hanadir",
+      "calibration": "darri",
+      "note": "أسند بحث QSIM-801 لعام 2017 العينات المدروسة من عضو الحنادر إلى الداريويلي بحسب الكيتينوزوا. اشتراك العينات مع أعلى الساق في نافذة عمر لا يثبت التزامن الدقيق أو استمرار الترسيب؛ يقترح البحث وجود فجوة طبقية عند الاتصال."
+    }
+  ]
+}

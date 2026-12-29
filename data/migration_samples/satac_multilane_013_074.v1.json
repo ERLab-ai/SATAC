@@ -1,0 +1,1618 @@
+{
+  "anchor_note": "علامات الخريطة للسياق العام، لا لمواقع أخذ العينات أو مباني المنشآت.",
+  "articles": [
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "rock",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "arch_hail_mustatil_spatial_count_2024",
+        "keywords": "إحصاء المستطيلات الحجرية في دراسة مكانية بشمال غرب المملكة",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "وامتد النطاق من شرق تيماء إلى جبال أجا وشمال جبة، وتشير علامة حائل إلى السياق الإقليمي لا إلى منشأة أو كامل نطاق المسح.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "arch_hail_mustatil_spatial_count_2024_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "عرضت هيئة التراث عام 2024 دراسة مكانية مبنية على عمل ميداني أُجري في 2021، وأحصت 169 مستطيلًا حجريًا في نطاق يقارب 44 ألف كيلومتر مربع.",
+        "title": "إحصاء المستطيلات الحجرية في دراسة مكانية بشمال غرب المملكة"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "rock",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "arch_madinah_aljar_gold_dinar_report_2017",
+        "keywords": "عرض العثور على دينار ذهبي في موقع الجار",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وعرّف القطعة بأنها دينار سلجماسي مرابطي مؤرخ بسنة 453هـ، وتشير علامة الخريطة إلى منطقة المدينة المنورة حيث وُجدت القطعة لا موضع العثور الدقيق أو مقر الملتقى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "arch_madinah_aljar_gold_dinar_report_2017_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "عرض باحث في ملتقى آثار المملكة بالرياض عام 2017 نتائج بعثة نقّبت في ميناء الجار قرب الرايس، منها العثور على دينار ذهبي.",
+        "title": "عرض العثور على دينار ذهبي في موقع الجار"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "rock",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "arch_madinah_mahd_second_survey_1774",
+        "keywords": "تعداد المكتشفات في الموسم الثاني لمسح محافظة المهد",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "ووثقت 1774 مكتشفًا في السويرقية والمويهية وحاذة، وهو حصاد الموسم لا تعداد آثار المحافظة كلها، وتشير العلامة إلى منطقة المدينة المنورة لا مواضع المسح.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "arch_madinah_mahd_second_survey_1774_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أعلنت هيئة التراث في يونيو 2026 اختتام الموسم الثاني من المسح الميداني بمحافظة المهد.",
+        "title": "تعداد المكتشفات في الموسم الثاني لمسح محافظة المهد"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "rock",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "arch_makkah_juhfah_kilns_and_channel_survey",
+        "keywords": "الأفران والقناة المائية في تنقيب ميقات الجحفة",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وشملت المكتشفات ثلاثة عشر شاهد قبر، يعود بعضها إلى العصرين الأموي والعباسي بحسب البيان، وتشير العلامة إلى منطقة مكة المكرمة لا موضع التنقيب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "arch_makkah_juhfah_kilns_and_channel_survey_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أعلنت هيئة التراث أن التنقيب في الجحفة كشف ستة أفران فخارية وقناة مائية يرجح أنها خدمت الحجاج والمسافرين.",
+        "title": "الأفران والقناة المائية في تنقيب ميقات الجحفة"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_kfu_computer_science_first_programs_1424",
+        "keywords": "انطلاق كلية علوم الحاسب وتقنية المعلومات في الأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وذكر تقرير الكلية أن البرنامجين حصلا على اعتماد هيئة الاعتماد للهندسة والتقنية عام 1431هـ.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_kfu_computer_science_first_programs_1424_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "بدأت كلية علوم الحاسب وتقنية المعلومات في جامعة الملك فيصل بالأحساء بأقسام الطلاب في عام 1424هـ، وكان تخصصاها علوم الحاسب ونظم المعلومات.",
+        "title": "انطلاق كلية علوم الحاسب وتقنية المعلومات في الأحساء"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_kfu_finance_cfa_recognition_scholarships",
+        "keywords": "اعتراف معهد المحللين الماليين ببرنامج المالية في جامعة الملك فيصل",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وتوضح صفحة القسم أن التعاون يشمل منحاً لطلاب وطالبات التخصص، للمساعدة في إعدادهم لشهادة المحلل المالي المعتمد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_kfu_finance_cfa_recognition_scholarships_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "وثقت جامعة الملك فيصل في الأحساء حصول بكالوريوس إدارة الأعمال في تخصص المالية على اعتراف معهد المحللين الماليين المعتمدين.",
+        "title": "اعتراف معهد المحللين الماليين ببرنامج المالية في جامعة الملك فيصل"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_kfu_library_affairs_deanship_1400",
+        "keywords": "إنشاء عمادة شؤون المكتبات في جامعة الملك فيصل",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وكانت المكتبة موجودة قبل إنشاء العمادة، منذ انطلاق الجامعة عام 1395هـ، بحسب دليل الجامعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_kfu_library_affairs_deanship_1400_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أُنشئت عمادة شؤون المكتبات في جامعة الملك فيصل بالأحساء عام 1400هـ.",
+        "title": "إنشاء عمادة شؤون المكتبات في جامعة الملك فيصل"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_kfu_medicine_college_first_graduating_cohort_1428",
+        "keywords": "تخرج أول دفعة من كلية الطب بالأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "وتخرجت دفعتها الأولى في العام الجامعي 1428–1429هـ، وكان عدد خريجيها 53 طالباً وفق تقرير الجامعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_kfu_medicine_college_first_graduating_cohort_1428_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسست كلية الطب بالأحساء في جامعة الملك فيصل بمرسوم مؤرخ في 18 ذي القعدة 1421هـ.",
+        "title": "تخرج أول دفعة من كلية الطب بالأحساء"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_bahah_isketchat_group_art_opening_2008",
+        "keywords": "افتتاح معرض «اسكتشات» للفن التشكيلي في الباحة عام 2008",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "وشهدت المناسبة أيضًا تدشين موقع الفرع الإلكتروني، بعلامة خريطة تشير إلى المنطقة ولا تعيّن مبنى المعرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahah_isketchat_group_art_opening_2008_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتُتح معرض «اسكتشات»، الذي نظمه فرع جمعية الثقافة والفنون، في مقر الفرع بالباحة في نوفمبر 2008، وعرض أكثر من سبعين لوحة لأكثر من خمسة عشر فنانًا وفنانة من المنطقة وخارجها.",
+        "title": "افتتاح معرض «اسكتشات» للفن التشكيلي في الباحة عام 2008"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_bahah_third_photography_exhibit_2010",
+        "keywords": "افتتاح معرض الباحة الثالث للتصوير الضوئي في 2010",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "وشملت الأعمال مناظر مرتبطة بالسياحة التراثية وصورًا إنسانية وفنية، وتشير العلامة إلى المنطقة ولا تعيّن المعرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahah_third_photography_exhibit_2010_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتتح معرض الباحة الثالث للتصوير الضوئي في مقر جمعية الثقافة والفنون في يناير 2010، وعرض أكثر من ثمانين صورة بمشاركة اثنين وعشرين مصورًا.",
+        "title": "افتتاح معرض الباحة الثالث للتصوير الضوئي في 2010"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_dammam_eastern_literary_white_and_white_film_screening_plan_2007",
+        "keywords": "إعلان العرض الأول لفيلم «أبيض وأبيض» في أدبي الشرقية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وكان مقررًا أن يجري العرض في مقر النادي بالدمام، ولا يثبت الإعلان انعقاده وتشير العلامة إلى المنطقة لا المقر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dammam_eastern_literary_white_and_white_film_screening_plan_2007_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلنت جماعة «فيلم» التابعة لنادي المنطقة الشرقية الأدبي في نوفمبر 2007 اعتزامها تنظيم العرض الأول لفيلم «أبيض وأبيض» للمخرج السعودي بدر الحمود.",
+        "title": "إعلان العرض الأول لفيلم «أبيض وأبيض» في أدبي الشرقية"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_dammam_iau_arts_college_first_cohort_1399",
+        "keywords": "الأقسام الأولى والدفعة الأولى لكلية الآداب بالدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "ومن الأقسام التي أُنشئت مع الكلية الدراسات الإسلامية واللغة العربية واللغة الإنجليزية، وتخرجت الدفعة الأولى في العام 1402–1403هـ.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dammam_iau_arts_college_first_cohort_1399_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تؤرخ الخطة الاستراتيجية لكلية الآداب بالدمام نشأة الكلية بالعام الجامعي 1399–1400هـ.",
+        "title": "الأقسام الأولى والدفعة الأولى لكلية الآداب بالدمام"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_dammam_iau_community_college_library_opening_1436",
+        "keywords": "افتتاح مكتبة كلية المجتمع بالدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "وورد الافتتاح ضمن المنجزات التي عرضتها وكالة الكلية في التقرير.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dammam_iau_community_college_library_opening_1436_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "يوثق التقرير السنوي لكلية المجتمع بالدمام للعام 1435–1436هـ افتتاح مكتبة الكلية بوصفها فرعاً من مكتبات الجامعة.",
+        "title": "افتتاح مكتبة كلية المجتمع بالدمام"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_dammam_iau_construction_engineering_department_2009",
+        "keywords": "إنشاء قسم هندسة التشييد في الدمام",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "وفي العام نفسه عُرض برنامج القسم على خمسة مراجعين دوليين ضمن تطويره الأكاديمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dammam_iau_construction_engineering_department_2009_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أُنشئ قسم هندسة التشييد في الدمام عام 2009م، وفق تقرير برنامج البكالوريوس.",
+        "title": "إنشاء قسم هندسة التشييد في الدمام"
+      }
+    },
+    {
+      "anchor": "article:dammam_city",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_dammam_iau_public_health_college_independence_2015",
+        "keywords": "استقلال كلية الصحة العامة في جامعة الإمام عبدالرحمن بن فيصل",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "وجاء تأسيسها بعد أن كانت تخصصات صحة البيئة وإدارة تقنية المعلومات الصحية ضمن كلية العلوم الطبية التطبيقية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dammam_iau_public_health_college_independence_2015_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسست كلية الصحة العامة في جامعة الإمام عبدالرحمن بن فيصل بالدمام خلال العام الجامعي 2015–2016م.",
+        "title": "استقلال كلية الصحة العامة في جامعة الإمام عبدالرحمن بن فيصل"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_hail_literary_ramadan_cafe_opening_2008",
+        "keywords": "افتتاح المقهى الرمضاني في النادي الأدبي بحائل في 2008",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "وشهد الحفل عرضًا مصورًا عن أعمال لجان النادي في العام السابق، وتشير العلامة إلى المنطقة وليس إلى القاعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_hail_literary_ramadan_cafe_opening_2008_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتُتح المقهى الرمضاني في قاعة إبراهيم العيد الثقافية بمقر النادي الأدبي بحائل في سبتمبر 2008.",
+        "title": "افتتاح المقهى الرمضاني في النادي الأدبي بحائل في 2008"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_hail_literary_women_committee_reform_2009",
+        "keywords": "تنظيم اللجنة النسائية بأدبي حائل بعد إعادة تشكيلها في 2009",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "ووزعت اللجنة العمل على مجموعات منها القراءة والدورات والمعارض، وأعلنت نيتها تنظيم نشاط «كتاب الشهر» بانتظام، وتشير العلامة إلى المنطقة ولا تعيّن مقر الاجتماع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_hail_literary_women_committee_reform_2009_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "اجتمعت اللجنة النسائية بالنادي الأدبي بحائل في يونيو 2009 للمرة الأولى بعد إعادة تشكيلها، واختيرت عائشة صالح الشمري رئيسة لها.",
+        "title": "تنظيم اللجنة النسائية بأدبي حائل بعد إعادة تشكيلها في 2009"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_al_lijam_community_restoration_2018",
+        "keywords": "مبادرة أهالي قرية اللجام لترميم مبانيها عام 2018",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وجاء العمل بمبادرة من الأهالي لحفظ العمارة وتعريف الأجيال بها، وتشير العلامة إلى منطقة نجران لا موضع البيوت.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_al_lijam_community_restoration_2018_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "وثّق تقرير واس في مايو 2018 ترميم أهالي قرية اللجام بنجران عشرين بيتًا طينيًا متفاوت الارتفاع، وقدّر التقرير أن تاريخ بنائها يتجاوز قرنين.",
+        "title": "مبادرة أهالي قرية اللجام لترميم مبانيها عام 2018"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_alan_owner_restoration_inspection_2013",
+        "keywords": "متابعة ترميم ملاك قصر العان بنجران عام 2013",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وربط تقرير الزيارة العمل بهدف تهيئة القصر لاستقبال الوفود دون قياس أعداد الزوار، وتشير العلامة إلى منطقة نجران لا القصر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_alan_owner_restoration_inspection_2013_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "اطّلع رئيس هيئة السياحة والآثار في مايو 2013 على أعمال الترميم التي باشرها ملاك قصر العان بنجران.",
+        "title": "متابعة ترميم ملاك قصر العان بنجران عام 2013"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_alqabil_adobe_owners_restoration_2016",
+        "keywords": "ترميم ملاك بيوت الطين في حي القابل بنجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وقال إن القرية تضم أكثر من ثلاثين قصرًا وبيتًا طينيًا، وإن الملاك كانوا يرممون ويهيئون عددًا منها، وتشير العلامة إلى منطقة نجران لا القرية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_alqabil_adobe_owners_restoration_2016_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "تفقّد مدير فرع هيئة السياحة والتراث الوطني في أواخر نوفمبر 2016 أعمال الترميم في إحدى القرى التراثية بحي القابل بنجران، وفق تقرير نشر في أول ديسمبر.",
+        "title": "ترميم ملاك بيوت الطين في حي القابل بنجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_folk_heritage_festival_opening_2008",
+        "keywords": "افتتاح مهرجان التراث والفلكلور الشعبي بنجران عام 2008",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وجمع معرضه المصاحب الفن التشكيلي والمقتنيات والحرف والأطعمة المحلية، مع أوبريت تراثي مصحوب بعروض شعبية في برنامج الافتتاح، وتشير علامة الخريطة إلى المنطقة لا مقر الجمعية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_folk_heritage_festival_opening_2008_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتُتح مهرجان التراث والفلكلور الشعبي في مقر فرع جمعية الثقافة والفنون بنجران في أبريل 2008.",
+        "title": "افتتاح مهرجان التراث والفلكلور الشعبي بنجران عام 2008"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_literary_students_abroad_forum_2012",
+        "keywords": "انطلاق ملتقى المبتعثين في النادي الأدبي بنجران في 2012",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وقدّم مبتعثون مداخلات حول أثر الأندية الطلابية ومنافع البيئة الرقمية وتحدياتها للدارسين في الخارج، وتشير العلامة إلى المنطقة ولا تعيّن مقر النادي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_literary_students_abroad_forum_2012_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "انطلق ملتقى المبتعثين الرمضاني بمقر النادي الأدبي الثقافي بنجران في حي الأمير مشعل في 2012.",
+        "title": "انطلاق ملتقى المبتعثين في النادي الأدبي بنجران في 2012"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_regional_museum_labs_project_2018",
+        "keywords": "معامل الترميم في تصميم مشروع متحف نجران عام 2018",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وشمل التصميم سبع قاعات وصالة عروض ومعامل ترميم ومكتبة، ولا يثبت التقرير اكتمالها وتشير العلامة إلى منطقة نجران لا مبنى المشروع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_regional_museum_labs_project_2018_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "زار أمير نجران في مايو 2018 مشروع مبنى المتحف وهو لا يزال قيد التنفيذ، وليس المقصود تأريخ افتتاح متحف الآثار القديم.",
+        "title": "معامل الترميم في تصميم مشروع متحف نجران عام 2018"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_qassim_mithnab_literary_club_inaugural_activity_plan_2008",
+        "keywords": "إعلان باكورة أنشطة أدبي القصيم في المذنب",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وأُعلن إبراهيم الشمسان محاضرًا والمكتبة العامة مكانًا للمحاضرة، لكن الخبر لا يوثّق انعقادها وتشير العلامة إلى منطقة القصيم ولا تعيّن المكتبة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_qassim_mithnab_literary_club_inaugural_activity_plan_2008_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلن نادي القصيم الأدبي في 2008 اعتزامه بدء أنشطته الثقافية بمحافظة المذنب بمحاضرة عن التأثير المتبادل بين اللغة والمجتمع.",
+        "title": "إعلان باكورة أنشطة أدبي القصيم في المذنب"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_book_of_year_first_award_bab_alsalam",
+        "keywords": "تسليم أول جائزة «كتاب العام» لأدبي الرياض عن كتاب باب السلام",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وناقشت إحدى كلمات الحفل كيف وصل المؤلف بين المكان وأدواره الاجتماعية، وتشير العلامة إلى منطقة الحفل لا موقع الباب المكي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_book_of_year_first_award_bab_alsalam_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أقام النادي الأدبي بالرياض حفل تسليم أول جائزة «كتاب العام» في مركز الملك فهد الثقافي، وفاز بها عبد الوهاب أبو سليمان عن دراسة دور مكتبات باب السلام بالمسجد الحرام في الحياة العلمية والأدبية الحديثة.",
+        "title": "تسليم أول جائزة «كتاب العام» لأدبي الرياض عن كتاب باب السلام"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_tabuk_historic_mosques_classification_workshop",
+        "keywords": "مشاركة فرعي تبوك في ورشة تصنيف المساجد التاريخية بجدة",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وناقشت الورشة معايير التصنيف وإجراءات العناية بالمساجد وعرضت أمثلة لترميمها، وتشير العلامة إلى منطقة مشاركة الفرعين لا مكان انعقاد الورشة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_tabuk_historic_mosques_classification_workshop_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "شارك فرعا الشؤون الإسلامية والسياحة في تبوك في ورشة وطنية للعناية بالمساجد التاريخية استمرت ثلاثة أيام وعُقدت في جدة.",
+        "title": "مشاركة فرعي تبوك في ورشة تصنيف المساجد التاريخية بجدة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_safar_alhawamish_janadriyah_selection_2006",
+        "keywords": "اختيار مسرحية الطائف «سفر الهوامش» لافتتاح برنامج الجنادرية",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتتخيل المسرحية شخصيات تنتقل من متن الصفحة إلى هامشها ثم تبحث عن أدوار تعيدها إليه، ويوثّق الخبر الاختيار لا تنفيذ العرض وتشير العلامة إلى منطقة منشأ الفرقة لا موقع العرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_safar_alhawamish_janadriyah_selection_2006_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "اختارت لجنة المسرح في الجنادرية في فبراير 2006 عمل «سفر الهوامش» لفرع جمعية الثقافة والفنون بالطائف لافتتاح برنامجها المسرحي.",
+        "title": "اختيار مسرحية الطائف «سفر الهوامش» لافتتاح برنامج الجنادرية"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_shubra_maryam_muhammad_solo_exhibition_plan_2009",
+        "keywords": "إعلان المعرض الشخصي الأول لمريم محمد بقصر شبرا",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وكان البرنامج المعلن يقضي بعرض لوحات زيتية عن موضوعات إنسانية عشرة أيام، ولا يثبت الخبر افتتاحه فعليًا وتشير العلامة إلى المنطقة لا القصر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_shubra_maryam_muhammad_solo_exhibition_plan_2009_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلن فرع جمعية الثقافة والفنون بالطائف في يونيو 2009 اعتزامه إقامة المعرض الشخصي الأول للفنانة مريم محمد في صالة الفن التشكيلي بقصر شبرا.",
+        "title": "إعلان المعرض الشخصي الأول لمريم محمد بقصر شبرا"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_yanbu_architectural_heritage_forum_albalad_opening_2013",
+        "keywords": "افتتاح ملتقى التراث العمراني في ينبع عام 2013",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وافتتح خلال الجولة معرض للوحات والصور في بيت بابطين، وتشير علامة الخريطة إلى منطقة المدينة المنورة لا إلى نقطة بعينها داخل ينبع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_yanbu_architectural_heritage_forum_albalad_opening_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "انطلقت فعاليات ملتقى التراث العمراني بمحافظة ينبع في ديسمبر 2013، وشملت جولة الافتتاح سوق الليل ومتاجر السوق القديم.",
+        "title": "افتتاح ملتقى التراث العمراني في ينبع عام 2013"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "النباتات العطرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jazan_kadi_fragrant_flower_tradition",
+        "keywords": "الكادي العطري في جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "يوضح التقرير ارتباط نبات عطري بالموروث المحلي، دون حصر زراعته في المنطقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jazan_kadi_fragrant_flower_tradition_ref"
+        ],
+        "subtitle": "النباتات العطرية",
+        "summary": "يرتبط الكادي في جازان بتقاليد الضيافة والأفراح؛ فقد استخدمت أزهاره العطرية مع الفل والريحان في الباقات والأطواق وتعطير المجالس.",
+        "title": "الكادي العطري في جازان"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "حصر التنوع النباتي",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jazan_native_flora_programme_566",
+        "keywords": "حصر 566 نوعًا من النباتات المحلية في جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "العدد يعبر عن حصر أنواع ولا يقيس وفرة الأفراد أو تحسن الموائل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jazan_native_flora_programme_566_ref"
+        ],
+        "subtitle": "حصر التنوع النباتي",
+        "summary": "ذكر البرنامج الوطني للتشجير أن منطقة جازان تضم 566 نوعًا من النباتات المحلية، بما يعادل بحسب البرنامج 24.74% من التنوع النباتي بالمملكة.",
+        "title": "حصر 566 نوعًا من النباتات المحلية في جازان"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "إدارة المناطق المحمية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_madinah_sharaan_boundary_cleanup_environment_week",
+        "keywords": "تنظيف جزء من سياج محمية شرعان في أسبوع البيئة",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "ويوثق الإعلان تنظيف جزء من السياج، وليس مسحًا للملوثات داخل كامل المحمية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_madinah_sharaan_boundary_cleanup_environment_week_ref"
+        ],
+        "subtitle": "إدارة المناطق المحمية",
+        "summary": "نفذت جمعية العمل التطوعي في العلا مبادرة لتنظيف جزء من سياج محمية شرعان ضمن أسبوع البيئة عام 2025، بإشراف إدارة الطبيعة والمحميات بالهيئة الملكية للعلا.",
+        "title": "تنظيف جزء من سياج محمية شرعان في أسبوع البيئة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "إدارة المحميات البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_makkah_ncw_blue_holes_observing_systems",
+        "keywords": "أدوات الرصد البيئي في محمية الثقوب الزرقاء",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتوضح هذه الأدوات أسلوب إدارة المحمية ومراقبتها ولا تحدد نتائج قياس لكل موقع. تشير العلامة إلى سياق الساحل السعودي على البحر الأحمر ولا تحدد موضع أي ثقب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_makkah_ncw_blue_holes_observing_systems_ref"
+        ],
+        "subtitle": "إدارة المحميات البحرية",
+        "summary": "يصف المركز الوطني لتنمية الحياة الفطرية استخدام المراقبة الجوية والحساسات تحت الماء والعوامات لمتابعة جودة المياه في المحمية البحرية المعروفة باسم الثقوب الزرقاء.",
+        "title": "أدوات الرصد البيئي في محمية الثقوب الزرقاء"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "إدارة المراعي",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_northern_imam_turki_grazing_framework_v5",
+        "keywords": "تحديث ضوابط الرعي في محمية الإمام تركي بن عبدالله",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "ومن أحكام الإصدار عدم الجمع بين أكثر من تصريح داخل النطاق نفسه وعدم التنقل بين مواقع رعوية متعددة. وتشير العلامة إلى الحدود الشمالية سياقًا للمحمية لا إلى موقع مخصص للرعي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_northern_imam_turki_grazing_framework_v5_ref"
+        ],
+        "subtitle": "إدارة المراعي",
+        "summary": "أعلنت هيئة تطوير المحمية تطبيق الإصدار الخامس من ضوابط الرعي، امتدادًا لإطار بدأ العمل به عام 2022.",
+        "title": "تحديث ضوابط الرعي في محمية الإمام تركي بن عبدالله"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "صحة التربة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_northern_imam_turki_soil_monitoring_and_harvesting",
+        "keywords": "إدارة التربة ومتابعة استعادة الغطاء النباتي في محمية الإمام تركي",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وتستخدم الهيئة أدوات الرصد لمتابعة النمو وتقدير مخزون الكربون. لا يقدم الإعلان قياسًا كميًا لتغير المخزون. تشير العلامة إلى الحدود الشمالية سياقًا للمحمية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_northern_imam_turki_soil_monitoring_and_harvesting_ref"
+        ],
+        "subtitle": "صحة التربة",
+        "summary": "أفادت هيئة تطوير المحمية في ديسمبر 2026 باستخدام فحوص التربة وبيانات الرصد المناخي وصور الاستشعار عن بعد إلى جانب أعمال حصاد مياه الأمطار وزراعة النباتات المحلية.",
+        "title": "إدارة التربة ومتابعة استعادة الغطاء النباتي في محمية الإمام تركي"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "استعادة الموائل",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_northern_king_salman_2024_habitat_rehabilitation_report",
+        "keywords": "حصيلة أعمال التأهيل المعلنة في محمية الملك سلمان في 2024",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وتشير الأرقام إلى نطاق عمل الهيئة، ولا تقيس تعافي كل موئل. تشير العلامة إلى الحدود الشمالية، إحدى المناطق التي تمتد فيها المحمية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_northern_king_salman_2024_habitat_rehabilitation_report_ref"
+        ],
+        "subtitle": "استعادة الموائل",
+        "summary": "أعلنت هيئة تطوير محمية الملك سلمان بن عبدالعزيز عام 2024 تأهيل 700 ألف هكتار، ونثر أربعة أطنان من البذور المحلية وإزالة 119 طنًا من المخلفات.",
+        "title": "حصيلة أعمال التأهيل المعلنة في محمية الملك سلمان في 2024"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "استعادة الموائل",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_king_abdulaziz_green_environment_mou_2026",
+        "keywords": "مذكرة تعاون لتأهيل الغطاء النباتي في محمية الملك عبدالعزيز",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويمثل التوقيع إطارًا للتعاون لا إثباتًا لاكتمال تأهيل المواقع أو تغير الغطاء النباتي فيها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_king_abdulaziz_green_environment_mou_2026_ref"
+        ],
+        "subtitle": "استعادة الموائل",
+        "summary": "وقعت هيئة تطوير محمية الملك عبدالعزيز مذكرة مع جمعية رعاية البيئة الخضراء لتعزيز التعاون في إعادة التأهيل البيئي وتنمية الغطاء النباتي.",
+        "title": "مذكرة تعاون لتأهيل الغطاء النباتي في محمية الملك عبدالعزيز"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تقييم إدارة المحميات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_king_abdulaziz_management_effectiveness_baseline",
+        "keywords": "خط أساس لتقييم إدارة محمية الملك عبدالعزيز",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وكان من أهدافها وضع خط أساس لعام 2025 لرصد التقدم في حماية القيم البيئية وقياس أثر المهددات. الإعلان يوثق عقد الورشة وأهدافها، لا نتيجة قياس الفاعلية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_king_abdulaziz_management_effectiveness_baseline_ref"
+        ],
+        "subtitle": "تقييم إدارة المحميات",
+        "summary": "نظمت هيئة تطوير محمية الملك عبدالعزيز ورشة لتطبيق أداة تتبّع فاعلية إدارة المحميات.",
+        "title": "خط أساس لتقييم إدارة محمية الملك عبدالعزيز"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "الشجيرات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_alalaqah_capparaceae_jazan",
+        "keywords": "العَلَقة البرية في جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وتعرف أيضًا باسم صفير أو عرفج تهامة، لكن الاسم الأخير لا يجعلها هي العرفج المعروف في شمال المملكة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_alalaqah_capparaceae_jazan_ref"
+        ],
+        "subtitle": "الشجيرات المحلية",
+        "summary": "تنتمي شجيرة العَلَقة (Dipterygium glaucum) إلى الفصيلة الكبارية، ويصفها التقرير المحلي بأنها متماسكة الهيئة وكثيرة الفروع.",
+        "title": "العَلَقة البرية في جازان"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "النباتات الصحراوية",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_carthamus_persicus_bahraman_north",
+        "keywords": "القرطم الأصفر البري في الحدود الشمالية",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "ويتناول هذا المدخل النبات البري كما ورد في التقرير، لا أصناف القرطم المزروعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_carthamus_persicus_bahraman_north_ref"
+        ],
+        "subtitle": "النباتات الصحراوية",
+        "summary": "سجل تقرير في الحدود الشمالية القرطم الأصفر المعروف أيضًا بالبهرمان وذكر اسم النبات العلمي Carthamus persicus.",
+        "title": "القرطم الأصفر البري في الحدود الشمالية"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "النباتات الصحراوية",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_centaurea_sinaica_murar_north",
+        "keywords": "المرار ذو الأزهار الشوكية في الحدود الشمالية",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "يتميز بأوراق خشنة مفصصة وأزهار صفراء تتجمع في رؤوس تحيط بها أشواك حادة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_centaurea_sinaica_murar_north_ref"
+        ],
+        "subtitle": "النباتات الصحراوية",
+        "summary": "يصف التقرير المرار، Centaurea sinaica، نباتًا ينمو في الشعاب والسفوح الصخرية في الحدود الشمالية.",
+        "title": "المرار ذو الأزهار الشوكية في الحدود الشمالية"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "الشجيرات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_kaff_maryam_jazan_woody_plant",
+        "keywords": "كف مريم الشجري في جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وينطبق هذا الوصف على النبات الخشبي في التقرير تحديدًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_kaff_maryam_jazan_woody_plant_ref"
+        ],
+        "subtitle": "الشجيرات المحلية",
+        "summary": "يصف تقرير جازان شجرة تعرف محليًا بكف مريم في أودية المنطقة وسهولها وبيئاتها الريفية، ولها أزهار صغيرة عطرية متجمعة في عناقيد بنفسجية.",
+        "title": "كف مريم الشجري في جازان"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "النباتات البرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_mahroot_northern_borders_vernacular",
+        "keywords": "المحروت في الموروث النباتي للحدود الشمالية",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "ويعرّف التقرير النبات الموصوف بالاسم العلمي Ferula rutbaensis، ولا يعني ذلك أن كل استعمال قديم لكلمة المحروت يحدد النوع نفسه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_mahroot_northern_borders_vernacular_ref"
+        ],
+        "subtitle": "النباتات البرية",
+        "summary": "وثق تقرير من الحدود الشمالية اسم المحروت بوصفه اسمًا لنبات بري معروف في المنطقة، وأشار إلى وروده في المصادر اللغوية القديمة التي تناولت نباتات الصحراء.",
+        "title": "المحروت في الموروث النباتي للحدود الشمالية"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "النباتات الموسمية",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_rumex_vesicarius_hummayd_north",
+        "keywords": "الحميض البري في ربيع الحدود الشمالية",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وتميزه أوراق خضراء ذات طعم حامض، ويظهر ضمن الغطاء النباتي الموسمي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_rumex_vesicarius_hummayd_north_ref"
+        ],
+        "subtitle": "النباتات الموسمية",
+        "summary": "وصف مختصون الحميض البري في الحدود الشمالية بأنه نبات عشبي من الفصيلة الحميضية يعرف علميًا باسم Rumex vesicarius.",
+        "title": "الحميض البري في ربيع الحدود الشمالية"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "النباتات الموسمية",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_senecio_glaucus_zamlouq_north",
+        "keywords": "الزملوق الربيعي في الحدود الشمالية",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وتظهر أزهاره الصفراء بين النباتات الموسمية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_senecio_glaucus_zamlouq_north_ref"
+        ],
+        "subtitle": "النباتات الموسمية",
+        "summary": "وثق التقرير نبات الزملوق المزهر في براري الحدود الشمالية مع انقضاء موسم الأمطار وبداية الربيع، وحدده باسم Senecio glaucus.",
+        "title": "الزملوق الربيعي في الحدود الشمالية"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "النباتات الصحراوية",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_teucrium_oliverianum_ayhalan_sa",
+        "keywords": "العيهلان: عشبة معمرة في التربة الرملية الجافة",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وهو نبات عشبي معمر ذو سيقان رفيعة وأوراق دقيقة تغطيها شعيرات، ويزدهر في التربة الرملية الجافة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_teucrium_oliverianum_ayhalan_sa_ref"
+        ],
+        "subtitle": "النباتات الصحراوية",
+        "summary": "عرّفت هيئة محمية الإمام تركي بن عبدالله العيهلان، المعروف كذلك بالقصباء والعهيل، بالاسم Teucrium oliverianum.",
+        "title": "العيهلان: عشبة معمرة في التربة الرملية الجافة"
+      }
+    }
+  ],
+  "collection": "دراسات البيئات السعودية وتاريخها المحلي",
+  "sources": {
+    "arch_hail_mustatil_spatial_count_2024_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2173612"
+    ],
+    "arch_madinah_aljar_gold_dinar_report_2017_ref": [
+      "واس، تقرير ملتقى الآثار",
+      "https://www.spa.gov.sa/w532949"
+    ],
+    "arch_madinah_mahd_second_survey_1774_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/ar/w2609172"
+    ],
+    "arch_makkah_juhfah_kilns_and_channel_survey_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/zh/N2606349"
+    ],
+    "hist_ahsa_kfu_computer_science_first_programs_1424_ref": [
+      "جامعة الملك فيصل: التقرير السنوي لكلية علوم الحاسب وتقنية المعلومات",
+      "https://www.kfu.edu.sa/ar/Colleges/Computer_Science/Documents/AnnualReports/CCSIT-Annual-Report-2026.pdf#page=10"
+    ],
+    "hist_ahsa_kfu_finance_cfa_recognition_scholarships_ref": [
+      "جامعة الملك فيصل: الاعترافات المهنية ومنح قسم المالية",
+      "https://www.kfu.edu.sa/ar/Colleges/business-administration/Documents/Finance-pages/Finance-pages.html"
+    ],
+    "hist_ahsa_kfu_library_affairs_deanship_1400_ref": [
+      "جامعة الملك فيصل: دليل الطالب، عمادة شؤون المكتبات",
+      "https://www.kfu.edu.sa/ar/Colleges/law/SiteAssets/Pages/table-58/1.pdf#page=37"
+    ],
+    "hist_ahsa_kfu_medicine_college_first_graduating_cohort_1428_ref": [
+      "جامعة الملك فيصل: التقرير السنوي لشؤون الطالبات، كلية الطب",
+      "https://www.kfu.edu.sa/ar/Departments/SeniorManagement/Vice_President_girls_affairs/Documents/AnnualReport1436-1437.pdf#page=52"
+    ],
+    "hist_bahah_isketchat_group_art_opening_2008_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/604371"
+    ],
+    "hist_bahah_third_photography_exhibit_2010_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/734571"
+    ],
+    "hist_dammam_eastern_literary_white_and_white_film_screening_plan_2007_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/495989"
+    ],
+    "hist_dammam_iau_arts_college_first_cohort_1399_ref": [
+      "جامعة الإمام عبدالرحمن بن فيصل: الخطة الاستراتيجية لكلية الآداب",
+      "https://www.iau.edu.sa/sites/default/files/resources/strategic_plan_of_college_of_arts_2021-2025.pdf#page=20"
+    ],
+    "hist_dammam_iau_community_college_library_opening_1436_ref": [
+      "جامعة الإمام عبدالرحمن بن فيصل: التقرير السنوي لكلية المجتمع",
+      "https://www.iau.edu.sa/sites/default/files/resources/ltqryr_lsnwy_1435-_1436h.pdf#page=6"
+    ],
+    "hist_dammam_iau_construction_engineering_department_2009_ref": [
+      "جامعة الإمام عبدالرحمن بن فيصل: تقرير برنامج هندسة التشييد",
+      "https://www.iau.edu.sa/sites/default/files/resources/abet_construction_engineering_iau.pdf#page=7"
+    ],
+    "hist_dammam_iau_public_health_college_independence_2015_ref": [
+      "جامعة الإمام عبدالرحمن بن فيصل: الخطة الاستراتيجية لكلية الصحة العامة",
+      "https://www.iau.edu.sa/sites/default/files/resources/lkht_lstrtyjy_llkly_njlyzy.pdf#page=20"
+    ],
+    "hist_hail_literary_ramadan_cafe_opening_2008_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/586748"
+    ],
+    "hist_hail_literary_women_committee_reform_2009_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/677631"
+    ],
+    "hist_najran_al_lijam_community_restoration_2018_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/1758710"
+    ],
+    "hist_najran_alan_owner_restoration_inspection_2013_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/1115340"
+    ],
+    "hist_najran_alqabil_adobe_owners_restoration_2016_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/w280839"
+    ],
+    "hist_najran_folk_heritage_festival_opening_2008_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/545584"
+    ],
+    "hist_najran_literary_students_abroad_forum_2012_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1019240"
+    ],
+    "hist_najran_regional_museum_labs_project_2018_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/w690874"
+    ],
+    "hist_qassim_mithnab_literary_club_inaugural_activity_plan_2008_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/610481"
+    ],
+    "hist_riyadh_book_of_year_first_award_bab_alsalam_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/570302"
+    ],
+    "hist_tabuk_historic_mosques_classification_workshop_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/w661623"
+    ],
+    "hist_taif_safar_alhawamish_janadriyah_selection_2006_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/322748"
+    ],
+    "hist_taif_shubra_maryam_muhammad_solo_exhibition_plan_2009_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/670408"
+    ],
+    "hist_yanbu_architectural_heritage_forum_albalad_opening_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1177715?lang=ar&newsid=1177715"
+    ],
+    "nat_jazan_kadi_fragrant_flower_tradition_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://spa.gov.sa/N2743472"
+    ],
+    "nat_jazan_native_flora_programme_566_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2715369"
+    ],
+    "nat_madinah_sharaan_boundary_cleanup_environment_week_ref": [
+      "واس، بيان مبادرة أسبوع البيئة",
+      "https://www.spa.gov.sa/N2305350"
+    ],
+    "nat_makkah_ncw_blue_holes_observing_systems_ref": [
+      "المركز الوطني لتنمية الحياة الفطرية، وصف إدارة المحمية",
+      "https://ncw.gov.sa/magazine/article/%D8%B1%D8%A3%D8%B3-%D8%AD%D8%A7%D8%B7%D8%A8%D8%A9-%D9%88%D8%A7%D9%84%D8%AB%D9%82%D9%88%D8%A8-%D8%A7%D9%84%D8%B2%D8%B1%D9%82%D8%A7%D8%A1/"
+    ],
+    "nat_northern_imam_turki_grazing_framework_v5_ref": [
+      "واس، توضيح هيئة تطوير المحمية",
+      "https://www.spa.gov.sa/N2555957"
+    ],
+    "nat_northern_imam_turki_soil_monitoring_and_harvesting_ref": [
+      "واس، بيان هيئة تطوير المحمية عن صحة التربة",
+      "https://www.spa.gov.sa/N2744264"
+    ],
+    "nat_northern_king_salman_2024_habitat_rehabilitation_report_ref": [
+      "واس، بيان هيئة تطوير المحمية",
+      "https://www.spa.gov.sa/N2218588"
+    ],
+    "nat_riyadh_king_abdulaziz_green_environment_mou_2026_ref": [
+      "واس، إعلان توقيع المذكرة",
+      "https://www.spa.gov.sa/N2516660"
+    ],
+    "nat_riyadh_king_abdulaziz_management_effectiveness_baseline_ref": [
+      "واس، بيان هيئة تطوير المحمية",
+      "https://www.spa.gov.sa/N2513895"
+    ],
+    "taxon_alalaqah_capparaceae_jazan_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2574597"
+    ],
+    "taxon_carthamus_persicus_bahraman_north_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://spa.gov.sa/N2316709"
+    ],
+    "taxon_centaurea_sinaica_murar_north_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2320004"
+    ],
+    "taxon_kaff_maryam_jazan_woody_plant_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2606399"
+    ],
+    "taxon_mahroot_northern_borders_vernacular_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2613090"
+    ],
+    "taxon_rumex_vesicarius_hummayd_north_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://spa.gov.sa/N2281938"
+    ],
+    "taxon_senecio_glaucus_zamlouq_north_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2283841"
+    ],
+    "taxon_teucrium_oliverianum_ayhalan_sa_ref": [
+      "وكالة الأنباء السعودية، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2313264"
+    ]
+  }
+}

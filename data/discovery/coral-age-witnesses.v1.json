@@ -1,0 +1,72 @@
+{
+  "format": "satac-coral-age-witnesses-v1",
+  "checked": "2026-12-09",
+  "article": "raised_coral_terraces",
+  "section": "التأريخ",
+  "sources": {
+    "study": {
+      "title": "Manaa et al. (2016) — Dating Quaternary raised coral terraces along the Saudi Arabian Red Sea coast",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0025322716300160",
+      "doi": "10.1016/j.margeo.2016.02.002",
+      "published": "2016; Marine Geology 374, 59–72",
+      "access": "Publisher indexed content; full institutional PANGAEA series abstract and EPA HERO abstract read; full article not reviewed"
+    },
+    "table": {
+      "title": "Manaa et al. (2017) — Table 2: Open-system age model and aragonite contens of coral samples from terraces along the Saudi Arabian Red Sea coast [dataset]",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.871477?format=html",
+      "doi": "10.1594/PANGAEA.871477",
+      "published": "2017-01-31",
+      "license": "CC BY 3.0",
+      "access": "Repository HTML table rows and parameter metadata read; no recalculation or screening flags established; epoch not confirmed"
+    }
+  },
+  "entities": [
+    {
+      "key": "coral-age-manaa-2016-pooled",
+      "kind": "Concept",
+      "name": "المتوسط المجمع لأعمار المرجان في دراسة مناع وزملائه (2016)",
+      "source": "study",
+      "locator": "Abstract; pooled mean age 121.5 ± 0.2 ka; MIS 5e interpretation",
+      "age": {
+        "central_ka": "121.5",
+        "reported_plus_minus_ka": "0.2",
+        "uncertainty": "reported_plus_minus_unspecified_in_abstract",
+        "scope": "pooled_mean"
+      },
+      "note": "يبلغ المتوسط المجمع الذي أورده الباحثون لأعمار عينات المرجان 121.5 ± 0.2 ألف سنة (ka)، مع تفسيرها ضمن MIS 5e. القيمة متوسط مجمع وليست عمر عينة منفردة أو كامل الساحل أو فترة استمرار الشعاب. لم يحدد الملخص تعريف عدم اليقين لهذا المتوسط؛ لا يُعامل كفاصل ثقة محدد. لا يُخلط مع 108–120 ka المنسوبة في الدراسة إلى سياق الرفع شمال ضباء. لم يُعد حساب المتوسط ولم تُحسم قواعد استبعاد العينات. مرجع الصفر الزمني غير مثبت هنا، فلا تحويل إلى سنة تقويمية أو هندسة."
+    },
+    {
+      "key": "coral-age-pangaea-871477-haql-02",
+      "kind": "Concept",
+      "name": "نتيجة نموذج عمر عينة حقل Haql-02 (FL01-39 H6)",
+      "source": "table",
+      "locator": "Table 2; Haql-02; FL01-39 H6; lower; age model 120.8 ka; ±0.8 ka (2 sigma)",
+      "age": {
+        "central_ka": "120.8",
+        "reported_plus_minus_ka": "0.8",
+        "uncertainty": "2_sigma",
+        "scope": "individual_open_system_model",
+        "event": "Haql-02",
+        "lab_no": "FL01-39 H6"
+      },
+      "note": "يعرض جدول 2 لعينة Haql-02، رمز المختبر FL01-39 H6، نتيجة نموذج النظام المفتوح 120.8 ± 0.8 ka، وعدم اليقين المعلن 2σ. هذه نتيجة نموذج لعينة واحدة من المستوى السفلي، وليست عمر كل مصطبة حقل أو تاريخ حركة صدع. لا يُفترض قبول العينة ضمن المتوسط المجمع؛ لم تُراجع قواعد الاستبعاد أو بيانات النظائر الخام. لا يُحول العمر إلى سنة تقويمية قبل إثبات مرجع الصفر، ولا تُسند هندسة لنتيجة نموذجية."
+    },
+    {
+      "key": "coral-age-pangaea-871477-duba-03",
+      "kind": "Concept",
+      "name": "نتيجة نموذج عمر عينة ضباء Duba-03 (WZ05_13 DB7)",
+      "source": "table",
+      "locator": "Table 2; Duba-03; WZ05_13 DB7; upper; age model 121.5 ka; ±0.8 ka (2 sigma)",
+      "age": {
+        "central_ka": "121.5",
+        "reported_plus_minus_ka": "0.8",
+        "uncertainty": "2_sigma",
+        "scope": "individual_open_system_model",
+        "event": "Duba-03",
+        "lab_no": "WZ05_13 DB7"
+      },
+      "note": "يعرض جدول 2 لعينة Duba-03، رمز المختبر WZ05_13 DB7، نتيجة نموذج النظام المفتوح 121.5 ± 0.8 ka، وعدم اليقين المعلن 2σ. العينة من المستوى العلوي. تساوي القيمة المركزية مع المتوسط المجمع لا يجعل النتيجتين متطابقتين؛ لكل منهما نطاق وعدم يقين مستقلان. لا يُفترض قبول العينة ضمن المتوسط أو تحديد تاريخ الرفع منها وحدها. لم تُراجع بيانات النظائر الخام ومرجع الصفر الزمني؛ لا تُستنتج سنة تقويمية أو هندسة."
+    }
+  ],
+  "publication_decision": null
+}

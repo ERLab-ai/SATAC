@@ -79,7 +79,7 @@ def main(root):
             stage_batch(conn,BASE,external=True)
         with conn.transaction():
             article=article_proposal(conn,BASE)
-        assert len(article["changes"])==41
+        assert len(article["changes"])==45
         publish_fixture(conn,ARTICLES,article["version_ids"],article["projection_sha256"])
         before=read_members(conn,ARTICLES)
         assert len(before)==3759

@@ -1,0 +1,41 @@
+{
+  "format": "satac-al-wajh-toc-candidate-v1",
+  "checked": "2026-12-15",
+  "article": "al_wajh_carbonate_lagoon",
+  "scope": "reported_dataset_summary_not_station_observation",
+  "campaign_basis": "al-wajh-sampling-events.v1.json",
+  "dataset": {
+    "title": "Petrovic, Alexander; Vahrenkamp, Volker (2022): Total organic carbon contents (Al Wajh carbonate platform lagoon) [dataset]. PANGAEA",
+    "doi": "10.1594/PANGAEA.940746",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.940746",
+    "published": "2022-02-07",
+    "license": "CC BY 4.0",
+    "locator": "Abstract; Parameter(s) 6–7; Size; License",
+    "access": "Official metadata opened; HTML table and textfile not accessible; no row-level extraction",
+    "reported_toc_count": 157,
+    "reported_data_points": 314,
+    "reported_range_pct": [
+      "0.09",
+      "0.64"
+    ],
+    "method": {
+      "drying_celsius": 40,
+      "homogenization": "hand-powdered in mortar",
+      "instrument": "Leco CS-744",
+      "laboratory": "University of Bremen"
+    }
+  },
+  "related_study": {
+    "doi": "10.1111/sed.12955",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/sed.12955",
+    "locator": "Indexed publisher text, methods summary: total organic carbon measurements (n = 155)",
+    "access": "Indexed publisher text only; direct full text unavailable",
+    "reported_toc_count": 155
+  },
+  "station_observations": [],
+  "row_level_verified": false,
+  "counts_reconciled": false,
+  "geometry_asserted": false,
+  "temporal_extent_asserted": false,
+  "publication_decision": null
+}

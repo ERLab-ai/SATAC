@@ -15,7 +15,7 @@ test('reference anchor is an exact hex hit, not a nearest-cell guess',()=>{
 });
 
 test('cell exploration uses published catalogue and returns to the same place and lens',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByTestId('map').waitFor();
  await page.getByRole('button',{name:'التحليل',exact:true}).click();
  await expect(page.getByTestId('cell-count')).toHaveText('2480 خلية');

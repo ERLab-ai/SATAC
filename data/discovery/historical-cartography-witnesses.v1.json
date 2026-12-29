@@ -1,0 +1,65 @@
+{
+  "format": "satac-historical-cartography-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "4f23ef6a0bec3fbaec69cbe5296843ee6a0eff09",
+  "sources": {
+    "tahdid": {
+      "title": "The Determination of Coordinates of Positions for the Correction of Distances Between Cities — AUB Press",
+      "url": "https://www.aub.edu.lb/aubpress/pages/thedeterminationofcoordinates.aspx",
+      "doi": null,
+      "published": "1967; English translation by Jamil Ali",
+      "locator": "Page Content; description of Tahdīd and source manuscript Sultan Fatih No. 3386",
+      "access": "public publisher HTML read; corroborated by Encyclopaedia Iranica, Bīrūnī iv. Geography (https://www.iranicaonline.org/articles/biruni-abu-rayhan-index/biruni-abu-rayhan-iv/); original manuscript and complete translation not inspected"
+    },
+    "qnl12884": {
+      "title": "Arabia — Qatar National Library, QDL 12884",
+      "url": "https://www.qdl.qa/archive/qnlhc/12884",
+      "doi": null,
+      "published": "1860/1869 CE (catalogue date range)",
+      "locator": "Content; caravan routes and water wells; Archive reference 12884",
+      "access": "public archival catalogue HTML read; map image and underlying surveys not inspected; no image imported"
+    },
+    "qnl12895": {
+      "title": "Arabia — Qatar National Library, QDL 12895",
+      "url": "https://www.qdl.qa/en/archive/qnlhc/12895",
+      "doi": null,
+      "published": "1856; world atlas edition",
+      "locator": "Content; map scale and annotation on the interior; Archive reference 12895",
+      "access": "public archival catalogue HTML read; map image and underlying surveys not inspected; no image imported"
+    }
+  },
+  "entities": [
+    {
+      "key": "biruni-tahdid-nihayat-al-amakin",
+      "kind": "Work",
+      "name": "تحديد نهايات الأماكن لتصحيح مسافات المساكن",
+      "article": "al_biruni",
+      "section": "قياس الأرض",
+      "source": "tahdid",
+      "locator": "Page Content; Tahdīd, latitude, longitude differences and Qibla",
+      "note": "يعرّف ناشر الترجمة الإنجليزية (جميل علي، 1967) كتاب تحديد نهايات الأماكن لتصحيح مسافات المساكن ويصف موضوعاته، ومنها تعيين العرض الجغرافي وفروق الطول ومباحث القبلة. وتشير مادة ديفيد بنغري عن جغرافية البيروني إلى استخدام هذه المعطيات في حساب سمت مكة، مع بحث طرق تقدير فرق الطول. هذه صلة معرفية محددة بمكة، لا إثبات لرحلة المؤلف إليها أو إحداثيات حديثة. السجل للعمل الفكري لا لنسخة مادية؛ لم تُفحص الترجمة الكاملة أو مخطوطة السلطان فاتح 3386."
+    },
+    {
+      "key": "qnl-map-arabia-12884",
+      "kind": "Artifact",
+      "name": "خريطة الجزيرة العربية، رقم الحفظ 12884",
+      "article": "arabia_pilgrimage_map_19c",
+      "section": "المحتوى",
+      "source": "qnl12884",
+      "locator": "Content; four pilgrimage routes and wells; QNL 12884",
+      "note": "يفهرس السجل خريطة بريطانية ملونة من الفترة 1860–1869، ويصف أربعة مسالك للحج نحو مكة، ويشير إلى تمثيل آبار على مسلكي الحج الفارسي والهندي. هذه قراءة لفهرس الخريطة المحفوظة وليست تحققًا ميدانيًا من الآبار أو مسار قافلة بعينها. لا تُشتق إحداثيات أو حدود سياسية حديثة أو مسافات من الفهرس؛ لم تفحص صورة الخريطة."
+    },
+    {
+      "key": "qnl-map-arabia-12895",
+      "kind": "Artifact",
+      "name": "خريطة الجزيرة العربية، طبعة 1856، رقم الحفظ 12895",
+      "article": "arabia_pilgrimage_map_19c",
+      "section": "المنهج",
+      "source": "qnl12895",
+      "locator": "Content; 1856 atlas edition; English-mile scale and interior annotation; QNL 12895",
+      "note": "يفهرس السجل خريطة ظهرت في طبعة أطلس سنة 1856، ويذكر مقياسًا بالأميال الإنجليزية وتمثيل البلدات والآبار وطرق القوافل نحو مكة. كما يورد تعليقًا تاريخيًا يصور داخل الجزيرة على نحو احتمالي. يمثل ذلك شاهدًا على حدود المعرفة الجغرافية لدى منتج الخريطة، لا وصفًا علميًا معاصرًا لتضاريس الجزيرة أو إثباتًا لحدود إقليمية. لم تفحص صورة الخريطة ولم يُنفذ إسناد جغرافي لها."
+    }
+  ],
+  "scope": "Historical mathematical geography and catalogued maps of Arabia; no geometry, route assertion, temporal extent, modern coordinates, religious ruling, or publication decision.",
+  "publication_decision": null
+}

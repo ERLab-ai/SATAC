@@ -1,0 +1,2914 @@
+{
+  "collection": "arabian-tribes-markets-polities-v1",
+  "anchor_note": "مواقع مرجعية للقراءة فقط؛ ليست حدودًا قبلية أو سياسية أو مواقع للأشخاص. مصادر سياقية ونسب مروي لا تصنيف وراثي؛ النصوص تأسيسية ولا تدعي تحققًا مستقلًا من كل جملة.",
+  "sources": {
+    "quraysh": [
+      "Islam Museum — Quraysh",
+      "https://islam.museum/en/group/quraysh/"
+    ],
+    "lecker": [
+      "Michael Lecker — Pre-Islamic Arabia, New Cambridge History of Islam",
+      "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/preislamic-arabia/A185986517D24D505B8D2C68EC0ECDC7"
+    ],
+    "genealogy": [
+      "Islam Museum — Genealogies and tribal subdivisions",
+      "https://islam.museum/en/ansab/"
+    ],
+    "house": [
+      "Islam Museum — Household of the Prophet",
+      "https://islam.museum/en/bayt/"
+    ],
+    "umayyad": [
+      "Metropolitan Museum of Art — The Art of the Umayyad Period",
+      "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750"
+    ],
+    "makhzum": [
+      "Islam Museum — Banu Makhzum",
+      "https://www.islam.museum/en/group/banu-makhzum/"
+    ],
+    "peoples": [
+      "Islam Museum — The Arabs and their peoples before Islam",
+      "https://islam.museum/en/concept/arab-peoples-before-islam/"
+    ],
+    "iran": [
+      "Encyclopaedia Iranica — Arab tribes of Iran",
+      "https://www.iranicaonline.org/articles/arab-iv/"
+    ],
+    "majanna": [
+      "Islam Museum — Majanna",
+      "https://islam.museum/en/place/majanna/"
+    ],
+    "okaz": [
+      "سعوديبيديا — سوق عكاظ",
+      "https://saudipedia.com/en/souk-okaz"
+    ],
+    "majaz": [
+      "Islam Museum — Dhu al-Majaz",
+      "https://islam.museum/en/place/dhu-al-majaz/"
+    ],
+    "markets": [
+      "Michael Bonner — Commerce and Migration in Arabia before Islam",
+      "https://www.academia.edu/6281091/I_Commerce_and_Migration_in_Arabia_before_Islam"
+    ],
+    "marketbook": [
+      "حقي إسماعيل إبراهيم — أسواق العرب التجارية في شبه الجزيرة العربية قبل الإسلام وفي صدره",
+      "https://www.kazima.org/en/pages/book/29637"
+    ],
+    "qaisariya": [
+      "سعوديبيديا — سوق القيصرية التاريخي",
+      "https://saudipedia.com/en/al-qaisariyah-historical-market"
+    ],
+    "ahsamarkets": [
+      "سعوديبيديا — الأسواق التقليدية في الأحساء",
+      "https://saudipedia.com/en/traditional-markets-in-al-ahsa"
+    ],
+    "zal": [
+      "سعوديبيديا — سوق الزل",
+      "https://saudipedia.com/en/souq-al-zal"
+    ],
+    "queens": [
+      "University of Helsinki — The Queens of the Arabs During the Neo-Assyrian Period",
+      "https://researchportal.helsinki.fi/en/publications/the-queens-of-the-arabs-during-the-neo-assyrian-period-2/"
+    ],
+    "assyria": [
+      "Assyria and the Far South — The Arabian Peninsula and Persian Gulf",
+      "https://www.academia.edu/34269158/_Assyria_and_the_Far_South_The_Arabian_Peninsula_and_the_Persian_Gulf_in_E_Frahm_ed_A_Companion_to_Assyria_Blackwell_Companions_to_the_Ancient_World_Hoboken_NJ_John_Wiley_2017_299_310"
+    ],
+    "nab": [
+      "J. F. Healey — Nabataeans, Oxford Classical Dictionary",
+      "https://doi.org/10.1093/acrefore/9780199381135.013.4323"
+    ],
+    "coins": [
+      "K. Schmitt-Korte — Important Additions to the Corpus of Nabataean Coins since 1990",
+      "https://www.academia.edu/817653/Important_Additions_to_the_Corpus_of_Nabataean_Coins_since_1990"
+    ],
+    "lakhmid": [
+      "Encyclopaedia Iranica — Lakhmids",
+      "https://www.iranicaonline.org/articles/lakhmids/"
+    ],
+    "fisher": [
+      "Greg Fisher — Between Empires: Arabs, Romans, and Sasanians in Late Antiquity",
+      "https://academic.oup.com/book/7251"
+    ],
+    "aziz": [
+      "سعوديبيديا — الإمام عبدالعزيز بن محمد",
+      "https://saudipedia.com/en/abdulaziz-bin-mohammad-bin-saud"
+    ],
+    "first": [
+      "سعوديبيديا — الدولة السعودية الأولى",
+      "https://saudipedia.com/en/first-saudi-state"
+    ],
+    "saud": [
+      "سعوديبيديا — الإمام سعود بن عبدالعزيز",
+      "https://saudipedia.com/en/saud-bin-abdulaziz-bin-mohammed-al-saud"
+    ],
+    "abdullah": [
+      "سعوديبيديا — الإمام عبدالله بن سعود",
+      "https://saudipedia.com/en/abdullah-bin-saud-bin-abdulaziz-al-saud"
+    ],
+    "abdullahf": [
+      "سعوديبيديا — عبدالله بن فيصل بن تركي",
+      "https://saudipedia.com/en/abdullah-bin-faisal-bin-turki-al-saud"
+    ],
+    "rulers": [
+      "سعوديبيديا — حكام الدولة السعودية الثانية",
+      "https://saudipedia.com/en/rulers-of-the-second-saudi-state"
+    ],
+    "second": [
+      "سعوديبيديا — الدولة السعودية الثانية",
+      "https://saudipedia.com/en/second-saudi-state"
+    ],
+    "rahman": [
+      "سعوديبيديا — عبدالرحمن بن فيصل بن تركي",
+      "https://saudipedia.com/عبدالرحمن-بن-فيصل-بن-تركي-آل-سعود"
+    ],
+    "mani": [
+      "سعوديبيديا — مانع المريدي",
+      "https://saudipedia.com/en/mani%22-al-muraydi"
+    ],
+    "rashidi": [
+      "Cambridge University Repository — The political system of a North Arabian chiefdom: the Rashidi Amirs of Hail 1836–1921",
+      "https://www.repository.cam.ac.uk/items/bb03221e-1ac3-4716-952f-8fe18c0f8873"
+    ],
+    "sharifs": [
+      "Islam Museum — Banu Qatada, sharifs of Mecca",
+      "https://www.islam.museum/en/polity/banu-qatada-mecca/"
+    ],
+    "medieval": [
+      "New Cambridge History of Islam — Western Arabia and Yemen",
+      "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/western-arabia-and-yemen-fiftheleventh-century-to-the-ottoman-conquest/36AB30CE1310C04DF66C8C66A08BB5FE"
+    ]
+  },
+  "articles": [
+    {
+      "article": {
+        "id": "quraysh_tribe",
+        "title": "قريش",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "قريش جماعة قبلية عربية ارتبطت بمكة والحرم قبل الإسلام، ومنها النبي محمد والخلفاء الراشدون.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "اجتمعت في مكة فروع متعددة تولت وظائف متصلة بالحج والتجارة وإدارة شؤون البلدة. وتذكر السيرة اختلاف التحالفات بين هذه الفروع، فلا تختزل قريش في موقف سياسي واحد."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "نشأت مع الدعوة الإسلامية علاقات جديدة بين الفروع القرشية وسكان الجزيرة والأمصار. وينبغي التمييز بين نسب قريش في كتب الأنساب ومجال إقامتها في زمن محدد."
+          }
+        ],
+        "sources": [
+          "quraysh",
+          "lecker"
+        ],
+        "related": [
+          "banu_hashim",
+          "banu_makhzum",
+          "mecca_before_islam"
+        ],
+        "keywords": "قريش قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "banu_hashim",
+        "title": "بنو هاشم",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "بنو هاشم فرع قرشي ينتسب في الرواية العربية إلى هاشم بن عبد مناف، ومنه الأسرة النبوية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تربط كتب السيرة الفرع بوظائف متصلة بخدمة الحجاج في مكة، وتظهر أخبار أبي طالب دور العلاقات الأسرية في حماية النبي في العهد المكي."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "امتد حضور الهاشميين في التاريخ الإسلامي عبر فروع وأسر متعددة، ومنها العباسيون. ولا يدل الاشتراك في النسب على وحدة المواقف السياسية في كل عصر."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "house"
+        ],
+        "related": [
+          "quraysh_tribe",
+          "abbas_ibn_abd_al_muttalib",
+          "ali_ibn_abi_talib",
+          "mecca_before_islam"
+        ],
+        "keywords": "بنو هاشم قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "banu_umayya",
+        "title": "بنو أمية",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "بنو أمية فرع من قريش ينسب إلى أمية بن عبد شمس، برزت منه شخصيات سياسية في صدر الإسلام.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ينتمي عثمان بن عفان إلى هذا الفرع، وتعود إليه الأسرة التي تولت الحكم الأموي من دمشق منذ سنة 41هـ. وتختلف أدوار أفراد الفرع قبل الإسلام وبعده."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تفرق أفراد الأسرة بين أقاليم مختلفة بعد نهاية الحكم الأموي في المشرق سنة 132هـ، ومنهم من أقام دولة في الأندلس. لا يمثل اسم الأسرة رقعة جغرافية ثابتة."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "umayyad"
+        ],
+        "related": [
+          "quraysh_tribe",
+          "uthman_ibn_affan",
+          "umayyad_early",
+          "mecca_before_islam"
+        ],
+        "keywords": "بنو أمية قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "banu_makhzum",
+        "title": "بنو مخزوم",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "بنو مخزوم أحد الفروع القرشية التي برزت في مجتمع مكة، ومنهم خالد بن الوليد وأم سلمة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "حفظت أخبار السيرة أسماء عدد من الأسر المخزومية ومواقفها المتباينة من الدعوة. وتوضح صلات المصاهرة دور القرابة في المجتمع المكي."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "برز أفراد منهم في الدولة الإسلامية وفي الحركة بين مكة والمدينة والشام. لا ينبغي نقل مواقف شخص واحد إلى الفرع كله."
+          }
+        ],
+        "sources": [
+          "makhzum",
+          "quraysh"
+        ],
+        "related": [
+          "khalid_ibn_al_walid",
+          "umm_salama",
+          "quraysh_tribe",
+          "mecca_before_islam"
+        ],
+        "keywords": "بنو مخزوم قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "banu_zuhra",
+        "title": "بنو زهرة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "بنو زهرة فرع قرشي ينتسب إليه عدد من الشخصيات المرتبطة بأسرة النبي وصدر الإسلام.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تنسب آمنة بنت وهب إلى بني زهرة في كتب السيرة، ومن مشاهيرهم سعد بن أبي وقاص وعبد الرحمن بن عوف."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "توضح تراجم هؤلاء انتقال بعض أفراد الفرع من مكة إلى المدينة والأمصار، وهي شواهد فردية لا خريطة لتحركات الفرع بأكمله."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "quraysh_tribe",
+          "saad_ibn_abi_waqqas",
+          "abd_al_rahman_ibn_awf",
+          "mecca_before_islam"
+        ],
+        "keywords": "بنو زهرة قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "banu_taym",
+        "title": "بنو تيم من قريش",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "بنو تيم بن مرة فرع من قريش ارتبطت به بيوت في مكة، ومنه أبو بكر الصديق.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "توضح أخبار أبي بكر وأسماء وعائشة صلة هذا الفرع بالأحداث المكية والهجرة وتكوين المجتمع المدني."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يجب تمييز بني تيم القرشيين عن الجماعات الأخرى التي تشترك معهم في لفظ تيم، وعدم افتراض وحدة النسب لمجرد تشابه الاسم."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "quraysh_tribe",
+          "abu_bakr_al_siddiq",
+          "asma_bint_abi_bakr",
+          "mecca_before_islam"
+        ],
+        "keywords": "بنو تيم من قريش قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "banu_adi",
+        "title": "بنو عدي من قريش",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "بنو عدي بن كعب فرع من قريش، ومن أشهر المنتسبين إليه عمر بن الخطاب.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر أخبار عمر وأسرته جانبًا من الصلات الاجتماعية بين الفروع القرشية في مكة والمدينة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "لا يدل نسب الخليفة إلى الفرع على أن جميع أفراده شغلوا وظائف سياسية أو اتخذوا مواقف واحدة، كما لا يساوى الفرع بجماعات أخرى تحمل اسم عدي."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "quraysh_tribe",
+          "umar_ibn_al_khattab",
+          "mecca_before_islam"
+        ],
+        "keywords": "بنو عدي من قريش قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "aws_tribe",
+        "title": "الأوس",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "الأوس إحدى الجماعتين العربيتين الكبيرتين اللتين ارتبطتا بيثرب قبل الهجرة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تذكر المصادر علاقات متغيرة بينها وبين الخزرج وجماعات أخرى في الواحة، وتربط بعض أخبارها بوقعة بعاث السابقة للهجرة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "شارك أفراد الأوس في المجتمع الإسلامي المدني وبيعة العقبة. ويجمع اسم الأنصار المسلمين من الأوس والخزرج دون أن يكون مرادفًا لكل سكان يثرب."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "peoples"
+        ],
+        "related": [
+          "khazraj_tribe",
+          "ansar",
+          "yathrib_oasis"
+        ],
+        "keywords": "الأوس قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "khazraj_tribe",
+        "title": "الخزرج",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "الخزرج جماعة قبلية ارتبطت بواحة يثرب قبل الإسلام، ومن فروعها بيوت أنصارية معروفة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر أخبار البيعتين والهجرة دور أفراد من الخزرج في إقامة الصلات بين مكة ويثرب وفي استقبال المهاجرين."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "من مشاهير المنسوبين إليها حسان بن ثابت وزيد بن ثابت. وتتيح تراجمهم قراءة أدوار المجتمع المدني الأدبية والعلمية بعيدًا عن اختزال القبيلة في نزاع سابق."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "peoples"
+        ],
+        "related": [
+          "aws_tribe",
+          "hassan_ibn_thabit",
+          "zayd_ibn_thabit",
+          "yathrib_oasis"
+        ],
+        "keywords": "الخزرج قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "khuzaa_tribe",
+        "title": "خزاعة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "خزاعة جماعة عربية ارتبطت بمكة ومحيطها في الروايات عن تاريخ الحرم قبل الإسلام.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تنسب إليها الروايات مرحلة من تولي شؤون مكة قبل انتقالها إلى قريش، ويحتاج ترتيب تلك الأخبار وتأريخها إلى مقارنة المصادر."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "ترد خزاعة في أخبار صلح الحديبية ونقض الهدنة السابقة لفتح مكة، مما يظهر أثر التحالفات في العلاقات بين الجماعات."
+          }
+        ],
+        "sources": [
+          "quraysh",
+          "genealogy"
+        ],
+        "related": [
+          "quraysh_tribe",
+          "hudaybiyya_treaty",
+          "conquest_mecca",
+          "mecca_before_islam"
+        ],
+        "keywords": "خزاعة قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "kinana_tribe",
+        "title": "كنانة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "كنانة من الجماعات العربية التي ارتبطت بالحجاز وتهامة قبل الإسلام، وترد قريش ضمن نسبها في كتب الأنساب.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تعددت الفروع المنسوبة إلى كنانة، وتظهر أخبارها في سياقات الحرم والأسواق والتحالفات. ولا يفيد الاسم أن كل الفروع أقامت في مكان واحد."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تمثل الأخبار عن كنانة مادة لدراسة صلات الساحل والحجاز قبل الإسلام، مع التفريق بين القرابة التي ترويها المصادر والتحالف السياسي."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "lecker"
+        ],
+        "related": [
+          "quraysh_tribe",
+          "khuzaa_tribe",
+          "mecca_before_islam"
+        ],
+        "keywords": "كنانة قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "hudhayl_tribe",
+        "title": "هذيل",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "هذيل جماعة عربية ارتبطت بمناطق الحجاز القريبة من مكة والطائف، واشتهرت بحضورها في التراث الشعري.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "يضم ديوان الهذليين شعرًا من عصور مختلفة، وتظهر فيه مفردات المواضع والحيوان والجبال والصيد."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تفيد دراسة الشعر واللغة في فهم الحياة المحلية، مع عدم اعتبار كل موضع ورد في القصيدة دليلًا على إقامة جماعية ثابتة."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "mecca_before_islam",
+          "taif_society",
+          "muallaqat_poetry"
+        ],
+        "keywords": "هذيل قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "thaqif_tribe",
+        "title": "ثقيف",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          40.40566,
+          21.21629
+        ],
+        "summary": "ثقيف جماعة عربية ارتبطت بالطائف ومجالها الزراعي قبل الإسلام وفي صدره.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تتصل أخبارها بتاريخ الاستقرار في المرتفعات وبالأسواق والعلاقات مع مكة. وتبرز في المصادر الزراعات والبساتين ضمن تاريخ الطائف."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "ترد ثقيف في أخبار حنين وحصار الطائف والوفود إلى المدينة. وتوضح هذه الوقائع تغير العلاقات السياسية في الحجاز."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "taif_society",
+          "siege_taif",
+          "battle_hunayn"
+        ],
+        "keywords": "ثقيف قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:taif_society"
+    },
+    {
+      "article": {
+        "id": "hawazin_tribe",
+        "title": "هوازن",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          40.40566,
+          21.21629
+        ],
+        "summary": "هوازن اسم لجماعات وفروع قبلية في الجزيرة، يرتبط في الأخبار التاريخية بمناطق الحجاز ونجد.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر في أخبار القبائل قبل الإسلام، وتختلف مجالات تحرك فروعها بحسب موارد المياه والرعي والعلاقات المحلية."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "برز اسم هوازن في أخبار حنين سنة 8هـ، وتلت الواقعة صلات ووفود في العهد النبوي. ولا ينبغي اختزال تاريخها الطويل في تلك الواقعة."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "lecker"
+        ],
+        "related": [
+          "battle_hunayn",
+          "thaqif_tribe",
+          "taif_society"
+        ],
+        "keywords": "هوازن قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:taif_society"
+    },
+    {
+      "article": {
+        "id": "tamim_tribe",
+        "title": "بنو تميم",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "تميم من الجماعات العربية واسعة الفروع التي تذكرها المصادر في نجد وشرق الجزيرة والعراق.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "يرتبط حضور فروع منها بالتنقل والأسواق ومراكز الاستقرار. وظهر عدد من الشعراء المنسوبين إليها في الشعر الأموي، ومنهم جرير والفرزدق."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تختلف مواضع الفروع وعلاقاتها عبر الأزمنة، ولا تسمح الروايات الموروثة برسم حدود جامعة ثابتة للقبيلة قديمًا أو حديثًا."
+          }
+        ],
+        "sources": [
+          "peoples",
+          "iran"
+        ],
+        "related": [
+          "jarir_ibn_atiya",
+          "al_farazdaq",
+          "region_riyadh"
+        ],
+        "keywords": "بنو تميم قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "banu_hanifa",
+        "title": "بنو حنيفة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "بنو حنيفة جماعة تنسب إلى بكر بن وائل في كتب الأنساب وارتبطت ببلدان اليمامة في وسط الجزيرة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "توضح أخبار اليمامة صلة الجماعة بمراكز الاستقرار الزراعي والأودية، ومنها مجال حجر اليمامة ووادي حنيفة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "برزت في أخبار الوفود وحروب الردة، ومن شخصياتها ثمامة بن أثال. ولا يلزم من وقوع نزاع سياسي مشاركة جميع أفراد الجماعة فيه."
+          }
+        ],
+        "sources": [
+          "peoples"
+        ],
+        "related": [
+          "hajr_yamama",
+          "battle_yamama",
+          "thumama_ibn_uthal",
+          "region_riyadh"
+        ],
+        "keywords": "بنو حنيفة قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "abd_al_qays_tribe",
+        "title": "عبد القيس",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "عبد القيس جماعة عربية ارتبطت بإقليم البحرين التاريخي الذي شمل مواضع من شرق الجزيرة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر أخبارها في سياقات الواحات والتجارة الخليجية، وتتصل بالتاريخ الإسلامي المبكر للأحساء والقطيف."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "وردت أخبار وفد عبد القيس إلى النبي، وترتبط جواثا بالذاكرة الإسلامية المبكرة للإقليم. ولا يطابق لفظ البحرين القديم حدود الدولة الحديثة."
+          }
+        ],
+        "sources": [
+          "peoples",
+          "iran"
+        ],
+        "related": [
+          "jawatha_early_islam",
+          "qatif_tarout",
+          "bahrain_historical_region",
+          "region_eastern"
+        ],
+        "keywords": "عبد القيس قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "bakr_ibn_wail",
+        "title": "بكر بن وائل",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "بكر بن وائل اسم جامع لفروع قبلية عربية ارتبطت بأجزاء من شرق الجزيرة والعراق.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تضم الروايات ضمن بكر جماعات متعددة، منها بنو حنيفة وشيبان ويشكر. وترد علاقاتها بالمناذرة وفارس في الأخبار القديمة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تظهر المنافسة مع تغلب في الشعر العربي ومنه معلقة الحارث بن حلزة. وتمثل الأشعار والأخبار وجهات نظر تحتاج إلى مقابلة لا إثبات حدود."
+          }
+        ],
+        "sources": [
+          "peoples",
+          "iran"
+        ],
+        "related": [
+          "taghlib_tribe",
+          "banu_hanifa",
+          "al_harith_ibn_hilliza",
+          "region_eastern"
+        ],
+        "keywords": "بكر بن وائل قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "taghlib_tribe",
+        "title": "تغلب بن وائل",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "تغلب جماعة عربية من الفروع المنسوبة إلى وائل، ارتبط تاريخها ببلاد الرافدين وشمال الجزيرة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "توضح أخبارها صلات الجماعات العربية بمناطق الفرات وبالحيرة، وتعددت المعتقدات والمواقف بين أفرادها عبر الزمن."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "من أشهر شعرائها عمرو بن كلثوم، وتظهر قصيدته العلاقة بين الشعر والخصومات والتحالفات قبل الإسلام."
+          }
+        ],
+        "sources": [
+          "peoples",
+          "iran"
+        ],
+        "related": [
+          "bakr_ibn_wail",
+          "amr_ibn_kulthum",
+          "lakhmid_hira",
+          "region_eastern"
+        ],
+        "keywords": "تغلب بن وائل قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "azd_tribe",
+        "title": "الأزد",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "الأزد اسم جامع لجماعات قبلية عربية تنسبها كتب الأنساب إلى جنوب الجزيرة، وتذكر فروعًا في السراة وعمان وأقاليم أخرى.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تروي المصادر تحركات فروع من الأزد في عصور متعددة، ولا تتفق دائمًا على أزمنة تلك التحركات أو أسبابها."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "ترتبط بعض أخبار الأزد بتاريخ المدينة وشرق الجزيرة، وتتيح دراسة الفروع فصل النسب المروي عن مواقع الإقامة والأحداث المؤرخة."
+          }
+        ],
+        "sources": [
+          "peoples",
+          "genealogy"
+        ],
+        "related": [
+          "aws_tribe",
+          "khazraj_tribe",
+          "abu_hurayra",
+          "region_aseer"
+        ],
+        "keywords": "الأزد قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "tayy_tribe",
+        "title": "طيء",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "طيء جماعة عربية ارتبطت في الأخبار بجبلي أجا وسلمى ومجال شمال نجد.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تذكر كتب الأنساب انتقال فروع منها وتداخل مصالحها مع مجتمعات الشمال، وتظهر أسماء أفرادها في أخبار الكرم والشعر."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "من أشهر شخصيات الذاكرة الأدبية حاتم الطائي. وتحتاج قراءة الأخبار إلى التمييز بين الروايات الأدبية والتاريخ الاجتماعي المؤرخ."
+          }
+        ],
+        "sources": [
+          "peoples",
+          "genealogy"
+        ],
+        "related": [
+          "jabal_aja",
+          "jabal_salma",
+          "hatim_al_tai",
+          "region_hail"
+        ],
+        "keywords": "طيء قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "ghatafan_tribe",
+        "title": "غطفان",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "غطفان اسم قبلي جامع يظهر في الأخبار عن نجد والحجاز، ومن فروعه التي اشتهرت في الشعر عبس وذبيان.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تروي المصادر تنافسًا وتحالفات بين الفروع، ومنها ما ارتبط بأخبار داحس والغبراء. وتظهر في أخبار القرن السابع صلات بالمجتمع المدني."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "لا تتطابق الحدود الإدارية الحالية مع المجالات القبلية القديمة، ويختلف تاريخ كل فرع بحسب الشواهد الخاصة به."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "lecker"
+        ],
+        "related": [
+          "abs_tribe",
+          "dhubyan_tribe",
+          "battle_trench",
+          "region_riyadh"
+        ],
+        "keywords": "غطفان قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "abs_tribe",
+        "title": "عبس",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "summary": "عبس فرع من غطفان في كتب الأنساب، ومن أشهر شعرائها عنترة بن شداد.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر أخبارها في السيرة الأدبية لحرب داحس والغبراء، وتبرز في الشعر مسائل القرابة والفروسية والمكانة الاجتماعية."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "ترتبط بعض المواضع في القصيم بالذاكرة الشعبية لعنترة وقومه، لكن ذلك لا يكفي لتعيين حدود قديمة أو مسار معركة."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "ghatafan_tribe",
+          "antarah_ibn_shaddad",
+          "antarah_landscape",
+          "region_qassim"
+        ],
+        "keywords": "عبس قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_qassim"
+    },
+    {
+      "article": {
+        "id": "dhubyan_tribe",
+        "title": "ذبيان",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ذبيان من الجماعات المنسوبة إلى غطفان، ارتبط اسمها بالشعر والأخبار العربية قبل الإسلام.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تتصل أخبارها بالنزاع مع عبس ومحاولات الصلح بين الجماعات، واشتهر النابغة الذبياني في المديح والاعتذار."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يقدم شعر زهير مادة عن آثار النزاع والصلح، ويظل الشعر تعبيرًا أدبيًا لا سجلًا إداريًا للحدود أو السكان."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "abs_tribe",
+          "al_nabigha_dhubyani",
+          "zuhayr_ibn_abi_sulma",
+          "region_riyadh"
+        ],
+        "keywords": "ذبيان قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "banu_asad_tribe",
+        "title": "بنو أسد",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "بنو أسد بن خزيمة جماعة عربية تظهر في الأخبار والنصوص الأدبية المتعلقة بنجد وشمال الجزيرة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تربط أخبار امرئ القيس بين بني أسد وكندة، وينسب إلى الجماعة شعراء منهم عبيد بن الأبرص."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تذكر مصادر أخرى انتقال بعض فروعها إلى العراق، ويجب فصل تاريخ الفروع في كل إقليم عن النسب العام المروي."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "iran"
+        ],
+        "related": [
+          "ubayd_ibn_al_abras",
+          "imru_al_qays",
+          "kinda_kingdom",
+          "region_riyadh"
+        ],
+        "keywords": "بنو أسد قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "banu_sulaym_tribe",
+        "title": "بنو سليم",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "بنو سليم جماعة عربية ارتبطت أخبارها بالحجاز والمجالات المحيطة به، ومن شعرائها الخنساء.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تتصل تراجم أفرادها بتاريخ الشعر وحركة الجماعات بين الحجاز ونجد، وترد أخبارهم في مصادر صدر الإسلام."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تغيرت مجالات الفروع في العصور التالية، ولا يفيد الاسم المشترك تعيين مكان جميع المنتسبين إلى الجماعة في كل فترة."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "al_khansa",
+          "region_madinah",
+          "yathrib_oasis"
+        ],
+        "keywords": "بنو سليم قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "banu_amir_tribe",
+        "title": "بنو عامر بن صعصعة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "بنو عامر بن صعصعة اسم لجماعات قبلية من هوازن في المرويات النسبية العربية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تنسب المصادر إلى فروعها عددًا من الشعراء، ومنهم لبيد بن ربيعة. وتظهر في الشعر أخبار الرعي والرحلة والعلاقات بين الجماعات."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "ارتبطت بعض روايات الغزل العذري باسم بني عامر في نجد، ويجب تمييز النص الأدبي من السيرة التاريخية المثبتة."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "hawazin_tribe",
+          "labid_ibn_rabia",
+          "qays_ibn_al_mulawwah",
+          "region_riyadh"
+        ],
+        "keywords": "بنو عامر بن صعصعة قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "juhayna_tribe",
+        "title": "جهينة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "جهينة جماعة عربية ترد ضمن قضاعة في كتب الأنساب، ولها حضور في أخبار الحجاز والساحل الغربي.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر في أخبار الطرق المتصلة بيثرب والبحر الأحمر، وهو سياق تتقاطع فيه الحركة التجارية والرعي والاستقرار."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "ترد أسماء أفراد من جهينة في مصادر صدر الإسلام؛ ولا ينبغي تعميم المواقع التي تذكرها الروايات على جميع الفروع."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "region_madinah",
+          "yanbu_nakhl_towns",
+          "yathrib_oasis"
+        ],
+        "keywords": "جهينة قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "qudaa_genealogy",
+        "title": "قضاعة في كتب الأنساب",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "قضاعة اسم جامع لعدد من الجماعات العربية في كتب الأنساب، وقد اختلفت التقاليد في تعيين أصلها.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تدرج الروايات تحت الاسم فروعًا متعددة منها جهينة وكلب، وتصف صلاتها بمناطق من الحجاز والشام."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يمثل الخلاف حول النسب شاهدًا على طبيعة التدوين والتحالفات، ولا يصح حسمه بغير دليل أو تحويله إلى تصنيف جيني معاصر."
+          }
+        ],
+        "sources": [
+          "genealogy",
+          "peoples"
+        ],
+        "related": [
+          "juhayna_tribe",
+          "zayd_ibn_haritha",
+          "yathrib_oasis"
+        ],
+        "keywords": "قضاعة في كتب الأنساب قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "adnan_qahtan_genealogy",
+        "title": "عدنان وقحطان في التراث النسبي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "قبائل وجماعات تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عدنان وقحطان اسمان محوريان في التصنيفات النسبية العربية الموروثة، تتفرع منهما جماعات عديدة في كتب الأنساب.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تختلف الروايات في بعض الأسماء والصلات السابقة للإسلام. وقد خدمت الأنساب في وصف القرابة والتحالف والهوية الاجتماعية عبر الأجيال."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "لا تعادل هذه التصنيفات دراسات الوراثة السكانية الحديثة ولا تثبت نسب كل فرد معاصر. وتحتاج المقارنة مع النقوش إلى مراعاة اختلاف الأزمنة."
+          }
+        ],
+        "sources": [
+          "lecker",
+          "genealogy"
+        ],
+        "related": [
+          "qudaa_genealogy",
+          "azd_tribe",
+          "quraysh_tribe",
+          "region_riyadh"
+        ],
+        "keywords": "عدنان وقحطان في التراث النسبي قبائل وجماعات تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "bahrain_historical_region",
+        "title": "إقليم البحرين التاريخي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "البحرين في كثير من المصادر العربية القديمة اسم إقليمي لجزء من شرق الجزيرة والخليج، وليس حصرًا اسم الجزيرة أو الدولة المعاصرة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ترتبط به مواضع مثل هجر والقطيف وأخبار عبد القيس، وتتغير دلالته الجغرافية بحسب عصر النص."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تقتضي قراءة مصادر التجارة والسياسة فصل الاسم الإقليمي التاريخي عن التقسيم الإداري المعاصر، وعدم إنشاء حدود دقيقة بلا شاهد."
+          }
+        ],
+        "sources": [
+          "peoples"
+        ],
+        "related": [
+          "abd_al_qays_tribe",
+          "ahsa",
+          "qatif_tarout",
+          "region_eastern"
+        ],
+        "keywords": "إقليم البحرين التاريخي أقاليم وأسواق"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "yamama_historical_region",
+        "title": "إقليم اليمامة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "اليمامة اسم إقليمي تاريخي في وسط الجزيرة، ارتبط بالواحات الزراعية وبحجر اليمامة وبلدان الأودية المحيطة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تشير المصادر إلى تجمعات سكانية مختلفة داخل الإقليم، وتوضح الأودية دور الماء والرواسب في الاستقرار والزراعة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "عرف الإقليم تحولات في العهد الإسلامي وما بعده، وتختلف دلالة اليمامة في النصوص عن حدود منطقة الرياض الحالية."
+          }
+        ],
+        "sources": [],
+        "related": [
+          "hajr_yamama",
+          "tarikh_al_yamama",
+          "banu_hanifa",
+          "region_riyadh"
+        ],
+        "keywords": "إقليم اليمامة أقاليم وأسواق"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "majanna_market",
+        "title": "سوق مجنة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "مجنة سوق موسمي قرب مكة في الأخبار عن أسواق العرب قبل الإسلام، ارتبط بموسم الحج.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تذكر المصادر تعاقب الأسواق من عكاظ إلى مجنة ثم ذي المجاز؛ ويعكس ذلك ارتباط التجارة بالتوقيت الديني وحركة المسافرين."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تختلف بعض الأخبار في تحديد أيام السوق وموقعه، لذلك لا تمثل الرواية وحدها حدودًا أثرية أو جدولًا ثابتًا لكل الأعوام."
+          }
+        ],
+        "sources": [
+          "majanna",
+          "okaz"
+        ],
+        "related": [
+          "okaz_market",
+          "dhu_al_majaz_market",
+          "mecca_before_islam"
+        ],
+        "keywords": "سوق مجنة أقاليم وأسواق"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "dhu_al_majaz_market",
+        "title": "سوق ذي المجاز",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "ذو المجاز سوق قديم في المجال القريب من عرفات، تذكره المصادر ضمن الأسواق الموسمية السابقة للحج.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "كانت الأسواق تجمع جماعات من أقاليم مختلفة للتبادل، ويظهر اتصال السوق بحركة الحجاج وطرق مكة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يميز الباحث بين الموضع المعروف في الأخبار وأماكن أخرى تشترك معه في الاسم، ولا يختزل السوق في معلم حديث بعينه."
+          }
+        ],
+        "sources": [
+          "majaz",
+          "okaz"
+        ],
+        "related": [
+          "arafat_plain",
+          "majanna_market",
+          "okaz_market",
+          "mecca_before_islam"
+        ],
+        "keywords": "سوق ذي المجاز أقاليم وأسواق"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "duma_market",
+        "title": "سوق دومة الجندل",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "يرد سوق دومة الجندل ضمن روايات أسواق العرب الموسمية قبل الإسلام، في مجال الواحة الشمالية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "أعطى موقع الواحة بين الحجاز والشام والعراق أهمية للاتصال البري وتبادل السلع. وتذكر بعض روايات الأسواق دومة في بداية تسلسل سنوي."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يفيد تحليل هذه الروايات في دراسة التوقيت والتجارة، لكنه لا يثبت أن جميع الأسواق اتبعت تقويمًا واحدًا ثابتًا."
+          }
+        ],
+        "sources": [
+          "markets"
+        ],
+        "related": [
+          "oasis_duma",
+          "marid_duma_castle"
+        ],
+        "keywords": "سوق دومة الجندل أقاليم وأسواق"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "hajr_yamama_market",
+        "title": "سوق حجر اليمامة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سوق حجر من أسواق اليمامة التي تظهر في الأخبار عن التجارة الموسمية في الجزيرة قبل الإسلام.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ساعدت الزراعة والاستقرار في حجر وما حولها على نشوء مركز للتبادل بين بلدات الإقليم والمسافرين."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "ترد حجر في بعض روايات تسلسل الأسواق السنوي. وينبغي الفصل بين ذكر السوق وتحديد موضع منشآته أو عمرها الأثري."
+          }
+        ],
+        "sources": [
+          "markets"
+        ],
+        "related": [
+          "hajr_yamama",
+          "yamama_historical_region",
+          "region_riyadh"
+        ],
+        "keywords": "سوق حجر اليمامة أقاليم وأسواق"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "nutat_khaybar_market",
+        "title": "سوق نطاة خيبر",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "summary": "نطاة خيبر موضع تذكره بعض روايات أسواق العرب الموسمية قبل الإسلام في مجال واحة خيبر.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "كانت الواحات محطات للتبادل والاستقرار، وارتبطت أهمية خيبر بمواردها الزراعية وموقعها في الحجاز الشمالي."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "اسم نطاة في أخبار الأسواق لا يثبت أن كل منشأة في الواحة أو الموقع الأثري المعروف بالنطاة كانت جزءًا من السوق نفسه."
+          }
+        ],
+        "sources": [
+          "markets"
+        ],
+        "related": [
+          "khaybar_natah",
+          "stones_khaybar"
+        ],
+        "keywords": "سوق نطاة خيبر أقاليم وأسواق"
+      },
+      "anchor": "article:stones_khaybar"
+    },
+    {
+      "article": {
+        "id": "hubasha_market",
+        "title": "سوق حباشة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "summary": "حباشة من الأسواق التي تذكرها مصادر التجارة العربية قبل الإسلام وفي صدره، وترتبط في الروايات بتهامة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر دراسة أسواق تهامة صلة الممرات الساحلية بالمرتفعات وبطرق التجارة بين الحجاز واليمن."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تحتاج المواضع والتواريخ الواردة في الأخبار إلى فحص خاص بالسوق، فلا يُنقل موقع سوق آخر إليه لمجرد التشابه في الوظيفة."
+          }
+        ],
+        "sources": [
+          "marketbook"
+        ],
+        "related": [
+          "okaz_market",
+          "incense_network",
+          "region_aseer"
+        ],
+        "keywords": "سوق حباشة أقاليم وأسواق"
+      },
+      "anchor": "article:region_aseer"
+    },
+    {
+      "article": {
+        "id": "qaisariya_ahsa_market",
+        "title": "سوق القيصرية في الأحساء",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "القيصرية سوق تاريخي في الهفوف بالأحساء، يتكون من شبكة متاجر وممرات ضمن قلب العمران القديم.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر فيه صلة الأسواق بالحرف والتجارة وتوزيع السلع القادمة من الواحة والمجال الخليجي."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يمثل السوق جانبًا من التراث العمراني والاقتصادي، ويجب فصل مراحل بنائه وترميمه عن تاريخ التجارة الطويل في الأحساء."
+          }
+        ],
+        "sources": [
+          "qaisariya",
+          "ahsamarkets"
+        ],
+        "related": [
+          "ahsa",
+          "ibrahim_ahsa_palace",
+          "region_eastern"
+        ],
+        "keywords": "سوق القيصرية في الأحساء أقاليم وأسواق"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "ahsa_thursday_market",
+        "title": "سوق الخميس في الأحساء",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "modern"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "سوق الخميس من الأسواق الدورية بالأحساء، يجتمع فيه باعة منتجات زراعية وحرفية وسلع استهلاكية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تتيح الأسواق الأسبوعية اتصال قرى الواحة بالمدن، وتظهر فيها العلاقة بين مواسم الإنتاج المحلي والتبادل التجاري."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يتغير مكان السوق وتنظيمه وتنوع معروضاته مع الزمن، فلا تساوى صورته الراهنة بكل المراحل التاريخية."
+          }
+        ],
+        "sources": [
+          "ahsamarkets"
+        ],
+        "related": [
+          "qaisariya_ahsa_market",
+          "ahsa",
+          "region_eastern"
+        ],
+        "keywords": "سوق الخميس في الأحساء أقاليم وأسواق"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "riyadh_zal_market",
+        "title": "سوق الزل في الرياض",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "أقاليم وأسواق",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سوق الزل سوق تقليدي في قلب الرياض قرب منطقة قصر الحكم، اشتهر بتجارة السلع التراثية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "توضح مجاورة السوق لمركز الحكم والمسجد والمباني القديمة علاقة النشاط التجاري بالنسيج العمراني للرياض."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يشمل السوق أنشطة متنوعة مثل تجارة السجاد والمقتنيات الشعبية، وتتغير الوظائف مع تحول المركز الحضري عبر الزمن."
+          }
+        ],
+        "sources": [
+          "zal"
+        ],
+        "related": [
+          "qasr_al_hukm",
+          "riyadh",
+          "region_riyadh"
+        ],
+        "keywords": "سوق الزل في الرياض أقاليم وأسواق"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "zabibe_queen",
+        "title": "زبيبة ملكة العرب",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "زبيبة حاكمة عربية ورد اسمها في النصوص الملكية الآشورية خلال القرن الثامن قبل الميلاد.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تذكر النصوص علاقتها بالإمبراطورية الآشورية في عهد تغلث فلاسر الثالث، وتمثل شاهدًا مبكرًا على وجود حاكمات عربيات في الوثائق المكتوبة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "لا تقدم النصوص الآشورية سيرة كاملة لها، كما أن وصفها من منظور البلاط الآشوري لا يحدد حدود سلطتها أو طبيعة جميع مؤسساتها."
+          }
+        ],
+        "sources": [
+          "queens",
+          "assyria"
+        ],
+        "related": [
+          "arabian_queens",
+          "qedar_polity",
+          "oasis_duma"
+        ],
+        "keywords": "زبيبة ملكة العرب شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "samsi_queen",
+        "title": "شمسي ملكة العرب",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "شمسي حاكمة عربية ورد اسمها في الوثائق الآشورية في القرن الثامن قبل الميلاد، وتذكر في سياق قيدار وعلاقاتها بشمال الجزيرة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تروي المصادر الآشورية أخبار الصراع والتفاوض مع السلطة الإمبراطورية، مما يدل على أهمية الجماعات العربية في المجال التجاري والسياسي الجنوبي."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تستمد معرفتنا بها أساسًا من سجلات القوة الخارجية، ولا تثبت تلك السجلات محل إقامتها الدقيق أو تفاصيل نظام الحكم الداخلي."
+          }
+        ],
+        "sources": [
+          "queens",
+          "assyria"
+        ],
+        "related": [
+          "zabibe_queen",
+          "qedar_polity",
+          "neo_assyrian_empire",
+          "oasis_duma"
+        ],
+        "keywords": "شمسي ملكة العرب شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "yatie_queen",
+        "title": "ياتيئة ملكة العرب",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "ياتيئة اسم حاكمة عربية يرد بصيغ نقل مختلفة في الدراسات الحديثة للنصوص الآشورية، وتظهر أخبارها في عهد سنحاريب.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تمثل الإشارات إليها جزءًا من الشواهد على القيادة النسائية وعلاقات الجماعات العربية بالإمبراطورية الآشورية."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تقتصر المادة الباقية على أخبار من جانب البلاط الآشوري؛ فلا تُستكمل تفاصيل حياتها بتخمينات عن النسب أو تواريخ الميلاد والوفاة."
+          }
+        ],
+        "sources": [
+          "queens",
+          "assyria"
+        ],
+        "related": [
+          "arabian_queens",
+          "samsi_queen",
+          "oasis_duma"
+        ],
+        "keywords": "ياتيئة ملكة العرب شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "teelhunu_queen",
+        "title": "تئلهونو ملكة العرب",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "تئلهونو، وتكتب بصيغ عربية متعددة، حاكمة عربية تظهر في نصوص آشورية من مطلع القرن السابع قبل الميلاد.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تساعد أخبارها على فهم تعدد مراكز القيادة في شمال الجزيرة وعلاقاتها السياسية بالقوى المحيطة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تحتاج قراءة اسمها وعلاقتها بالحاكمات الأخريات إلى الدراسات النقشية؛ ولا يُفترض أن كل الأسماء المتقاربة تشير إلى شخصية واحدة."
+          }
+        ],
+        "sources": [
+          "queens",
+          "assyria"
+        ],
+        "related": [
+          "arabian_queens",
+          "yatie_queen",
+          "oasis_duma"
+        ],
+        "keywords": "تئلهونو ملكة العرب شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "tabua_queen",
+        "title": "تابوعة ملكة العرب",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.867439,
+          29.811439
+        ],
+        "summary": "تابوعة حاكمة عربية يرد ذكرها في الوثائق الآشورية خلال القرن السابع قبل الميلاد.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر أخبارها ضمن العلاقات التي أقامتها آشور مع الجماعات العربية ومراكز الحكم التابعة لها أو المتصلة بها."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يختلف معنى وصف الحاكمة في النص الملكي عن تحديد صلاحياتها من مصادر محلية. وتبقى سيرتها الشخصية محدودة الشواهد."
+          }
+        ],
+        "sources": [
+          "queens",
+          "assyria"
+        ],
+        "related": [
+          "arabian_queens",
+          "teelhunu_queen",
+          "oasis_duma"
+        ],
+        "keywords": "تابوعة ملكة العرب شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:oasis_duma"
+    },
+    {
+      "article": {
+        "id": "aretas_iv",
+        "title": "الحارث الرابع النبطي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.94,
+          26.8613
+        ],
+        "summary": "الحارث الرابع أحد أشهر ملوك الأنباط، حكم من نحو 9 أو 8 قبل الميلاد إلى 39 أو 40 ميلاديًا.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "شهد عهده نشاطًا عمرانيًا وتجاريًا في المملكة النبطية التي اتخذت البتراء مركزًا لها وامتدت صلاتها إلى الحجر شمال غرب الجزيرة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تساعد النقوش والمسكوكة المؤرخة بسنوات الحكم على ترتيب الشواهد، دون أن تعني نسبة كل مبنى نبطي إلى الحارث الرابع."
+          }
+        ],
+        "sources": [
+          "nab"
+        ],
+        "related": [
+          "nabataean_kingdom",
+          "hegra",
+          "nabataean_coinage"
+        ],
+        "keywords": "الحارث الرابع النبطي شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:hegra"
+    },
+    {
+      "article": {
+        "id": "malichus_ii",
+        "title": "مالك الثاني النبطي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.94,
+          26.8613
+        ],
+        "summary": "مالك الثاني ملك نبطي خلف الحارث الرابع وحكم خلال القسم الأوسط من القرن الأول الميلادي، نحو 40–70م.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "توفر النقود المنقوشة باسمه شاهدًا على استمرار المؤسسات الملكية والتأريخ بسنوات الحكم، وتساعد المقارنة بينها في ترتيب الإصدارات."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تتصل دراسة عهده بمملكة البتراء والحجر، ولا يكفي تداول قطعة نقدية لتحديد موضع إقامة الملك أو سيطرته المباشرة."
+          }
+        ],
+        "sources": [
+          "nab",
+          "coins"
+        ],
+        "related": [
+          "aretas_iv",
+          "rabbel_ii",
+          "nabataean_coinage",
+          "hegra"
+        ],
+        "keywords": "مالك الثاني النبطي شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:hegra"
+    },
+    {
+      "article": {
+        "id": "rabbel_ii",
+        "title": "رب إيل الثاني النبطي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          37.94,
+          26.8613
+        ],
+        "summary": "رب إيل الثاني آخر ملوك الأنباط المعروفين قبل تحويل المملكة إلى ولاية عربية رومانية سنة 106م، بدأ حكمه نحو 70 أو 71م.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تمثل نقوده ونقوش سنوات الحكم مادة لتتبع الفترة الأخيرة للمملكة، التي حافظت خلالها على مؤسسات ملكية خاصة بها."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "أعقب نهاية عهده انتقال السلطة إلى روما، لكن استمرار العمران والنقوش والتبادل في المواقع النبطية موضوع مستقل عن تاريخ نهاية الملكية."
+          }
+        ],
+        "sources": [
+          "nab"
+        ],
+        "related": [
+          "malichus_ii",
+          "nabataean_kingdom",
+          "bosra_city",
+          "hegra"
+        ],
+        "keywords": "رب إيل الثاني النبطي شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:hegra"
+    },
+    {
+      "article": {
+        "id": "qusai_ibn_kilab",
+        "title": "قصي بن كلاب",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "قصي بن كلاب شخصية محورية في الروايات العربية عن تاريخ قريش ومكة قبل الإسلام.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تنسب إليه الأخبار جمع فروع من قريش في مكة وتنظيم وظائف متصلة بالحرم وإدارة شؤون البلدة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تعتمد تفاصيل سيرته على الروايات النسبية والتاريخية اللاحقة، وتحتاج التواريخ المنسوبة إليه إلى التمييز بين التقدير والشاهد المؤرخ."
+          }
+        ],
+        "sources": [
+          "quraysh"
+        ],
+        "related": [
+          "quraysh_tribe",
+          "khuzaa_tribe",
+          "mecca_before_islam"
+        ],
+        "keywords": "قصي بن كلاب شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "hashim_ibn_abd_manaf",
+        "title": "هاشم بن عبد مناف",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "هاشم بن عبد مناف من الشخصيات التي تنسب إليها فروع قرشية، وهو جد النبي محمد في كتب النسب.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تربط الروايات به أعمالًا تتعلق بإطعام الحجاج والتجارة والصلات مع خارج مكة، وتعكس هذه الأخبار مكانة خدمة الحرم."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "لا تقدم المرويات تاريخًا قطعيًا لكل رحلة أو اتفاق تجاري، ويختلف تاريخ الأسرة عن تاريخ المؤسسات المكية الأوسع."
+          }
+        ],
+        "sources": [
+          "house",
+          "genealogy"
+        ],
+        "related": [
+          "banu_hashim",
+          "quraysh_tribe",
+          "mecca_before_islam"
+        ],
+        "keywords": "هاشم بن عبد مناف شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "abd_al_muttalib",
+        "title": "عبد المطلب بن هاشم",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "عبد المطلب بن هاشم جد النبي محمد، ومن شخصيات مكة في الروايات السابقة للبعثة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ترتبط أخباره ببئر زمزم وبخدمة الحجاج وبالأسرة الهاشمية، ويظهر دوره في الروايات عن رعاية النبي في طفولته."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تتفاوت الأخبار في تفاصيل حياته وتواريخها. وتمثل شخصيته مدخلًا لفهم صلات القرابة والوجاهة في المجتمع المكي."
+          }
+        ],
+        "sources": [
+          "house"
+        ],
+        "related": [
+          "banu_hashim",
+          "hashim_ibn_abd_manaf",
+          "abu_talib",
+          "mecca_before_islam"
+        ],
+        "keywords": "عبد المطلب بن هاشم شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "abu_talib",
+        "title": "أبو طالب بن عبد المطلب",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "أبو طالب عم النبي محمد ووالد علي بن أبي طالب، ارتبطت سيرته بأخبار حماية النبي في مكة قبل الهجرة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر روايات السيرة دوره في العلاقات بين بني هاشم وفروع قريش الأخرى زمن الدعوة المبكرة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تختلف التقاليد الإسلامية في مسألة إيمانه، ويعرض ذلك بوصفه خلافًا في الرواية والتفسير الديني لا حكمًا على الجماعات المعاصرة."
+          }
+        ],
+        "sources": [
+          "house"
+        ],
+        "related": [
+          "abd_al_muttalib",
+          "ali_ibn_abi_talib",
+          "year_of_sorrow",
+          "mecca_before_islam"
+        ],
+        "keywords": "أبو طالب بن عبد المطلب شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "thumama_ibn_uthal",
+        "title": "ثمامة بن أثال",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ثمامة بن أثال الحنفي شخصية من اليمامة في صدر الإسلام وردت في أخبار العهد النبوي.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تربط الروايات إسلامه بقدومه إلى المدينة ثم عودته إلى اليمامة، وبالعلاقة الاقتصادية بين اليمامة ومكة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تقدم أخباره مثالًا على صلات الزعامة المحلية والاقتصاد بالدعوة، مع اختلاف تفاصيل المرويات وتجنب تعميم مواقفه على بني حنيفة."
+          }
+        ],
+        "sources": [
+          "quraysh"
+        ],
+        "related": [
+          "banu_hanifa",
+          "yamama_historical_region",
+          "region_riyadh"
+        ],
+        "keywords": "ثمامة بن أثال شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "hatim_al_tai",
+        "title": "حاتم الطائي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شعراء",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "حاتم الطائي شاعر من طيء ارتبط اسمه بالكرم في الأدب العربي، عاش قبل الإسلام.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تضم الأخبار المنسوبة إليه حكايات عن الضيافة وإغاثة المحتاجين، وتعكس القيمة الاجتماعية للكرم في البيئة الصحراوية."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "توسعت سيرته في الرواية الأدبية، ولا تتساوى أخبارها من حيث الثبوت التاريخي. وهو مرتبط بذاكرة جبلي حائل وليس كل موضع ينسب إليه مؤرخًا."
+          }
+        ],
+        "sources": [
+          "genealogy"
+        ],
+        "related": [
+          "tayy_tribe",
+          "jabal_aja",
+          "region_hail"
+        ],
+        "keywords": "حاتم الطائي شاعر كرم طيء"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "al_mundhir_iii",
+        "title": "المنذر الثالث بن ماء السماء",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "المنذر الثالث من ملوك الحيرة في القرن السادس الميلادي، ارتبط عهده بالعلاقات بين الدولة الساسانية والجماعات العربية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر أخبار المناذرة صلتهم بالبلاط الساساني وتنافسهم مع حلفاء بيزنطة من العرب، وكانت الحيرة مركزًا للاتصال بالشمال والشرق."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يحتاج ترتيب الحوادث وتعيين مجالات النفوذ إلى الجمع بين النصوص العربية والمصادر المجاورة، وعدم مساواة نفوذ الملك بحدود ثابتة."
+          }
+        ],
+        "sources": [
+          "lakhmid",
+          "fisher"
+        ],
+        "related": [
+          "lakhmid_hira",
+          "ghassanid_jafnid",
+          "region_eastern"
+        ],
+        "keywords": "المنذر الثالث بن ماء السماء شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "amr_ibn_hind",
+        "title": "عمرو بن هند",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "summary": "عمرو بن هند ملك من المناذرة في القرن السادس الميلادي ارتبط اسمه ببلاط الحيرة وشعراء الجاهلية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "حفظت كتب الأدب أخبارًا عن صلته بشعراء منهم طرفة وعمرو بن كلثوم والحارث بن حلزة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تختلف القصص المنسوبة إلى البلاط في تفاصيلها، ويجب تمييز ما تقدمه عن ثقافة المديح والهجاء مما تثبته الوثائق التاريخية."
+          }
+        ],
+        "sources": [
+          "lakhmid"
+        ],
+        "related": [
+          "lakhmid_hira",
+          "tarafa_ibn_al_abd",
+          "amr_ibn_kulthum",
+          "region_eastern"
+        ],
+        "keywords": "عمرو بن هند شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_eastern"
+    },
+    {
+      "article": {
+        "id": "al_harith_ibn_jabala",
+        "title": "الحارث بن جبلة الغساني",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "ancient"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "الحارث بن جبلة قائد وملك عربي من الجفنيين في القرن السادس الميلادي، ارتبط بتحالفات الإمبراطورية البيزنطية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تظهر سيرته أثر العلاقات بين القوى الإمبراطورية والجماعات العربية في بلاد الشام والجزيرة، ولا تختزل سلطة الجفنيين في دور عسكري فقط."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تعتمد دراسة حكمه على مصادر متعددة بلغات مختلفة، وتحتاج الأسماء والألقاب إلى مقابلة قبل تحديد نطاق السلطة."
+          }
+        ],
+        "sources": [
+          "fisher"
+        ],
+        "related": [
+          "ghassanid_jafnid",
+          "al_mundhir_iii",
+          "yathrib_oasis"
+        ],
+        "keywords": "الحارث بن جبلة الغساني شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "abdulaziz_bin_muhammad_imam",
+        "title": "الإمام عبدالعزيز بن محمد بن سعود",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ثاني أئمة الدولة السعودية الأولى، تولى الحكم بعد والده الإمام محمد بن سعود سنة 1765م، وانتهى عهده سنة 1803م.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ارتبط عهده بتوسع سلطة الدولة من الدرعية وعلاقاتها ببلدات نجد وأقاليم الجزيرة، وتنامت الوظائف السياسية والإدارية للعاصمة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تتيح الحوليات المحلية دراسة تغير نطاق الدولة خلال عهده، وينبغي تمييزه عن الملك عبدالعزيز مؤسس المملكة في القرن العشرين."
+          }
+        ],
+        "sources": [
+          "aziz",
+          "first"
+        ],
+        "related": [
+          "muhammad_bin_saud",
+          "saud_bin_abdulaziz_imam",
+          "first_saudi_state",
+          "region_riyadh"
+        ],
+        "keywords": "الإمام عبدالعزيز بن محمد بن سعود شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "saud_bin_abdulaziz_imam",
+        "title": "الإمام سعود بن عبدالعزيز بن محمد",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "ثالث أئمة الدولة السعودية الأولى، حكم بين عامي 1803 و1814م، وهو ابن الإمام عبدالعزيز بن محمد.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "شهدت الدولة في عهده امتدادًا واسعًا في الجزيرة العربية، واتصلت إدارة الأقاليم بمراكزها المحلية وبالدرعية."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تزامن عهده مع تحولات إقليمية ومواجهات مع الدولة العثمانية. ولا يطابق شخصه الملك سعود بن عبدالعزيز الذي حكم المملكة لاحقًا."
+          }
+        ],
+        "sources": [
+          "saud",
+          "first"
+        ],
+        "related": [
+          "abdulaziz_bin_muhammad_imam",
+          "abdullah_bin_saud_imam",
+          "first_saudi_state",
+          "region_riyadh"
+        ],
+        "keywords": "الإمام سعود بن عبدالعزيز بن محمد شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "abdullah_bin_saud_imam",
+        "title": "الإمام عبدالله بن سعود",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "رابع أئمة الدولة السعودية الأولى وآخرهم، تولى الحكم سنة 1814م حتى سقوط الدرعية سنة 1818م.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ارتبط عهده بالمواجهة مع حملات الدولة العثمانية القادمة من مصر وتغير أوضاع مناطق الجزيرة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "أنهت أحداث الدرعية المرحلة الأولى من الدولة. ويمثل تاريخ الإمام موضوعًا مستقلًا عن تاريخ الحصار وتخطيط حي الطريف وما أعقبه من عودة الحكم السعودي."
+          }
+        ],
+        "sources": [
+          "abdullah",
+          "first"
+        ],
+        "related": [
+          "saud_bin_abdulaziz_imam",
+          "diriyah_1818",
+          "region_riyadh"
+        ],
+        "keywords": "الإمام عبدالله بن سعود شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "abdullah_bin_faisal_imam",
+        "title": "الإمام عبدالله بن فيصل بن تركي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "عبدالله بن فيصل بن تركي أحد حكام الدولة السعودية الثانية، تولى الحكم بعد وفاة والده الإمام فيصل سنة 1865م.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تميزت المرحلة بتغيرات في السلطة في نجد وبتنافس داخل الأسرة الحاكمة، واتصلت أوضاع الرياض بعلاقات حائل والأحساء."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تحتاج قراءة مدد الحكم إلى التمييز بين فترات السيطرة الفعلية والانقطاعات السياسية، ولا تختزل الدولة الثانية في حكم متصل لشخص واحد."
+          }
+        ],
+        "sources": [
+          "abdullahf",
+          "rulers"
+        ],
+        "related": [
+          "faisal_bin_turki",
+          "saud_bin_faisal",
+          "second_saudi_state",
+          "region_riyadh"
+        ],
+        "keywords": "الإمام عبدالله بن فيصل بن تركي شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "saud_bin_faisal",
+        "title": "سعود بن فيصل بن تركي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "سعود بن فيصل بن تركي من أبناء الإمام فيصل، وبرز في الصراع على الحكم في نجد بعد وفاة والده.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تداخلت في تلك المرحلة العلاقات الأسرية وتحالفات مراكز محلية وقوى إقليمية، وتبدلت السيطرة على الرياض ومناطق أخرى."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "توضح دراسة عهده تعدد مراكز القرار أثناء الدولة السعودية الثانية، مع ضرورة فصل أخبار كل فترة عن التسلسل السياسي العام."
+          }
+        ],
+        "sources": [
+          "second"
+        ],
+        "related": [
+          "abdullah_bin_faisal_imam",
+          "faisal_bin_turki",
+          "region_riyadh"
+        ],
+        "keywords": "سعود بن فيصل بن تركي شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "abdulrahman_bin_faisal_imam",
+        "title": "الإمام عبدالرحمن بن فيصل",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "آخر حكام الدولة السعودية الثانية، ولد سنة 1851م وتوفي سنة 1928م، وهو والد الملك عبدالعزيز.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "شهد نهاية الدولة الثانية سنة 1891م وانتقال أسرته خارج الرياض ثم عودتها في مرحلة استعادة المدينة."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تربط سيرته بين مرحلتين من تاريخ الحكم السعودي، وتظهر استمرار الصلات الأسرية والسياسية بعد التغير في مركز السلطة."
+          }
+        ],
+        "sources": [
+          "rahman",
+          "rulers"
+        ],
+        "related": [
+          "second_saudi_state",
+          "king_abdulaziz",
+          "abdullah_bin_faisal_imam",
+          "region_riyadh"
+        ],
+        "keywords": "الإمام عبدالرحمن بن فيصل شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "mani_al_muraydi",
+        "title": "مانع المريدي",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "summary": "مانع بن ربيعة المريدي شخصية تاريخية ترتبط بتأسيس الدرعية في وادي حنيفة سنة 1446م في المصادر السعودية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تذكر الأخبار انتقاله من شرق الجزيرة إلى اليمامة واستقراره في المواضع التي نمت منها الدرعية، وتساعد دراسة الوادي على فهم طبيعة الاستقرار."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "يمثل تأسيس البلدة مرحلة سابقة لقيام الدولة السعودية الأولى سنة 1727م، ولا ينبغي الخلط بين تاريخ المدينة وتاريخ تأسيس الدولة."
+          }
+        ],
+        "sources": [
+          "mani"
+        ],
+        "related": [
+          "diriyah_origins",
+          "diriyah",
+          "muhammad_bin_saud",
+          "region_riyadh"
+        ],
+        "keywords": "مانع المريدي شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_riyadh"
+    },
+    {
+      "article": {
+        "id": "abdullah_bin_rashid",
+        "title": "عبدالله بن علي الرشيد",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "عبدالله بن علي الرشيد من مؤسسي إمارة آل رشيد في حائل في القرن التاسع عشر الميلادي.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ارتبط قيام الإمارة بتغير العلاقات السياسية في شمال نجد وبموقع حائل على طرق التجارة والتنقل."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تساعد دراسة بداية الإمارة في فهم صلة الحكم المحلي بالمراكز النجدية الأخرى، دون إسقاط نظام إداري حديث على مؤسسات تلك الفترة."
+          }
+        ],
+        "sources": [
+          "rashidi"
+        ],
+        "related": [
+          "hail_rashidi",
+          "barzan_hail_palace",
+          "region_hail"
+        ],
+        "keywords": "عبدالله بن علي الرشيد شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "muhammad_bin_rashid",
+        "title": "محمد بن عبدالله الرشيد",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "states"
+        ],
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "summary": "محمد بن عبدالله الرشيد أمير حائل في أواخر القرن التاسع عشر، تولى الحكم من 1873 إلى 1897م.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "شهد عهده اتساع نفوذ إمارة حائل وتغير علاقاتها بالرياض وبلدات نجد، ومن أبرز محطات المرحلة نهاية الدولة السعودية الثانية."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "توضح سيرته تفاوت القوة بين المراكز السياسية في شمال الجزيرة ووسطها، وتحتاج حدود النفوذ في كل سنة إلى مصادر مستقلة."
+          }
+        ],
+        "sources": [
+          "rashidi"
+        ],
+        "related": [
+          "abdullah_bin_rashid",
+          "hail_rashidi",
+          "abdulrahman_bin_faisal_imam",
+          "region_hail"
+        ],
+        "keywords": "محمد بن عبدالله الرشيد شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:region_hail"
+    },
+    {
+      "article": {
+        "id": "muawiya_ibn_abi_sufyan",
+        "title": "معاوية بن أبي سفيان",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "معاوية بن أبي سفيان الأموي القرشي صحابي ووالي الشام في العهد الراشدي، ثم أول خلفاء الدولة الأموية منذ سنة 41هـ.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ارتبطت سيرته بصراع الخلافة بعد مقتل عثمان ثم بالتسوية مع الحسن بن علي، واتخذ دمشق مركزًا للحكم."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تباينت التقاليد التاريخية والمذهبية في تقييمه، ويجب فصل وصف الوقائع والمؤسسات عن تبني موقف مذهبي بعينه."
+          }
+        ],
+        "sources": [
+          "umayyad"
+        ],
+        "related": [
+          "banu_umayya",
+          "year_of_unity",
+          "battle_siffin",
+          "mecca_before_islam"
+        ],
+        "keywords": "معاوية بن أبي سفيان شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "abd_al_malik_ibn_marwan",
+        "title": "عبد الملك بن مروان",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "عبد الملك بن مروان خليفة أموي حكم من 65 إلى 86هـ/685–705م، وارتبط عهده بإعادة توحيد مراكز الحكم بعد الفتنة الثانية.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "شهد عهده نهاية حكم عبد الله بن الزبير في مكة وإصلاحات في الإدارة والعملة، واتصلت الحجاز بمركز الحكم في دمشق."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تساعد النقود والوثائق والنقوش في دراسة التحولات المؤسسية، ويجب التمييز بين زمن الخليفة وتاريخ كل إجراء أو منشأة."
+          }
+        ],
+        "sources": [
+          "umayyad"
+        ],
+        "related": [
+          "second_fitna",
+          "abdullah_ibn_al_zubayr",
+          "umayyad_early",
+          "mecca_before_islam"
+        ],
+        "keywords": "عبد الملك بن مروان شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "al_walid_ibn_abd_al_malik",
+        "title": "الوليد بن عبد الملك",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "الوليد بن عبد الملك خليفة أموي حكم بين عامي 86 و96هـ/705–715م، واشتهر عهده باتساع العمران والمنشآت العامة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "ارتبط عهده بأعمال توسعة المسجد النبوي في المدينة وبإنشاء أو تجديد منشآت في أقاليم أخرى."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تتطلب دراسة العمارة الأموية التفريق بين أوامر البناء ومراحل التنفيذ والترميمات اللاحقة. ولا تمثل الهيئة الحالية للمسجد البناء الأموي كله."
+          }
+        ],
+        "sources": [
+          "umayyad"
+        ],
+        "related": [
+          "abd_al_malik_ibn_marwan",
+          "prophets_mosque_origin",
+          "yathrib_oasis"
+        ],
+        "keywords": "الوليد بن عبد الملك شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "umar_ibn_abd_al_aziz",
+        "title": "عمر بن عبد العزيز",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "summary": "عمر بن عبد العزيز خليفة أموي تولى الحكم بين 99 و101هـ/717–720م، وسبق له العمل واليًا على المدينة.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "اتصلت سيرته ببيئة العلم في الحجاز وبقضايا الإدارة والعدل والمال العام، وتحفظ المصادر أخبار مراسلات وقرارات تنسب إليه."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تعددت صور عهده في كتب التراجم والتاريخ، ويجب فصل المواعظ المنقولة عن الوقائع والسياسات المؤيدة بشواهد."
+          }
+        ],
+        "sources": [
+          "umayyad"
+        ],
+        "related": [
+          "al_walid_ibn_abd_al_malik",
+          "umayyad_early",
+          "yathrib_oasis"
+        ],
+        "keywords": "عمر بن عبد العزيز شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:yathrib_oasis"
+    },
+    {
+      "article": {
+        "id": "qatada_ibn_idris",
+        "title": "قتادة بن إدريس",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "شخصيات سياسية تاريخية",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "قتادة بن إدريس من أشراف مكة، ارتبط اسمه بنشأة حكم بني قتادة في مكة في مطلع القرن السابع الهجري.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "توضح بدايات الإمارة صلة المكانة النسبية بالسلطة المحلية والحرم، وعلاقاتها بالقوى السياسية المحيطة بالحجاز."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "امتد تاريخ الأسرة قرونًا وتبدلت خلالها علاقاتها بالخلافات والدول الإقليمية، فلا يختزل تاريخ الإمارة في حكم المؤسس."
+          }
+        ],
+        "sources": [
+          "sharifs",
+          "medieval"
+        ],
+        "related": [
+          "meccan_sharifate",
+          "sharifate_banu_qatada",
+          "mecca_before_islam"
+        ],
+        "keywords": "قتادة بن إدريس شخصيات سياسية تاريخية"
+      },
+      "anchor": "article:mecca_before_islam"
+    },
+    {
+      "article": {
+        "id": "sharifate_banu_qatada",
+        "title": "بنو قتادة وإمارة مكة",
+        "subtitle": "السياق التاريخي والصلات المعرفية",
+        "category": "دول وأسر حاكمة",
+        "art": "globe",
+        "eras": [
+          "islamic"
+        ],
+        "location": [
+          39.83612,
+          21.39132
+        ],
+        "summary": "بنو قتادة أسرة من أشراف مكة تولت فروع منها الإمارة في الحجاز عبر مراحل طويلة بعد قتادة بن إدريس.",
+        "sections": [
+          {
+            "title": "السياق التاريخي",
+            "text": "تداخلت سلطة الأمراء المحليين مع رعاية الحرمين وعلاقات الحج والدول الإقليمية، واختلف نطاق نفوذهم من عصر إلى آخر."
+          },
+          {
+            "title": "الأثر والصلات",
+            "text": "تمثل الأسرة موضوعًا سلاليًا محددًا داخل تاريخ إمارة مكة الأوسع، ويحتاج ترتيب الحكام والفروع إلى ضبط مستقل للتواريخ."
+          }
+        ],
+        "sources": [
+          "sharifs",
+          "medieval"
+        ],
+        "related": [
+          "qatada_ibn_idris",
+          "meccan_sharifate",
+          "mecca_before_islam"
+        ],
+        "keywords": "بنو قتادة وإمارة مكة دول وأسر حاكمة"
+      },
+      "anchor": "article:mecca_before_islam"
+    }
+  ]
+}

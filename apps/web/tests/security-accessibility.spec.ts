@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
 test('preview security headers and local map assets under CSP',async({page})=>{
  await page.addInitScript(()=>{(window as any).__satacCsp=[];document.addEventListener('securitypolicyviolation',e=>(window as any).__satacCsp.push(e.violatedDirective+': '+e.blockedURI));});
- const response=await page.goto('/');
+ const response=await page.goto('/?view=gis');
  const headers=response!.headers();
  expect(headers['content-security-policy']).toContain("frame-ancestors 'none'");
  expect(headers['content-security-policy']).toContain("worker-src 'self' blob:");
@@ -14,7 +14,7 @@ test('preview security headers and local map assets under CSP',async({page})=>{
  expect(await page.evaluate(()=>(window as any).__satacCsp)).toEqual([]);
 });
 test('keyboard skip link, panel focus and Escape restoration',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.keyboard.press('Tab');
  const skip=page.getByRole('link',{name:'انتقل إلى البحث'});

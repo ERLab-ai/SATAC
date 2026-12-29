@@ -1,0 +1,64 @@
+{
+  "format": "satac-sheybarah-witnesses-v1",
+  "checked": "2026-12-10",
+  "article": "sheybarah_stromatolites",
+  "sources": {
+    "study": {
+      "title": "Vahrenkamp et al. (2024) — Discovery of modern living intertidal stromatolites on Sheybarah Island, Red Sea, Saudi Arabia",
+      "url": "https://doi.org/10.1130/G51793.1",
+      "doi": "10.1130/G51793.1",
+      "published": "Geology 52, 347–351 (2024)",
+      "access": "Publisher indexed excerpt; author-uploaded article HTML text on ResearchGate read (abstract and Methods); direct publisher opening failed; figures, supplement and raw data not reviewed",
+      "status": "journal_article"
+    },
+    "comment": {
+      "title": "Landing and Bowser (2025) — Forum Comment: Discovery of modern living intertidal stromatolites on Sheybarah Island, Red Sea, Saudi Arabia",
+      "url": "https://www.researchgate.net/publication/388425782_Forum_Comment_Discovery_of_modern_living_intertidal_stromatolites_on_Sheybarah_Island_Red_Sea_Saudi_Arabia",
+      "doi_reported": "10.1130/G53133C.1",
+      "published": "Author upload 2025-01-28",
+      "access": "Author-uploaded forum comment HTML full text on ResearchGate; listed as preprint; DOI redirect inaccessible; final journal status and reply not verified",
+      "status": "author_uploaded_comment_publication_unverified"
+    },
+    "precedent": {
+      "title": "Paul et al. (2021) — Erosion-initiated stromatolite and thrombolite formation in a present-day coastal sabkha setting",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/sed.12783",
+      "doi": "10.1111/sed.12783",
+      "published": "Online 2020-07-21; Sedimentology 68, 382–401 (2021)",
+      "access": "Publisher indexed abstract and Newcastle University repository bibliographic description; not full paper",
+      "status": "journal_article"
+    }
+  },
+  "entities": [
+    {
+      "key": "sheybarah-vahrenkamp-2024-field-observation",
+      "kind": "Concept",
+      "section": "السياق",
+      "source": "study",
+      "scope": "reported_observation",
+      "locator": "Abstract; Methods, first scouting field visit January 2021",
+      "name": "رصد البنيات الميكروبية في شيبارة بحسب دراسة 2024",
+      "note": "أوردت الدراسة الميدانية ثلاثة أشكال نمو تتباين مع العمق في نطاق المد والجزر وتحت المد الضحل، وذكرت زيارة استطلاعية في يناير 2021. هذه خلاصة الرصد كما نشره الباحثون، لا تحقق مستقل من العينات. تاريخ الزيارة ليس تاريخ نشأة البنيات أو مدة استمرارها. لم تُراجع الصور أو العينات الخام، ولم تُسند إحداثيات أو نطاق موئل."
+    },
+    {
+      "key": "sheybarah-landing-bowser-2025-fabric-comment",
+      "kind": "Concept",
+      "section": "البنية",
+      "source": "comment",
+      "scope": "attributed_interpretation",
+      "locator": "Forum Comment, author-uploaded text; discussion of clotted fabric and microbial consortium",
+      "name": "اعتراض Landing وBowser على تصنيف بنيات شيبارة (2025)",
+      "note": "في تعليق متاح بنسخة رفعها المؤلف، اقترح الباحثان وصفًا يجمع الثرومبوليت والستروماتوليت بسبب النسيج المتكتل وضعف التطبق. وطرحا احتمال دور المنخربات غير المثبت في عينات شيبارة. هذا تفسير واعتراض منسوب إليهما، لا إثبات لوجود المنخربات ولا نفي للرصد الميداني الأصلي. لم يُتحقق من النشر النهائي للتعليق أو رد المؤلفين أو الصور المشار إليها."
+    },
+    {
+      "key": "sheybarah-paul-2021-regional-precedent",
+      "kind": "Concept",
+      "section": "الدلالة",
+      "source": "precedent",
+      "scope": "regional_precedent",
+      "locator": "Abstract; modern intertidal pools and microbialites of Abu Dhabi coastal sabkha",
+      "name": "سابقة دراسة البنيات الميكروبية في سبخة أبوظبي (2021)",
+      "note": "تصف دراسة Paul وزملائه المنشورة إلكترونيًا في 2020 وفي مجلد 2021 بنيات ستروماتوليت وثرومبوليت في أحواض مدية بسبخة أبوظبي. استشهد بها التعليق المرفوع عام 2025 للاعتراض على دعوى الأسبقية الإقليمية في دراسة شيبارة. تمثل سابقة منشورة في بيئة مختلفة، لا إثبات تطابق البيئتين أو حسم أسبقية الاكتشاف في البحر المفتوح. لا يُنقل موضعها إلى شيبارة ولا تُستنتج علاقة سببية."
+    }
+  ],
+  "publication_decision": null
+}

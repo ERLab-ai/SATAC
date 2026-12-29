@@ -1,0 +1,75 @@
+{
+  "version": "satac-domestic-discovery-v1",
+  "batch_id": "h3-20261215-dadan-palm-01",
+  "baseline_commit": "c752d674e2df6542cdb8c0d124d0170967876766",
+  "date": "2026-12-15",
+  "resolution": 4,
+  "scope": "domestic",
+  "policy_blob": "f85a017e6b18eb2c664fb6bfd90f6ae540b4fb48",
+  "runs": [
+    {
+      "run_id": "h3-20261215-dadan-palm-archaeobotany-01",
+      "seed_id": "dadan-palm-archaeobotany",
+      "article_id": "dadan_early_date_palms",
+      "definition_id": "agriculture",
+      "query": "Dadan Tell al Sulaymiyah date palm archaeobotanical remains radiocarbon oasis cultivation",
+      "additional_queries": [
+        "\"New clues to the development of the oasis of Dadan\" HAL Rohmer full text date palm",
+        "Dadan Salimiyyah Rohmer 2022 archaeobotanical date palm seeds charcoal radiocarbon 12th 11th centuries",
+        "\"Tall al-Sālimīyyah\" \"1215\" Rohmer date palm radiocarbon"
+      ],
+      "collection": "agriculture_environmental_history.v1.json",
+      "collection_blob": "11fafce3c963221c025fc2f1a2b793650f3f2aa6",
+      "expected_before": {
+        "sections": 3,
+        "sources": [
+          "dadan"
+        ]
+      },
+      "sources": {
+        "excavation": {
+          "title": "Rohmer et al. — New clues to the development of the oasis of Dadan. Results from a test excavation at Tall al-Sālimīyyah (al-ʿUlā, Saudi Arabia)",
+          "url": "https://www.archaeopresspublishing.com/ojs/index.php/PSAS/article/view/1171",
+          "doi": null,
+          "published": "2022 (issue and HAL citation; publisher suggested citation gives 2023)",
+          "locator": "Abstract; HAL hal-03930118 abstract and bibliography",
+          "access": "readable_abstract"
+        },
+        "dateback": {
+          "title": "Besseiche et al. — DateBack, an evolving open-access repository of Phoenix archaeobotanical data supporting new perspectives on the history of date palm cultivation",
+          "url": "https://peercommunityjournal.org/articles/10.24072/pcjournal.561/",
+          "doi": "10.24072/pcjournal.561",
+          "published": "2025-05-22",
+          "locator": "Discussion: paragraph on northwestern Arabia, Tall al-Sālimīyyah; reference 92 (Rohmer et al. 2022)",
+          "access": "readable_publisher_sections"
+        }
+      },
+      "sections": [
+        {
+          "title": "حملة تل السليمية والسياق الأثري النباتي",
+          "text": "نفذ مشروع دادان الأثري تنقيبًا اختباريًا في تل السليمية خلال أكتوبر ونوفمبر 2019. وجُمعت قراءة نتائجه مع بحوث البقايا النباتية والجيولوجيا الأثرية. وينسب ملخص البحث إلى نتائج التنقيب شواهد على زراعة النخيل في القرنين الثاني عشر والحادي عشر قبل الميلاد. تاريخ الحملة الحديثة مختلف عن زمن البقايا القديمة.",
+          "source_ids": [
+            "excavation"
+          ]
+        },
+        {
+          "title": "البقايا النباتية والتأريخ المعاير",
+          "text": "تورد دراسة DateBack المنشورة عام 2025 بذورًا وأجزاء من الساق وأعناق الأوراق في تل السليمية، مع نطاق تأريخ بالكربون المشع معاير بين 1215 و1015 ق.م. نقلًا عن دراسة التنقيب. وتعد هذه المعطيات سندًا لفرضية الزراعة المحلية. لا يحدد النطاق سنة بداية الزراعة أو يثبت استمرارها في كل سنواته؛ ولم تُراجع هنا معرفات العينات أو حدود كل قياس على حدة.",
+          "source_ids": [
+            "dateback",
+            "excavation"
+          ]
+        }
+      ],
+      "scope_note": "شواهد من تل السليمية في واحة دادان؛ لا تعميم جغرافي أو استمرارية زمنية أو تحديد لبداية الزراعة. DateBack تلخيص يستند إلى الدراسة نفسها لا مجموعة مستقلة من عينات دادان.",
+      "access_limits": [
+        "قرئ ملخص الناشر عبر نتائج الفهرسة وملخص HAL hal-03930118. تعذر فتح النص الكامل في الناشر وتنزيل نسخة HAL. يذكر عدد المجلة وHAL سنة 2022 بينما صيغة الاقتباس في الناشر 2023؛ لم يحسم هذا التباين. قرئ قسم المناقشة في HTML لدراسة DateBack؛ لم تسترجع صفوف جدول التأريخ أو معرفات المختبر أو منحنيات المعايرة أو مستوى الاحتمال. لا إحداثيات أو عينات فردية أو صور أو جداول مستوردة.",
+        "نتائج البحث الأخرى عن دادان في فترات لاحقة لا تدخل في هذه الدفعة. لا ادعاء أقدمية مطلقة للزراعة أو استقلال المصدرين."
+      ],
+      "coverage": "partial",
+      "local_presence_asserted": false,
+      "temporal_extent_asserted": false,
+      "publication_decision": null
+    }
+  ]
+}

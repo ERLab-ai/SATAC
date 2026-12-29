@@ -89,6 +89,58 @@ def stage(conn):
         return {"format":"satac-initial-proposal-v1","version_ids":[str(x) for x in ids],
                 "projection_sha256":digest_projection(conn,ids)}
 
+def stage_encyclopedia_growth(conn, batch=None, *, tier=None):
+    """Stage one growth batch or an entire manifest tier without publishing."""
+    from pipelines.article_catalog import ROOT as ARTICLE_ROOT, iter_catalog
+    from pipelines.encyclopedia_growth_manifest import VALID_TIERS, load_growth_manifest
+    from pipelines.import_natural_history import load_collection, stage_collection
+    if bool(batch) == bool(tier):
+        raise ValueError("specify exactly one of batch or tier")
+    _, entries = load_growth_manifest()
+    if batch is not None and batch not in {name for name, _, _ in entries}:
+        raise ValueError("unknown encyclopedia batch")
+    if tier is not None and tier not in VALID_TIERS:
+        raise ValueError("unknown encyclopedia tier")
+    prior = {a["id"] for _, _, rows in iter_catalog() for a in rows}
+    staged_batches = []
+    all_versions = []
+    for name, count, entry_tier in entries:
+        data = load_collection(ARTICLE_ROOT / name, count, prior)
+        if batch is not None and name == batch:
+            namespace = name.removesuffix(".json")
+            versions = stage_collection(conn, data, "encyclopedia:"+namespace,
+                                        "encyclopedia-editorial:"+namespace,
+                                        "encyclopedia-evidence:"+namespace)
+            return {"batch": name, "tier": entry_tier, "articles": len(versions),
+                    "version_ids": [str(v) for v in versions], "publication_decision": None}
+        if tier is not None and entry_tier == tier:
+            namespace = name.removesuffix(".json")
+            versions = stage_collection(conn, data, "encyclopedia:"+namespace,
+                                        "encyclopedia-editorial:"+namespace,
+                                        "encyclopedia-evidence:"+namespace)
+            staged_batches.append({"batch": name, "articles": len(versions)})
+            all_versions.extend(versions)
+        prior.update(row["article"]["id"] for row in data["articles"])
+        if tier == "curated_thematic" and entry_tier != "curated_thematic":
+            break
+    if tier is not None:
+        return {"tier": tier, "batches": staged_batches, "articles": len(all_versions),
+                "version_ids": [str(v) for v in all_versions], "publication_decision": None}
+    raise ValueError("unknown encyclopedia batch")
+    prior = {a["id"] for _, _, rows in iter_catalog() for a in rows}
+    for name, count in batches.items():
+        data = load_collection(ARTICLE_ROOT / name, count, prior)
+        if name == batch:
+            namespace = name.removesuffix(".json")
+            versions = stage_collection(conn, data, "encyclopedia:"+namespace,
+                                        "encyclopedia-editorial:"+namespace,
+                                        "encyclopedia-evidence:"+namespace)
+            return {"batch":name,"articles":len(versions),
+                    "version_ids":[str(v) for v in versions],"publication_decision":None}
+        prior.update(row["article"]["id"] for row in data["articles"])
+    raise ValueError("unknown encyclopedia batch")
+
+
 def publish_initial(conn,args):
     raw=sys.stdin.buffer.read(2_000_001)
     if len(raw)>2_000_000 or hashlib.sha256(raw).hexdigest()!=args.manifest_sha256:
@@ -123,6 +175,10 @@ def main():
     sub=p.add_subparsers(dest="command",required=True)
     sub.add_parser("migrate")
     sub.add_parser("stage")
+    growth=sub.add_parser("stage-encyclopedia",help="Stage one encyclopedia growth batch or manifest tier")
+    growth_target=growth.add_mutually_exclusive_group(required=True)
+    growth_target.add_argument("--batch")
+    growth_target.add_argument("--tier",choices=("curated_thematic","multilane_staging"))
     for command in ("stage-geonames","propose-geonames-release","publish-geonames-release"):
         geo=sub.add_parser(command)
         geo.add_argument("--archive-dir",required=True,type=Path)
@@ -214,6 +270,7 @@ def main():
             result=run(conn,a)
         elif a.command=="migrate":result=migrate(conn)
         elif a.command=="stage":result=stage(conn)
+        elif a.command=="stage-encyclopedia":result=stage_encyclopedia_growth(conn,a.batch,tier=a.tier)
         elif a.command=="publish-initial":result=publish_initial(conn,a)
         elif a.command=="propose-enrichment-release":
             from ops.enrichment_release import prepare

@@ -1,0 +1,37 @@
+{
+  "format": "satac-pilgrimage-stations-v1",
+  "checked": "2026-12-07",
+  "entities": [
+    {
+      "key": "fayd-return-provision-storage",
+      "kind": "Concept",
+      "name": "حفظ مؤن رحلة العودة في فيد",
+      "article": "fayd_station",
+      "section": "المحطة والمدينة",
+      "source": "saudi",
+      "locator": "Description of component parts; Fayd; storage of provisions for the return journey",
+      "note": "يذكر الملف السعودي التمهيدي أن الحجاج استفادوا من موقع فيد لتخزين المؤن التي يحتاجونها في العودة. هذا وصف لوظيفة المحطة، لا حصر لمبانٍ محددة أو إثبات ممارسة جميع الحجاج لها."
+    },
+    {
+      "key": "naqira-copper-extraction",
+      "kind": "Concept",
+      "name": "استغلال النحاس في معدن النقرة",
+      "article": "naqira_station",
+      "section": "المعدن",
+      "source": "saudi",
+      "locator": "Description of component parts; Al-Neqrah; ancient mines and copper extraction",
+      "note": "يربط الملف السعودي تاريخ معدن النقرة باستغلال المناجم واستخراج النحاس، إلى جانب وظائف الطريق. لا يحدد السجل إنتاجًا سنويًا أو عمر كل منجم أو اتصالًا تجاريًا مع جهة بعينها."
+    },
+    {
+      "key": "rabadhah-fortified-residential-quarters",
+      "kind": "Concept",
+      "name": "الأحياء السكنية المحصنة في الربذة",
+      "article": "rabadhah_station",
+      "section": "العمران",
+      "source": "ksu",
+      "locator": "Al-Rabadha; description of archaeological remains and excavated residential quarters",
+      "note": "يصف متحف كلية السياحة والآثار بجامعة الملك سعود أحياء سكنية محصنة ومنظمة ضمن بقايا الربذة. يدل الوصف على وظائف عمرانية تتجاوز خدمة المسافر، ولا يحدد حدود كل حي أو زمن إنشائه أو سكانه."
+    }
+  ],
+  "identity_policy": "Existing place identities and directory records are not replaced or duplicated; concepts describe documented functions only."
+}

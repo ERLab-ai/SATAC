@@ -1,0 +1,393 @@
+{
+  "anchor_note": "نقاط القراءة تمثل مواضع إقليمية مرجعية، لا إحداثيات العيّنات أو المواقع الدقيقة. تبقى حدود كل دليل موضحة في النص.",
+  "articles": [
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "rock",
+        "category": "جيولوجيا السطح في السعودية",
+        "eras": [
+          "deep"
+        ],
+        "id": "geo_alula_sandstone_tableland_dissection",
+        "keywords": "العلا الحجر الرملي هضبة جروف أعمدة صخرية تجوية تعرية الكمبري",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah",
+          "geo_uwayrid_rahah_lava_plateau"
+        ],
+        "sections": [
+          {
+            "text": "ترسم الشقوق شبه الرأسية حدود كتل الحجر الرملي، وتعمل التجوية والتعرية على فصل بعضها عن الهضبة. وطرح الباحثون أن استمرار إزالة الصخر قد يحوّل كتلًا عريضة مسطحة القمم إلى أشكال أضيق، منها الأعمدة الصخرية، دون تأريخ هذا التعاقب لكل عمود على حدة.",
+            "title": "كيف تنفصل الكتل عن الهضبة؟"
+          },
+          {
+            "text": "تُرى على بعض الجروف تجاويف صغيرة صنعتها التجوية، بينما تنفصل كتل أكبر على امتداد شقوق في الصخر. ويُرجع الباحثون نحت بعض المجاري الرئيسية والخوانق على الأرجح إلى الزمن الرابع؛ وهذا تفسير لوقت نحت التضاريس، لا لتاريخ ترسّب الحجر الرملي أو عمر كل عمود.",
+            "title": "عمر الصخر غير عمر شكله"
+          }
+        ],
+        "sources": [
+          "alula_jones_canyons",
+          "alula_sen_2025"
+        ],
+        "subtitle": "أشكال نحتها الحت في الحجر الرملي المتطبق",
+        "summary": "تغطي صخور رملية من العصرين الكمبري والأردوفيشي أجزاءً من صخور الدرع الأقدم في العلا. وترسّبت هذه الصخور في بيئات مختلفة، منها البحر الضحل والأنهار. وفي نطاق الدراسة تتخلل التلال والجروف رواسب الأودية شرقًا، بينما يغلب على الجانب الغربي غطاء هضبي من طفوح البازلت الأحدث.",
+        "title": "هضاب العلا الرملية: من السطوح المستوية إلى الأعمدة الصخرية"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "جيولوجيا السطح في السعودية",
+        "eras": [
+          "deep"
+        ],
+        "id": "geo_artawiyah_mujazzal_depression",
+        "keywords": "الأرطاوية المجزل البطين صدع العمار هبوط إذابة المتبخرات تكوين العرب هيت",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh",
+          "geo_aruma_escarpment",
+          "majmaah_local",
+          "formation_arab"
+        ],
+        "sections": [
+          {
+            "text": "فسّر فريق بحثي بعض التشوه في الطبقات بإعادة نشاط صدع العمار الأقدم، ورجّح وقوع مرحلة من التشوه خلال الإيوسين. وربطت دراسة لاحقة هبوط الصخور في القطاع بإذابة طبقات ملحية مدفونة، منها الأنهدريت في تكويني العرب وهيت. ولا يثبت التفسيران ترتيبًا زمنيًا واحدًا لجميع أجزاء المنخفض.",
+            "title": "ماذا تفسر الصدوع والإذابة؟"
+          },
+          {
+            "text": "يضم ملء المنخفض حجرًا جيريًا وجبسًا مرتبِطَين بترسيب بحيري، إلى جانب رواسب حملتها الرياح والجريان في الزمن الرابع. وأظهرت الصور ونماذج الارتفاع انتظام بعض المجاري الجافة والخباري نحو الجنوب الشرقي؛ وهذا دليل على اتجاه قديم، لا على مجرى مائي متصل في الحاضر.",
+            "title": "رواسب الحوض وأثر المجاري القديمة"
+          }
+        ],
+        "sources": [
+          "artawiyah_bamousa",
+          "artawiyah_gutierrez"
+        ],
+        "subtitle": "فرضيات تفسّر البنية الصخرية والهبوط في جزء من منخفض البطين",
+        "summary": "يشكّل منخفضا الأرطاوية والمجزل قطاعين من منخفض البطين الأطول في وسط نجد. ويمتد منخفض الأرطاوية في اتجاه قريب من الشمال إلى الجنوب شرق نطاق صدع المجمعة؛ وهذا وصف لقطاع الأرطاوية، لا لاتجاه المنخفض كله.",
+        "title": "منخفض الأرطاوية والمجزل: الصدوع وإذابة الصخور المدفونة"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "rock",
+        "category": "جيولوجيا السطح في شرقي السعودية",
+        "eras": [
+          "deep"
+        ],
+        "id": "geo_dammam_dome_surface_relief",
+        "keywords": "قبة الدمام الظهران الخبر الإيوسين تكوين الرس شقوق جيولوجية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern",
+          "dammam_city"
+        ],
+        "sections": [
+          {
+            "text": "تظهر في وسط القبة مكاشف من تكوين الرُّس الإيوسيني تضم مارلًا وحجرًا جيريًا. وتنكشف حول الحواف طبقات من تكوين الدمام فيها طفل وحجر جيري ومارل. وهما وحدتان صخريتان تُعرفان من المكاشف، لا اسمان للمرتفع كله.",
+            "title": "تكوينان في الوسط والحواف"
+          },
+          {
+            "text": "رصد مسح منشور في 2014 شقوقًا واسعة الامتداد وأخرى محلية، وبحث صلة نمطها بشكل القبة. واستدل دليل ميداني على نموها في أزمنة جيولوجية منها الأوليغوسين والنيوجين، لا على ارتفاعها في الحاضر. وتشير نتائج مسح جاذبية منشور في 2022 إلى أثر محتمل لإجهاد بعيد مرتبط بزاغروس، من دون أن تثبت أنه السبب الوحيد لنشأة القبة.",
+            "title": "الشقوق وتاريخ تشكّل القبة"
+          }
+        ],
+        "sources": [
+          "dome_field_weijermars",
+          "dome_gravity",
+          "dome_hariri"
+        ],
+        "subtitle": "كيف يقرأ الجيولوجيون القبة من مكاشفها؟",
+        "summary": "قبة الدمام تركيب صخري بيضي ممدود يمتد عبر نطاق الظهران والخبر وجزء من مدينة الدمام. ويوافقه تل منخفض في خريطة التضاريس، لكن الرمال والتجوية والعمران تحجب انكشاف الصخور في أجزاء منه؛ وحدود القبة جيولوجية لا إدارية.",
+        "title": "قبة الدمام: طبقات السطح والشقوق حول الظهران"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "جيولوجيا السواحل السعودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_turfah_coast_shoreline_dynamics",
+        "keywords": "ساحل الطرفة جازان صبيا لاندسات تغير خط الشاطئ الألسنة الرملية",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan",
+          "wadi_baysh_sediments"
+        ],
+        "sections": [
+          {
+            "text": "قارن الباحثون خط الشاطئ في صور التُقطت بين 1973 و2011. وتقارب متوسط موضعه في قطاع الطرفة بين بداية السلسلة ونهايتها، لكن الخط تراجع في بعض المقاطع أو الفترات وتقدم في أخرى. وكانت الفروق أوضح قرب الألسنة الرملية وبعض مخارج الأودية.",
+            "title": "ماذا أظهرت صور لاندسات؟"
+          },
+          {
+            "text": "وصف الباحثون قطاع الطرفة بأنه أقل عمرانًا من ساحل مدينة جازان خلال فترة الدراسة، وربطوا التغير الموضعي بحركة الرواسب البحرية ووصول مياه الأودية. ولا يفسر عامل واحد كل انتقال للخط، كما لا تصف صور الدراسة وضع الشاطئ اليوم.",
+            "title": "تغير موضعي في قطاع أقل عمرانًا"
+          }
+        ],
+        "sources": [
+          "turfah_arabic_geo",
+          "turfah_sgs_shape",
+          "turfah_shore_study"
+        ],
+        "subtitle": "متوسط متقارب للقطاع وتغير واضح في مواضع منه",
+        "summary": "يبرز لسان الطرفة في ساحل البحر الأحمر شمال مدينة جازان وغرب صبيا. ويمتد قطاع الطرفة الذي قاسه الباحثون أبعد من رأس اللسان نفسه؛ فقد فصلوه عن القطاعات الأخرى في دراسة امتدت من الشقيق شمالًا إلى جازان جنوبًا.",
+        "title": "ساحل الطرفة: تغير خط الشاطئ بين 1973 و2011"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "rock",
+        "category": "جيولوجيا السطح في السعودية",
+        "eras": [
+          "deep"
+        ],
+        "id": "geo_umm_wual_structural_trough",
+        "keywords": "خور أم وعال طريف السرحان حرة الحرة الميوسين طية مقعرة صدوع بازلت",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders",
+          "turayf_governorate",
+          "sirhan_basin",
+          "hail_qaarah_arch",
+          "geo_hammad_plateau"
+        ],
+        "sections": [
+          {
+            "text": "وصف المسح طبقات تميل نحو الوسط في أجزاء من الخور فتكوّن طية مقعّرة، بينما تقترن الطية في أجزاء أخرى بهبوط كتلة بين صدوع. وتجاور بعض الصدوع الرئيسية قواطع بازلتية ملأت شقوقًا وطفوحًا بركانية، دون أن يعني ذلك أن كل طفح خرج من صدع مجاور.",
+            "title": "طية في موضع وهبوط بين صدوع في آخر"
+          },
+          {
+            "text": "يميّز المسح السعودي بين هذا الخور الضيق وأخدود السرحان الأكبر، ويذكر طبقات من الميوسين في ملء المنخفضين. ويؤرّخ هذا الوصف للرواسب، لا لحركة واحدة قطعية. واقترح المسح الأقدم أن تمدّد الصخور المرتبط بتطوّر قوس حائل قد يفسر الخور، دون إثبات تاريخ بدء تشكّله.",
+            "title": "صخور الملء وتفسير تشكّل الخور"
+          }
+        ],
+        "sources": [
+          "wual_sgs",
+          "wual_spa",
+          "wual_usgs_geo"
+        ],
+        "subtitle": "تغيّر شكل الطبقات والصدوع على طول منخفض واحد",
+        "summary": "خور أم وعال منخفض ضيق يمتد جنوبًا شرقيًا من نطاق أم وعال قرب طريف إلى الطرف الشمالي من حقل طفوح حرة الحرة. وتطلق المصادر السعودية اسم أم وعال أيضًا على جبل بارز في نطاق طريف، لكنه ليس اسمًا آخر للمنخفض كله.",
+        "title": "خور أم وعال: المنخفض البنيوي قرب طريف"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "جيولوجيا السطح في السعودية",
+        "eras": [
+          "deep"
+        ],
+        "id": "geo_wadi_nisah_structural_graben",
+        "keywords": "وادي نساح طويق أخدود صدوع تكوين الوسيع البياض الوديان الإيوسين",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh",
+          "tuwaiq_geography",
+          "formation_biyadh"
+        ],
+        "sections": [
+          {
+            "text": "تظهر صخور البياض والوسيع في أرضية بعض أجزاء الأخدود مقابل صخور أقدم على جانبيه، وتختلف دلائل الإزاحة بين شرقه وغربه. ورجّح المسح أن الهبوط بدأ بعد ترسّب الوسيع، لكنه لم يحدد متى انتهى، واستدلّ في الشرق على احتمال استمرار بعض الحركة إلى الإيوسين.",
+            "title": "الطبقات المتقابلة على جانبي الصدوع"
+          },
+          {
+            "text": "وبيّن مقطع جيولوجي أن جزءًا مساميًا من الحجر الرملي لتكوين البياض هبط داخل الأخدود. كما تغطي أجزاءً من أرضية الوادي في نطاق المقطع رواسب غرينية غير متماسكة من الزمن الرابع. ويؤرّخ هذا الوصف للرواسب، لا لبدء هبوط الكتلة الصخرية.",
+            "title": "الصخر الهابط والرواسب الرخوة"
+          }
+        ],
+        "sources": [
+          "nisah_jksus",
+          "nisah_usgs"
+        ],
+        "subtitle": "كتلة صخرية هابطة بين صدعين ومجرى يتبع جزءًا منها",
+        "summary": "يقطع أخدود نِساح طويق في اتجاه قريب من الغرب إلى الشرق. ويوافق مجرى الوادي جزءًا كبيرًا من امتداده، من غير أن يتطابق الوادي والأخدود في كل موضع. ويحد الأخدود شمالًا وجنوبًا صدعان عاديان هبطت بينهما كتلة الصخور الوسطى.",
+        "title": "أخدود وادي نِساح: الصدوع التي تقطع طويق"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات التاريخية وخزائن التراث السعودي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_al_iskala_offshore_pier_jeddah",
+        "keywords": "رصيف الإسكلة البحري في جدة، مرفأ الحجاج في جدة",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah",
+          "hist_red_sea_museum_bab_al_bunt"
+        ],
+        "sections": [
+          {
+            "text": "يذكر البحث أن جسرًا قائمًا على ركائز حديدية وصل المرسى بجزيرة سعد. كما يصف أرصفة جانبية تخدم السفن الصغيرة والصنادل، إلى جانب الرصيف الكبير الذي أتاح رسو السفن وإفراغ حمولتها.",
+            "title": "الجسر والرصيف الكبير"
+          },
+          {
+            "text": "مرّ الحجاج والبضائع عبر منشأة التفريغ باتجاه البر. وكانت هذه وظيفة الرصيف، بينما يخص وصف الجمرك مبنى البنط. لذلك يروي الموقعان جانبين مختلفين من رحلة الوصول إلى جدة، لا تاريخ مبنى واحد.",
+            "title": "من السفينة باتجاه البر"
+          }
+        ],
+        "sources": [
+          "iskala_spa",
+          "iskala_iu"
+        ],
+        "subtitle": "منشأة لرسو السفن ونقل الحجاج والبضائع إلى البر",
+        "summary": "الإسكلة رصيف بحري تاريخي في جدة. ويفصل تقرير وكالة الأنباء السعودية بين المرسى داخل البحر، ومبنى البنط الذي ضم جمرك الحجاج، والكرنتينة. ويؤرخ بحث عن تطوير ميناء جدة إنشاء الرصيف البحري الكبير إلى سنة 1948م، وهو تاريخ المنشأة الموصوفة في البحث لا أول استعمال للاسم.",
+        "title": "رصيف الإسكلة البحري في جدة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "المؤسسات التاريخية وخزائن التراث السعودي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_al_karantina_quarantine_jeddah",
+        "keywords": "مبنى الكرنتينة في ميناء جدة القديم، الصحة البحرية واستقبال الحجاج",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "يصف بحث عن تطوير ميناء جدة المبنى بأنه كان يواجه الميناء قبل أعمال الردم. ويذكر أنه صار يحمل اسم مصلحة الصحة البحرية والكرنتينات؛ وهو اسم الجهة الصحية في وصف المبنى، لا اسم لمرافق الميناء كلها.",
+            "title": "مرفق صحي على واجهة الميناء"
+          },
+          {
+            "text": "يذكر البحث أن المبنى أزيل في سياق التوسع العمراني، دون تحديد سنة للهدم في الموضع المستشهد به. ويخص هذا الوصف المنشأة الصحية القديمة، لا الحارة التي تُعرف بالكرنتينة.",
+            "title": "مبنى أزيل ولم يبقَ معلمًا قائمًا"
+          }
+        ],
+        "sources": [
+          "karantina_spa_health",
+          "karantina_spa_port",
+          "karantina_iu"
+        ],
+        "subtitle": "مرفق لفحص الحجاج القادمين بحرًا إلى جدة",
+        "summary": "كان مبنى الكرنتينة في ميناء جدة القديم مرفقًا صحيًا لفحص الحجاج القادمين بحرًا قبل مواصلة سفرهم إلى مكة المكرمة. وتذكر وكالة الأنباء السعودية أن أطباء أشرفوا على الفحص، وتفصل بين هذا المبنى والرصيف البحري ومرفق الجمارك في الميناء.",
+        "title": "مبنى الكرنتينة في ميناء جدة القديم"
+      }
+    }
+  ],
+  "collection": "موضوعات سعودية موثقة: التضاريس والمنشآت البحرية التاريخية",
+  "sources": {
+    "alula_jones_canyons": [
+      "Managing Asset Resilience in Canyon Terrain using Rockfall Hazard Mapping and Modelling",
+      "https://www.issmge.org/uploads/publications/105/124/Geo-resilience2023_session7.8_Jones.pdf#page=2"
+    ],
+    "alula_sen_2025": [
+      "An Overview Geoheritage of AlUla, Saudi Arabia: From World Heritage Site to Potential Global Geotourism Destination",
+      "https://pure.kfupm.edu.sa/en/publications/an-overview-geoheritage-of-alula-saudi-arabia-from-world-heritage/"
+    ],
+    "artawiyah_bamousa": [
+      "Tectonic Style and Structural Features of Alpine-Himalayan Orogeny in Central Arabia",
+      "https://alamrigeo.com/input/docs/seismotectonics/Lithosphere-Dynamics.pdf#page=189"
+    ],
+    "artawiyah_gutierrez": [
+      "The geomorphology of monoclinal scarps associated with interstratal-dissolution fronts in evaporite formations, illustrated with the Upper Jurassic Arab and Hith formations in Ar Riyadh and Central Saudi Arabia",
+      "https://zaguan.unizar.es/record/151223/files/texto_completo.pdf#page=12"
+    ],
+    "dome_field_weijermars": [
+      "Surface geology, lithostratigraphy and Tertiary growth of the Dammam Dome, Saudi Arabia: A new field guide",
+      "https://pure.kfupm.edu.sa/en/publications/surface-geology-lithostratigraphy-and-tertiary-growth-of-the-damm/"
+    ],
+    "dome_gravity": [
+      "Gravity Survey on the Oil-Bearing Dammam Dome (Eastern Saudi Arabia) and Its Implications",
+      "https://www.mdpi.com/2072-4292/14/3/735"
+    ],
+    "dome_hariri": [
+      "Fractures system within Dammam Dome and its relationship to the doming process, Eastern Saudi Arabia",
+      "https://pure.kfupm.edu.sa/en/publications/fractures-system-within-dammam-dome-and-its-relationship-to-the-d/"
+    ],
+    "iskala_iu": [
+      "مجلة الجامعة الإسلامية: جهود الملك عبدالعزيز في تطوير وتحسين ميناء جدة",
+      "https://journals.iu.edu.sa/ess/File/DownloadJournalByFileIdAndFileType?fileId=32832&fileType=publicationFile#page=25"
+    ],
+    "iskala_spa": [
+      "واس: على ضفاف البحر الأحمر.. باب البنط يوثق فصلًا من تاريخ جدة",
+      "https://www.spa.gov.sa/N2688792"
+    ],
+    "karantina_iu": [
+      "مجلة الجامعة الإسلامية: تطوير ميناء جدة",
+      "https://journals.iu.edu.sa/ess/File/DownloadJournalByFileIdAndFileType?fileId=32832&fileType=publicationFile#page=28"
+    ],
+    "karantina_spa_health": [
+      "واس: إجراءات وصول الحجاج إلى جدة",
+      "https://spa.gov.sa/N2349233"
+    ],
+    "karantina_spa_port": [
+      "واس: مرافق ميناء جدة القديم",
+      "https://www.spa.gov.sa/N2688792"
+    ],
+    "nisah_jksus": [
+      "Near-surface groundwater exploration using the geoelectrical resistivity method: A case study of Wadi Nisah, Riyadh, Saudi Arabia",
+      "https://jksus.org/near-surface-groundwater-exploration-using-the-geoelectrical-resistivity-method-a-case-study-of-wadi-nisah-riyadh-saudi-arabia/"
+    ],
+    "nisah_usgs": [
+      "Geology of the Arabian Peninsula: Sedimentary geology of Saudi Arabia",
+      "https://pubs.usgs.gov/pp/0560d/report.pdf#page=114"
+    ],
+    "turfah_arabic_geo": [
+      "آفاق السياحة في جازان، محمد بن عائل الذيبي، جامعة الملك سعود",
+      "https://faculty.ksu.edu.sa/ar/malthibi/blog/24457"
+    ],
+    "turfah_sgs_shape": [
+      "المملكة حقائق وأرقام، هيئة المساحة الجيولوجية السعودية",
+      "https://momah.gov.sa/sites/default/files/2021-10/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9%20%D8%AD%D9%82%D8%A7%D8%A6%D9%82%20%D9%88%D8%A3%D8%B1%D9%82%D8%A7%D9%85%20%E2%80%93%20%D9%87%D9%8A%D8%A6%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9.pdf#page=41"
+    ],
+    "turfah_shore_study": [
+      "Temporal shoreline change and infrastructure influences along the southern Red Sea coast of Saudi Arabia",
+      "https://link.springer.com/article/10.1007/s12517-017-3109-7"
+    ],
+    "wual_sgs": [
+      "The Saudi Minerals Inventory and Potential Assessment Report: Industrial Minerals",
+      "https://sgs.gov.sa/storage/media/5148/Industrial-Minerals-_compressed.pdf#page=51"
+    ],
+    "wual_spa": [
+      "محافظة طريف.. تنوع تاريخي وثقافي يعود إلى عصور ما قبل الإسلام",
+      "https://spa.gov.sa/N2350915"
+    ],
+    "wual_usgs_geo": [
+      "Geology of the Arabian Peninsula: Sedimentary geology of Saudi Arabia",
+      "https://pubs.usgs.gov/pp/0560d/report.pdf#page=117"
+    ]
+  }
+}

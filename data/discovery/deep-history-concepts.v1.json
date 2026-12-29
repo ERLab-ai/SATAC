@@ -1,0 +1,56 @@
+{
+  "format": "satac-deep-history-concepts-v1",
+  "checked": "2026-12-06",
+  "sources": {
+    "hanadir": {
+      "title": "Middle Ordovician acritarchs and problematic organic-walled microfossils from the Saq-Hanadir transitional beds in the QSIM-801 well, Saudi Arabia",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/144910/",
+      "doi": "10.1016/j.revmic.2017.08.001",
+      "published": "2017",
+      "locator": "White Rose Research Online; abstract; Revue de Micropaléontologie 60(3), 289–318",
+      "access": "readable_abstract"
+    }
+  },
+  "entities": [
+    {
+      "key": "organic-walled-microfossils",
+      "name": "الأحافير المجهرية عضوية الجدار",
+      "article": "hanadir_microfossils",
+      "section": "المنهج",
+      "source": "hanadir",
+      "note": "تصف دراسة الساق والحنادر عينات لبية تحوي بقايا عضوية مجهرية متنوعة. تساعد مقارنة تجمعاتها في دراسة الطبقات وتغير البيئات؛ لا تمثل المجموعة نوعًا حيويًا واحدًا أو تعدادًا للكائنات التي عاشت آنذاك."
+    },
+    {
+      "key": "acritarchs",
+      "name": "الأكريتاركات (Acritarchs)",
+      "article": "hanadir_microfossils",
+      "section": "المنهج",
+      "source": "hanadir",
+      "note": "توضح دراسة 2017 تفاوت تنوع تجمعات الأكريتاركات بين عضو ساجر وعضو الحنادر في العينات المدروسة. الاسم هنا لمجموعة أحفورية وصفية، لا لوحدة تصنيف حيوية موحدة ولا لموضع وجود معاصر."
+    },
+    {
+      "key": "chitinozoans",
+      "name": "الكيتينوزوا (Chitinozoans)",
+      "article": "hanadir_microfossils",
+      "section": "المنهج",
+      "source": "hanadir",
+      "note": "استند الباحثون إلى نطاقات أحفورية من الكيتينوزوا في ضبط العمر النسبي للتتابع المدروس ضمن الأردوفيسي الأوسط. لا يسند ذلك عمرًا رقميًا لكل أحفورة أو لكل صخور التكوين."
+    },
+    {
+      "key": "marine-lagoon-paleoenvironment",
+      "name": "بيئة البحيرة الساحلية البحرية القديمة",
+      "article": "jurassic_tuwaiq_fossils",
+      "section": "تعاقب البيئات البحرية في الصخور",
+      "source": "stratigraphy",
+      "note": "فسرت دراسة 2016 بعض سحنات المقطع الكالوفي في تكوين طويق بوصفها رواسب بحيرات ساحلية بحرية. الاستنتاج يتعلق بالسحنات المدروسة ولا يثبت امتداد بحيرة محددة أو استمرارها في كامل التكوين."
+    },
+    {
+      "key": "open-marine-shelf-paleoenvironment",
+      "name": "بيئة الرف البحري المفتوح القديمة",
+      "article": "jurassic_tuwaiq_fossils",
+      "section": "تعاقب البيئات البحرية في الصخور",
+      "source": "stratigraphy",
+      "note": "رجحت دراسة 2016 أن النظام الترسيبي في المقطع المدروس يمثل رفًا بحريًا مفتوحًا، مع تعاقب سحنات أضحل وأعمق نسبيًا. لا تستنتج من ذلك خريطة بحر قديم أو عمق موحد لجميع أجزاء طويق."
+    }
+  ]
+}

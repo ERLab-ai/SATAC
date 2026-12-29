@@ -1,0 +1,101 @@
+{
+  "format": "satac-mining-metallurgy-concepts-v1",
+  "checked": "2026-12-08",
+  "base_commit": "5242403e665e37610c64c5c61076716dfac80f93",
+  "sources": {
+    "mahd": {
+      "title": "R. G. Worl — Ore controls at the Mahd adh Dhahab gold mine, Kingdom of Saudi Arabia",
+      "url": "https://www.usgs.gov/publications/ore-controls-mahd-adh-dhahab-gold-mine-kingdom-saudi-arabia",
+      "doi": "10.3133/ofr78778",
+      "published": "1978-01-01; USGS Open-File Report 78-778",
+      "locator": "Publication abstract; first paragraph; ore minerals and quartz veins",
+      "access": "public USGS publication abstract read; full report PDF not reviewed"
+    },
+    "asham": {
+      "title": "Asham Village — Saudipedia",
+      "url": "https://saudipedia.com/en/asham-village",
+      "doi": null,
+      "published": "publication date not confirmed",
+      "locator": "Excavation work in Asham Village; paragraph on architectural features and benches",
+      "access": "public institutional encyclopedia text read; excavation report not inspected"
+    },
+    "sayid": {
+      "title": "H. H. Abd El-Naby, Y. H. Dawood, A. A. A. Sabtan — Petrogenesis and Tectonomagmatic Evolution of the Neoproterozoic Jabal Sayid Metavolcanic Rocks, Arabian Shield, Saudi Arabia: Implications for Arc Magmatism and VMS Mineralization",
+      "url": "https://www.mdpi.com/2076-3263/16/11/437",
+      "doi": "10.3390/geosciences16110437",
+      "published": "2026-10-23; Geosciences 16(11), 437",
+      "locator": "Abstract; sections 5 and 6, hydrothermal alteration and VMS mineralization",
+      "access": "public publisher HTML abstract and relevant discussion and conclusions read; supplementary data not inspected; no figures imported"
+    },
+    "salhtech": {
+      "title": "Bukowski et al. — Archaeometallurgy in northern Oman—Diachronic copper production on a smelting site in Wadi al-Salh",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/arcm.70015",
+      "doi": "10.1111/arcm.70015",
+      "published": "2025-07-14 online; Archaeometry 67(6), 1692–1711",
+      "locator": "Abstract; slag analyses and oxidized copper ores",
+      "access": "public publisher abstract read; full text and supplementary sample tables not reviewed"
+    },
+    "salhorg": {
+      "title": "A. Pieńkowska — Beyond the major sites: rethinking small-scale copper production in ancient Oman. A preliminary report on the archaeometallurgical survey of the Salh site (Ad Dhahirah Governorate, northern Oman)",
+      "url": "https://pam-journal.pl/issues/34-vol-34-issue-1-regular-issue/beyond-the-major-sites-rethinking-small-scale-copper-production-in-ancient-oman-a-preliminary-report-on-the-archaeometallurgical-survey-of-the-salh-site-ad-dhahirah-governorate-northern-oman",
+      "doi": "10.37343/uw.2083-537X.pam34.1.35",
+      "published": "2025-12-31; Polish Archaeology in the Mediterranean 34(1)",
+      "locator": "Abstract; stone structures, processing tools, clay furnace fragments and seasonal interpretation",
+      "access": "public publisher abstract and bibliographic metadata read; CC BY 3.0 PL; full report PDF not reviewed"
+    }
+  },
+  "entities": [
+    {
+      "key": "mahd-quartz-vein-ore-mineral-association",
+      "kind": "Concept",
+      "name": "اقتران الذهب والفضة والكبريتيدات بعروق الكوارتز في مهد الذهب",
+      "article": "mahd_gold_geology",
+      "section": "المعادن",
+      "source": "mahd",
+      "locator": "Publication abstract; first paragraph; ore minerals and quartz veinlet stockworks",
+      "note": "يورد ملخص تقرير المسح الجيولوجي الأمريكي لعام 1978 وجود الذهب والفضة الحرة والتيلوريدات والبيريت والجالينا والسفاليريت والكالكوبيريت في عروق الكوارتز وشبكات عريقاته أو مقترنة بها. يصف السجل تجمّعًا معدنيًا منشورًا، لا نسبة كل معدن أو متوسط عيار الخام أو احتياطيًا اقتصاديًا راهنًا. لم يُفحص التقرير الكامل."
+    },
+    {
+      "key": "asham-market-benches-commercial-interpretation",
+      "kind": "Concept",
+      "name": "المقاعد ذات الوظيفة التجارية المحتملة في سوق عشم",
+      "article": "asham_mining",
+      "section": "المدينة والطرق",
+      "source": "asham",
+      "locator": "Excavation work in Asham Village; architectural features and benches",
+      "note": "يصف المصدر كشف مقاعد داخل بعض الغرف في منطقة السوق، ويرجح استعمالها لأغراض تجارية. يشكل ذلك سياقًا عمرانيًا لمستوطنة عرفت بالتعدين، ولا يثبت أن هذه الغرف ورش صهر أو أن المقاعد أدوات لمعالجة الخام. لم يُراجع تقرير التنقيب الأصلي، ولا يحدد السجل تواريخ البناء أو حدود السوق."
+    },
+    {
+      "key": "jabal-sayid-metavolcanic-hydrothermal-alteration",
+      "kind": "Concept",
+      "name": "التحول الحراري المائي في الصخور البركانية بجبل صايد",
+      "article": "jabal_sayid_sulfides",
+      "section": "البيئة",
+      "source": "sayid",
+      "locator": "Abstract; sections 5–6; hydrothermal alteration and VMS mineralization",
+      "note": "تناولت دراسة منشورة في 23 أكتوبر 2026 عينات من 31 صخرًا بركانيًا من البازلت إلى الريوليت، وفسرت تجمعات معادن التحول المرتبطة بالكلوريت والسيريسيت والسيليكا والإبيدوت والكربونات بوصفها آثار تفاعل طويل بين السوائل والصخور. تربط الدراسة هذا السياق بتمعدن الكبريتيدات الكتلية البركاني المنشأ، لكنها تشير إلى الحاجة لمزيد من القيود الزمنية على العلاقة بين مراحل النشاط. لا يستنتج السجل موردًا أو احتياطيًا أو دليلًا على تعدين تاريخي."
+    },
+    {
+      "key": "wadi-salh-oxidized-copper-ore-smelting",
+      "kind": "Concept",
+      "name": "صهر خامات النحاس المؤكسدة في وادي الصلح بعُمان",
+      "article": "magan_copper",
+      "section": "من الخام إلى المعدن",
+      "source": "salhtech",
+      "locator": "Abstract; slag analysis; oxidized ores from weathering zones",
+      "note": "تشير نتائج التحليل المعدني للخبث في الدراسة إلى استعمال خامات نحاس مؤكسدة من نطاقات التجوية وصهرها في ظروف اختزالية، مع احتمال تغير التقنيات بين العصور. يمثل هذا مثالًا مقارنًا محددًا في شمال عمان؛ تناول البحث العصر البرونزي والفترة الإسلامية، ولا يثبت أن الموقع نشط دون انقطاع أو أن جميع نحاس مجان جاء منه أو أن منتجاته وصلت إلى مكان معين. لا وصف تشغيلي أو مواصفات للأفران."
+    },
+    {
+      "key": "salh-one-seasonal-metallurgical-production",
+      "kind": "Concept",
+      "name": "التنظيم الموسمي المحتمل للإنتاج المعدني في موقع الصلح 1",
+      "article": "magan_copper",
+      "section": "من الخام إلى المعدن",
+      "source": "salhorg",
+      "locator": "Abstract; stone structures, processing tools, furnace fragments and absence of domestic architecture nearby",
+      "note": "يسجل التقرير الأولي مباني حجرية وأدوات معالجة نحاس وأجزاء أفران طينية، ويفسر الموقع بوصفه مركزًا صغيرًا يحتمل أن يكون موسميًا في ضوء غياب شواهد عمارة سكنية مجاورة ضمن الدراسة. هذا تفسير مبدئي لنتائج المسح والتنقيب، لا إثبات لمدة موسم أو عدد عمال أو استمرارية الإنتاج أو علاقات تجارية معينة. الشواهد من العصر البرونزي والفترة الإسلامية ولا تُنسب جميعها إلى مجان القديمة."
+    }
+  ],
+  "scope": "Bounded geological associations, historical mining settlement and archaeometallurgy; no geometry, new resource estimate, precise dating, trade route, or production decision.",
+  "publication_decision": null
+}

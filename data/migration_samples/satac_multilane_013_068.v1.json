@@ -1,0 +1,1828 @@
+{
+  "anchor_note": "علامات الخريطة معالم عامة للسياق وليست مواضع أخذ العينات أو محطات القياس أو مباني المنشآت أو الأسواق.",
+  "articles": [
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "globe",
+        "category": "فيزياء البحر",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_eastern_gulf_hydrography_555_profiles_three_water_masses",
+        "keywords": "ثلاث كتل مائية في تحليل المقاطع الرأسية بمياه الخليج السعودية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وميّز التحليل ثلاث كتل مائية، إحداها ناشئة عن مياه أنظمة الخلجان الساحلية. يتصل التصنيف بحملات الدراسة ولا يحدد حدودًا ثابتة لهذه الكتل. تشير العلامة إلى المنطقة الشرقية سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_eastern_gulf_hydrography_555_profiles_three_water_masses_ref"
+        ],
+        "subtitle": "فيزياء البحر",
+        "summary": "درس باحثون التوزيع الرأسي للحرارة والملوحة والكثافة من 555 محطة على خمسة مقاطع عرضية ضمن المياه السعودية للخليج.",
+        "title": "ثلاث كتل مائية في تحليل المقاطع الرأسية بمياه الخليج السعودية"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "rock",
+        "category": "الخرائط الجيولوجية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_hail_baayith_four_plutonic_age_groups",
+        "keywords": "أربع مجموعات زمنية للصخور الجوفية في مربع البعائث",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "وشملت صخورًا قديمة متحولة من أصل ناري، وأجسامًا أقدم وأحدث من تكوين حبشي، وجرانيتًا متطورًا في أحدث مجموعات ما قبل الكامبري. والتقسيم يخص الصخور الجوفية لا الوحدات البركانية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_hail_baayith_four_plutonic_age_groups_ref"
+        ],
+        "subtitle": "الخرائط الجيولوجية",
+        "summary": "فصل مسح البعائث أربع مجموعات رئيسة للصخور النارية الجوفية بحسب العمر النسبي.",
+        "title": "أربع مجموعات زمنية للصخور الجوفية في مربع البعائث"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "rock",
+        "category": "تأريخ الصخور",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_hail_ghazzalah_alqasr_pluton_age_context",
+        "keywords": "تقدير امتداد زمن النشاط الناري الجوفي قرب الغزالة",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "والأعمار تخص الكتلتين المؤرختين، ولا تحدد عمر كل صخر جوفي في مربع الغزالة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_hail_ghazzalah_alqasr_pluton_age_context_ref"
+        ],
+        "subtitle": "تأريخ الصخور",
+        "summary": "استند تقرير الغزالة إلى نتائج تأريخ نظيري لكتلتين جوفيتين من مربع القصر المجاور، واقترح استمرار النشاط الناري الجوفي في المنطقة حتى نحو 580 إلى 570 مليون سنة مضت.",
+        "title": "تقدير امتداد زمن النشاط الناري الجوفي قرب الغزالة"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "rock",
+        "category": "الاستشعار عن بعد",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jawf_sirhan_landsat_image_map_1982",
+        "keywords": "خريطة صور لاندسات لمربع وادي السرحان",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "وهذا النوع من الخرائط يبيّن الأنماط السطحية على امتداد المربع، لكنه لا يساوي وحده قياسًا ميدانيًا لأعمار الصخور أو أعماق الطبقات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jawf_sirhan_landsat_image_map_1982_ref"
+        ],
+        "subtitle": "الاستشعار عن بعد",
+        "summary": "أُتيحت عام 1982 خريطة مصورة لمربع وادي السرحان بُنيت على صور أقمار لاندسات.",
+        "title": "خريطة صور لاندسات لمربع وادي السرحان"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "rock",
+        "category": "جيوكيمياء الجرانيت",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_madinah_granitoid_silica_calcium_measurements",
+        "keywords": "السيليكا وأكسيد الكالسيوم في عينات من صخور المدينة الجرانيتية",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "وتراوحت السيليكا بين 64.8 و77.6 بالمئة وزنيًا في العينات، بينما تراوح أكسيد الكالسيوم بين 0.51 و1.90 بالمئة. وتعكس هذه المجالات القياسات المبلغ عنها، لا كل الصخور الجرانيتية في المنطقة. تشير العلامة إلى المدينة المنورة سياقًا عامًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_madinah_granitoid_silica_calcium_measurements_ref"
+        ],
+        "subtitle": "جيوكيمياء الجرانيت",
+        "summary": "حللت دراسة عينات من صخور جرانيتية في منطقة المدينة المنورة.",
+        "title": "السيليكا وأكسيد الكالسيوم في عينات من صخور المدينة الجرانيتية"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "rock",
+        "category": "جيولوجيا الأودية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_makkah_buqum_ranyah_basalts_sediment_damming",
+        "keywords": "رواسب مرتبطة بانسداد مجرى رنية بطفوح بازلتية",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وربط انسداد أجزاء من وادي رنية ببعض هذه الطفوح وتراكم الغرين والرمل والحصى. ويمثل الوصف قراءة لسجل جيولوجي سابق، لا وصفًا لوضع المجرى حاليًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_makkah_buqum_ranyah_basalts_sediment_damming_ref"
+        ],
+        "subtitle": "جيولوجيا الأودية",
+        "summary": "تتبّع مسح العفيرية طفوحًا بازلتية نزلت من بعض براكين حرة بقوم.",
+        "title": "رواسب مرتبطة بانسداد مجرى رنية بطفوح بازلتية"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "rock",
+        "category": "المسح الجيوكيميائي",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_makkah_dalfa_rock_geochemistry_zinc_quartzite",
+        "keywords": "إشارة الزنك في عينة كوارتزيت في مسح جبل دلفة",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتخص الإشارة المادة التي رصدها المسح؛ ولا تثبت بمفردها وجود جسم خام متصل أو اقتصادي. تشير العلامة إلى منطقة مكة المكرمة سياقًا إقليميًا لا إلى نقاط العينات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_makkah_dalfa_rock_geochemistry_zinc_quartzite_ref"
+        ],
+        "subtitle": "المسح الجيوكيميائي",
+        "summary": "سجل فريق استطلاع جيوكيميائي ارتفاعًا غير معتاد في الزنك في كوارتزيت ضمن مربع جبل دلفة.",
+        "title": "إشارة الزنك في عينة كوارتزيت في مسح جبل دلفة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "rock",
+        "category": "الخرائط الجيولوجية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_makkah_tuffil_sadiyah_metapelite_stratigraphy",
+        "keywords": "تماس الصخور الطينية المتحولة والبازلت المتحول في خريطة حرة طفيل",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتقع هذه الصخور بنيويًا أسفل البازلت المتحول شرقًا وتتداخل معه طبقيًا في مواضع محدودة، بحسب المسح. وتختلف العلاقة عن طفوح البازلت الأحدث عند السطح.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_makkah_tuffil_sadiyah_metapelite_stratigraphy_ref"
+        ],
+        "subtitle": "الخرائط الجيولوجية",
+        "summary": "رسم تقرير حرة طفيل حزامًا غربيًا من الصخور الطينية المتحولة ضمن تكوين السعدية من صخور ما قبل الكامبري.",
+        "title": "تماس الصخور الطينية المتحولة والبازلت المتحول في خريطة حرة طفيل"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "rock",
+        "category": "الجيوفيزياء",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_qassim_jarir_jurdhawiyah_aeromagnetic_provinces",
+        "keywords": "تسعة نطاقات مغناطيسية في مسح وادي الجرير والجرداوية",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وميّزوا تسعة نطاقات مغناطيسية فسروها بأنها تعكس أجسامًا جرانيتية ذات خواص مغناطيسية متقاربة داخل كل نطاق، وهو استدلال جيوفيزيائي لا مشاهدة مباشرة لكل حد تحت السطح.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_qassim_jarir_jurdhawiyah_aeromagnetic_provinces_ref"
+        ],
+        "subtitle": "الجيوفيزياء",
+        "summary": "قارن باحثون بيانات المسح المغناطيسي الجوي بالجيولوجيا السطحية في مربعي وادي الجرير والجرداوية.",
+        "title": "تسعة نطاقات مغناطيسية في مسح وادي الجرير والجرداوية"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "rock",
+        "category": "علم معادن التربة",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_qassim_permian_derived_soil_profile_kaolinite",
+        "keywords": "الكاولينيت في عينات تربة فوق رواسب برمية بالقصيم",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وذكر ارتفاع محتوى الكاولينيت في الجزء الطيني من الترب القصيمية المدروسة المتكونة فوق رواسب برمية. لا يعمم القياس على كل تربة القصيم. تشير العلامة إلى القصيم بصفتها جزءًا من نطاق الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_qassim_permian_derived_soil_profile_kaolinite_ref"
+        ],
+        "subtitle": "علم معادن التربة",
+        "summary": "قارن بحث تسعة مقاطع تربة من منطقتي القصيم وحائل بحسب خصائصها الفيزيائية والكيميائية والمعدنية.",
+        "title": "الكاولينيت في عينات تربة فوق رواسب برمية بالقصيم"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "rock",
+        "category": "جيوكيمياء الصخور الرسوبية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_qassim_qusaiba_shale_intermediate_igneous_source",
+        "keywords": "استدلال على مصدر حبيبات بعض طبقات طفل القصيباء",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "وأشارت المؤشرات الجيوكيميائية إلى مصدر من صخور نارية متوسطة التركيب للجزء الغني بالمادة العضوية المدروس. هذا استدلال على أصل الرواسب، لا توصيف لكل صخور التكوين. تشير العلامة إلى القصيم بصفتها طرفًا من نطاق الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_qassim_qusaiba_shale_intermediate_igneous_source_ref"
+        ],
+        "subtitle": "جيوكيمياء الصخور الرسوبية",
+        "summary": "قارن فريق تركيب طفل القصيباء السيلوري في تيماء وبريدة.",
+        "title": "استدلال على مصدر حبيبات بعض طبقات طفل القصيباء"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "الخرائط الجيولوجية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_riyadh_bitran_granite_cross_cutting_groups",
+        "keywords": "تداخلات الجرانيت في المجموعات الصخرية الثلاث بمربع بطران",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتقطع المجموعات الثلاث قواطع وأجسام جوفية جرانيتية، ما يضع تلك التداخلات بعد الصخور التي تقطعها وفق علاقات الخريطة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_riyadh_bitran_granite_cross_cutting_groups_ref"
+        ],
+        "subtitle": "الخرائط الجيولوجية",
+        "summary": "فسر مسح جبل بطران تعاقب الصخور الطبقية على أنه ثلاث مجموعات رئيسة من صخور رسوبية وبركانية.",
+        "title": "تداخلات الجرانيت في المجموعات الصخرية الثلاث بمربع بطران"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "rock",
+        "category": "السحنات الرسوبية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_riyadh_jubaila_microfacies_biotic_texture",
+        "keywords": "قراءة بيئات الترسيب من نسيج صخور تكوين الجبيلة وأحافيرها",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويختلف هذا التصنيف المجهري عن مجرد تحديد اسم الوحدة على الخريطة. تشير العلامة إلى منطقة الرياض سياقًا لوسط السعودية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_riyadh_jubaila_microfacies_biotic_texture_ref"
+        ],
+        "subtitle": "السحنات الرسوبية",
+        "summary": "وصف فريق السحنات الصخرية والدقيقة لتكوين الجبيلة، وربط اختلاف النسيج والأجزاء الحيوية ببيئات الترسيب القديمة.",
+        "title": "قراءة بيئات الترسيب من نسيج صخور تكوين الجبيلة وأحافيرها"
+      }
+    },
+    {
+      "anchor": "article:arabian_shield",
+      "article": {
+        "art": "oasis",
+        "category": "كيمياء المياه الجوفية",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_shield_1984_groundwater_81_samples_trace_chemistry",
+        "keywords": "تحليل العناصر النزرة في مسح مبكر لمياه الدرع العربي",
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "related": [
+          "arabian_shield"
+        ],
+        "sections": [
+          {
+            "text": "وقاس الباحثون الأيونات الرئيسة ومجموعة من العناصر النزرة. وتشير العلامة إلى الدرع العربي سياقًا عامًا لا إلى حدود نطاقات المسح أو نقاط الآبار.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_shield_1984_groundwater_81_samples_trace_chemistry_ref"
+        ],
+        "subtitle": "كيمياء المياه الجوفية",
+        "summary": "جمع مسح في ربيع 1984 إحدى وثمانين عينة مياه، معظمها من الآبار، في نطاقات مختارة من الدرع العربي وصخور الغطاء.",
+        "title": "تحليل العناصر النزرة في مسح مبكر لمياه الدرع العربي"
+      }
+    },
+    {
+      "anchor": "article:arabian_shield",
+      "article": {
+        "art": "rock",
+        "category": "الاستشعار عن بعد",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_shield_tathlith_landsat_quadrangle_cartography",
+        "keywords": "خريطة صور الأقمار الصناعية لمربع وادي تثليث",
+        "location": [
+          39.340281,
+          25.337581
+        ],
+        "related": [
+          "arabian_shield"
+        ],
+        "sections": [
+          {
+            "text": "ويميز الرقم ورقة الخريطة المصورة عن خريطة تثليث الجيولوجية التي ترسم الوحدات الصخرية. وتوثق الورقة نمط التغطية التصويرية للمربع وقت إعدادها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_shield_tathlith_landsat_quadrangle_cartography_ref"
+        ],
+        "subtitle": "الاستشعار عن بعد",
+        "summary": "نشر مسح عام 1982 خريطة لمربع وادي تثليث رقم 20G تعتمد صور لاندسات.",
+        "title": "خريطة صور الأقمار الصناعية لمربع وادي تثليث"
+      }
+    },
+    {
+      "anchor": "article:abha_local",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_abha_children_drawing_workshop_announcement_2017",
+        "keywords": "دعوة الأطفال إلى ورشة الرسم في أبها عام 2017",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "abha_local"
+        ],
+        "sections": [
+          {
+            "text": "وحدد الإعلان مدة الورشة بثلاثة أيام واستهدف الأطفال من عمر ست إلى عشر سنوات. يصِف الخبر الورشة كما أُعلن عنها، لا عدد الأطفال الذين التحقوا بها أو الأعمال التي أنجزوها. تشير العلامة إلى مدينة أبها، لا إلى مقر الفعالية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_abha_children_drawing_workshop_announcement_2017_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلن فرع جمعية الثقافة والفنون بأبها في يناير 2017 تنظيم ورشة للرسم في مركز عسير مول.",
+        "title": "دعوة الأطفال إلى ورشة الرسم في أبها عام 2017"
+      }
+    },
+    {
+      "anchor": "article:abha_local",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_abha_muftaha_hosn_alwifadah_hospitality_art_2019",
+        "keywords": "الضيافة في معرض «حسن الوفادة» بأبها",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "abha_local"
+        ],
+        "sections": [
+          {
+            "text": "ونظمه فرع جمعية الثقافة والفنون، وعرض أعمالًا تستلهم صور استقبال الضيف في عسير وتقدم معالم سياحية وتراثية في المنطقة. توثق الأعمال تناول الفنانين للضيافة في المعرض، لا تاريخ ظهور كل عادة من عادات الضيافة. تشير العلامة إلى مدينة أبها، لا إلى مقر الفعالية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_abha_muftaha_hosn_alwifadah_hospitality_art_2019_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتُتح معرض «حسن الوفادة» التشكيلي في قرية المفتاحة بأبها في يونيو 2019.",
+        "title": "الضيافة في معرض «حسن الوفادة» بأبها"
+      }
+    },
+    {
+      "anchor": "article:abha_local",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_abha_muftaha_lamasat_third_art_exhibition_2017",
+        "keywords": "معرض «لمسات الملتقى» الثالث في المفتاحة",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "abha_local"
+        ],
+        "sections": [
+          {
+            "text": "وذكر المشرف أن اللوحات تجاوزت سبعين عملًا، شارك بها فنانون من داخل المملكة وخارجها. العدد للأعمال في المعرض، لا للفنانين الذين حضروا افتتاحه. تشير العلامة إلى مدينة أبها، لا إلى مقر الفعالية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_abha_muftaha_lamasat_third_art_exhibition_2017_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتُتح معرض «لمسات الملتقى» الثالث في قرية المفتاحة بأبها في أغسطس 2017، بتنظيم جمعية الثقافة والفنون في عسير.",
+        "title": "معرض «لمسات الملتقى» الثالث في المفتاحة"
+      }
+    },
+    {
+      "anchor": "article:abha_local",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_abha_national_visual_arts_calligraphy_exhibition_2015",
+        "keywords": "الخط العربي في معرض الفنون التشكيلية الوطني بأبها",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "abha_local"
+        ],
+        "sections": [
+          {
+            "text": "وضم لوحات واقعية وتجريدية وسريالية، إلى جانب أعمال بخطوط الثلث والديواني والنسخ. يوثّق الخبر اجتماع الرسم والخط في المعرض، لا عدد الأعمال في كل فئة. تشير العلامة إلى مدينة أبها، لا إلى مقر الفعالية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_abha_national_visual_arts_calligraphy_exhibition_2015_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتُتح معرض الفنون التشكيلية الوطني في أبها في أكتوبر 2015، بتنظيم الرئاسة العامة لرعاية الشباب بالشراكة مع الهيئة العامة للسياحة والتراث الوطني.",
+        "title": "الخط العربي في معرض الفنون التشكيلية الوطني بأبها"
+      }
+    },
+    {
+      "anchor": "article:arar_local",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_arar_creative_art_live_drawing_exhibition_2017",
+        "keywords": "الرسم الحي في معرض «الإبداع التشكيلي» بعرعر",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "arar_local"
+        ],
+        "sections": [
+          {
+            "text": "وشارك فيه أكثر من خمسة وأربعين رسامًا ومصورًا من منطقة الحدود الشمالية. وضم المعرض ركنًا للرسم الحر ومرسمًا للأطفال ورسمًا أمام الزوار. العدد يصف مشاركة الرسامين والمصورين، لا حجم جمهور المعرض. تشير العلامة إلى مدينة عرعر، لا إلى مقر المعرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_arar_creative_art_live_drawing_exhibition_2017_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتتح مركز التنمية الاجتماعية بعرعر معرض «الإبداع التشكيلي» في نوفمبر 2017.",
+        "title": "الرسم الحي في معرض «الإبداع التشكيلي» بعرعر"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_aseer_kk_university_book_fair_fourteenth_2017",
+        "keywords": "خطة معرض جامعة الملك خالد الرابع عشر للكتاب والمعلومات",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وجاء الإعلان ضمن فعاليات «أبها عاصمة السياحة العربية» بعنوان «سياحة في كتاب»، وتوقع مشاركة أكثر من سبعين دار نشر. الرقم للمشاركة المعلنة، لا لحصيلة الحضور. وتشير العلامة إلى منطقة عسير، لا إلى مقر المعرض في خميس مشيط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_aseer_kk_university_book_fair_fourteenth_2017_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلنت جامعة الملك خالد عام 2017 برنامج معرضها الرابع عشر للكتاب والمعلومات في مركز الأمير سلطان الحضاري بخميس مشيط.",
+        "title": "خطة معرض جامعة الملك خالد الرابع عشر للكتاب والمعلومات"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "globe",
+        "category": "الصحة العامة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_baha_prosthetics_and_speech_rehab_facilities_1434",
+        "keywords": "مشروعا الأطراف الاصطناعية والتخاطب في الباحة",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "يبين الإعلان نوعي الخدمة المخطط لهما آنذاك ولا يحدد المنشآت المضيفة أو موعد بدء استقبال المرضى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_baha_prosthetics_and_speech_rehab_facilities_1434_ref"
+        ],
+        "subtitle": "الصحة العامة",
+        "summary": "أدرجت وزارة الصحة الباحة ضمن مناطق يجري فيها إنشاء أقسام للأطراف الاصطناعية في 1434هـ، وذكرت أيضًا إنشاء قسم لعلاج اضطرابات النطق والتخاطب في المنطقة.",
+        "title": "مشروعا الأطراف الاصطناعية والتخاطب في الباحة"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_dammam_hasco_maritime_academic_accreditation_2022",
+        "keywords": "الاعتماد الأكاديمي لأكاديمية الموانئ البحرية والتقنية عام 2022",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وذكر الإعلان وجود مرفق تدريب للأكاديمية في الدمام؛ ولا يقيس قرار الاعتماد عدد المتدربين أو نتائجهم. تشير العلامة إلى المنطقة الشرقية سياقًا للدمام.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dammam_hasco_maritime_academic_accreditation_2022_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "منحت الهيئة العامة للنقل أكاديمية الموانئ للدراسات البحرية والتقنية اعتمادًا أكاديميًا نهائيًا لمؤسسات التعليم والتدريب البحري، نافذًا من فبراير 2022.",
+        "title": "الاعتماد الأكاديمي لأكاديمية الموانئ البحرية والتقنية عام 2022"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_eastern_aramco_harbor_tug_mooring_contracts_2007",
+        "keywords": "عقود أرامكو لقوارب القطر والإرساء في الخليج العربي عام 2007",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وتضمنت العقود بناء قوارب جديدة خلال مدة التعاقد على أن يُبنى معظمها في المملكة؛ وهذا شرط معلن لا إحصاء للقوارب المسلّمة. تشير العلامة إلى المنطقة الشرقية سياقًا للنشاط الساحلي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_eastern_aramco_harbor_tug_mooring_contracts_2007_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "أفاد خبر نُشر في فبراير 2007 بأن أرامكو السعودية وقّعت عقودًا مع مقاولين محليين لتشغيل قوارب السحب والإرساء والإمداد مساندةً لأعمالها في الخليج العربي.",
+        "title": "عقود أرامكو لقوارب القطر والإرساء في الخليج العربي عام 2007"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "globe",
+        "category": "الصحة العامة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jawf_dental_diabetes_specialty_centres_opening_2014",
+        "keywords": "مركزا الأسنان والسكري في تدشين مشروعات الجوف",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "وأوردت للمركزين كلفتين منفصلتين: 50 مليون ريال لمركز الأسنان وسبعة ملايين لمركز السكري. تعود الأرقام إلى المنشأتين المذكورتين، ولا تقيس زيارات المرضى أو كلفة تشغيلهما.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jawf_dental_diabetes_specialty_centres_opening_2014_ref"
+        ],
+        "subtitle": "الصحة العامة",
+        "summary": "ذكرت وزارة الصحة افتتاح مركزي الأسنان التخصصي والسكري ضمن مشروعات الجوف في مارس 2014.",
+        "title": "مركزا الأسنان والسكري في تدشين مشروعات الجوف"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "globe",
+        "category": "الصحة العامة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jawf_prince_mutaib_king_abdulaziz_two_hospital_openings_2014",
+        "keywords": "افتتاح مستشفيين بسعة 300 سرير لكل منهما في الجوف",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "وذكرت أن سعة كل منهما 300 سرير، فيما بلغت كلفة الأول 321 مليون ريال وكلفة الثاني 453 مليونًا. تقارن الأرقام المنشأتين عند التدشين، لا عدد الأسرة المشغولة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jawf_prince_mutaib_king_abdulaziz_two_hospital_openings_2014_ref"
+        ],
+        "subtitle": "الصحة العامة",
+        "summary": "وثقت وزارة الصحة افتتاح مستشفى الأمير متعب بن عبدالعزيز ومستشفى الملك عبدالعزيز التخصصي في الجوف في مارس 2014.",
+        "title": "افتتاح مستشفيين بسعة 300 سرير لكل منهما في الجوف"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jazan_art_and_theatre_qat_awareness_exhibition_2017",
+        "keywords": "الرسم والمسرح في معرض توعوي بجازان عام 2017",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وجمع البرنامج لوحات لفنانين وفنانات ونشرات توعوية، إلى جانب برامج مسرحية وفعاليات للرسم الحر. يوثق الخبر استعمال هذه الفنون في المعرض، ولا يقيس أثرها على سلوك الزوار. وتشير العلامة إلى منطقة جازان، لا إلى مقر المعرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jazan_art_and_theatre_qat_awareness_exhibition_2017_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أقامت جمعية التوعية بأضرار القات معرضًا في مدينة جيزان في يناير 2017.",
+        "title": "الرسم والمسرح في معرض توعوي بجازان عام 2017"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jazan_ras_khair_grain_feed_silos_investment_contracts_2021",
+        "keywords": "عقدا الاستثمار لصوامع الحبوب في جازان ورأس الخير عام 2021",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "يتناول الإعلان التعاقد على التخزين في الميناءين ولا يثبت بدء التشغيل أو سعة تخزين فعلية. تشير العلامة إلى منطقة جازان، سياقًا لأحد الميناءين.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jazan_ras_khair_grain_feed_silos_investment_contracts_2021_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "وقّعت الهيئة العامة للموانئ في يوليو 2021 عقودًا استثمارية مع الشركة المتحدة لصناعة الأعلاف لإنشاء صوامع للحبوب في ميناءي جازان ورأس الخير.",
+        "title": "عقدا الاستثمار لصوامع الحبوب في جازان ورأس الخير عام 2021"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_dammam_ports_staff_training_1427_1428",
+        "keywords": "تدريب موظفي المؤسسة العامة للموانئ في العام المالي 1427–1428هـ",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وشمل التدريب مركزي ميناء جدة الإسلامي وميناء الملك عبدالعزيز بالدمام، إضافة إلى مراكز ومعاهد سعودية أخرى؛ فالعدد لا يخص مركزي الميناءين وحدهما. تشير العلامة إلى منطقة مكة المكرمة سياقًا لأحد المركزين.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_dammam_ports_staff_training_1427_1428_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "أفاد التقرير السنوي للمؤسسة العامة للموانئ بأنها دربت 858 موظفًا خلال العام المالي 1427–1428هـ.",
+        "title": "تدريب موظفي المؤسسة العامة للموانئ في العام المالي 1427–1428هـ"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_effat_architecture_design_college_2014",
+        "keywords": "إنشاء كلية العمارة والتصميم بجامعة عفت",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وانتقل إليها برنامج العمارة الذي كان قبل ذلك ضمن كلية الهندسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_effat_architecture_design_college_2014_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أنشأت جامعة عفت في جدة كلية العمارة والتصميم في خريف 2014م.",
+        "title": "إنشاء كلية العمارة والتصميم بجامعة عفت"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_effat_architecture_program_2005",
+        "keywords": "بدء برنامج العمارة في كلية عفت بجدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتكوّن البرنامج في بدايته من أربع سنوات دراسية، وكان استوديو التصميم المعماري من مقرراته الأساسية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_effat_architecture_program_2005_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أطلقت كلية عفت في جدة برنامج العمارة في عام 2005–2006م بعد موافقة وزارة التعليم.",
+        "title": "بدء برنامج العمارة في كلية عفت بجدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_effat_business_department_to_college",
+        "keywords": "تطور قسم إدارة الأعمال إلى كلية بجامعة عفت",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتحول القسم رسمياً إلى كلية للأعمال عام 2010م.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_effat_business_department_to_college_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "بدأت وحدة إدارة الأعمال في عفت بجدة قسماً أكاديمياً عام 2004م.",
+        "title": "تطور قسم إدارة الأعمال إلى كلية بجامعة عفت"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_effat_electrical_computer_engineering_women_2006",
+        "keywords": "إطلاق الهندسة الكهربائية وهندسة الحاسب للطالبات في عفت",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتضع الجامعة هذا البرنامج ضمن بدايات التعليم الهندسي للنساء في المملكة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_effat_electrical_computer_engineering_women_2006_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أطلقت عفت في جدة عام 2006م برنامجاً جامعياً للطالبات في الهندسة الكهربائية وهندسة الحاسب.",
+        "title": "إطلاق الهندسة الكهربائية وهندسة الحاسب للطالبات في عفت"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_effat_energy_engineering_masters_2017",
+        "keywords": "إطلاق ماجستير هندسة الطاقة للطالبات في عفت",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتوثق الجامعة في سجلها الزمني إدخال هذا التخصص على مستوى الدراسات العليا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_effat_energy_engineering_masters_2017_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "طرحت جامعة عفت في جدة عام 2017م برنامج ماجستير العلوم في هندسة الطاقة للطالبات.",
+        "title": "إطلاق ماجستير هندسة الطاقة للطالبات في عفت"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_effat_library_museum_opening_2015",
+        "keywords": "افتتاح مكتبة عفت ومتحفها الثقافي في جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وجمع الافتتاح مرفقاً مكتبياً ومرفقاً ثقافياً في محطة واحدة من تاريخ الجامعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_effat_library_museum_opening_2015_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "افتتحت جامعة عفت في جدة مكتبتها ومتحفها الثقافي في 2015م، وفق تسلسلها الزمني المؤسسي.",
+        "title": "افتتاح مكتبة عفت ومتحفها الثقافي في جدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_effat_positive_psychology_lab_2018",
+        "keywords": "افتتاح مختبر علم النفس الإيجابي والرفاه في جامعة عفت",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "ويؤرخ سجل الجامعة الافتتاح بوصفه إضافة بحثية متخصصة في هذا المجال.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_effat_positive_psychology_lab_2018_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "افتتحت جامعة عفت في جدة مختبرها البحثي لعلم النفس الإيجابي والرفاه عام 2018م.",
+        "title": "افتتاح مختبر علم النفس الإيجابي والرفاه في جامعة عفت"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_ubt_advertising_college_launch_2011",
+        "keywords": "إطلاق كلية جدة للإعلان",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "ويضع دليل الحوكمة الجامعي إطلاقها بعد إنشاء كلية الهندسة وقبل إعلان تحول المؤسسة إلى جامعة عام 2012م.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_ubt_advertising_college_launch_2011_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أطلقت مؤسسة الأعمال والتكنولوجيا في جدة كلية الإعلان عام 2011م.",
+        "title": "إطلاق كلية جدة للإعلان"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_ubt_engineering_college_first_programs_2007",
+        "keywords": "قرار إنشاء كلية الهندسة في جامعة الأعمال والتكنولوجيا",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وأضيفت لاحقاً برامج أخرى منها الهندسة المدنية وتقنية المعلومات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_ubt_engineering_college_first_programs_2007_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "قرر مجلس أمناء مؤسسة الأعمال والتكنولوجيا في جدة في خريف 2007م إنشاء كلية للهندسة بثلاثة برامج: الهندسة الصناعية، والإلكترونيات والاتصالات، وهندسة الحاسب.",
+        "title": "قرار إنشاء كلية الهندسة في جامعة الأعمال والتكنولوجيا"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jeddah_ubt_law_college_2017",
+        "keywords": "إطلاق كلية القانون بجامعة الأعمال والتكنولوجيا",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "ويضع دليل الحوكمة هذا الإطلاق بعد توسع المؤسسة بالكليات المتخصصة وتحولها إلى جامعة في 2012م.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jeddah_ubt_law_college_2017_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تؤرخ جامعة الأعمال والتكنولوجيا إطلاق كلية القانون في جدة بعام 2017م.",
+        "title": "إطلاق كلية القانون بجامعة الأعمال والتكنولوجيا"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jubail_industrial_port_electricity_upgrade_contract_2014",
+        "keywords": "عقد تطوير التغذية الكهربائية لميناء الجبيل الصناعي عام 2014",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "شمل نطاق العقد تصميم وتجهيز أعمال لزيادة إمداد الطاقة؛ ولا يدل إعلان التعاقد على بدء تشغيل المعدات المطورة. تشير العلامة إلى المنطقة الشرقية سياقًا للميناء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jubail_industrial_port_electricity_upgrade_contract_2014_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "أعلنت الهيئة الملكية للجبيل وينبع في مايو 2014 توقيع عقد لتطوير محطة الكهرباء في ميناء الملك فهد الصناعي بالجبيل.",
+        "title": "عقد تطوير التغذية الكهربائية لميناء الجبيل الصناعي عام 2014"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_alfaisal_business_aacsb_2026",
+        "keywords": "اعتماد كلية الأعمال بجامعة الفيصل من الجمعية الدولية لكليات الأعمال",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وجاء الاعتماد بعد اعتماد الكلية وطنياً، ويتناول تقييم البرامج والمناهج إلى جانب مجالات مؤسسية مثل الإدارة الاستراتيجية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_alfaisal_business_aacsb_2026_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أعلنت جامعة الفيصل بالرياض في 2026م حصول كلية الأعمال على اعتماد الجمعية الدولية لتطوير كليات إدارة الأعمال.",
+        "title": "اعتماد كلية الأعمال بجامعة الفيصل من الجمعية الدولية لكليات الأعمال"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_alfaisal_digital_exam_centre_2018",
+        "keywords": "افتتاح مركز الاختبارات الرقمية في جامعة الفيصل",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وأُجري أول اختبار لطالبات وطلاب السنة الثانية في الطب في الأول من أبريل، ضمن الانتقال إلى اختبارات غير ورقية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_alfaisal_digital_exam_centre_2018_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أطلقت كلية الطب بجامعة الفيصل في الرياض مركز الاختبارات الرقمية في 2018م.",
+        "title": "افتتاح مركز الاختبارات الرقمية في جامعة الفيصل"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_alfaisal_law_college_2021",
+        "keywords": "كلية القانون والعلاقات الدولية بجامعة الفيصل",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتوضح كلمة العميد أن الكلية تجمع التعليم القانوني والبحث ضمن أهدافها الأكاديمية على المستويين الإقليمي والدولي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_alfaisal_law_college_2021_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أُنشئت كلية القانون والعلاقات الدولية بجامعة الفيصل في الرياض في سبتمبر 2021م.",
+        "title": "كلية القانون والعلاقات الدولية بجامعة الفيصل"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_alfaisal_molecular_teaching_lab_2018",
+        "keywords": "إطلاق المختبر الجزيئي التعليمي في كلية الطب بجامعة الفيصل",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "واستهدف إدخال الخبرة المخبرية في تعليم طلاب السنة الأولى بالكلية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_alfaisal_molecular_teaching_lab_2018_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أطلقت كلية الطب في جامعة الفيصل بالرياض المختبر الجزيئي في فصل خريف 2018–2019م بإشراف قسم الكيمياء الحيوية والأحياء الجزيئية.",
+        "title": "إطلاق المختبر الجزيئي التعليمي في كلية الطب بجامعة الفيصل"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_alfaisal_pharmacy_college_2016",
+        "keywords": "بداية كلية الصيدلة في جامعة الفيصل",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويورد الدليل الاستعانة بشريك أكاديمي في تصميم المناهج والمرافق وتطوير أعضاء هيئة التدريس في الطب والصيدلة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_alfaisal_pharmacy_college_2016_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "يؤرخ دليل أعضاء هيئة التدريس في جامعة الفيصل بالرياض بداية كلية الصيدلة بعام 2016م.",
+        "title": "بداية كلية الصيدلة في جامعة الفيصل"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_alfaisal_science_general_studies_2011",
+        "keywords": "بدء تخصصات كلية العلوم والدراسات العامة في جامعة الفيصل",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وجاء ذلك بعد بدء الدراسة في الهندسة والأعمال والطب في أكتوبر 2008م، بحسب دليل الجامعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_alfaisal_science_general_studies_2011_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "بدأ طرح التخصصات الأكاديمية في كلية العلوم والدراسات العامة بجامعة الفيصل في الرياض في سبتمبر 2011م.",
+        "title": "بدء تخصصات كلية العلوم والدراسات العامة في جامعة الفيصل"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_ports_authority_workforce_training_plan_2011",
+        "keywords": "إقرار خطة تطوير القوى العاملة في الموانئ عام 2011",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وذكر الإعلان هدفين هما دعم توطين الوظائف البحرية في الشركات العاملة بالموانئ ورفع كفاءة موظفي المؤسسة؛ ولم يتضمن حصيلة تنفيذ الخطة. تشير العلامة إلى منطقة الرياض سياقًا لاجتماع المجلس.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_ports_authority_workforce_training_plan_2011_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "وافق مجلس إدارة المؤسسة العامة للموانئ في ديسمبر 2011 على بدء تنفيذ خطة لتدريب العاملين وتأهيلهم.",
+        "title": "إقرار خطة تطوير القوى العاملة في الموانئ عام 2011"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "الصحة العامة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_tabuk_audiology_centre_project_1434",
+        "keywords": "مشروع مركز السمعيات في منطقة تبوك عام 1434هـ",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "يميز الإعلان هذا المركز عن أقسام العلاج الطبيعي والأطراف الاصطناعية التي أوردها في الحزمة، لكنه لا يحدد موقع المركز داخل المنطقة أو تاريخ تشغيله.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_tabuk_audiology_centre_project_1434_ref"
+        ],
+        "subtitle": "الصحة العامة",
+        "summary": "ذكرت وزارة الصحة في 22 رمضان 1434هـ أن إنشاء مركز للسمعيات في منطقة تبوك كان جاريًا ضمن مشروعات التأهيل الطبي.",
+        "title": "مشروع مركز السمعيات في منطقة تبوك عام 1434هـ"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "port",
+        "category": "تاريخ الموانئ والنقل البحري",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_tabuk_duba_port_loaded_unloaded_cargo_2018",
+        "keywords": "البضائع المحملة والمفرغة في ميناء ضباء عام 2018",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وشملت المواد المفرغة حبوبًا وفواكه وخضروات؛ وتصف الأرقام المناولة في سنة محددة لا الطاقة الاستيعابية للميناء. تشير العلامة إلى منطقة تبوك سياقًا لضباء.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_tabuk_duba_port_loaded_unloaded_cargo_2018_ref"
+        ],
+        "subtitle": "تاريخ الموانئ والنقل البحري",
+        "summary": "أفاد مدير ميناء ضباء في تقرير عن عام 2018 بأن البضائع المحملة بلغت نحو 584 ألف طن، مقابل نحو 1.59 مليون طن من البضائع المفرغة.",
+        "title": "البضائع المحملة والمفرغة في ميناء ضباء عام 2018"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "تنوع الحشرات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jazan_western_saudi_butterfly_checklist_uncertainty",
+        "keywords": "حصر أولي لمجموع أنواع الفراشات المسجلة في السعودية",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وهذا مجموع سجلات متاحة، لا عدد نهائي مثبت لقائمة وطنية مكتملة. تشير العلامة إلى جازان بوصفها جزءًا من نطاق المسح الغربي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jazan_western_saudi_butterfly_checklist_uncertainty_ref"
+        ],
+        "subtitle": "تنوع الحشرات",
+        "summary": "جمع بحث ميداني عن فراشات غرب السعودية سجلات قواعد بيانات ودراسات سابقة، وذكر أن 135 نوعًا أُبلغ عنها في المملكة حتى وقت الدراسة.",
+        "title": "حصر أولي لمجموع أنواع الفراشات المسجلة في السعودية"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "تنوع الحياة الفطرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_northern_turaif_mammal_yearly_multimethod_survey",
+        "keywords": "مسح ثدييات طريف على امتداد سنة",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "واستعان الفريق بقرائن متعددة منها تتبع الآثار والرصد البصري والمصائد الحية. والأعداد حصيلة مسح ميداني وليست تعدادًا لجميع الثدييات في طريف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_northern_turaif_mammal_yearly_multimethod_survey_ref"
+        ],
+        "subtitle": "تنوع الحياة الفطرية",
+        "summary": "سجّل مسح ثدييات طريف 140 فردًا يمثلون 15 نوعًا من تسع فصائل خلال سنة.",
+        "title": "مسح ثدييات طريف على امتداد سنة"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "رصد الحياة الفطرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_royal_reserve_noninsect_arthropod_sampling",
+        "keywords": "الرصد الفصلي للمفصليات غير الحشرية في محمية الملك عبدالعزيز الملكية",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وجمعت بين المسح اليدوي النشط والمصائد الأرضية ومصائد الطيران ضمن طرق الرصد السلبي. ويخص العمل المفصليات خارج مجموعة الحشرات ضمن العينات المرصودة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_royal_reserve_noninsect_arthropod_sampling_ref"
+        ],
+        "subtitle": "رصد الحياة الفطرية",
+        "summary": "فحصت دراسة المفصليات غير الحشرية في مواقع متعددة من محمية الملك عبدالعزيز الملكية خلال أربع فترات فصلية عام 2023.",
+        "title": "الرصد الفصلي للمفصليات غير الحشرية في محمية الملك عبدالعزيز الملكية"
+      }
+    }
+  ],
+  "collection": "دراسات البيئات السعودية وتاريخها المحلي",
+  "sources": {
+    "geo_eastern_gulf_hydrography_555_profiles_three_water_masses_ref": [
+      "Oceanologia، السجل الأصلي لدى جامعة الملك فهد",
+      "https://pure.kfupm.edu.sa/en/publications/perspectives-of-seasonal-hydrography-and-water-masses-in-saudi-wa/"
+    ],
+    "geo_hail_baayith_four_plutonic_age_groups_ref": [
+      "USGS، المسح الأصلي",
+      "https://pubs.usgs.gov/publication/ofr85617"
+    ],
+    "geo_hail_ghazzalah_alqasr_pluton_age_context_ref": [
+      "USGS، المسح الأصلي",
+      "https://pubs.usgs.gov/publication/ofr83331"
+    ],
+    "geo_jawf_sirhan_landsat_image_map_1982_ref": [
+      "USGS، الخريطة الأصلية",
+      "https://pubs.usgs.gov/publication/ofr232"
+    ],
+    "geo_madinah_granitoid_silica_calcium_measurements_ref": [
+      "مجلة جامعة طيبة للعلوم، الدراسة الأصلية",
+      "https://www.tandfonline.com/doi/full/10.1080/16583655.2018.1451111"
+    ],
+    "geo_makkah_buqum_ranyah_basalts_sediment_damming_ref": [
+      "USGS، المسح الأصلي",
+      "https://pubs.usgs.gov/publication/ofr83295"
+    ],
+    "geo_makkah_dalfa_rock_geochemistry_zinc_quartzite_ref": [
+      "هيئة المسح الجيولوجي الأمريكية، تقرير 83-372",
+      "https://pubs.usgs.gov/publication/ofr83372"
+    ],
+    "geo_makkah_tuffil_sadiyah_metapelite_stratigraphy_ref": [
+      "USGS، المسح الأصلي",
+      "https://pubs.usgs.gov/publication/ofr83332"
+    ],
+    "geo_qassim_jarir_jurdhawiyah_aeromagnetic_provinces_ref": [
+      "USGS، المسح الأصلي",
+      "https://pubs.usgs.gov/of/1983/0371/report.pdf#page=4"
+    ],
+    "geo_qassim_permian_derived_soil_profile_kaolinite_ref": [
+      "المجلة العربية للعلوم، البحث الأصلي",
+      "https://agjsr.agu.edu.bh/uploads/images/papers/pdfs/170bbf05a11838a9f32160bb55e5dd16_620248194e991.pdf#page=1"
+    ],
+    "geo_qassim_qusaiba_shale_intermediate_igneous_source_ref": [
+      "Marine and Petroleum Geology، الدراسة الأصلية",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0264817221002348"
+    ],
+    "geo_riyadh_bitran_granite_cross_cutting_groups_ref": [
+      "USGS، المسح الأصلي",
+      "https://pubs.usgs.gov/of/1972/0204/report.pdf#page=6"
+    ],
+    "geo_riyadh_jubaila_microfacies_biotic_texture_ref": [
+      "Journal of African Earth Sciences، الدراسة الأصلية",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1464343X20303277"
+    ],
+    "geo_shield_1984_groundwater_81_samples_trace_chemistry_ref": [
+      "هيئة المسح الجيولوجي الأمريكية، تقرير 89-334",
+      "https://pubs.usgs.gov/of/1989/0334/report.pdf#page=4"
+    ],
+    "geo_shield_tathlith_landsat_quadrangle_cartography_ref": [
+      "USGS، الخريطة الأصلية",
+      "https://pubs.usgs.gov/publication/ofr82210"
+    ],
+    "hist_abha_children_drawing_workshop_announcement_2017_ref": [
+      "واس: إعلان ورشة رسوم الأطفال بأبها",
+      "https://www.spa.gov.sa/1581245"
+    ],
+    "hist_abha_muftaha_hosn_alwifadah_hospitality_art_2019_ref": [
+      "واس: افتتاح معرض «حسن الوفادة» التشكيلي في أبها",
+      "https://www.spa.gov.sa/w1127001"
+    ],
+    "hist_abha_muftaha_lamasat_third_art_exhibition_2017_ref": [
+      "واس: ملتقى «لمسات» الثالث في المفتاحة",
+      "https://www.spa.gov.sa/w465939"
+    ],
+    "hist_abha_national_visual_arts_calligraphy_exhibition_2015_ref": [
+      "واس: افتتاح معرض الفنون التشكيلية الوطني بأبها",
+      "https://www.spa.gov.sa/1410698"
+    ],
+    "hist_arar_creative_art_live_drawing_exhibition_2017_ref": [
+      "واس: افتتاح معرض «الإبداع التشكيلي» بعرعر",
+      "https://www.spa.gov.sa/1686322?lang=ar&newsid=1686322"
+    ],
+    "hist_aseer_kk_university_book_fair_fourteenth_2017_ref": [
+      "واس: الإعلان عن معرض جامعة الملك خالد للكتاب والمعلومات",
+      "https://www.spa.gov.sa/w507713"
+    ],
+    "hist_baha_prosthetics_and_speech_rehab_facilities_1434_ref": [
+      "وزارة الصحة، مشروعات التأهيل الطبي (121)",
+      "https://www.moh.gov.sa/ministry/mediacenter/news/pages/news-2013-07-30-001.aspx"
+    ],
+    "hist_dammam_hasco_maritime_academic_accreditation_2022_ref": [
+      "واس، الخبر الأصلي",
+      "https://www.spa.gov.sa/w1709652"
+    ],
+    "hist_eastern_aramco_harbor_tug_mooring_contracts_2007_ref": [
+      "واس، الخبر الأصلي",
+      "https://www.spa.gov.sa/424956"
+    ],
+    "hist_jawf_dental_diabetes_specialty_centres_opening_2014_ref": [
+      "وزارة الصحة، حفل مشروعات الجوف (121، 125)",
+      "https://www.moh.gov.sa/ministry/mediacenter/news/pages/news-2014-03-19-002.aspx"
+    ],
+    "hist_jawf_prince_mutaib_king_abdulaziz_two_hospital_openings_2014_ref": [
+      "وزارة الصحة، حفل مشروعات الجوف (119–121)",
+      "https://www.moh.gov.sa/ministry/mediacenter/news/pages/news-2014-03-19-002.aspx"
+    ],
+    "hist_jazan_art_and_theatre_qat_awareness_exhibition_2017_ref": [
+      "واس: معرض تشكيلي توعوي بجازان",
+      "https://www.spa.gov.sa/w306858?lang=ar&newsid=1577772"
+    ],
+    "hist_jazan_ras_khair_grain_feed_silos_investment_contracts_2021_ref": [
+      "واس، الخبر الأصلي",
+      "https://www.spa.gov.sa/2258543"
+    ],
+    "hist_jeddah_dammam_ports_staff_training_1427_1428_ref": [
+      "واس، الخبر الأصلي",
+      "https://www.spa.gov.sa/629589"
+    ],
+    "hist_jeddah_effat_architecture_design_college_2014_ref": [
+      "جامعة عفت: تقرير برنامج العمارة",
+      "https://www.effatuniversity.edu.sa/English/Academics/Undergraduate/CoAD/Documents/NAAB/Architecture-Program-EU-APR2019-Visit-Three.pdf#page=10"
+    ],
+    "hist_jeddah_effat_architecture_program_2005_ref": [
+      "جامعة عفت: تقرير برنامج العمارة",
+      "https://www.effatuniversity.edu.sa/English/Academics/Undergraduate/CoAD/Documents/NAAB/Architecture-Program-EU-APR2019-Visit-Three.pdf#page=10"
+    ],
+    "hist_jeddah_effat_business_department_to_college_ref": [
+      "جامعة عفت: التسلسل الزمني، 2004 و2010",
+      "https://www.effatuniversity.edu.sa/Arabic/Media-Center/Effat-20th-Anniversary/Pages/Timeline.aspx"
+    ],
+    "hist_jeddah_effat_electrical_computer_engineering_women_2006_ref": [
+      "جامعة عفت: التسلسل الزمني، 2006",
+      "https://www.effatuniversity.edu.sa/Arabic/Media-Center/Effat-20th-Anniversary/Pages/Timeline.aspx"
+    ],
+    "hist_jeddah_effat_energy_engineering_masters_2017_ref": [
+      "جامعة عفت: التسلسل الزمني، 2017",
+      "https://www.effatuniversity.edu.sa/Arabic/Media-Center/Effat-20th-Anniversary/Pages/Timeline.aspx"
+    ],
+    "hist_jeddah_effat_library_museum_opening_2015_ref": [
+      "جامعة عفت: التسلسل الزمني، 2015",
+      "https://www.effatuniversity.edu.sa/Arabic/Media-Center/Effat-20th-Anniversary/Pages/Timeline.aspx"
+    ],
+    "hist_jeddah_effat_positive_psychology_lab_2018_ref": [
+      "جامعة عفت: التسلسل الزمني، 2018",
+      "https://www.effatuniversity.edu.sa/Arabic/Media-Center/Effat-20th-Anniversary/Pages/Timeline.aspx"
+    ],
+    "hist_jeddah_ubt_advertising_college_launch_2011_ref": [
+      "جامعة الأعمال والتكنولوجيا: دليل الحوكمة",
+      "https://www.ubt.edu.sa/files/sdgs/sdg16/THE_Impact_Ranking_SDG16_16.2.1.pdf#page=13"
+    ],
+    "hist_jeddah_ubt_engineering_college_first_programs_2007_ref": [
+      "جامعة الأعمال والتكنولوجيا: كلية الهندسة",
+      "https://opera.ubt.edu.sa/ubtvisionmission/Collegece/CollegeCe"
+    ],
+    "hist_jeddah_ubt_law_college_2017_ref": [
+      "جامعة الأعمال والتكنولوجيا: دليل الحوكمة",
+      "https://www.ubt.edu.sa/files/sdgs/sdg16/THE_Impact_Ranking_SDG16_16.2.1.pdf#page=13"
+    ],
+    "hist_jubail_industrial_port_electricity_upgrade_contract_2014_ref": [
+      "واس، الخبر الأصلي",
+      "https://www.spa.gov.sa/1236017"
+    ],
+    "hist_riyadh_alfaisal_business_aacsb_2026_ref": [
+      "جامعة الفيصل: إعلان اعتماد كلية الأعمال",
+      "https://news.alfaisal.edu/en/alfaisal-university-college-of-business-earns-aacsb-international-accreditation/"
+    ],
+    "hist_riyadh_alfaisal_digital_exam_centre_2018_ref": [
+      "جامعة الفيصل: إعلان مركز الاختبارات الرقمية",
+      "https://news.alfaisal.edu/en/alfaisal-university-college-of-medicine-launches-the-centre-for-digital-examination-c-dex/"
+    ],
+    "hist_riyadh_alfaisal_law_college_2021_ref": [
+      "جامعة الفيصل: كلمة عميد كلية القانون والعلاقات الدولية",
+      "https://catalog.alfaisal.edu/message-from-the-college-dean"
+    ],
+    "hist_riyadh_alfaisal_molecular_teaching_lab_2018_ref": [
+      "جامعة الفيصل: إطلاق المختبر الجزيئي",
+      "https://news.alfaisal.edu/en/launching-of-molecular-mol-lab/"
+    ],
+    "hist_riyadh_alfaisal_pharmacy_college_2016_ref": [
+      "جامعة الفيصل: دليل أعضاء هيئة التدريس",
+      "https://catalog.alfaisal.edu/node/2085"
+    ],
+    "hist_riyadh_alfaisal_science_general_studies_2011_ref": [
+      "جامعة الفيصل: دليل أعضاء هيئة التدريس",
+      "https://catalog.alfaisal.edu/node/2085"
+    ],
+    "hist_riyadh_ports_authority_workforce_training_plan_2011_ref": [
+      "واس، الخبر الأصلي",
+      "https://www.spa.gov.sa/952134?lang=ar&newsid=952134"
+    ],
+    "hist_tabuk_audiology_centre_project_1434_ref": [
+      "وزارة الصحة، مشروعات التأهيل الطبي (115، 121)",
+      "https://www.moh.gov.sa/ministry/mediacenter/news/pages/news-2013-07-30-001.aspx"
+    ],
+    "hist_tabuk_duba_port_loaded_unloaded_cargo_2018_ref": [
+      "واس، الخبر الأصلي",
+      "https://www.spa.gov.sa/23d825c08b"
+    ],
+    "nat_jazan_western_saudi_butterfly_checklist_uncertainty_ref": [
+      "Ecologica Montenegrina، مناقشة البحث الأصلي",
+      "https://www.biotaxa.org/em/article/download/88673/83554#page=46"
+    ],
+    "nat_northern_turaif_mammal_yearly_multimethod_survey_ref": [
+      "الدراسة الأصلية",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5910653/"
+    ],
+    "nat_riyadh_royal_reserve_noninsect_arthropod_sampling_ref": [
+      "الدراسة الأصلية",
+      "https://pubmed.ncbi.nlm.nih.gov/39765750/"
+    ]
+  }
+}

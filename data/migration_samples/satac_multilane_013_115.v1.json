@@ -1,0 +1,315 @@
+{
+  "anchor_note": "علامات الخريطة سياقية، وليست إحداثيات أثرية أو نقاط جمع عينات. علامات أملج والظهران والطائف تقريبٌ لنقاط المدن الحديثة في GeoNames.",
+  "articles": [
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "globe",
+        "category": "التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1130_eastern_kfupm_marine_collection",
+        "keywords": "مجموعة متحف الأحياء البحرية بجامعة الملك فهد للبترول والمعادن",
+        "location": [
+          50.11,
+          26.29
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "ومن العينات أعشاب بحرية ومرجان ورخويات وأسماك؛ وتصف المدة جمع العينات لا عمر المتحف.",
+            "title": "ما الذي يثبت المصدر؟"
+          },
+          {
+            "text": "علامة الخريطة دليل سياقي إلى مدينة الظهران، لا إلى مبنى المتحف.",
+            "title": "دلالة علامة الخريطة"
+          }
+        ],
+        "sources": [
+          "edu_1130_eastern_kfupm_marine_collection_ref",
+          "geo_context_city_107797"
+        ],
+        "subtitle": "التعليم",
+        "summary": "يضم المتحف عينات من الخليج العربي والبحر الأحمر جمعتها أبحاث امتدت أربعين عاماً.",
+        "title": "مجموعة متحف الأحياء البحرية بجامعة الملك فهد للبترول والمعادن"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1130_jeddah_kau_planetarium",
+        "keywords": "عروض الفلك التعليمية في قبة جامعة الملك عبدالعزيز",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "يتيح المرصد للطلاب والباحثين رصد الأجرام السماوية، فيما تستقبل القبة طلاب المدارس والمهتمين بالفلك.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1130_jeddah_kau_planetarium_ref"
+        ],
+        "subtitle": "التعليم",
+        "summary": "تضم القبة السماوية بجامعة الملك عبدالعزيز 42 مقعدًا، وتستضيف عروضًا تفاعلية ومحاضرات.",
+        "title": "عروض الفلك التعليمية في قبة جامعة الملك عبدالعزيز"
+      }
+    },
+    {
+      "anchor": "article:makkah",
+      "article": {
+        "art": "globe",
+        "category": "التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1130_makkah_uqu_manuscript_digitization_2023",
+        "keywords": "إعلان رقمنة أكثر من 13 ألف مخطوطة في جامعة أم القرى",
+        "location": [
+          39.83,
+          21.42
+        ],
+        "related": [
+          "makkah"
+        ],
+        "sections": [
+          {
+            "text": "الرقم حصيلة معلنة حتى ذلك التاريخ، ولا يحدد تاريخ رقمنة كل مخطوطة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1130_makkah_uqu_manuscript_digitization_2023_ref"
+        ],
+        "subtitle": "التعليم",
+        "summary": "أعلنت الجامعة في سبتمبر 2023 أن متحف المخطوطات رقمن أكثر من 13 ألف مخطوطة.",
+        "title": "إعلان رقمنة أكثر من 13 ألف مخطوطة في جامعة أم القرى"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1130_riyadh_ksu_manuscript_conservation_lab",
+        "keywords": "معمل ترميم المخطوطات في جامعة الملك سعود",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "يخص تاريخ 1390هـ إنشاء الوحدة، ولم تحدد الصفحة تاريخ إنشاء المعمل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1130_riyadh_ksu_manuscript_conservation_lab_ref"
+        ],
+        "subtitle": "التعليم",
+        "summary": "تضم وحدة المخطوطات والمجموعات الخاصة في جامعة الملك سعود معملاً للترميم والتعقيم والمعالجة.",
+        "title": "معمل ترميم المخطوطات في جامعة الملك سعود"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "edu_1130_riyadh_pnu_herbarium_inauguration",
+        "keywords": "افتتاح معشبة جامعة الأميرة نورة وحفظ العينات النباتية",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "تُحفظ فيها العينات النباتية مجففة ومضغوطة ومثبّتة على ورق مقوّى للرجوع إليها علميًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "edu_1130_riyadh_pnu_herbarium_inauguration_ref"
+        ],
+        "subtitle": "التعليم",
+        "summary": "افتُتحت معشبة جامعة الأميرة نورة رسميًا في 10 أبريل 2018.",
+        "title": "افتتاح معشبة جامعة الأميرة نورة وحفظ العينات النباتية"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "rock",
+        "category": "التاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_1130_tabuk_alkhirqah_early_hamza_form",
+        "keywords": "شكل مبكر لعلامة الهمزة في نقش إسلامي من وادي الخرقة",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "قرأت الباحثة خطًا أفقيًا قصيرًا تحت السطر في آخر كلمة قرأتها «سيئ» بوصفه علامة مبكرة للهمزة؛ ولا تثبت هذه القراءة أصل العلامة أو أول ظهور لها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_1130_tabuk_alkhirqah_early_hamza_form_ref"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "تصف الدراسة علامة غير مألوفة في نقش إسلامي مبكر، وتقرأها بوصفها تمثيلاً مبكراً للهمزة.",
+        "title": "شكل مبكر لعلامة الهمزة في نقش إسلامي من وادي الخرقة"
+      }
+    },
+    {
+      "anchor": "article:umluj_governorate",
+      "article": {
+        "art": "port",
+        "category": "التاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_1130_umluj_sj06_satellite_port_delineation",
+        "keywords": "اكتشاف نطاق مرفئي في الحوراء من صور الأقمار الصناعية",
+        "location": [
+          37.27,
+          25.02
+        ],
+        "related": [
+          "umluj_governorate"
+        ],
+        "sections": [
+          {
+            "text": "رجّح الفريق، استنادًا إلى اللقى المرتبطة بمنطقة الاستيطان، أن منطقة المرفأ تعود إلى ما بين القرنين التاسع والثاني عشر الميلاديين.",
+            "title": "ما الذي يثبت المصدر؟"
+          },
+          {
+            "text": "علامة الخريطة تقريبية لمدينة أملج الحديثة، ولا تحدد موضع المرفأ الأثري أو حدوده.",
+            "title": "دلالة علامة الخريطة"
+          }
+        ],
+        "sources": [
+          "hist_1130_umluj_sj06_satellite_port_delineation_ref",
+          "geo_context_city_100926"
+        ],
+        "subtitle": "التاريخ",
+        "summary": "جمعت الدراسة صورة أقمار صناعية معززة ونموذج سطح رقمي لرصد نطاق مرفئي لم يكن معروفًا من قبل.",
+        "title": "اكتشاف نطاق مرفئي في الحوراء من صور الأقمار الصناعية"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "rock",
+        "category": "الطبيعة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_1100_taif_grimmiaceae_moss_field_record",
+        "keywords": "أول رصد لحزازيات الفصيلة الغريمية في الطائف",
+        "location": [
+          40.42,
+          21.27
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وحددت ثلاثة أنواع من جنس غريميا في عينات منطقة الدراسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          },
+          {
+            "text": "علامة الخريطة تقريبية لمدينة الطائف، ولا تحدد مواضع جمع العينات.",
+            "title": "دلالة علامة الخريطة"
+          }
+        ],
+        "sources": [
+          "nat_1100_taif_grimmiaceae_moss_field_record_ref",
+          "geo_context_city_107968"
+        ],
+        "subtitle": "الطبيعة",
+        "summary": "أوردت دراسة منشورة عام 2019 أول تسجيل لفصيلة غريمياسي من الحزازيات في الطائف وضواحيها.",
+        "title": "أول رصد لحزازيات الفصيلة الغريمية في الطائف"
+      }
+    }
+  ],
+  "collection": "دراسات الجزيرة العربية في البيئة والتاريخ والثقافة",
+  "sources": {
+    "edu_1130_eastern_kfupm_marine_collection_ref": [
+      "المصدر الأصلي",
+      "https://ri.kfupm.edu.sa/cems/resources/marine-laboratory-capabilities/marine-biology-museum"
+    ],
+    "edu_1130_jeddah_kau_planetarium_ref": [
+      "المصدر الأصلي",
+      "https://www.kau.edu.sa/ar/news-details/king-abdulaziz-university-planetarium-a-leading-hub-for-space-science-and-research"
+    ],
+    "edu_1130_makkah_uqu_manuscript_digitization_2023_ref": [
+      "المصدر الأصلي",
+      "https://uqu.edu.sa/App/News/142997"
+    ],
+    "edu_1130_riyadh_ksu_manuscript_conservation_lab_ref": [
+      "المصدر الأصلي",
+      "https://makhtota.ksu.edu.sa/en/node/38164"
+    ],
+    "edu_1130_riyadh_pnu_herbarium_inauguration_ref": [
+      "المصدر الأصلي",
+      "https://pnu.edu.sa/ar/Faculties/SC/Pages/DepartmentofGrasslandScience.aspx"
+    ],
+    "geo_context_city_100926": [
+      "GeoNames: أملج (نقطة سياق للمدينة بعد التقريب)",
+      "https://www.geonames.org/100926"
+    ],
+    "geo_context_city_107797": [
+      "GeoNames: الظهران (نقطة سياق للمدينة بعد التقريب)",
+      "https://www.geonames.org/107797"
+    ],
+    "geo_context_city_107968": [
+      "GeoNames: الطائف (نقطة سياق للمدينة بعد التقريب)",
+      "https://www.geonames.org/107968"
+    ],
+    "hist_1130_tabuk_alkhirqah_early_hamza_form_ref": [
+      "المصدر الأصلي",
+      "https://archaeopresspublishing.com/ojs/index.php/PSAS/article/view/635"
+    ],
+    "hist_1130_umluj_sj06_satellite_port_delineation_ref": [
+      "المصدر الأصلي",
+      "https://www.jstage.jst.go.jp/article/rssj/39/5/39_405/_article/-char/ja"
+    ],
+    "nat_1100_taif_grimmiaceae_moss_field_record_ref": [
+      "المصدر الأصلي",
+      "https://www.bibliomed.org/?mno=69277"
+    ]
+  }
+}

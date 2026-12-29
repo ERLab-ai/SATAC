@@ -1,0 +1,93 @@
+{
+  "format": "satac-urban-oasis-market-concepts-v1",
+  "checked": "2026-12-08",
+  "base_commit": "9f149db0508d97d3b96ace90a19e964dc80f78e8",
+  "sources": {
+    "qaysariyah": {
+      "title": "سوق القيصرية التاريخي — سعوديبيديا",
+      "url": "https://saudipedia.com/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A",
+      "doi": null,
+      "published": "2022-10-20",
+      "locator": "تصميم سوق القيصرية التاريخي؛ تطوير سوق القيصرية التاريخي",
+      "access": "public institutional encyclopedia text read; no measured architectural survey or archival drawing reviewed"
+    },
+    "weekly": {
+      "title": "الأسواق الشعبية في الأحساء — سعوديبيديا",
+      "url": "https://saudipedia.com/%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%AD%D8%B3%D8%A7%D8%A1",
+      "doi": null,
+      "published": "2022-10-23",
+      "locator": "أنواع الأسواق الشعبية في الأحساء",
+      "access": "public institutional encyclopedia text read; descriptive schedule as reported in 2022, not verified current schedule"
+    },
+    "alula": {
+      "title": "Old Town and the Oasis — Experience AlUla",
+      "url": "https://www.experiencealula.com/en/forever-revitalising/oasis/old-town-and-the-oasis",
+      "doi": null,
+      "published": "undated institutional tourism/heritage page",
+      "locator": "paragraph on qanats and tantora, following the oasis as a lifeline",
+      "access": "public official destination interpretation read; no archaeological excavation report or irrigation records reviewed"
+    },
+    "baljurashi": {
+      "title": "أين يقع سوق السبت التاريخي؟ — سعوديبيديا",
+      "url": "https://saudipedia.com/%D8%A3%D9%8A%D9%86-%D9%8A%D9%82%D8%B9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%9F",
+      "doi": null,
+      "published": "2023-02-01",
+      "locator": "opening three paragraphs",
+      "access": "public institutional encyclopedia text read; cited SPA source not separately opened; no historical ledger or current trading survey reviewed"
+    }
+  },
+  "entities": [
+    {
+      "key": "ahsa-qaysariyah-kabank-shop-design",
+      "kind": "Concept",
+      "name": "تصميم دكاكين الكبنك في سوق القيصرية",
+      "article": "ahsa",
+      "section": "الهفوف والتجارة",
+      "source": "qaysariyah",
+      "locator": "تصميم سوق القيصرية التاريخي؛ الكبنك والقفة",
+      "note": "يصف المصدر تصميمًا تقليديًا من ثلاث قطع، تُستخدم اثنتان للجلوس ووضع أوعية من جريد النخل لحفظ بعض السلع، وتُرفع الثالثة وتثبت إلى الحائط. يذكر المصدر إعادة بناء السوق بعد حريق 2001 وفق طابعه التراثي. لا يثبت الوصف أن جميع الدكاكين الأصلية باقية أو أن كل تصميم مؤرخ إلى زمن واحد."
+    },
+    {
+      "key": "ahsa-weekly-market-distribution",
+      "kind": "Concept",
+      "name": "التوزيع الأسبوعي للأسواق الشعبية في الأحساء",
+      "article": "ahsa",
+      "section": "الهفوف والتجارة",
+      "source": "weekly",
+      "locator": "أنواع الأسواق الشعبية في الأحساء؛ توزيع الأيام بين القرى والمدن",
+      "note": "يصف المصدر المنشور سنة 2022 توزيع الأسواق الدورية بين تجمعات الأحساء، ومن أمثلته القارة يوم الأحد والجفر يوم الاثنين والمبرز يوم الأربعاء والطرف يوم الجمعة. تمثل الأمثلة نمطًا لتنظيم التبادل الزراعي والحرفي، لا جدولًا آنيًا مؤكدًا ولا دليلًا على ثبات المواعيد عبر القرون أو انتقال كل بائع بين جميع الأسواق."
+    },
+    {
+      "key": "alula-oasis-qanat-irrigation",
+      "kind": "Concept",
+      "name": "قنوات الري الجوفية في واحة العلا",
+      "article": "alula_old_town",
+      "section": "الواحة والمدينة",
+      "source": "alula",
+      "locator": "Old Town and the Oasis; paragraph on qanats — irrigation tunnels transporting water to crops",
+      "note": "يربط الوصف المؤسسي بين عمران البلدة القديمة والواحة، ويذكر إنشاء قنوات ري تحت الأرض لإيصال الماء إلى المزروعات. لا يحدد السجل مواضع الأنفاق أو أطوالها أو مناسيبها أو تاريخ بناء قناة بعينها، ولا يفترض تزامن جميع منشآت الري."
+    },
+    {
+      "key": "alula-tantora-water-allocation",
+      "kind": "Concept",
+      "name": "استخدام ساعة طنطورة في تنظيم حصص المياه",
+      "article": "alula_old_town",
+      "section": "الواحة والمدينة",
+      "source": "alula",
+      "locator": "Old Town and the Oasis; paragraph on tantora — seasons and water distribution",
+      "note": "يذكر المصدر استعمال ساعة شمسية في الجهة الشرقية من البلدة القديمة لتتبع المواسم والمساعدة في تنظيم توزيع المياه على الأراضي الزراعية. السجل يصف الوظيفة لا هوية معلم مكاني جديد، ولا يستنتج مدد الحصص أو أسماء أصحاب الحقوق أو تاريخ بدء الاستعمال."
+    },
+    {
+      "key": "baljurashi-saturday-market-regional-exchange",
+      "kind": "Concept",
+      "name": "التبادل الإقليمي في سوق السبت ببلجرشي",
+      "article": "baljurashi_local",
+      "section": "السوق",
+      "source": "baljurashi",
+      "locator": "الفقرتان الثانية والثالثة؛ الباعة من محافظات المنطقة وخارجها والبسطات النسائية",
+      "note": "يصف المصدر المنشور سنة 2023 مشاركة باعة من محافظات الباحة وخارجها في السوق الأسبوعي، وتنوع المعروضات بين المنتجات الزراعية والغذائية والمشغولات اليدوية، ويذكر بسطات نسائية. لا يثبت الوصف أسماء طرق النقل أو منشأ كل سلعة أو عدد الباعة أو استمرار الممارسات دون تغير منذ نشأة السوق."
+    }
+  ],
+  "scope": "Saudi urban, agricultural and market functions; no new place identities, geometries, routes, entity temporal extent, water right quantities, or production decision",
+  "publication_decision": null
+}

@@ -1,0 +1,1217 @@
+{
+  "format": "satac-d22-evidence-v1",
+  "source": {
+    "run_id": 49396695423,
+    "job_id": 152035108425,
+    "branch_head": "570915d7a4d261527973de8bb4f3d77df78af775",
+    "foundation": 676
+  },
+  "manifest": {
+    "rehearsal_release": "d1400000-0000-4000-8000-000000000003",
+    "base": "a3700000-0000-4000-8000-000000000004",
+    "members": 3951,
+    "article_replacements": 6,
+    "reused_article_versions": 3,
+    "article_contexts": 100,
+    "retained_article_versions": 91,
+    "new_claims": 188,
+    "new_editorial_journeys": 4,
+    "editorial_associations": 164,
+    "manifest_sha256": "18224c615dc8bf00d8ae29a89058f81a92f674aa1a671474dd94ed22ba19b350",
+    "scope": "disposable_ci_clone"
+  },
+  "archive": [
+    {
+      "status": 200
+    }
+  ],
+  "paired": {
+    "format": "satac-d22-paired-api-v1",
+    "scope": "disposable_combined_ci_clone",
+    "baseline_sha": "b250cdbb3d175d03085edb83127057d54d980e2d",
+    "candidate_sha": "51d27efe3deb0df04bcac9db620e78923cc574c7",
+    "release_id": "d1400000-0000-4000-8000-000000000003",
+    "public_claim_versions": 3951,
+    "ci_run_id": "49396695423",
+    "environment": {
+      "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "python": "3.13.5",
+      "cpu_count": 4,
+      "postgresql": "PostgreSQL 16.4 (Debian 16.4-1.pgdg110+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 10.2.1-6) 10.2.1 20210110, 64-bit",
+      "postgis": "POSTGIS=\"3.4.3 e365945\" [EXTENSION] PGSQL=\"160\" GEOS=\"3.9.0-CAPI-1.16.2\" PROJ=\"7.2.1 NETWORK_ENABLED=OFF URL_ENDPOINT=https://cdn.proj.org USER_WRITABLE_DIRECTORY=/var/lib/postgresql/.local/share/proj DATABASE_PATH=/usr/share/proj/proj.db\" LIBXML=\"2.9.10\" LIBJSON=\"0.15\" LIBPROTOBUF=\"1.3.3\" WAGYU=\"0.5.0 (Internal)\" TOPOLOGY"
+    },
+    "method": "serial alternating paired requests, two local servers, same read-only database, warmed per case; no concurrent load",
+    "measured_requests": 160,
+    "warmup_requests": 32,
+    "setup_requests_excluded": true,
+    "timing": "client wall time through HTTP body retrieval; JSON validation outside timer",
+    "production_traffic_measured": false,
+    "acceptance_decision": null,
+    "results": [
+      {
+        "case": "earthquake/editorial_context",
+        "pairs": 10,
+        "warmup_pairs": 2,
+        "orders": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ]
+        ],
+        "samples_ms": {
+          "before": [
+            158.568,
+            159.174,
+            161.238,
+            158.928,
+            157.559,
+            166.372,
+            162.278,
+            157.944,
+            157.781,
+            157.816
+          ],
+          "after": [
+            158.549,
+            157.632,
+            157.984,
+            157.545,
+            158.228,
+            157.949,
+            159.085,
+            159.307,
+            158.977,
+            161.552
+          ]
+        },
+        "medians_ms": {
+          "before": 158.748,
+          "after": 158.389
+        },
+        "median_paired_delta_ms": -0.701,
+        "median_paired_reduction_pct": 0.44,
+        "response_sha256": "77abf5ed539b087d404926f5557d6f51e7d695ba9cabe8585c4a57335bf8a47e",
+        "decoded_response_byte_counts": [
+          2733
+        ],
+        "identical_public_json": true
+      },
+      {
+        "case": "earthquake/comparison_targets",
+        "pairs": 10,
+        "warmup_pairs": 2,
+        "orders": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ]
+        ],
+        "samples_ms": {
+          "before": [
+            231.564,
+            229.997,
+            234.229,
+            231.145,
+            229.98,
+            235.783,
+            230.319,
+            236.327,
+            232.947,
+            231.864
+          ],
+          "after": [
+            161.394,
+            160.353,
+            160.648,
+            162.06,
+            161.884,
+            161.263,
+            160.623,
+            161.348,
+            162.267,
+            161.826
+          ]
+        },
+        "medians_ms": {
+          "before": 231.714,
+          "after": 161.371
+        },
+        "median_paired_delta_ms": -70.104,
+        "median_paired_reduction_pct": 30.29,
+        "response_sha256": "0a322576ab9a8ba04952560619feb92315d6a6aa575dcf98284fbd3bb6f71e93",
+        "decoded_response_byte_counts": [
+          3208
+        ],
+        "identical_public_json": true
+      },
+      {
+        "case": "earthquake/comparison",
+        "pairs": 10,
+        "warmup_pairs": 2,
+        "orders": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ]
+        ],
+        "samples_ms": {
+          "before": [
+            245.014,
+            245.741,
+            242.679,
+            246.698,
+            244.123,
+            243.4,
+            253.404,
+            242.712,
+            248.221,
+            245.517
+          ],
+          "after": [
+            245.848,
+            244.078,
+            244.068,
+            244.288,
+            244.422,
+            245.77,
+            243.702,
+            242.841,
+            245.653,
+            245.035
+          ]
+        },
+        "medians_ms": {
+          "before": 245.266,
+          "after": 244.355
+        },
+        "median_paired_delta_ms": -0.176,
+        "median_paired_reduction_pct": 0.07,
+        "response_sha256": "916b17134b0be4addc770a80ac51f4a7a6eab15b68e1014918a93176ca39855a",
+        "decoded_response_byte_counts": [
+          5546
+        ],
+        "identical_public_json": true
+      },
+      {
+        "case": "earthquake/no_matching_targets",
+        "pairs": 10,
+        "warmup_pairs": 2,
+        "orders": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ]
+        ],
+        "samples_ms": {
+          "before": [
+            230.883,
+            230.456,
+            231.305,
+            231.258,
+            231.12,
+            234.854,
+            238.728,
+            230.121,
+            232.627,
+            231.904
+          ],
+          "after": [
+            164.711,
+            160.467,
+            160.734,
+            159.622,
+            161.794,
+            160.964,
+            162.644,
+            161.507,
+            161.967,
+            159.98
+          ]
+        },
+        "medians_ms": {
+          "before": 231.281,
+          "after": 161.236
+        },
+        "median_paired_delta_ms": -70.615,
+        "median_paired_reduction_pct": 30.44,
+        "response_sha256": "edd9724f2600fea3b2fb52d8a8cc0976fbfad707ce7d62987007ed5f19cb50a0",
+        "decoded_response_byte_counts": [
+          2750
+        ],
+        "identical_public_json": true
+      },
+      {
+        "case": "al_wajh/editorial_context",
+        "pairs": 10,
+        "warmup_pairs": 2,
+        "orders": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ]
+        ],
+        "samples_ms": {
+          "before": [
+            158.565,
+            158.677,
+            161.339,
+            158.131,
+            158.426,
+            159.148,
+            157.853,
+            158.504,
+            157.348,
+            164.654
+          ],
+          "after": [
+            157.709,
+            159.464,
+            158.385,
+            158.238,
+            158.834,
+            157.966,
+            158.482,
+            158.768,
+            158.159,
+            162.711
+          ]
+        },
+        "medians_ms": {
+          "before": 158.534,
+          "after": 158.433
+        },
+        "median_paired_delta_ms": 0.185,
+        "median_paired_reduction_pct": -0.12,
+        "response_sha256": "90fff09613fa2362c711c212d73bd275600528afb8a2ceefa2596fd8f8b95b83",
+        "decoded_response_byte_counts": [
+          2855
+        ],
+        "identical_public_json": true
+      },
+      {
+        "case": "al_wajh/comparison_targets",
+        "pairs": 10,
+        "warmup_pairs": 2,
+        "orders": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ]
+        ],
+        "samples_ms": {
+          "before": [
+            231.258,
+            229.793,
+            229.766,
+            231.41,
+            230.347,
+            231.172,
+            230.709,
+            231.753,
+            232.003,
+            230.986
+          ],
+          "after": [
+            161.368,
+            160.708,
+            162.018,
+            161.824,
+            161.503,
+            160.675,
+            160.73,
+            161.316,
+            162.724,
+            161.191
+          ]
+        },
+        "medians_ms": {
+          "before": 231.079,
+          "after": 161.342
+        },
+        "median_paired_delta_ms": -69.691,
+        "median_paired_reduction_pct": 30.14,
+        "response_sha256": "588d42c878ac265c296048c8bc9b91a0831d77ba025da849fb577c0b9de458a6",
+        "decoded_response_byte_counts": [
+          3887
+        ],
+        "identical_public_json": true
+      },
+      {
+        "case": "al_wajh/comparison",
+        "pairs": 10,
+        "warmup_pairs": 2,
+        "orders": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ]
+        ],
+        "samples_ms": {
+          "before": [
+            243.081,
+            247.63,
+            243.87,
+            266.629,
+            242.297,
+            242.971,
+            243.814,
+            242.291,
+            244.784,
+            243.178
+          ],
+          "after": [
+            244.781,
+            242.698,
+            243.596,
+            263.021,
+            243.23,
+            242.421,
+            244.851,
+            242.576,
+            250.992,
+            242.66
+          ]
+        },
+        "medians_ms": {
+          "before": 243.496,
+          "after": 243.413
+        },
+        "median_paired_delta_ms": 0.006,
+        "median_paired_reduction_pct": 0,
+        "response_sha256": "822847e9ce330d441438d3afd12090cbe8c13899adcc3c62a98009668b4fe934",
+        "decoded_response_byte_counts": [
+          5856
+        ],
+        "identical_public_json": true
+      },
+      {
+        "case": "al_wajh/no_matching_targets",
+        "pairs": 10,
+        "warmup_pairs": 2,
+        "orders": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ],
+          [
+            "before",
+            "after"
+          ],
+          [
+            "after",
+            "before"
+          ]
+        ],
+        "samples_ms": {
+          "before": [
+            231.143,
+            233.853,
+            231.483,
+            230.938,
+            231.733,
+            233.258,
+            232.096,
+            230.71,
+            234.961,
+            230.315
+          ],
+          "after": [
+            163.623,
+            161.011,
+            160.779,
+            161.45,
+            160.884,
+            160.515,
+            161.78,
+            161.441,
+            161.321,
+            167.803
+          ]
+        },
+        "medians_ms": {
+          "before": 231.608,
+          "after": 161.381
+        },
+        "median_paired_delta_ms": -70.51,
+        "median_paired_reduction_pct": 30.42,
+        "response_sha256": "0edc6d68b6185eefb89e5c190bb39227959b715330c8bc36eaa0f652dc36c3de",
+        "decoded_response_byte_counts": [
+          2904
+        ],
+        "identical_public_json": true
+      }
+    ]
+  },
+  "reports": {
+    "browser-earthquake": {
+      "format": "satac-d22-journey-diagnostics-v1",
+      "scope": "disposable_combined_ci_clone",
+      "checkout_sha": "51d27efe3deb0df04bcac9db620e78923cc574c7",
+      "ci_run_id": "49396695423",
+      "production_traffic_measured": false,
+      "acceptance_decision": null,
+      "metrics": {
+        "release": "d1400000-0000-4000-8000-000000000003",
+        "viewport": [
+          390,
+          844
+        ],
+        "observations_per_phase": 1,
+        "initial_cell": "855316dbfffffff",
+        "comparison_cell": "855310d3fffffff",
+        "metrics": [
+          {
+            "phase": "editorial_context",
+            "click_to_observed_ready_ms": 278.02,
+            "api_requests_started": 1,
+            "target_requests_started": 1,
+            "target_requests_failed": 0,
+            "api_request_families": {
+              "claim_editorial_context": 1
+            },
+            "status": 200,
+            "decoded_response_bytes": 2733,
+            "browser_resource_duration_ms": 218.52
+          },
+          {
+            "phase": "comparison_targets",
+            "click_to_observed_ready_ms": 207.59,
+            "api_requests_started": 1,
+            "target_requests_started": 1,
+            "target_requests_failed": 0,
+            "api_request_families": {
+              "claim_comparison_targets": 1
+            },
+            "status": 200,
+            "decoded_response_bytes": 3208,
+            "browser_resource_duration_ms": 170.59
+          },
+          {
+            "phase": "comparison",
+            "click_to_observed_ready_ms": 292.06,
+            "api_requests_started": 1,
+            "target_requests_started": 1,
+            "target_requests_failed": 0,
+            "api_request_families": {
+              "h3_dated_comparison": 1
+            },
+            "status": 200,
+            "decoded_response_bytes": 5546,
+            "browser_resource_duration_ms": 256.35
+          },
+          {
+            "phase": "no_matching_targets",
+            "click_to_observed_ready_ms": 369.74,
+            "api_requests_started": 1,
+            "target_requests_started": 1,
+            "target_requests_failed": 0,
+            "api_request_families": {
+              "claim_comparison_targets": 1
+            },
+            "status": 200,
+            "decoded_response_bytes": 2750,
+            "browser_resource_duration_ms": 167.01
+          }
+        ]
+      }
+    },
+    "browser-al-wajh": {
+      "format": "satac-d22-journey-diagnostics-v1",
+      "scope": "disposable_combined_ci_clone",
+      "checkout_sha": "51d27efe3deb0df04bcac9db620e78923cc574c7",
+      "ci_run_id": "49396695423",
+      "production_traffic_measured": false,
+      "acceptance_decision": null,
+      "metrics": {
+        "release": "d1400000-0000-4000-8000-000000000003",
+        "viewport": [
+          390,
+          844
+        ],
+        "observations_per_phase": 1,
+        "initial_cell": "883e496093fffff",
+        "metrics": [
+          {
+            "phase": "editorial_context",
+            "click_to_observed_ready_ms": 192.58,
+            "api_requests_started": 1,
+            "target_requests_started": 1,
+            "target_requests_failed": 0,
+            "api_request_families": {
+              "claim_editorial_context": 1
+            },
+            "status": 200,
+            "decoded_response_bytes": 2855,
+            "browser_resource_duration_ms": 166.42
+          },
+          {
+            "phase": "comparison_targets",
+            "click_to_observed_ready_ms": 199.48,
+            "api_requests_started": 1,
+            "target_requests_started": 1,
+            "target_requests_failed": 0,
+            "api_request_families": {
+              "claim_comparison_targets": 1
+            },
+            "status": 200,
+            "decoded_response_bytes": 3887,
+            "browser_resource_duration_ms": 168.26
+          },
+          {
+            "phase": "comparison",
+            "click_to_observed_ready_ms": 323.01,
+            "api_requests_started": 1,
+            "target_requests_started": 1,
+            "target_requests_failed": 0,
+            "api_request_families": {
+              "h3_dated_comparison": 1
+            },
+            "status": 200,
+            "decoded_response_bytes": 5856,
+            "browser_resource_duration_ms": 264.71
+          }
+        ]
+      }
+    },
+    "api": {
+      "format": "satac-d22-journey-diagnostics-v1",
+      "scope": "disposable_combined_ci_clone",
+      "checkout_sha": "51d27efe3deb0df04bcac9db620e78923cc574c7",
+      "ci_run_id": "49396695423",
+      "production_traffic_measured": false,
+      "acceptance_decision": null,
+      "metrics": {
+        "serial": true,
+        "warmup_controlled": false,
+        "setup_requests_excluded": true,
+        "timing": "client wall time through decoded body retrieval; no network-wire accounting",
+        "scenarios": [
+          {
+            "scenario": "earthquake",
+            "release": "d1400000-0000-4000-8000-000000000003",
+            "source_version": "6270033e-cdcd-53f8-9e13-c464211a2ef6",
+            "target_version": "ea16a9f3-b25f-5450-be74-da50b915f7dd",
+            "resolution": 5,
+            "source_cell": "855316dbfffffff",
+            "target_cell": "855310d3fffffff",
+            "negative_cell": "855316dbfffffff",
+            "negative_time": {
+              "as_of": "1979",
+              "certainty": "certain"
+            },
+            "repetitions": 3,
+            "measured_requests": 12,
+            "summary": [
+              {
+                "phase": "editorial_context",
+                "samples": 3,
+                "min_ms": 159.18,
+                "median_ms": 160.07,
+                "max_ms": 166.22,
+                "decoded_response_bytes": [
+                  2733,
+                  2733,
+                  2733
+                ],
+                "statuses": [
+                  200,
+                  200,
+                  200
+                ]
+              },
+              {
+                "phase": "comparison_targets",
+                "samples": 3,
+                "min_ms": 163.62,
+                "median_ms": 165.5,
+                "max_ms": 169.55,
+                "decoded_response_bytes": [
+                  3208,
+                  3208,
+                  3208
+                ],
+                "statuses": [
+                  200,
+                  200,
+                  200
+                ]
+              },
+              {
+                "phase": "comparison",
+                "samples": 3,
+                "min_ms": 247.25,
+                "median_ms": 249.19,
+                "max_ms": 249.42,
+                "decoded_response_bytes": [
+                  5546,
+                  5546,
+                  5546
+                ],
+                "statuses": [
+                  200,
+                  200,
+                  200
+                ]
+              },
+              {
+                "phase": "no_matching_targets",
+                "samples": 3,
+                "min_ms": 163.13,
+                "median_ms": 163.7,
+                "max_ms": 170.49,
+                "decoded_response_bytes": [
+                  2750,
+                  2750,
+                  2750
+                ],
+                "statuses": [
+                  200,
+                  200,
+                  200
+                ]
+              }
+            ],
+            "raw": [
+              {
+                "phase": "editorial_context",
+                "iteration": 1,
+                "elapsed_ms": 159.18,
+                "decoded_response_bytes": 2733,
+                "status": 200
+              },
+              {
+                "phase": "comparison_targets",
+                "iteration": 1,
+                "elapsed_ms": 165.5,
+                "decoded_response_bytes": 3208,
+                "status": 200
+              },
+              {
+                "phase": "comparison",
+                "iteration": 1,
+                "elapsed_ms": 247.25,
+                "decoded_response_bytes": 5546,
+                "status": 200
+              },
+              {
+                "phase": "no_matching_targets",
+                "iteration": 1,
+                "elapsed_ms": 163.13,
+                "decoded_response_bytes": 2750,
+                "status": 200
+              },
+              {
+                "phase": "editorial_context",
+                "iteration": 2,
+                "elapsed_ms": 166.22,
+                "decoded_response_bytes": 2733,
+                "status": 200
+              },
+              {
+                "phase": "comparison_targets",
+                "iteration": 2,
+                "elapsed_ms": 163.62,
+                "decoded_response_bytes": 3208,
+                "status": 200
+              },
+              {
+                "phase": "comparison",
+                "iteration": 2,
+                "elapsed_ms": 249.42,
+                "decoded_response_bytes": 5546,
+                "status": 200
+              },
+              {
+                "phase": "no_matching_targets",
+                "iteration": 2,
+                "elapsed_ms": 163.7,
+                "decoded_response_bytes": 2750,
+                "status": 200
+              },
+              {
+                "phase": "editorial_context",
+                "iteration": 3,
+                "elapsed_ms": 160.07,
+                "decoded_response_bytes": 2733,
+                "status": 200
+              },
+              {
+                "phase": "comparison_targets",
+                "iteration": 3,
+                "elapsed_ms": 169.55,
+                "decoded_response_bytes": 3208,
+                "status": 200
+              },
+              {
+                "phase": "comparison",
+                "iteration": 3,
+                "elapsed_ms": 249.19,
+                "decoded_response_bytes": 5546,
+                "status": 200
+              },
+              {
+                "phase": "no_matching_targets",
+                "iteration": 3,
+                "elapsed_ms": 170.49,
+                "decoded_response_bytes": 2750,
+                "status": 200
+              }
+            ]
+          },
+          {
+            "scenario": "al-wajh",
+            "release": "d1400000-0000-4000-8000-000000000003",
+            "source_version": "10ee1121-37b2-5a12-9910-a3e96bbf043a",
+            "target_version": "2357396d-83a6-5043-b23b-b1cb5a99fbd4",
+            "resolution": 8,
+            "source_cell": "883e496093fffff",
+            "target_cell": "883e496727fffff",
+            "negative_cell": "8053fffffffffff",
+            "negative_time": {
+              "certainty": "certain",
+              "as_of": "2019"
+            },
+            "repetitions": 3,
+            "measured_requests": 12,
+            "summary": [
+              {
+                "phase": "editorial_context",
+                "samples": 3,
+                "min_ms": 159.08,
+                "median_ms": 159.59,
+                "max_ms": 160.7,
+                "decoded_response_bytes": [
+                  2855,
+                  2855,
+                  2855
+                ],
+                "statuses": [
+                  200,
+                  200,
+                  200
+                ]
+              },
+              {
+                "phase": "comparison_targets",
+                "samples": 3,
+                "min_ms": 163.13,
+                "median_ms": 163.4,
+                "max_ms": 163.94,
+                "decoded_response_bytes": [
+                  3887,
+                  3887,
+                  3887
+                ],
+                "statuses": [
+                  200,
+                  200,
+                  200
+                ]
+              },
+              {
+                "phase": "comparison",
+                "samples": 3,
+                "min_ms": 249.36,
+                "median_ms": 251.22,
+                "max_ms": 252.42,
+                "decoded_response_bytes": [
+                  5856,
+                  5856,
+                  5856
+                ],
+                "statuses": [
+                  200,
+                  200,
+                  200
+                ]
+              },
+              {
+                "phase": "no_matching_targets",
+                "samples": 3,
+                "min_ms": 163.03,
+                "median_ms": 163.46,
+                "max_ms": 164.09,
+                "decoded_response_bytes": [
+                  2904,
+                  2904,
+                  2904
+                ],
+                "statuses": [
+                  200,
+                  200,
+                  200
+                ]
+              }
+            ],
+            "raw": [
+              {
+                "phase": "editorial_context",
+                "iteration": 1,
+                "elapsed_ms": 159.59,
+                "decoded_response_bytes": 2855,
+                "status": 200
+              },
+              {
+                "phase": "comparison_targets",
+                "iteration": 1,
+                "elapsed_ms": 163.94,
+                "decoded_response_bytes": 3887,
+                "status": 200
+              },
+              {
+                "phase": "comparison",
+                "iteration": 1,
+                "elapsed_ms": 249.36,
+                "decoded_response_bytes": 5856,
+                "status": 200
+              },
+              {
+                "phase": "no_matching_targets",
+                "iteration": 1,
+                "elapsed_ms": 163.03,
+                "decoded_response_bytes": 2904,
+                "status": 200
+              },
+              {
+                "phase": "editorial_context",
+                "iteration": 2,
+                "elapsed_ms": 160.7,
+                "decoded_response_bytes": 2855,
+                "status": 200
+              },
+              {
+                "phase": "comparison_targets",
+                "iteration": 2,
+                "elapsed_ms": 163.4,
+                "decoded_response_bytes": 3887,
+                "status": 200
+              },
+              {
+                "phase": "comparison",
+                "iteration": 2,
+                "elapsed_ms": 252.42,
+                "decoded_response_bytes": 5856,
+                "status": 200
+              },
+              {
+                "phase": "no_matching_targets",
+                "iteration": 2,
+                "elapsed_ms": 164.09,
+                "decoded_response_bytes": 2904,
+                "status": 200
+              },
+              {
+                "phase": "editorial_context",
+                "iteration": 3,
+                "elapsed_ms": 159.08,
+                "decoded_response_bytes": 2855,
+                "status": 200
+              },
+              {
+                "phase": "comparison_targets",
+                "iteration": 3,
+                "elapsed_ms": 163.13,
+                "decoded_response_bytes": 3887,
+                "status": 200
+              },
+              {
+                "phase": "comparison",
+                "iteration": 3,
+                "elapsed_ms": 251.22,
+                "decoded_response_bytes": 5856,
+                "status": 200
+              },
+              {
+                "phase": "no_matching_targets",
+                "iteration": 3,
+                "elapsed_ms": 163.46,
+                "decoded_response_bytes": 2904,
+                "status": 200
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

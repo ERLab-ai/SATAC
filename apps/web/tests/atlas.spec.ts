@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
 test('actual API atlas, Arabic search, details and dates',async({page})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.locator('html')).toHaveAttribute('dir','rtl');
  await expect(page.getByTestId('feature-count')).toHaveText('3 مواضع');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
@@ -23,7 +23,7 @@ test('actual API atlas, Arabic search, details and dates',async({page})=>{
  expect(errors).toEqual([]);
 });
 test('mobile layout and historical no-year-zero guard',async({page})=>{
- await page.setViewportSize({width:390,height:844});await page.goto('/');
+ await page.setViewportSize({width:390,height:844});await page.goto('/?view=gis');
  await expect(page.getByTestId('feature-count')).toHaveText('3 مواضع');
  await page.getByLabel('السنة التاريخية').fill('0');
  await page.getByRole('button',{name:'تطبيق الزمن'}).click();
@@ -32,7 +32,7 @@ test('mobile layout and historical no-year-zero guard',async({page})=>{
 });
 
 test('immersive shell, floating panels and timeline navigation',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('feature-count')).toHaveText('3 مواضع');
  await expect(page.getByRole('complementary',{name:'البحث والمواضع'})).toBeHidden();
  const map=await page.getByTestId('map').boundingBox();
@@ -62,7 +62,7 @@ test('immersive shell, floating panels and timeline navigation',async({page})=>{
 test('legacy physical layers and geographic references',async({page})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
  const relief=page.waitForResponse(r=>r.url().includes('/physical/relief/')&&r.status()===200);
- await page.goto('/');await relief;
+ await page.goto('/?view=gis');await relief;
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await expect(page.locator('.geo-reference-label').first()).toBeVisible();
  const etopo=page.waitForResponse(r=>r.url().includes('/physical/etopo/')&&r.status()===200);
@@ -85,7 +85,7 @@ test('legacy physical layers and geographic references',async({page})=>{
 });
 
 test('legacy hexagons, rivers and synchronized minimap',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  const hex=page.waitForResponse(r=>r.url().endsWith('/physical/hex.geojson')&&r.status()===200);
  await page.getByLabel('الخلفية الجغرافية').selectOption('hex');
@@ -115,7 +115,7 @@ test('legacy hexagons, rivers and synchronized minimap',async({page})=>{
 });
 
 test('encyclopedia restores original articles, thematic search and map anchors',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('feature-count')).toHaveText('3 مواضع');
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  await expect(page.getByTestId('article-count')).toHaveText('50 مقالات');
@@ -147,7 +147,7 @@ test('encyclopedia restores original articles, thematic search and map anchors',
 });
 
 test('editorial relations and ordered journeys, not dated routes',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await page.getByRole('button',{name:'العلاقات',exact:true}).click();
  await expect(page.getByTestId('link-count')).toHaveText('13 علاقة');
  await expect(page.getByTestId('journey-count')).toHaveText('8 رحلات');
@@ -174,7 +174,7 @@ test('editorial relations and ordered journeys, not dated routes',async({page})=
 });
 
 test('historical and modern directory reference layers',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'المعجم',exact:true}).click();
  await expect(page.getByTestId('directory-count')).toHaveText('190 مواضع');
@@ -197,7 +197,7 @@ test('historical and modern directory reference layers',async({page})=>{
 
 test('released route network and shortest source-weight path',async({page})=>{
  page.on('console',m=>{if(m.type()==='error')console.log(m.text());});
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'الطرق',exact:true}).click();
  await expect(page.getByTestId('route-count')).toHaveText('145 مقطع · 135 عقدة');
@@ -216,7 +216,7 @@ test('released route network and shortest source-weight path',async({page})=>{
 
 test('exact historical snapshots, comparison and event markers',async({page})=>{
  page.on('console',m=>{if(m.type()==='error')console.log(m.text());});
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'النطاقات',exact:true}).click();
  await page.getByLabel('اللقطة التاريخية').selectOption('-200');
@@ -242,7 +242,7 @@ test('exact historical snapshots, comparison and event markers',async({page})=>{
 
 test('released geology, independent filters, source details and dated reference',async({page})=>{
  page.on('console',m=>{if(m.type()==='error')console.log(m.text());});
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'الجيولوجيا',exact:true}).click();
  await expect(page.getByTestId('geology-count')).toHaveText('44 إقليمًا · 12 موضعًا بركانيًا');
@@ -265,7 +265,7 @@ test('released geology, independent filters, source details and dated reference'
 });
 
 test('analytical grid exact metrics and reference lenses',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'التحليل',exact:true}).click();
  await expect(page.getByTestId('cell-count')).toHaveText('2480 خلية');
@@ -288,7 +288,7 @@ test('analytical grid exact metrics and reference lenses',async({page})=>{
 });
 
 test('extended encyclopedia preserves seven topics and reference anchors',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  await page.getByRole('button',{name:'الموضوعات الإضافية (7)',exact:true}).click();
@@ -322,7 +322,7 @@ test('extended encyclopedia preserves seven topics and reference anchors',async(
 });
 
 test('original symbolic artwork and shared thematic timeline',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'الموسوعة',exact:true}).click();
  await expect(page.getByTestId('article-count')).toHaveText('50 مقالات');
@@ -346,7 +346,7 @@ test('original symbolic artwork and shared thematic timeline',async({page})=>{
 });
 
 test('thematic eligibility of reference directory and geosites',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'المعجم',exact:true}).click();
  await expect(page.getByTestId('directory-map-count')).toContainText('190');
@@ -366,7 +366,7 @@ test('thematic eligibility of reference directory and geosites',async({page})=>{
 
 test('reference borders, graticule, texture and historical glyph sprites',async({page})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
- await page.goto('/');
+ await page.goto('/?view=gis');
  const map=page.getByTestId('map');
  await expect(map).toHaveAttribute('data-ready','true',{timeout:20000});
  await expect(map).toHaveAttribute('data-gazetteer-glyphs','ready');
@@ -397,7 +397,7 @@ test('reference borders, graticule, texture and historical glyph sprites',async(
 });
 
 test('unified exploration and synchronized central layers',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByLabel('البحث عن موضع أو اسم').fill('Hutaymah');
  await page.getByRole('button',{name:'بحث',exact:true}).click();
@@ -428,7 +428,7 @@ test('unified exploration and synchronized central layers',async({page})=>{
 
 test('responsive map area and panel containment at narrow viewports',async({page})=>{
  for(const viewport of [{width:390,height:844},{width:320,height:568},{width:844,height:390}]){
- await page.setViewportSize(viewport);await page.goto('/');
+ await page.setViewportSize(viewport);await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  const map=(await page.getByTestId('map').boundingBox())!;
  const toolbar=(await page.getByRole('region',{name:'أدوات البحث والإصدار'}).boundingBox())!;
@@ -449,7 +449,7 @@ test('responsive map area and panel containment at narrow viewports',async({page
  }
 });
 test('native fullscreen or explicit browser limitation',async({page})=>{
- await page.goto('/');
+ await page.goto('/?view=gis');
  await expect(page.getByTestId('map')).toHaveAttribute('data-ready','true',{timeout:20000});
  await page.getByRole('button',{name:'ملء الشاشة',exact:true}).click();
  await expect.poll(()=>page.evaluate(()=>!!document.fullscreenElement||document.body.textContent!.includes('ملء الشاشة غير متاح')||document.body.textContent!.includes('تعذر تفعيل ملء الشاشة'))).toBeTruthy();

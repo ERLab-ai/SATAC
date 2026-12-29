@@ -59,7 +59,7 @@ class DomesticGapAuditTests(unittest.TestCase):
         old=json.loads(policy_for_blob(BASE_POLICY_BLOB).read_bytes())
         self.assertEqual(new["domestic"][:21],old["domestic"])
         self.assertEqual(new["external"],old["external"])
-        self.assertEqual(new,json.loads(active_policy_path().read_bytes()))
+        self.assertEqual(new,json.loads(policy_for_blob("10be57d593e6011829ee2e0347dc65590346cc39").read_bytes()))
         self.assertEqual(len(new["domestic"]),39)
 
     def test_reject_previously_recorded_definition(self):

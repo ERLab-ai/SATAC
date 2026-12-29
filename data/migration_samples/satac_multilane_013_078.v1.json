@@ -1,0 +1,2003 @@
+{
+  "anchor_note": "علامات الخريطة للسياق العام، لا لمواقع أخذ العينات أو مباني المنشآت.",
+  "articles": [
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "oasis",
+        "category": "الجيومورفولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_najran_mundafan_lake_area_minimum_estimates_2013",
+        "keywords": "تقدير المساحة الدنيا لبحيرة المندفن القديمة",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وقدّرت امتداد البحيرة بنحو 58 كيلومترًا مربعًا في الهولوسين، و210 قبل نحو 80 ألف سنة، و100 قبل نحو 100 ألف سنة. وصفت الدراسة الأرقام بأنها حدود دنيا لأن التعرية أزالت جزءًا من الرواسب التي تُستخدم لتقدير مستوى البحيرة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_najran_mundafan_lake_area_minimum_estimates_2013_ref"
+        ],
+        "subtitle": "الجيومورفولوجيا",
+        "summary": "قارنت دراسة منشورة عام 2013 ارتفاعات الرواسب البحيرية المتبقية في حوض المندفن بمنطقة نجران بنموذج ارتفاع رقمي.",
+        "title": "تقدير المساحة الدنيا لبحيرة المندفن القديمة"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "dune",
+        "category": "الجيومورفولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_najran_mundafan_palaeodrainage_dunes_dem_landsat_2013",
+        "keywords": "مسارات تصريف قديمة غطتها الكثبان قرب وادي نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وربطت أحد المسارات الكبيرة بوادي نجران وأودية تنحدر من جبال عسير وتغطي الكثبان أجزاءً منها. ونبه الباحثون إلى أن القنوات المستنتجة بكثافة داخل الربع الخالي لم تظهر بوضوح في الصور، فلا تتساوى في قوة الدليل مع القنوات المرئية في الجبال.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_najran_mundafan_palaeodrainage_dunes_dem_landsat_2013_ref"
+        ],
+        "subtitle": "الجيومورفولوجيا",
+        "summary": "قارنت دراسة منشورة عام 2013 نماذج الارتفاع الرقمية بصور لاندسات لاستنتاج مسارات التصريف القديمة قرب حوض المندفن.",
+        "title": "مسارات تصريف قديمة غطتها الكثبان قرب وادي نجران"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_amiriya_school_crafts_center_operation_contract",
+        "keywords": "عقد تشغيل مركز الإبداع الحرفي في المدرسة الأميرية بالأحساء",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "واختير المبنى لاستضافة النشاط تحت إشراف برنامج «بارع»، مع الحفاظ على هوية المدرسة التاريخية بحسب إعلان العقد. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_amiriya_school_crafts_center_operation_contract_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "وقعت هيئة السياحة والتراث الوطني وجمعية فتاة الأحساء عقد تشغيل مركز الإبداع الحرفي في المدرسة الأميرية بالهفوف.",
+        "title": "عقد تشغيل مركز الإبداع الحرفي في المدرسة الأميرية بالأحساء"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_ahsa_youth_festival_opening_2013",
+        "keywords": "افتتاح المهرجان الشبابي في الأحساء عام 2013",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "وأقيمت الفعاليات بجوار المدينة الرياضية التي تحمل اسم الأمير عبدالله بن جلوي، وتشير العلامة إلى المنطقة الشرقية لا ساحة المهرجان.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_ahsa_youth_festival_opening_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "افتتح وكيل محافظة الأحساء المهرجان الشبابي في نوفمبر 2013.",
+        "title": "افتتاح المهرجان الشبابي في الأحساء عام 2013"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_alwajh_charity_school_names_sequence_1333",
+        "keywords": "تبدل أسماء المدرسة النظامية المبكرة في الوجه",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وأعيدت تسميتها المدرسة الأميرية عام 1344هـ، ثم المدرسة السعودية بعد توحيد المملكة. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_alwajh_charity_school_names_sequence_1333_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أورد تقرير تاريخ التعليم في الوجه أن المدرسة النظامية الأولى تأسست باسم المدرسة الخيرية عام 1333هـ.",
+        "title": "تبدل أسماء المدرسة النظامية المبكرة في الوجه"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_aseer_aramco_public_education_exhibition_2013",
+        "keywords": "البرنامج التثقيفي لمعرض أرامكو في عسير عام 2013",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وأوضح مشرف البرنامج أنها تستهدف فئات المجتمع العمرية المختلفة، وتشير العلامة إلى المنطقة لا مرافق المعرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_aseer_aramco_public_education_exhibition_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "وثّق تقرير في يونيو 2013 برنامج أرامكو التوعوي والتثقيفي في معرضها بأبها.",
+        "title": "البرنامج التثقيفي لمعرض أرامكو في عسير عام 2013"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_aseer_saudi_school_1355_teacher_memoirs_sources",
+        "keywords": "مذكرات معلمي المدرسة السعودية في تأريخ بدايات التعليم بعسير",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "وذكر أن محمد أنور وعبدالمالك الطرابلسي وثّقا جوانب من تأسيسها في مذكرات اعتمد عليها باحثون في مسيرة التعليم بالمنطقة. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_aseer_saudi_school_1355_teacher_memoirs_sources_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "يرجع تقرير عن المدرسة السعودية في عسير افتتاحها إلى مطلع عام 1355هـ على يد لجنة تعليمية قدمت من مكة.",
+        "title": "مذكرات معلمي المدرسة السعودية في تأريخ بدايات التعليم بعسير"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_baha_clinical_pharmacy_department_1432",
+        "keywords": "قسم الصيدلة السريرية في جامعة الباحة",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "ويوثق دليل الطالب تعديل الخطة الدراسية الخمسية 1433–1438هـ، ويذكر موضوعات مثل المداواة والحرائك الصيدلانية الإكلينيكية والاقتصاد الصيدلاني ضمن إعداد الطالب للعمل في فريق الرعاية الصحية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_baha_clinical_pharmacy_department_1432_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس قسم الصيدلة السريرية بكلية الصيدلة الإكلينيكية في جامعة الباحة عام 1432هـ.",
+        "title": "قسم الصيدلة السريرية في جامعة الباحة"
+      }
+    },
+    {
+      "anchor": "article:region_baha",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_bahah_media_forum_closure_2013",
+        "keywords": "ختام ملتقى الباحة للإعلام عام 2013",
+        "location": [
+          41.4631,
+          20.007
+        ],
+        "related": [
+          "region_baha"
+        ],
+        "sections": [
+          {
+            "text": "ونقل بيان الختام تقدير المشاركين للرعاية التي تلقاها الملتقى من الجهات المعنية بالمنطقة والسياحة، وتشير العلامة إلى المنطقة لا مقر الملتقى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahah_media_forum_closure_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "اختُتمت أعمال ملتقى الباحة للإعلام في نوفمبر 2013.",
+        "title": "ختام ملتقى الباحة للإعلام عام 2013"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_hail_forty_artworks_exhibit_plan_2013",
+        "keywords": "إعلان معرض أربعين لوحة تشكيلية بحائل في 2013",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "ويصف الخبر برنامج العرض المرتقب ولا يسجل افتتاحه، وتشير العلامة إلى المنطقة لا صالة العرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_hail_forty_artworks_exhibit_plan_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلن خبر في يوليو 2013 تنظيم معرض تشكيلي بحائل يتضمن أربعين لوحة فنية.",
+        "title": "إعلان معرض أربعين لوحة تشكيلية بحائل في 2013"
+      }
+    },
+    {
+      "anchor": "article:region_hail",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_hail_international_arabic_day_seminar_plan_2013",
+        "keywords": "إعلان ندوة يوم اللغة العربية في أدبي حائل",
+        "location": [
+          41.6973,
+          27.5305
+        ],
+        "related": [
+          "region_hail"
+        ],
+        "sections": [
+          {
+            "text": "ونُظمت الخطة بالتعاون مع كلية الآداب والفنون بجامعة حائل، ولا يثبت الإعلان انعقادها وتشير العلامة إلى المنطقة لا القاعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_hail_international_arabic_day_seminar_plan_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "خطط النادي الأدبي الثقافي بحائل في ديسمبر 2013 لإقامة ندوة بمناسبة اليوم العالمي للغة العربية.",
+        "title": "إعلان ندوة يوم اللغة العربية في أدبي حائل"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_jazan_folk_arts_competition_january_plan_2013",
+        "keywords": "إعلان مسابقة للفنون الشعبية في جازان مطلع 2013",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "وذكر الخبر موعدًا مخططًا لبدئها، وهو إعلان مستقل عن الدورة الثانية المعلنة في أكتوبر، وتشير العلامة إلى المنطقة لا موقع العروض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_jazan_folk_arts_competition_january_plan_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلن فرع جمعية الثقافة والفنون بجازان في يناير 2013 إعداد مسابقة للفنون الشعبية.",
+        "title": "إعلان مسابقة للفنون الشعبية في جازان مطلع 2013"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_business_academic_master_1441",
+        "keywords": "بدء الماجستير الأكاديمي في إدارة الأعمال بجامعة نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وتوضح صفحة البرنامج أنه يمنح درجة الماجستير في إدارة الأعمال، وأن الدراسة تمتد سنتين ونصف موزعة على خمسة مستويات دراسية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_business_academic_master_1441_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس برنامج الماجستير الأكاديمي في إدارة الأعمال بجامعة نجران عام 1441هـ.",
+        "title": "بدء الماجستير الأكاديمي في إدارة الأعمال بجامعة نجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_education_psychology_bachelor_1436_1437",
+        "keywords": "استحداث بكالوريوس التربية في علم النفس بجامعة نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "ويقدم القسم أيضًا مقررات مساندة في التربية وعلم النفس لبرامج في عدد من كليات الجامعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_education_psychology_bachelor_1436_1437_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تؤرخ كلية التربية بجامعة نجران لإنشاء بكالوريوس التربية في علم النفس في العام 1436–1437هـ، استجابة لحاجة مؤسسات تربوية واجتماعية وصحية وغيرها في المنطقة إلى مختصين ومختصات.",
+        "title": "استحداث بكالوريوس التربية في علم النفس بجامعة نجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_electrical_engineering_graduates_2013",
+        "keywords": "برنامج الهندسة الكهربائية بجامعة نجران وتخرّج دفعته الأولى",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وتذكر الكلية أن منهج البكالوريوس يتناول هندسة القوى والتحكم والإلكترونيات والاتصالات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_electrical_engineering_graduates_2013_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "بدأ برنامج الهندسة الكهربائية في كلية الهندسة بجامعة نجران عام 2008م، وتخرجت دفعته الأولى عام 2013م.",
+        "title": "برنامج الهندسة الكهربائية بجامعة نجران وتخرّج دفعته الأولى"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_english_language_department_1428",
+        "keywords": "تأسيس قسم اللغة الإنجليزية في جامعة نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وتذكر الجامعة أن القسم يمنح البكالوريوس في اللغة الإنجليزية وآدابها، ويقدم دراسات ماجستير في اللغويات التطبيقية وفي تدريس اللغة الإنجليزية لغير الناطقين بها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_english_language_department_1428_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تأسس قسم اللغة الإنجليزية بجامعة نجران عام 1428هـ.",
+        "title": "تأسيس قسم اللغة الإنجليزية في جامعة نجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_national_day_eighty_third_drama_program_plan",
+        "keywords": "البرنامج الفني والدرامي لليوم الوطني الثالث والثمانين بنجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "ويوثق التقرير الاستعدادات قبل بدء الاحتفال، وتشير العلامة إلى المنطقة لا مواقع العروض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_national_day_eighty_third_drama_program_plan_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلن منظمو احتفالات نجران باليوم الوطني الثالث والثمانين في سبتمبر 2013 تحضير فعاليات فنية ودرامية.",
+        "title": "البرنامج الفني والدرامي لليوم الوطني الثالث والثمانين بنجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_quality_rectorate_1430",
+        "keywords": "إنشاء وكالة التطوير والجودة بجامعة نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "ومن الأعمال التي تولاها هذا التنظيم بناء أنظمة داخلية لضمان الجودة تدعم الخطط الاستراتيجية ومتطلبات الاعتماد المؤسسي والبرامجي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_quality_rectorate_1430_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "وافق مجلس التعليم العالي على إنشاء وكالة التطوير والجودة بجامعة نجران في 14 جمادى الأولى 1430هـ، وتلت ذلك الموافقة السامية في 25 رمضان من العام نفسه.",
+        "title": "إنشاء وكالة التطوير والجودة بجامعة نجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "fort",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_saudi_school_traditional_roof_reconstruction",
+        "keywords": "إعادة بناء سقف المدرسة السعودية التاريخية بنجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وشملت الأعمال إعادة بناء الأسقف بالأثل وسعف النخيل، ومعالجة التشققات وتعزيز الجدران بالجص والجير. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_saudi_school_traditional_roof_reconstruction_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أعادت هيئة التراث تأهيل المدرسة السعودية بنجران بعد توثيق حالتها ودراسة بنيتها.",
+        "title": "إعادة بناء سقف المدرسة السعودية التاريخية بنجران"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_najran_translation_department_1428",
+        "keywords": "قرار إنشاء قسم الترجمة بجامعة نجران",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "وتوضح نبذة القسم أن منهجه يجمع الدراسة المعرفية بالخبرة العملية في الترجمة التحريرية والشفوية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_najran_translation_department_1428_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "أنشأ مجلس التعليم العالي قسم الترجمة بجامعة نجران بقراره رقم 10/48/1428 في جلسته الثامنة والأربعين يوم 27 ذي الحجة 1428هـ.",
+        "title": "قرار إنشاء قسم الترجمة بجامعة نجران"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_northern_borders_higher_education_history_lecture",
+        "keywords": "تاريخ التعليم العالي في ندوة جامعة الحدود الشمالية",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "ونُقلت الندوة مرئيًا إلى فروع الجامعة في رفحاء وطريف والعويقيلة. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_northern_borders_higher_education_history_lecture_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "نظمت جامعة الحدود الشمالية ندوة في عرعر بمناسبة مرور عشر سنوات على إنشائها، واستعرض فيها خلف الحربي نشوء المعاهد وكليات المعلمين والمجتمع في المنطقة.",
+        "title": "تاريخ التعليم العالي في ندوة جامعة الحدود الشمالية"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_okaz_dialogue_center_publications_exhibit_2013",
+        "keywords": "إصدارات ثقافة الحوار في معرض سوق عكاظ عام 2013",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وخصص لمشاركته معرضًا لإصداراته وكتبه ذات الصلة بثقافة الحوار، وتشير العلامة إلى المنطقة لا جناح المعرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_okaz_dialogue_center_publications_exhibit_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "شارك مركز الملك عبدالعزيز للحوار الوطني في فعاليات سوق عكاظ بالطائف في سبتمبر 2013.",
+        "title": "إصدارات ثقافة الحوار في معرض سوق عكاظ عام 2013"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_childrens_theatre_festival_plan_2013",
+        "keywords": "إعلان مهرجان مسرح الطفل في الرياض عام 2013",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وحددت للمهرجان ستة أيام وفق الخطة المنشورة، ولا يثبت الإعلان تنفيذ جميع الفعاليات وتشير العلامة إلى المنطقة لا المسرح.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_childrens_theatre_festival_plan_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلنت وزارة الثقافة والإعلام في مايو 2013 برنامج مهرجان لمسرح الطفل.",
+        "title": "إعلان مهرجان مسرح الطفل في الرياض عام 2013"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_riyadh_public_education_ninety_years_bookfair_debut_2015",
+        "keywords": "عرض كتاب تسعين عامًا من التعليم العام لأول مرة في الرياض",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وغطّى الكتاب تسعين عامًا هجريًا من 1344 إلى 1434هـ، وفق تعريف الوزارة بالإصدار. وتشير العلامة إلى منطقة الرياض التي استضافت المعرض، لا إلى نطاق التعليم الذي يغطيه الكتاب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_riyadh_public_education_ninety_years_bookfair_debut_2015_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "عرضت وزارة التعليم كتاب «مسيرة التعليم العام في المملكة العربية السعودية» لأول مرة في معرض الرياض الدولي للكتاب عام 2015.",
+        "title": "عرض كتاب تسعين عامًا من التعليم العام لأول مرة في الرياض"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_shaqra_applied_medical_womens_institute_1425",
+        "keywords": "من المعهد الصحي للبنات إلى كلية العلوم الطبية التطبيقية بشقراء",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "انضمت إلى جامعة شقراء باسمها الجديد عام 1430هـ مع إضافة قسم للبنين. وأُطلق قسم المختبرات الطبية في 1431هـ، وتلاه قسما علوم التمريض والتأهيل الصحي في 1433هـ.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_shaqra_applied_medical_womens_institute_1425_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "بدأت كلية العلوم الطبية التطبيقية في شقراء بمنطقة الرياض معهدًا صحيًا للبنات في العام 1425–1426هـ.",
+        "title": "من المعهد الصحي للبنات إلى كلية العلوم الطبية التطبيقية بشقراء"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_shaqra_it_computing_college_1434",
+        "keywords": "أمر افتتاح كلية الحاسب وتقنية المعلومات بشقراء",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتعرض الكلية هذا التوسع في التعليم الحاسوبي في سياق إتاحة الدراسة الجامعية خارج المدن الكبرى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_shaqra_it_computing_college_1434_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "تؤرخ جامعة شقراء لافتتاح كلية الحاسب وتقنية المعلومات في شقراء بمنطقة الرياض بالأمر السامي رقم أ/426 المؤرخ في 2 ربيع الأول 1434هـ.",
+        "title": "أمر افتتاح كلية الحاسب وتقنية المعلومات بشقراء"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_shaqra_saudi_first_school_documentary_study",
+        "keywords": "سجلات الوقف والطلاب في دراسة المدرسة الأولى بشقراء",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "واشتمل الكتاب على سجلات قيد التلاميذ وخطابات التعيين والنقل ونماذج من الدفاتر والشهادات، وفق القراءة المنشورة له. وتشير العلامة إلى منطقة الرياض التي تقع فيها شقراء، لا إلى مبنى المدرسة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_shaqra_saudi_first_school_documentary_study_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أوردت دراسة وثائقية عن المدرسة السعودية الأولى بشقراء شواهد على شراء الأهالي المبنى وإثبات وقفيته.",
+        "title": "سجلات الوقف والطلاب في دراسة المدرسة الأولى بشقراء"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_tabuk_education_supervision_to_independent_directorate_1398",
+        "keywords": "تحويل مكتب الإشراف التعليمي في تبوك إلى إدارة مستقلة",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "وذكر التقرير بلوغ مدارس المنطقة بمراحلها المختلفة 76 مدرسة آنذاك. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_tabuk_education_supervision_to_independent_directorate_1398_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "سجّل تقرير عن تطور التعليم بتبوك قرار رفع مكتب الإشراف في المنطقة إلى إدارة تعليم وفصلها إداريًا عن تعليم المدينة المنورة في العام الدراسي 1397–1398هـ.",
+        "title": "تحويل مكتب الإشراف التعليمي في تبوك إلى إدارة مستقلة"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_tabuk_theatre_northern_comedy_awards_2012",
+        "keywords": "جوائز مسرح فنون تبوك في ملتقى الشمال للكوميديا",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "واختُتم الملتقى في حائل، وتشير العلامة إلى منطقة منشأ الفرقة لا مكان الملتقى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_tabuk_theatre_northern_comedy_awards_2012_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "فاز مسرح فنون تبوك بثلاث جوائز في الدورة الأولى لملتقى الشمال المسرحي للكوميديا عام 2012.",
+        "title": "جوائز مسرح فنون تبوك في ملتقى الشمال للكوميديا"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_dar_altawhid_second_edition_student_records",
+        "keywords": "قوائم خريجي دار التوحيد في ملحق الطبعة الثانية",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وضم ملحق الطبعة الثانية وثائق وصورًا وقوائم بأسماء خريجي الفترة 1380 إلى 1400هـ، مكمّلًا القوائم الواردة عن السنوات الأسبق. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_dar_altawhid_second_edition_student_records_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "تناولت قراءة موثقة لكتاب «مدرسة دار التوحيد في ميزان التاريخ» مناهج المدرسة وإدارتها وطلابها.",
+        "title": "قوائم خريجي دار التوحيد في ملحق الطبعة الثانية"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_education_generations_exhibition_opening_2010",
+        "keywords": "شهادات الأسر في معرض مراحل تطور التعليم بالطائف",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وذكر مدير التعليم أن الطالبات والمعلمات استعَنّ بما نقله إليهن الآباء والأجداد عن الماضي، مع عرض أعمال الطالبات ومشروعات المعلمات. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_education_generations_exhibition_opening_2010_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "وثّق تقرير افتتاح معرض «ملتقى الأجيال» بالطائف في مايو 2010 عروضًا جسدت مراحل تطور التعليم.",
+        "title": "شهادات الأسر في معرض مراحل تطور التعليم بالطائف"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_library_eid_service_2013",
+        "keywords": "خدمات المكتبة العامة بالطائف خلال إجازة الفطر عام 2013",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وشمل البرنامج استمرار الإعارة الداخلية والخارجية، وتشير العلامة إلى منطقة مكة المكرمة لا مبنى المكتبة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_library_eid_service_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "أعلنت المكتبة العامة بالطائف استمرار عملها خلال إجازة عيد الفطر في عام 2013.",
+        "title": "خدمات المكتبة العامة بالطائف خلال إجازة الفطر عام 2013"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ الثقافي",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_taif_university_reading_club_launch_coffee_book_2013",
+        "keywords": "تدشين النسخة الثانية لنادي القراءة بجامعة الطائف في مقهى «قهوة وكتاب»",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "واختارت مقهى «قهوة وكتاب» وسط الطائف لانطلاق النشاط، وتشير العلامة إلى منطقة مكة المكرمة لا المقهى.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_taif_university_reading_club_launch_coffee_book_2013_ref"
+        ],
+        "subtitle": "التاريخ الثقافي",
+        "summary": "دشنت عمادة شؤون الطلاب بجامعة الطائف النسخة الثانية من فعاليات نادي القراءة في سبتمبر 2013.",
+        "title": "تدشين النسخة الثانية لنادي القراءة بجامعة الطائف في مقهى «قهوة وكتاب»"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_turaif_hittin_tapline_school_administrative_transfer",
+        "keywords": "انتقال مدرسة حطين بطريف إلى وزارة المعارف",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وتبعت المدرسة إدارات تعليم المدينة المنورة ثم الدمام قبل انتقالها إلى وزارة المعارف عام 1373هـ. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_turaif_hittin_tapline_school_administrative_transfer_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أنشأت شركة التابلاين مدرسة حطين في طريف عام 1371هـ وفق تقرير واس.",
+        "title": "انتقال مدرسة حطين بطريف إلى وزارة المعارف"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "globe",
+        "category": "التاريخ والآثار",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_unaizah_first_girls_school_fiftieth_celebration_plan",
+        "keywords": "إعلان الاحتفاء بمرور خمسين عامًا على المدرسة الأولى للبنات بعنيزة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "ويصف الإعلان مناسبة مقررة لاستعادة تاريخ التعليم، ولا يثبت ما جرى في الحفل أو عدد من حضروه. وتشير العلامة إلى السياق الإقليمي للخبر، لا إلى إحداثية المدرسة أو مقر النشاط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_unaizah_first_girls_school_fiftieth_celebration_plan_ref"
+        ],
+        "subtitle": "التاريخ والآثار",
+        "summary": "أُعلن عن احتفال تنظمه محافظة عنيزة في عنيزة بمرور خمسين عامًا على تأسيس المدرسة الحكومية النظامية الأولى للبنات بالقصيم عام 1380هـ.",
+        "title": "إعلان الاحتفاء بمرور خمسين عامًا على المدرسة الأولى للبنات بعنيزة"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تاريخ التعليم",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_zulfi_educational_sciences_support_department_1431",
+        "keywords": "قسم العلوم التربوية في كلية التربية بالزلفي",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وتؤرخ الكلية لتحوله إلى قسم العلوم التربوية في 1431هـ؛ وتشمل مجالاته أصول التربية والتقويم والقياس والمناهج والتربية الميدانية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_zulfi_educational_sciences_support_department_1431_ref"
+        ],
+        "subtitle": "تاريخ التعليم",
+        "summary": "نشأ القسم في الزلفي بمنطقة الرياض باسم «التربية وعلم النفس» عام 1413هـ، وقدم مقررات تربوية مساندة لإعداد معلمات المرحلة الابتدائية في أقسام الكلية.",
+        "title": "قسم العلوم التربوية في كلية التربية بالزلفي"
+      }
+    },
+    {
+      "anchor": "article:region_aseer",
+      "article": {
+        "art": "globe",
+        "category": "تأهيل الموائل الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_aseer_coast_island_cleaning_mangrove_2026",
+        "keywords": "تنظيف جزيرة ساحلية واستزراع القرم في عسير",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "region_aseer"
+        ],
+        "sections": [
+          {
+            "text": "يوثق التقرير العمل الميداني، ولا يذكر عدد الشتلات أو نسب بقائها. تشير العلامة إلى منطقة عسير ولا تحدد موضع الغرس.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_aseer_coast_island_cleaning_mangrove_2026_ref"
+        ],
+        "subtitle": "تأهيل الموائل الساحلية",
+        "summary": "نفذت قيادة حرس الحدود بمنطقة عسير في نوفمبر 2026 مبادرة نظفت جزيرة أم القشع وشملت استزراع أشجار القرم بمشاركة متطوعين.",
+        "title": "تنظيف جزيرة ساحلية واستزراع القرم في عسير"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "globe",
+        "category": "استعادة الموائل الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_eastern_jubail_maaden_mangrove_project_3m",
+        "keywords": "مشروع استزراع القرم في محمية الجبيل للأحياء البحرية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "الرقم مستهدف إطلاق المشروع، وليس تعدادًا لما زُرع بالفعل أو بقي من الأشجار.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_eastern_jubail_maaden_mangrove_project_3m_ref"
+        ],
+        "subtitle": "استعادة الموائل الساحلية",
+        "summary": "أطلق المركز الوطني لتنمية الحياة الفطرية وشركة معادن في أبريل 2025 مبادرة تستهدف استزراع ثلاثة ملايين شجرة قرم في محمية الجبيل للأحياء البحرية.",
+        "title": "مشروع استزراع القرم في محمية الجبيل للأحياء البحرية"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "البحث البيئي",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jazan_forest_research_hub_groundbreaking_2026",
+        "keywords": "وضع أساس مقر أبحاث الغابات في جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "الخبر يؤرخ لإطلاق المشروع ولا يثبت تشغيل المقر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jazan_forest_research_hub_groundbreaking_2026_ref"
+        ],
+        "subtitle": "البحث البيئي",
+        "summary": "أُعلن وضع حجر الأساس لمقر أبحاث الغابات في جازان، وتشمل مجالاته المقررة أبحاث حفظ البذور والإنبات ودراسة الخصائص الوراثية وأمراض الأشجار بما فيها أشجار القرم.",
+        "title": "وضع أساس مقر أبحاث الغابات في جازان"
+      }
+    },
+    {
+      "anchor": "article:region_madinah",
+      "article": {
+        "art": "globe",
+        "category": "تنظيم الرعي في المحميات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_madinah_alula_protected_rangeland_licensing_2026",
+        "keywords": "اشتراطات تراخيص الرعي في محميات العلا",
+        "location": [
+          39.6078,
+          24.4706
+        ],
+        "related": [
+          "region_madinah"
+        ],
+        "sections": [
+          {
+            "text": "ويُحدد عدد المواشي والنطاق ومدة الترخيص بحسب قدرة كل محمية وحالة غطائها؛ ولا تتجاوز مدة الترخيص سنة ميلادية واحدة بحسب الإعلان. يصف الخبر ضوابط الترخيص ولا يثبت عدد التراخيص الصادرة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_madinah_alula_protected_rangeland_licensing_2026_ref"
+        ],
+        "subtitle": "تنظيم الرعي في المحميات",
+        "summary": "أعلنت الهيئة الملكية لمحافظة العلا اشتراطات تنظّم الترخيص بالرعي في عدد من المحميات.",
+        "title": "اشتراطات تراخيص الرعي في محميات العلا"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "رصد جودة الهواء",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_makkah_jeddah_air_monitoring_station_network_18",
+        "keywords": "شبكة محطات جودة الهواء الثماني عشرة في جدة",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "وتقيس الشبكة تغير الملوثات بين الأوقات والمواقع السكنية والصناعية والساحلية. العدد يبين نطاق الرصد، لا حكمًا واحدًا على جودة هواء المدينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_makkah_jeddah_air_monitoring_station_network_18_ref"
+        ],
+        "subtitle": "رصد جودة الهواء",
+        "summary": "وثق تقرير نوفمبر 2026 وجود 18 محطة ضمن شبكة رصد جودة الهواء في جدة.",
+        "title": "شبكة محطات جودة الهواء الثماني عشرة في جدة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "إزالة المخلفات البحرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_makkah_jeddah_marina_seafloor_cleanup_2026",
+        "keywords": "تنظيف قاع البحر عند مرسى جدة",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "تجاوز النشاط 300 غوصة، ووُجه أكثر من ستة أطنان من البلاستيك المنتشل إلى إعادة التدوير. تقيس الأرقام ما أزيل في المبادرة، ولا تقيس نسبة التلوث المتبقي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_makkah_jeddah_marina_seafloor_cleanup_2026_ref"
+        ],
+        "subtitle": "إزالة المخلفات البحرية",
+        "summary": "أفادت مواصلات جدة بإزالة 9.3 أطنان من المخلفات خلال مبادرة تنظيف قاع بحر مرسى جدة في نوفمبر 2026.",
+        "title": "تنظيف قاع البحر عند مرسى جدة"
+      }
+    },
+    {
+      "anchor": "article:region_makkah",
+      "article": {
+        "art": "globe",
+        "category": "تأهيل الغطاء النباتي",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_makkah_wadi_qudayd_park_reclaimed_water_rehab",
+        "keywords": "استخدام المياه المتجددة في تأهيل متنزه وادي قديد",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "region_makkah"
+        ],
+        "sections": [
+          {
+            "text": "ويحتضن الموقع محطة بحثية لدراسة النباتات والتربة والمياه. العدد المبلّغ عنه يغطي أعمال الزراعة، ولا يمثل نسبة بقاء للشتلات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_makkah_wadi_qudayd_park_reclaimed_water_rehab_ref"
+        ],
+        "subtitle": "تأهيل الغطاء النباتي",
+        "summary": "أفاد تقرير عن المتنزهات الوطنية بمنطقة مكة المكرمة باستزراع نحو 85 ألف شتلة محلية في متنزه وادي قديد باستخدام المياه المتجددة.",
+        "title": "استخدام المياه المتجددة في تأهيل متنزه وادي قديد"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "الحشرات الملقحة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_north_andrena_mining_bee_observation",
+        "keywords": "رصد نحل أندرينا الحفّار في شمال المملكة",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "وذكر التقرير أن هذا النحل انفرادي ويلقح نباتات برية ومحاصيل. يقف التحديد الوارد عند الجنس ولا يثبت نوعًا بعينه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_north_andrena_mining_bee_observation_ref"
+        ],
+        "subtitle": "الحشرات الملقحة",
+        "summary": "وثق تقرير ميداني في مارس 2026 رصد نحل من جنس Andrena في الحدود الشمالية.",
+        "title": "رصد نحل أندرينا الحفّار في شمال المملكة"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "متابعة تأهيل الموائل",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_north_itba_habitat_restoration_monitoring_2026",
+        "keywords": "تقييم مشاريع استعادة الموائل في محمية الإمام تركي",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "ركز الرصد على مؤشرات نمو الغطاء النباتي ونسب نجاح الاستزراع لتقييم التدخلات. يوضح الإعلان المؤشرات التي شملها الرصد، ولا ينشر نتائج كمية لنسب النجاح. تشير العلامة إلى السياق الإقليمي للإعلان.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_north_itba_habitat_restoration_monitoring_2026_ref"
+        ],
+        "subtitle": "متابعة تأهيل الموائل",
+        "summary": "أفادت هيئة تطوير محمية الإمام تركي بن عبدالله الملكية في نوفمبر 2026 بتنفيذ رصد ميداني لمشاريع إعادة التأهيل.",
+        "title": "تقييم مشاريع استعادة الموائل في محمية الإمام تركي"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "العناية بالمتنزهات البرية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_north_rafha_umm_udhn_wild_park_cleanup_2026",
+        "keywords": "مبادرة إزالة المخلفات من متنزه أم أذن البري",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "استهدفت إزالة المخلفات وتهيئة الموقع للمتنزهين مع التوعية بالممارسات المسؤولة. الإعلان يثبت إطلاق المبادرة ولا يذكر وزن المخلفات المزالة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_north_rafha_umm_udhn_wild_park_cleanup_2026_ref"
+        ],
+        "subtitle": "العناية بالمتنزهات البرية",
+        "summary": "أطلق فرع المركز الوطني لتنمية الغطاء النباتي في رفحاء مبادرة للعناية بمتنزه أم أذن البري في نوفمبر 2026.",
+        "title": "مبادرة إزالة المخلفات من متنزه أم أذن البري"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "تمويل تشجير المتنزهات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_aba_qallat_park_donation_funded_afforestation_2026",
+        "keywords": "تمويل تشجير متنزه أبا القلات عبر التبرعات",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "استند تمويل المشروع إلى فرصة تبرع معتمدة عبر منصة إحسان، في إطار إشراك قطاعات متعددة في التشجير. يصف الإعلان آلية التمويل ولا يورد مقدار الأثر البيئي بعد التنفيذ.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_aba_qallat_park_donation_funded_afforestation_2026_ref"
+        ],
+        "subtitle": "تمويل تشجير المتنزهات",
+        "summary": "رعت وزارة البيئة في نوفمبر 2026 مشروع تشجير متنزه أبا القلات الوطني في محافظة المجمعة.",
+        "title": "تمويل تشجير متنزه أبا القلات عبر التبرعات"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "التوعية بحماية الموائل",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_environmental_balance_awareness_campaign_2026",
+        "keywords": "حملة التوازن البيئي لعام 2026",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "تناولت سبع قضايا، منها استعادة الموائل وحماية البيئة البحرية والاقتصاد الدائري. هذه محاور للحملة وليست قياسًا لتغير السلوك. تشير العلامة إلى الرياض سياقًا للإعلان الوطني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_environmental_balance_awareness_campaign_2026_ref"
+        ],
+        "subtitle": "التوعية بحماية الموائل",
+        "summary": "أطلقت وزارة البيئة والمياه والزراعة حملة «التوازن يربطنا» لمدة 15 يومًا في نوفمبر 2026 بمشاركة قطاعات عامة وخاصة وأهلية.",
+        "title": "حملة التوازن البيئي لعام 2026"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "إكثار النباتات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_reserve_native_arta_sowing_2026",
+        "keywords": "نثر بذور الأرطى في محمية الإمام عبدالعزيز",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "خُصصت المبادرة لدعم تجدد النبات المحلي وتأهيل الموائل والرعي الطبيعي. يثبت الإعلان تنفيذ النثر ولا يتضمن نتيجة متابعة الإنبات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_reserve_native_arta_sowing_2026_ref"
+        ],
+        "subtitle": "إكثار النباتات المحلية",
+        "summary": "أعلنت هيئة تطوير محمية الإمام عبدالعزيز بن محمد الملكية في ديسمبر 2026 تنفيذ نثر لبذور شجرة الأرطى بالتعاون مع مركز شوية.",
+        "title": "نثر بذور الأرطى في محمية الإمام عبدالعزيز"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "استزراع النباتات المحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_thadiq_geopark_afforestation_reclaimed_water",
+        "keywords": "مشروع التشجير الأول في متنزه شمال الرياض الجيولوجي",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويشمل التصميم الاستفادة من المياه المعالجة ثلاثيًا لري نباتات برية محلية ملائمة. العدد هدف معلن وليس حصيلة غرس مكتملة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_thadiq_geopark_afforestation_reclaimed_water_ref"
+        ],
+        "subtitle": "استزراع النباتات المحلية",
+        "summary": "أطلق البرنامج الوطني للتشجير مشروعه الأول في متنزه شمال الرياض جيوبارك بمحافظة ثادق، مع هدف لغرس 400 ألف شتلة حتى 2030.",
+        "title": "مشروع التشجير الأول في متنزه شمال الرياض الجيولوجي"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "أدوات الرقابة البيئية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_sa_ncec_environmental_technology_accreditation_launch",
+        "keywords": "إطلاق برنامج اعتماد التقنيات البيئية",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويشمل الغرض المعلن حماية الماء والهواء والتربة من الملوثات، ولا يعني الإطلاق اعتماد كل تقنية معروضة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_sa_ncec_environmental_technology_accreditation_launch_ref"
+        ],
+        "subtitle": "أدوات الرقابة البيئية",
+        "summary": "أطلق وزير البيئة في ديسمبر 2026 برنامجًا للتحقق من أداء التقنيات البيئية وتصنيفها وفق منهجية موحدة قبل اعتمادها.",
+        "title": "إطلاق برنامج اعتماد التقنيات البيئية"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "المشاركة في الرقابة البيئية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_sa_ncec_tawakkalna_environmental_reporting_launch",
+        "keywords": "إطلاق البلاغ البيئي عبر توكلنا",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "إطلاق القناة لا يعني إثبات كل البلاغات أو قياس أثرها بعد الإطلاق.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_sa_ncec_tawakkalna_environmental_reporting_launch_ref"
+        ],
+        "subtitle": "المشاركة في الرقابة البيئية",
+        "summary": "أطلق المركز الوطني للرقابة على الالتزام البيئي خدمة بلاغ بيئي عبر تطبيق توكلنا، لتسهيل الإبلاغ عن ممارسات مثل التلوث والتخلص غير المشروع من النفايات.",
+        "title": "إطلاق البلاغ البيئي عبر توكلنا"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "استعادة الموائل الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_sa_ncvc_mangrove_planting_13m_2024",
+        "keywords": "برنامج غرس 13 مليون شتلة قرم على سواحل المملكة",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "الرقم يصف نطاق المشروعات المعلنة، ولا يثبت اكتمال غرس 13 مليون شتلة أو نسبة بقائها. تشير العلامة إلى الرياض سياقًا للإعلان الوطني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_sa_ncvc_mangrove_planting_13m_2024_ref"
+        ],
+        "subtitle": "استعادة الموائل الساحلية",
+        "summary": "أفاد المركز الوطني لتنمية الغطاء النباتي في يوليو 2024 بأن نطاق مشروعاته الساحلية يشمل غرس 13 مليون شتلة قرم، وذكر أن بعض المشروعات انتهى بينما بقيت أخرى قيد التنفيذ.",
+        "title": "برنامج غرس 13 مليون شتلة قرم على سواحل المملكة"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "صحة النحل",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_sa_reef_rural_honey_project_completion_11",
+        "keywords": "اكتمال 11 مشروعًا لخدمة النحالين في المملكة",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وشملت الأعمال تقديم فحوص ميدانية لتشخيص آفات وأمراض النحل وخدمات مختبرية متنقلة. العدد يخص المشروعات، لا عدد المناحل التي فُحصت.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_sa_reef_rural_honey_project_completion_11_ref"
+        ],
+        "subtitle": "صحة النحل",
+        "summary": "أعلن برنامج ريف السعودية في يوليو 2026 اكتمال 11 مشروعًا لدعم تربية النحل وإنتاج العسل.",
+        "title": "اكتمال 11 مشروعًا لخدمة النحالين في المملكة"
+      }
+    },
+    {
+      "anchor": "article:region_riyadh",
+      "article": {
+        "art": "globe",
+        "category": "رصد الحشرات",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_sa_waqaa_ground_beetle_survey_2025",
+        "keywords": "معاينة خنافس أرضية بعد الأمطار في المملكة",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "region_riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وربط المركز زيادة مشاهدتها بعد الأمطار بزيادة الغطاء النباتي وتوافر الفرائس الحشرية. لا يمثل البيان تجربة تعزل هذه العوامل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_sa_waqaa_ground_beetle_survey_2025_ref"
+        ],
+        "subtitle": "رصد الحشرات",
+        "summary": "أعلن مركز وقاء في أبريل 2025 أن فرق الرصد عاينت خنافس أرضية ظهرت في عدد من مناطق المملكة.",
+        "title": "معاينة خنافس أرضية بعد الأمطار في المملكة"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "globe",
+        "category": "استعادة الموائل الساحلية",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_tabuk_red_mangrove_restoration_5000_2026",
+        "keywords": "غرس أكثر من خمسة آلاف شتلة قرم أحمر على ساحل تبوك",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "يصف الرقم ما غُرس، ولا يقيس نمو الشتلات أو بقاءها بعد انتهاء الزراعة. العلامة على مستوى المنطقة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_tabuk_red_mangrove_restoration_5000_2026_ref"
+        ],
+        "subtitle": "استعادة الموائل الساحلية",
+        "summary": "أعلنت شركة البحر الأحمر الدولية في فبراير 2026 اكتمال غرس أكثر من خمسة آلاف شتلة من القرم الأحمر في مشروع ساحلي بمنطقة تبوك.",
+        "title": "غرس أكثر من خمسة آلاف شتلة قرم أحمر على ساحل تبوك"
+      }
+    },
+    {
+      "anchor": "article:region_northern_borders",
+      "article": {
+        "art": "globe",
+        "category": "الحشرات الملقحة",
+        "eras": [
+          "modern"
+        ],
+        "id": "taxon_eristalinus_aeneus_north_observation",
+        "keywords": "رصد ذبابة الزهور مرقّطة العينين في الشمال",
+        "location": [
+          41.0133,
+          30.9721
+        ],
+        "related": [
+          "region_northern_borders"
+        ],
+        "sections": [
+          {
+            "text": "المشاهدة تثبت وجود النوع في وقت الرصد ولا تقدّر حجم جماعاته.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "taxon_eristalinus_aeneus_north_observation_ref"
+        ],
+        "subtitle": "الحشرات الملقحة",
+        "summary": "وثق رصد ميداني في أبريل 2026 وجود أنثى من ذبابة الزهور مرقّطة العينين Eristalinus aeneus في منطقة الحدود الشمالية.",
+        "title": "رصد ذبابة الزهور مرقّطة العينين في الشمال"
+      }
+    }
+  ],
+  "collection": "دراسات البيئات السعودية وتاريخها المحلي",
+  "sources": {
+    "geo_najran_mundafan_lake_area_minimum_estimates_2013_ref": [
+      "PLOS ONE، الدراسة الأصلية، نتائج حوض المندفن (291–293)",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0069665"
+    ],
+    "geo_najran_mundafan_palaeodrainage_dunes_dem_landsat_2013_ref": [
+      "PLOS ONE، الدراسة الأصلية، الطرق والنتائج (268–269، 311–314)",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0069665"
+    ],
+    "hist_ahsa_amiriya_school_crafts_center_operation_contract_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/w1200993"
+    ],
+    "hist_ahsa_youth_festival_opening_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1164136"
+    ],
+    "hist_alwajh_charity_school_names_sequence_1333_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/619658"
+    ],
+    "hist_aseer_aramco_public_education_exhibition_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1123233"
+    ],
+    "hist_aseer_saudi_school_1355_teacher_memoirs_sources_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/1971600"
+    ],
+    "hist_baha_clinical_pharmacy_department_1432_ref": [
+      "جامعة الباحة: دليل طالب كلية الصيدلة الإكلينيكية، قسم الصيدلة السريرية",
+      "https://bu.edu.sa/documents/155650/0/%D8%AF%D9%84%D9%8A%D9%84%2B%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8.pdf/eac4ccf0-381e-ed76-9e6e-39fa52423e13?t=1647900846504#page=10"
+    ],
+    "hist_bahah_media_forum_closure_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1172792"
+    ],
+    "hist_hail_forty_artworks_exhibit_plan_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1131547"
+    ],
+    "hist_hail_international_arabic_day_seminar_plan_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1179895"
+    ],
+    "hist_jazan_folk_arts_competition_january_plan_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1068444?lang=ar&newsid=1068444"
+    ],
+    "hist_najran_business_academic_master_1441_ref": [
+      "جامعة نجران: الماجستير الأكاديمي في إدارة الأعمال",
+      "https://portal.nu.edu.sa/ar/web/administrative-sciences-college/academic-master-program"
+    ],
+    "hist_najran_education_psychology_bachelor_1436_1437_ref": [
+      "جامعة نجران: نبذة عن قسم التربية وعلم النفس",
+      "https://portal.nu.edu.sa/ar/web/education-college/overview-the-department"
+    ],
+    "hist_najran_electrical_engineering_graduates_2013_ref": [
+      "جامعة نجران: وصف برنامج الهندسة الكهربائية",
+      "https://portal.nu.edu.sa/ar/web/college-engineering/abet-academic-accreditation"
+    ],
+    "hist_najran_english_language_department_1428_ref": [
+      "جامعة نجران: نبذة عن قسم اللغة الإنجليزية",
+      "https://portal.nu.edu.sa/ar/web/college-of-languages-and-translation/about-the-department-2"
+    ],
+    "hist_najran_national_day_eighty_third_drama_program_plan_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1146215"
+    ],
+    "hist_najran_quality_rectorate_1430_ref": [
+      "جامعة نجران: نشأة وكالة التطوير والجودة",
+      "https://portal.nu.edu.sa/ar/web/administrative-sciences-college/rectorship-history-3"
+    ],
+    "hist_najran_saudi_school_traditional_roof_reconstruction_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/N2442006"
+    ],
+    "hist_najran_translation_department_1428_ref": [
+      "جامعة نجران: نبذة عن قسم الترجمة",
+      "https://portal.nu.edu.sa/ar/web/college-of-languages-and-translation/about-the-department"
+    ],
+    "hist_northern_borders_higher_education_history_lecture_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/1595015"
+    ],
+    "hist_okaz_dialogue_center_publications_exhibit_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1148005"
+    ],
+    "hist_riyadh_childrens_theatre_festival_plan_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1108135"
+    ],
+    "hist_riyadh_public_education_ninety_years_bookfair_debut_2015_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/1336801"
+    ],
+    "hist_shaqra_applied_medical_womens_institute_1425_ref": [
+      "جامعة شقراء: نشأة كلية العلوم الطبية التطبيقية",
+      "https://www.su.edu.sa/ar/faculty/applied-medical-shaqra"
+    ],
+    "hist_shaqra_it_computing_college_1434_ref": [
+      "جامعة شقراء: كلية الحاسب الآلي وتقنية المعلومات",
+      "https://www.su.edu.sa/ar/faculty/computing-it-shaqra"
+    ],
+    "hist_shaqra_saudi_first_school_documentary_study_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/N1984273"
+    ],
+    "hist_tabuk_education_supervision_to_independent_directorate_1398_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/2379307"
+    ],
+    "hist_tabuk_theatre_northern_comedy_awards_2012_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1047617"
+    ],
+    "hist_taif_dar_altawhid_second_edition_student_records_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/w1913360"
+    ],
+    "hist_taif_education_generations_exhibition_opening_2010_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/784179"
+    ],
+    "hist_taif_library_eid_service_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1134265?lang=ar&newsid=1134265"
+    ],
+    "hist_taif_university_reading_club_launch_coffee_book_2013_ref": [
+      "وكالة الأنباء السعودية",
+      "https://www.spa.gov.sa/1147714"
+    ],
+    "hist_turaif_hittin_tapline_school_administrative_transfer_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/w1894534"
+    ],
+    "hist_unaizah_first_girls_school_fiftieth_celebration_plan_ref": [
+      "واس، التقرير الأصلي",
+      "https://www.spa.gov.sa/773848"
+    ],
+    "hist_zulfi_educational_sciences_support_department_1431_ref": [
+      "جامعة المجمعة: نشأة قسم العلوم التربوية بالزلفي",
+      "https://www.mu.edu.sa/ar/colleges/college-of-education-zulfi/2898"
+    ],
+    "nat_aseer_coast_island_cleaning_mangrove_2026_ref": [
+      "واس، إعلان قيادة حرس الحدود بعسير",
+      "https://www.spa.gov.sa/N2716312"
+    ],
+    "nat_eastern_jubail_maaden_mangrove_project_3m_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://www.spa.gov.sa/N2307148"
+    ],
+    "nat_jazan_forest_research_hub_groundbreaking_2026_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://www.spa.gov.sa/N2716195"
+    ],
+    "nat_madinah_alula_protected_rangeland_licensing_2026_ref": [
+      "واس، إعلان الهيئة الملكية لمحافظة العلا",
+      "https://spa.gov.sa/N2742533"
+    ],
+    "nat_makkah_jeddah_air_monitoring_station_network_18_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://spa.gov.sa/N2719096"
+    ],
+    "nat_makkah_jeddah_marina_seafloor_cleanup_2026_ref": [
+      "واس، إفادة مواصلات جدة عند ختام المبادرة",
+      "https://spa.gov.sa/N2724688"
+    ],
+    "nat_makkah_wadi_qudayd_park_reclaimed_water_rehab_ref": [
+      "واس، تقرير المتنزهات الوطنية بمنطقة مكة المكرمة",
+      "https://www.spa.gov.sa/N2676623"
+    ],
+    "nat_north_andrena_mining_bee_observation_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://spa.gov.sa/en/N2529820"
+    ],
+    "nat_north_itba_habitat_restoration_monitoring_2026_ref": [
+      "واس، إفادة هيئة تطوير المحمية",
+      "https://spa.gov.sa/N2735322"
+    ],
+    "nat_north_rafha_umm_udhn_wild_park_cleanup_2026_ref": [
+      "واس، بيان فرع مركز الغطاء النباتي برفحاء",
+      "https://www.spa.gov.sa/en/N2738555"
+    ],
+    "nat_riyadh_aba_qallat_park_donation_funded_afforestation_2026_ref": [
+      "واس، إعلان مشروع تشجير متنزه أبا القلات",
+      "https://www.spa.gov.sa/en/N2738207"
+    ],
+    "nat_riyadh_environmental_balance_awareness_campaign_2026_ref": [
+      "واس، إعلان وزارة البيئة والمياه والزراعة",
+      "https://spa.gov.sa/N2727615"
+    ],
+    "nat_riyadh_reserve_native_arta_sowing_2026_ref": [
+      "واس، إفادة هيئة تطوير المحمية",
+      "https://www.spa.gov.sa/N2741638"
+    ],
+    "nat_riyadh_thadiq_geopark_afforestation_reclaimed_water_ref": [
+      "واس، إعلان البرنامج الوطني للتشجير",
+      "https://www.spa.gov.sa/N2462869"
+    ],
+    "nat_sa_ncec_environmental_technology_accreditation_launch_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://spa.gov.sa/N2741652"
+    ],
+    "nat_sa_ncec_tawakkalna_environmental_reporting_launch_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://www.spa.gov.sa/N2393554"
+    ],
+    "nat_sa_ncvc_mangrove_planting_13m_2024_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://www.spa.gov.sa/ar/N2143050"
+    ],
+    "nat_sa_reef_rural_honey_project_completion_11_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://www.spa.gov.sa/N2629949"
+    ],
+    "nat_sa_waqaa_ground_beetle_survey_2025_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://www.spa.gov.sa/N2305438"
+    ],
+    "nat_tabuk_red_mangrove_restoration_5000_2026_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://www.spa.gov.sa/N2521778"
+    ],
+    "taxon_eristalinus_aeneus_north_observation_ref": [
+      "وكالة الأنباء السعودية، التقرير أو الإعلان الأصلي",
+      "https://www.spa.gov.sa/en/N2563368"
+    ]
+  }
+}

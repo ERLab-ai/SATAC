@@ -1,0 +1,83 @@
+{
+  "format": "satac-astronomy-timekeeping-witnesses-v1",
+  "checked": "2026-12-08",
+  "base_commit": "cdef2a73f396b1cad0c754a2725f4dc2d7789953",
+  "sources": {
+    "met": {
+      "title": "Astrolabe of ‘Umar ibn Yusuf ibn ‘Umar ibn ‘Ali ibn Rasul al-Muzaffari — The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/444408",
+      "doi": null,
+      "published": "undated collection record; object dated 690 AH/1291 CE; accessed 2026-12-08",
+      "locator": "Artwork Details, Object Number 91.1.535a–h; audio transcript 6694, Part 1",
+      "access": "public collection metadata and audio transcript read; object and inscription not inspected; no images imported"
+    },
+    "zamzam": {
+      "title": "Exhibition of the Two Holy Mosques Architecture — Saudipedia",
+      "url": "https://saudipedia.com/en/exhibition-of-the-two-holy-mosques-architecture",
+      "doi": null,
+      "published": "2021-02-24",
+      "locator": "Zamzam Hall; paragraph describing sundial and printed Hijri calendar",
+      "access": "public institutional encyclopedia HTML read; original object, museum inventory and inscription not inspected"
+    },
+    "calendar": {
+      "title": "تقويم أم القرى — سعوديبيديا",
+      "url": "https://saudipedia.com/%D8%AA%D9%82%D9%88%D9%8A%D9%85-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D9%89",
+      "doi": null,
+      "published": "2024-12-22",
+      "locator": "تأريخ تقويم أم القرى؛ الفقرة الثانية",
+      "access": "public Arabic HTML read; original printed issue and government printing order not inspected"
+    },
+    "tawali": {
+      "title": "قائمة الطوالع السنوية في السعودية — سعوديبيديا",
+      "url": "https://saudipedia.com/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D9%84%D8%B9-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "doi": null,
+      "published": "2023-01-29",
+      "locator": "المقدمة؛ طوالع الربيع، سعد السعود",
+      "access": "public Arabic HTML read; underlying agricultural observations and regional calendars not examined"
+    }
+  },
+  "entities": [
+    {
+      "key": "met-astrolabe-91-1-535a-h",
+      "kind": "Artifact",
+      "name": "الأسطرلاب الرسولي المؤرخ إلى 690هـ",
+      "article": "islamic_astrolabe_history",
+      "section": "المصادر",
+      "source": "met",
+      "locator": "Artwork Details; Object Number 91.1.535a–h; audio transcript 6694",
+      "note": "يفهرس متحف المتروبوليتان أسطرلابًا مصنوعًا في اليمن من النحاس الأصفر المطعم بالفضة، منسوبًا إلى الأمير الرسولي عمر بن يوسف، ومؤرخًا إلى 690هـ/1291م. يشرح النص الصوتي المصاحب وظائف الأسطرلاب في تحديد الزمن والاتجاه نحو مكة والمواقيت، وهي صلة موضوعية محددة بالحجاز، لا دليل على انتقال هذه القطعة إلى مكة أو استعمالها فيها. لم تفحص القطعة أو نقشها أو الرسالة العلمية التي يشير إليها المتحف."
+    },
+    {
+      "key": "zamzam-historical-sundial-timekeeping",
+      "kind": "Concept",
+      "name": "مزولة زمزم وتحديد مواقيت الصلاة",
+      "article": "islamic_sundials",
+      "section": "المبدأ",
+      "source": "zamzam",
+      "locator": "Zamzam Hall; sundial dated 1614 and prayer timekeeping",
+      "note": "يصف المصدر مزولة كانت تعلو بئر زمزم، ويؤرخها إلى 1614م، ويذكر عرضها في قاعة زمزم واستعمالها لتحديد مواقيت الصلاة قبل طباعة التقويم الهجري ونشره. السجل شاهد على وظيفة المواقيت لا هوية متحفية برقم حفظ، ولا يثبت دقة القياس أو تاريخ توقف استعمال المزولة أو بقاء عرضها اليوم. لم يفحص النقش أو سجل الحفظ الأصلي."
+    },
+    {
+      "key": "umm-al-qura-first-printed-calendar-1927",
+      "kind": "Concept",
+      "name": "أول إصدار مطبوع لتقويم أم القرى سنة 1927م",
+      "article": "islamic_sundials",
+      "section": "المصادر",
+      "source": "calendar",
+      "locator": "تأريخ تقويم أم القرى؛ إصدار 1346هـ/1927م",
+      "note": "تؤرخ سعوديبيديا العدد الأول لتقويم أم القرى إلى 1346هـ/1927م، وتذكر صدوره من مطبعة الحكومة بمكة. أضيف الشاهد للمقارنة بين أدوات المواقيت التاريخية ونشر المعرفة الزمنية مطبوعة، لا لإثبات أن هذا الإصدار حل محل مزولة بعينها أو أن طرق الحساب تطابقت. لم تفحص النسخة المطبوعة الأولى؛ لا يحسب السجل بداية شهر أو موعد شعيرة."
+    },
+    {
+      "key": "saad-al-suud-seasonal-date-palm-offshoot-planting",
+      "kind": "Concept",
+      "name": "طالع سعد السعود وغرس فسائل النخيل",
+      "article": "date_palm_culture",
+      "section": "الزراعة",
+      "source": "tawali",
+      "locator": "طوالع الربيع؛ سعد السعود، غرس فسائل النخيل",
+      "note": "تصف سعوديبيديا الطوالع السنوية بوصفها إطارًا تقليديًا لتوقيت الأعمال الزراعية، وتذكر غرس فسائل النخيل ضمن طالع سعد السعود الذي تضعه بين 8 و20 مارس. هذا وصف لمعرفة موسمية منقولة، لا توصية زراعية عامة أو تقويم رصد فلكي حديث ولا إثبات علاقة سببية بين النجوم والطقس أو نجاح الزراعة في جميع مناطق المملكة. لم تفحص الملاحظات الزراعية الأصلية أو الاختلافات المحلية."
+    }
+  ],
+  "scope": "Catalogued historical instrument, timekeeping practices, printing history and traditional seasonal knowledge; no new geometry, temporal extent, calendar calculation, religious ruling, agronomic recommendation or publication decision.",
+  "publication_decision": null
+}

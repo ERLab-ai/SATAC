@@ -1,0 +1,2773 @@
+{
+  "anchor_note": "علامات الخريطة للسياق العام، لا لمواقع أخذ العينات أو مباني المنشآت.",
+  "articles": [
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "ahsa_campus_xeriscaping_water",
+        "keywords": "تقدير وفر المياه عند تغيير تنسيق حرم جامعي في الأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "فحص الباحثون نهج تنسيق يعتمد على نباتات ومواد أقل طلبًا لمياه الري بدل افتراض أن المساحات القائمة ستظل ثابتة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "ahsa_campus_xeriscaping_water_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "درست ورقة إعادة تنسيق المساحات الخارجية لحرم جامعي في بيئة الأحساء الجافة.",
+        "title": "تقدير وفر المياه عند تغيير تنسيق حرم جامعي في الأحساء"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "ahsa_controlled_date_palm_irrigation",
+        "keywords": "الأحساء: مقارنة طرق الري الدقيق للنخيل",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "طبّق الباحثون مستويات تمثل نصف احتياج الري وثلاثة أرباعه وكامله، ودرسوا المحصول وجودة الثمار وخواص التربة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "ahsa_controlled_date_palm_irrigation_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "قارنت دراسة على نخيل الأحساء الري السطحي المتحكم فيه والتنقيط السطحي والتنقيط تحت السطحي.",
+        "title": "الأحساء: مقارنة طرق الري الدقيق للنخيل"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "ahsa_organic_mineralization_irrigation",
+        "keywords": "الأحساء: تمعدن الكربون والنيتروجين في تربة ثلاث مزارع مختلفة الري",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "اختُبرت استجابة تمعدن الكربون العضوي الذائب والنيتروجين العضوي الذائب للحرارة على عينات من ثلاثة نظم ري، لا على الواحة كلها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "ahsa_organic_mineralization_irrigation_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "قارنت دراسة في واحة الأحساء عينات تربة زراعية من مواقع تستعمل مصادر ري مختلفة.",
+        "title": "الأحساء: تمعدن الكربون والنيتروجين في تربة ثلاث مزارع مختلفة الري"
+      }
+    },
+    {
+      "anchor": "article:ahsa",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "ahsa_public_acceptance_irrigation_reuse",
+        "keywords": "استطلاع قبول إعادة استخدام مياه الصرف المعالجة للزراعة في الأحساء",
+        "location": [
+          49.6,
+          25.4
+        ],
+        "related": [
+          "ahsa"
+        ],
+        "sections": [
+          {
+            "text": "موضوع الدليل هو مواقف المستجيبين في منطقة الدراسة، وليس قياس جودة الماء أو صلاحية استعماله لمحصول بعينه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "ahsa_public_acceptance_irrigation_reuse_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "تناولت دراسة اجتماعية قبول إعادة استخدام مياه الصرف المعالجة في زراعة الأحساء.",
+        "title": "استطلاع قبول إعادة استخدام مياه الصرف المعالجة للزراعة في الأحساء"
+      }
+    },
+    {
+      "anchor": "article:wadi_dawasir_local",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "dawasir_potato_water_footprint",
+        "keywords": "بصمة المياه لبطاطس وادي الدواسر",
+        "location": [
+          44.783,
+          20.4697
+        ],
+        "related": [
+          "wadi_dawasir_local"
+        ],
+        "sections": [
+          {
+            "text": "بُني التقدير على ستة حقول موزعة بين ثلاثة مواعيد للزراعة واستُخدمت قياسات المحصول ومعلومات الري من المزرعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "dawasir_potato_water_footprint_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "قدرت دراسة البصمة المائية لإنتاج البطاطس في مزرعة تجارية بوادي الدواسر.",
+        "title": "بصمة المياه لبطاطس وادي الدواسر"
+      }
+    },
+    {
+      "anchor": "article:wadi_dawasir_local",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "dawasir_wheat_potato_thermal_stress",
+        "keywords": "مقارنة الإجهاد المائي بين القمح والبطاطس في وادي الدواسر",
+        "location": [
+          44.783,
+          20.4697
+        ],
+        "related": [
+          "wadi_dawasir_local"
+        ],
+        "sections": [
+          {
+            "text": "جمع الباحثون التصوير الحراري الأرضي وبيانات الأقمار الصناعية، فبلغت مساحة الأجزاء غير المجهدة في حقول البطاطس نسبة أكبر منها في حقول القمح ضمن العينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "dawasir_wheat_potato_thermal_stress_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "قارنت دراسة الإجهاد المائي للقمح والبطاطس في حقول مروية جنوب وادي الدواسر.",
+        "title": "مقارنة الإجهاد المائي بين القمح والبطاطس في وادي الدواسر"
+      }
+    },
+    {
+      "anchor": "article:terrane_afif",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_arabian_shield_four_magmatic_episodes_zircon",
+        "keywords": "أربع مراحل لنشاط الصهارة سجلها زركون الدرع العربي",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "terrane_afif"
+        ],
+        "sections": [
+          {
+            "text": "ميّزوا أربع مراحل تقريبية للنشاط الصهاري حول 845 و710 و620 و525 مليون سنة، وهي نتائج عينات الدراسة وليست تأريخًا لكل صخور الدرع؛ علامة الخريطة في نطاق عفيف للسياق ضمن مساحة أوسع",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_arabian_shield_four_magmatic_episodes_zircon_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "قارن باحثون أعمار الزركون في تسع عشرة كتلة جرانيتية وأشباهها تتداخل في ثماني كتل جيولوجية بالدرع العربي.",
+        "title": "أربع مراحل لنشاط الصهارة سجلها زركون الدرع العربي"
+      }
+    },
+    {
+      "anchor": "article:afif_governorate",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_east_shield_airborne_magnetic_terrane_mapping",
+        "keywords": "استخدام المغناطيسية الجوية لقراءة بنية شرق الدرع العربي",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "afif_governorate"
+        ],
+        "sections": [
+          {
+            "text": "جمعوا بيانات المغناطيسية الجوية وخرائط الجيولوجيا والاستشعار عن بعد لتفسير البنى؛ وتشير علامة الخريطة إلى عفيف ضمن نطاق الدراسة الأوسع",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_east_shield_airborne_magnetic_terrane_mapping_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "درس باحثون بنية شرق الدرع العربي في نطاق كتل عفيف والدوادمي والرين الصخرية.",
+        "title": "استخدام المغناطيسية الجوية لقراءة بنية شرق الدرع العربي"
+      }
+    },
+    {
+      "anchor": "article:tathlith_governorate",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_jabal_qarah_southern_najd_precambrian_rock_types",
+        "keywords": "تنوّع صخور ما قبل الكامبري في مربع جبل القارة جنوبي نجد",
+        "location": [
+          42.5,
+          18.2167
+        ],
+        "related": [
+          "tathlith_governorate"
+        ],
+        "sections": [
+          {
+            "text": "ميّز صخورًا بركانية وأخرى فتاتية ذات أصل بركاني وصخورًا نارية جوفية من أواخر ما قبل الكامبري؛ والمقصود مربع المسح الجنوبي لا جبل القارة في الأحساء",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_jabal_qarah_southern_najd_precambrian_rock_types_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "رسم مسح جيولوجي مربع جبل القارة جنوبي نجد بمقياس رسم واحد إلى مئة ألف.",
+        "title": "تنوّع صخور ما قبل الكامبري في مربع جبل القارة جنوبي نجد"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "dune",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_riyadh_spot4_dune_motion",
+        "keywords": "تتبّع حركة كثبان شمال الرياض بين صور سبوت-4",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "تقارن الطريقة مواضع الملامح الرملية بين الصور لاستخراج مقدار الحركة واتجاهها بدل الاكتفاء بالتعرف على شكل الكثيب في لقطة واحدة",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_riyadh_spot4_dune_motion_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "استخدمت دراسة صور القمر سبوت-4 الملتقطة في أوقات مختلفة لقياس انتقال معالم الكثبان شمال مدينة الرياض.",
+        "title": "تتبّع حركة كثبان شمال الرياض بين صور سبوت-4"
+      }
+    },
+    {
+      "anchor": "article:region_jawf",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_sirhan_graben_rift_interpretation",
+        "keywords": "تفسير الحوض الانهدامي في وادي السرحان",
+        "location": [
+          40.2142,
+          29.9728
+        ],
+        "related": [
+          "region_jawf"
+        ],
+        "sections": [
+          {
+            "text": "عزا الباحثون على سبيل التفسير نشوء نظام الانهدام إلى قوى شد مرتبطة بتصدّع البحر الأحمر",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_sirhan_graben_rift_interpretation_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "رسم مسح جيولوجي مربع وادي السرحان بصفته منخفضًا بنيويًا تحيط به مرتفعات متوسطة.",
+        "title": "تفسير الحوض الانهدامي في وادي السرحان"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_tabuk_qusaiba_upper_variegated_shale",
+        "keywords": "الجزء العلوي متعدد الألوان في مكشف صخر القصيباء",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "يتألف الجزء الموصوف من صخر طيني صفائحي متفاوت الألوان فقير نسبيًا بالمادة العضوية وتتخلله طبقات غرينية إلى رملية دقيقة",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_tabuk_qusaiba_upper_variegated_shale_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "وصف بحث في حوض تبوك جزءًا علويًا من مكشف صخر القصيباء بسماكة تقارب عشرة إلى اثني عشر مترًا.",
+        "title": "الجزء العلوي متعدد الألوان في مكشف صخر القصيباء"
+      }
+    },
+    {
+      "anchor": "article:region_tabuk",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_tabuk_sarah_turbidite_channels",
+        "keywords": "قنوات ومراوح الرواسب المرتبطة بالجليد في تكوين سارة",
+        "location": [
+          36.5339,
+          28.4146
+        ],
+        "related": [
+          "region_tabuk"
+        ],
+        "sections": [
+          {
+            "text": "ربط البحث خواص الصخور الكيميائية وبيانات التصوير الزلزالي بقنوات ومراوح ترسيب حملتها تيارات عكرة",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_tabuk_sarah_turbidite_channels_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "فسّرت دراسة لتكوين سارة شمال غربي السعودية الجزء الرئيس من الرواسب المدروسة على أنه مواد أعادت التيارات البحرية ترسيبها بعد نقلها من بيئة جليدية.",
+        "title": "قنوات ومراوح الرواسب المرتبطة بالجليد في تكوين سارة"
+      }
+    },
+    {
+      "anchor": "article:tuwaiq_geography",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_tuwaiq_hanifa_8_facies",
+        "keywords": "السحنات الثماني في مكاشف تكوين حنيفة",
+        "location": [
+          46.57,
+          24.73
+        ],
+        "related": [
+          "tuwaiq_geography"
+        ],
+        "sections": [
+          {
+            "text": "تعني السحنة مجموعة خواص تميّز جزءًا من صخر رسوبي؛ واستُخدمت المقارنة بين السحنات لتفسير التكوين بوصفه رواسب منحدر كربوناتي",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_tuwaiq_hanifa_8_facies_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "ميّز الباحثون ثماني سحنات صخرية في المقاطع المدروسة من تكوين حنيفة على جرف طويق.",
+        "title": "السحنات الثماني في مكاشف تكوين حنيفة"
+      }
+    },
+    {
+      "anchor": "article:wadi_dawasir_local",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_wajid_sandstone_fracture_host_rock",
+        "keywords": "تغيّر الكسور الطبيعية باختلاف طبقات حجر الوجيد",
+        "location": [
+          44.783,
+          20.4697
+        ],
+        "related": [
+          "wadi_dawasir_local"
+        ],
+        "sections": [
+          {
+            "text": "خلصت إلى أن خصائص طبقات الحجر الرملي والتحولات اللاحقة لترسيبه من أهم العوامل المتحكمة في الكسور عند مقياس المكشف",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_wajid_sandstone_fracture_host_rock_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "درست ورقة جيولوجية الكسور الطبيعية في مكاشف مجموعة الوجيد بمنطقة وادي الدواسر.",
+        "title": "تغيّر الكسور الطبيعية باختلاف طبقات حجر الوجيد"
+      }
+    },
+    {
+      "anchor": "article:wadi_dawasir_local",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_wajid_sandstone_shallow_marine_north_outcrop",
+        "keywords": "شواهد ترسيب بحري ضحل في شمال نطاق انكشاف حجر الوجيد",
+        "location": [
+          44.783,
+          20.4697
+        ],
+        "related": [
+          "wadi_dawasir_local"
+        ],
+        "sections": [
+          {
+            "text": "استند تفسير الترسيب في بيئة بحرية ضحلة إلى سمات منها التطبق المتقاطع في وحدات لوحية والتطبق الأفقي",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_wajid_sandstone_shallow_marine_north_outcrop_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "وصف بحث ميداني صخورًا رملية متجانسة داخليًا في القسم الشمالي من نطاق انكشاف حجر الوجيد.",
+        "title": "شواهد ترسيب بحري ضحل في شمال نطاق انكشاف حجر الوجيد"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "rock",
+        "category": "الجيولوجيا",
+        "eras": [
+          "modern"
+        ],
+        "id": "geo_wassat_igneous_differentiation",
+        "keywords": "التدرج التركيبي للصخور النارية الجوفية في وادي وساط",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "فسّر المسح الصخور النارية الشائعة ضمن سلسلة تمايز صهاري تمتد من الغابرو والديوريت إلى صخور منها الجرانيت والسيانيت",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "geo_wassat_igneous_differentiation_ref"
+        ],
+        "subtitle": "الجيولوجيا",
+        "summary": "وصف مسح مربع وادي وساط تدرجًا في الصخر الناري من تراكيب غنية بالمعادن الداكنة إلى تراكيب أغنى بالسيليكا.",
+        "title": "التدرج التركيبي للصخور النارية الجوفية في وادي وساط"
+      }
+    },
+    {
+      "anchor": "article:qal_at_bahrain_tell",
+      "article": {
+        "art": "tomb",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_bahrain_alhajjar_rockcut",
+        "keywords": "المقابر المنحوتة في الصخر بشمال موقع الحجر في البحرين",
+        "location": [
+          50.52,
+          26.23
+        ],
+        "related": [
+          "qal_at_bahrain_tell"
+        ],
+        "sections": [
+          {
+            "text": "يتناول وصف الهيئة حفريات دائرة الآثار في 1970–1971 ويميز هذه المجموعة من تلال المدافن بالقسم الجنوبي؛ وعلامة قلعة البحرين على الخريطة للسياق الإقليمي فقط وليست موقع هذا الكشف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahrain_alhajjar_rockcut_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يضم القسم الشمالي من موقع الحجر في جزيرة البحرين مجموعة من المقابر المحفورة في الصخر.",
+        "title": "المقابر المنحوتة في الصخر بشمال موقع الحجر في البحرين"
+      }
+    },
+    {
+      "anchor": "article:qal_at_bahrain_tell",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_bahrain_diraz_temple_british_dig",
+        "keywords": "بقايا معبد الدراز في حفريات 1973–1975",
+        "location": [
+          50.52,
+          26.23
+        ],
+        "related": [
+          "qal_at_bahrain_tell"
+        ],
+        "sections": [
+          {
+            "text": "تختلف خصائص البقايا المعمارية عن معبد باربار القريب، ولا يسمح القدر الباقي من البنية بتحديد شكلها الأصلي بثقة؛ وعلامة قلعة البحرين على الخريطة للسياق الإقليمي فقط وليست موقع هذا الكشف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahrain_diraz_temple_british_dig_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "استكشفت بعثة بريطانية بالتعاون مع إدارة آثار البحرين جزءًا من معبد الدراز بين عامي 1973 و1975.",
+        "title": "بقايا معبد الدراز في حفريات 1973–1975"
+      }
+    },
+    {
+      "anchor": "article:qal_at_bahrain_tell",
+      "article": {
+        "art": "fort",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_bahrain_early_dilmun_southwall",
+        "keywords": "تتبّع سور دلمون المبكر جنوب تل قلعة البحرين",
+        "location": [
+          50.52,
+          26.23
+        ],
+        "related": [
+          "qal_at_bahrain_tell"
+        ],
+        "sections": [
+          {
+            "text": "يعرض فصل السور الجنوبي أعمال تنقيب 1962–1963 لتحديد موقع التحصين وطبيعته في هذا الجزء من التل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahrain_early_dilmun_southwall_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "تتبعت بعثة متحف موسغورد سور التحصين من زمن دلمون المبكر على الجانب الجنوبي من تل قلعة البحرين.",
+        "title": "تتبّع سور دلمون المبكر جنوب تل قلعة البحرين"
+      }
+    },
+    {
+      "anchor": "article:qal_at_bahrain_tell",
+      "article": {
+        "art": "tomb",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_bahrain_hilla_2025_collective",
+        "keywords": "الدفن الجماعي من دلمون الوسطى في موقع الحلة",
+        "location": [
+          50.52,
+          26.23
+        ],
+        "related": [
+          "qal_at_bahrain_tell"
+        ],
+        "sections": [
+          {
+            "text": "يوثق تقرير الحفر وجود المدفن وعدة قبور من عصر تايلوس تحت الرواسب المنسوبة إلى العصر الإسلامي؛ وعلامة قلعة البحرين على الخريطة للسياق الإقليمي فقط وليست موقع هذا الكشف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahrain_hilla_2025_collective_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "كشفت حفريات هيئة البحرين للثقافة والآثار في موقع الحلة بين عامي 2024 و2025 عن مدفن جماعي من دلمون الوسطى.",
+        "title": "الدفن الجماعي من دلمون الوسطى في موقع الحلة"
+      }
+    },
+    {
+      "anchor": "article:qal_at_bahrain_tell",
+      "article": {
+        "art": "tomb",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_bahrain_jannusan_tylos_dig1969",
+        "keywords": "قبور تايلوس في تنقيب جنوسان عام 1969",
+        "location": [
+          50.52,
+          26.23
+        ],
+        "related": [
+          "qal_at_bahrain_tell"
+        ],
+        "sections": [
+          {
+            "text": "يربط وصف الهيئة ارتفاع التلال بتراكم الرمل فوق بعض قبور تايلوس لا بارتفاع حجرات الدفن وحدها؛ وعلامة قلعة البحرين على الخريطة للسياق الإقليمي فقط وليست موقع هذا الكشف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahrain_jannusan_tylos_dig1969_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "استكشفت إدارة الآثار في البحرين قبورًا من القرون الميلادية الأولى في الطرف الجنوبي الغربي لمجموعة تلال جنوسان عام 1969.",
+        "title": "قبور تايلوس في تنقيب جنوسان عام 1969"
+      }
+    },
+    {
+      "anchor": "article:qal_at_bahrain_tell",
+      "article": {
+        "art": "tomb",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_bahrain_shakhura_children_jars",
+        "keywords": "جرار دفن الأطفال في مدافن تايلوس بالشاخورة",
+        "location": [
+          50.52,
+          26.23
+        ],
+        "related": [
+          "qal_at_bahrain_tell"
+        ],
+        "sections": [
+          {
+            "text": "يسجل وصف الهيئة هذه الجرار إلى جانب مئات القبور الفردية للبالغين في التلال التي نقبتها إدارة الآثار خلال التسعينيات؛ وعلامة قلعة البحرين على الخريطة للسياق الإقليمي فقط وليست موقع هذا الكشف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahrain_shakhura_children_jars_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "وثّقت حفريات مدافن الشاخورة في جزيرة البحرين دفن أطفال عصر تايلوس في جرار فخارية.",
+        "title": "جرار دفن الأطفال في مدافن تايلوس بالشاخورة"
+      }
+    },
+    {
+      "anchor": "article:qal_at_bahrain_tell",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_bahrain_umm_sujur_spring_structures",
+        "keywords": "منشآت دلمون قرب عين أم السجور في الدراز",
+        "location": [
+          50.52,
+          26.23
+        ],
+        "related": [
+          "qal_at_bahrain_tell"
+        ],
+        "sections": [
+          {
+            "text": "ترجّح هيئة الآثار ارتباط منشأتين أثريتين قرب العين بمعبد أو مزار من زمن دلمون، ولا تجزم بوظيفتهما؛ وعلامة قلعة البحرين على الخريطة للسياق الإقليمي فقط وليست موقع هذا الكشف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_bahrain_umm_sujur_spring_structures_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "ارتبط موقع عين أم السجور في قرية الدراز البحرينية بعين ماء ارتوازية غزيرة في الماضي.",
+        "title": "منشآت دلمون قرب عين أم السجور في الدراز"
+      }
+    },
+    {
+      "anchor": "article:dadan_kingdom",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_dadan_black_basalt_bowl_base",
+        "keywords": "الطاسة البازلتية السوداء ذات القاعدة البارزة في دادان",
+        "location": [
+          37.9,
+          26.8
+        ],
+        "related": [
+          "dadan_kingdom"
+        ],
+        "sections": [
+          {
+            "text": "للطاسة قاعدة صغيرة بارزة وحز قرب أعلاها، ولا يحدد الوصف المادة التي احتوتها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dadan_black_basalt_bowl_base_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يسجل فهرس الهيئة الملكية طاسة من البازلت الأسود عُثر عليها في معبد دادان في الخريبة.",
+        "title": "الطاسة البازلتية السوداء ذات القاعدة البارزة في دادان"
+      }
+    },
+    {
+      "anchor": "article:dadan_kingdom",
+      "article": {
+        "art": "industry",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_dadan_black_ceramic_lid_relief",
+        "keywords": "غطاء وعاء خزفي أسود بخطوط بارزة في مجموعة دادان",
+        "location": [
+          37.9,
+          26.8
+        ],
+        "related": [
+          "dadan_kingdom"
+        ],
+        "sections": [
+          {
+            "text": "يميز وصف القطعة خطوطًا متتالية بارزة على سطحها الداخلي، وينسب استخراجها إلى أعمال تنقيب قسم الآثار في جامعة الملك سعود.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dadan_black_ceramic_lid_relief_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يفهرس سجل الهيئة الملكية غطاء وعاء خزفي أسود مؤرخًا بين القرنين الرابع والثالث قبل الميلاد.",
+        "title": "غطاء وعاء خزفي أسود بخطوط بارزة في مجموعة دادان"
+      }
+    },
+    {
+      "anchor": "article:dadan_kingdom",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_dadan_overfired_clay_horse",
+        "keywords": "رأس تمثال الحصان الطيني مفرط الحرق من دادان",
+        "location": [
+          37.9,
+          26.8
+        ],
+        "related": [
+          "dadan_kingdom"
+        ],
+        "sections": [
+          {
+            "text": "يؤرخه الفهرس بالألف الأول قبل الميلاد ويصف الطين بأنه تعرض لحرق زائد، من دون تحديد سبب ذلك.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dadan_overfired_clay_horse_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يضم سجل الهيئة الملكية رأس تمثال حصان صغيرًا من الطين عُثر عليه في منطقة المعبد بدادان.",
+        "title": "رأس تمثال الحصان الطيني مفرط الحرق من دادان"
+      }
+    },
+    {
+      "anchor": "article:dadan_kingdom",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_dadan_sandstone_double_censer",
+        "keywords": "المبخرة المزدوجة من الحجر الرملي في دادان",
+        "location": [
+          37.9,
+          26.8
+        ],
+        "related": [
+          "dadan_kingdom"
+        ],
+        "sections": [
+          {
+            "text": "يؤرّخ الفهرس القطعة بالقرنين الرابع إلى الثالث قبل الميلاد ويسجل مقاساتها: خمسة عشر في خمسة وعشرين في اثني عشر سنتيمترًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dadan_sandstone_double_censer_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يضم سجل الهيئة الملكية مبخرة مزدوجة من الحجر الرملي من حرم دادان في الخريبة بالعلا.",
+        "title": "المبخرة المزدوجة من الحجر الرملي في دادان"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "industry",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_dhahran_incised_sherd",
+        "keywords": "كسرة الفخار المحزوزة من الظهران",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "يرجح السجل تاريخًا في القرن الحادي عشر الميلادي، ويبلغ أطول أبعادها ثلاثة عشر سنتيمترًا تقريبًا.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dhahran_incised_sherd_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يسجل متحف المتروبوليتان كسرة فخارية محزوزة عُثر عليها في الظهران.",
+        "title": "كسرة الفخار المحزوزة من الظهران"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "industry",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_dhahran_splash_glazed_sherd",
+        "keywords": "كسرة خزفية مطلية بتزجيج متناثر عُثر عليها في الظهران",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "يؤرخ السجل الكسرة بالقرنين التاسع إلى العاشر الميلاديين ويذكر الظهران موضع العثور لا موضع الصنع.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dhahran_splash_glazed_sherd_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يفهرس متحف المتروبوليتان كسرة من الظهران ذات زخرفة مرسومة بطبقة تزجيج متناثرة.",
+        "title": "كسرة خزفية مطلية بتزجيج متناثر عُثر عليها في الظهران"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "industry",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_dhahran_unglazed_cup_fragment",
+        "keywords": "جزء الكوب الفخاري غير المزجج من الظهران",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "يضع سجل القطعة تاريخها في القرنين التاسع إلى العاشر الميلاديين ولا يعيّن مكان صنعها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_dhahran_unglazed_cup_fragment_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يحفظ متحف المتروبوليتان جزء كوب مصنوع من الفخار غير المزجج عثر عليه في الظهران.",
+        "title": "جزء الكوب الفخاري غير المزجج من الظهران"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_beginnings_saudi_art",
+        "keywords": "معرض بدايات للحركة الفنية السعودية في الظهران",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "ويوضح بيان المركز أن نسخة الظهران امتداد للعرض الذي أقيم في المتحف الوطني بالرياض بين يناير وأبريل 2026.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_beginnings_saudi_art_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "استضاف إثراء نسخة من معرض بدايات الذي يتناول تشكل الحركة الفنية السعودية، بالتعاون مع هيئة الفنون البصرية.",
+        "title": "معرض بدايات للحركة الفنية السعودية في الظهران"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_camel_ages",
+        "keywords": "معرض الجمل عبر العصور في إثراء",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "وتذكر صفحة المعرض أنه ضم 51 عملا لسبعة وثلاثين فنانا من داخل المملكة وخارجها، منها لوحات ومنحوتات وصور فوتوغرافية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_camel_ages_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "قدم إثراء في 2024 معرض الجمل عبر العصور بالتعاون مع مؤسسة ليان الثقافية.",
+        "title": "معرض الجمل عبر العصور في إثراء"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_downtown_riyadh",
+        "keywords": "معرض داون تاون ديزاين الرياض الأول",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "ويوثق تقرير إثراء عن مشاركته عرض ثلاثة مجسمات فنية إلى جانب ورش تفاعلية وجلسة حوارية تناولت التعليم والتعاون في التصميم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_downtown_riyadh_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "أقيمت الدورة الافتتاحية لمعرض داون تاون ديزاين الرياض من 20 إلى 23 مايو 2025 في حي جاكس.",
+        "title": "معرض داون تاون ديزاين الرياض الأول"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_edge_of_land",
+        "keywords": "معرض على حافة اليابسة في جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتوضح صفحة المعرض أن اختيار الأعمال تتبع مسار التجارة الذي يمر بجدة ويصل شرق آسيا بأوروبا عبر البحر الأحمر وقناة السويس.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_edge_of_land_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "قدم حي جميل في موسم 2023–2024 معرضا جماعيا تناول العلاقة بين المشهد الطبيعي والتجارة البحرية.",
+        "title": "معرض على حافة اليابسة في جدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_endless_cycle",
+        "keywords": "معرض رأينا دورة لا نهاية لها في جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "ويذكر البرنامج أن العرض جمع مواد أرشيفية وأعمالا معارة وأخرى بتكليف جديد، وضم وسائل مثل التصوير والرسم وتوثيق المشي والحركة في المدينة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_endless_cycle_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "عرض حي جميل بين 2024 و2025 أعمالا لفنانين تتصل ممارساتهم بالمدينة ومراقبة تحولاتها.",
+        "title": "معرض رأينا دورة لا نهاية لها في جدة"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_etel_adnan",
+        "keywords": "معرض إيتيل عدنان في إثراء",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "وتسمي صفحة البرنامج سيباستيان دولو قيّما للمعرض، وتصفه بأنه أول معرض كبير لهذه الفنانة في المملكة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_etel_adnan_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "خصص مركز إثراء في الظهران معرضا في 2024 لأعمال الفنانة اللبنانية إيتيل عدنان.",
+        "title": "معرض إيتيل عدنان في إثراء"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_eternal_manuscript",
+        "keywords": "معرض الحرف الأبدية لفن المخطوطات في الظهران",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "وتذكر صفحة البرنامج استضافة ثمانية حرفيين متخصصين في مجالات تشمل صناعة الورق والخط والتذهيب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_eternal_manuscript_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "قدّم متحف إثراء عام 2025 معرضا عن المهارات التي تتضافر في إنتاج المخطوطات.",
+        "title": "معرض الحرف الأبدية لفن المخطوطات في الظهران"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_eternal_weaving",
+        "keywords": "معرض الحرف الأبدية للنسيج المجتمعي في الظهران",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "ويوثق البرنامج عرض مشروع ترحال إلى الأحساء للفنانة عبير صيقلي، المستند إلى إقامة امتدت أربعة أيام في مزرعة نخيل.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_eternal_weaving_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "تناول معرض الحرف الأبدية للنسيج المجتمعي في إثراء الجانب الاجتماعي لممارسة النسيج.",
+        "title": "معرض الحرف الأبدية للنسيج المجتمعي في الظهران"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_from_earth",
+        "keywords": "معرض من الأرض في الظهران",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "ويذكر بيان الافتتاح أن الأعمال استكشفت صلة الفنانين السعوديين بالتراث الطبيعي والمشهد المحلي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_from_earth_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "أطلق إثراء في 8 فبراير 2023 معرض من الأرض في الظهران بالتعاون مع جمعية الثقافة والفنون بالدمام.",
+        "title": "معرض من الأرض في الظهران"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_horizon_women",
+        "keywords": "معرض الأفق في أيديهن في الظهران",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "ويوثق بيان المتحف تعاون مؤسسة بارجيل للفنون وحضور أعمال للفنانتين السعوديتين صفية بن زقر ومنيرة موصلي ضمن العرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_horizon_women_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "افتتح متحف إثراء في سبتمبر 2025 معرضا عن فنانات عربيات في مرحلة الستينيات إلى الثمانينيات من القرن العشرين.",
+        "title": "معرض الأفق في أيديهن في الظهران"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_moving_mountains",
+        "keywords": "معرض الجبال المتحركة لأحد العمودي في جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتشير وثيقة ختام المعرض عام 2024 إلى جولة في الأعمال مع الفنانة والقيّمة وحوار فني انطلق من نقاش سابق حول المدينة الفاضلة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_moving_mountains_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "تمحور معرض الجبال المتحركة للفنانة أحد العمودي في حي جميل حول عمل جديد أنجز بتكليف من فن جميل.",
+        "title": "معرض الجبال المتحركة لأحد العمودي في جدة"
+      }
+    },
+    {
+      "anchor": "article:dhahran_city",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_net_zero",
+        "keywords": "معرض صافي الصفر في إثراء",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "dhahran_city"
+        ],
+        "sections": [
+          {
+            "text": "ويثبت إعلان المركز أن إطلاق المعرض تزامن مع عرض مبادرات الفن المعاصر والكشف عن العمل الفائز بالدورة الخامسة من جائزة إثراء للفنون.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_net_zero_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "افتتح إثراء معرض صافي الصفر في الظهران في سبتمبر 2023 ضمن برنامجه للفن المعاصر.",
+        "title": "معرض صافي الصفر في إثراء"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_redrawing_khaleej",
+        "keywords": "معرض إعادة رسم الحدود للفن الخليجي في جدة",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتوضح صفحة المعرض أن القيّمة عائشة ستوبي ركزت على ممارسات الفنانين ودورهم في تأسيس مؤسسات الفن والمجتمعات الثقافية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_redrawing_khaleej_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "عرض حي جميل عام 2025 أعمالا تستعيد نشأة الحركات الفنية الحديثة في ست دول خليجية.",
+        "title": "معرض إعادة رسم الحدود للفن الخليجي في جدة"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_salt_kissed",
+        "keywords": "معرض حكايات سفن البحر الأحمر في حي جميل",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "وتوثق صفحة الجهة المنظمة أن المعرض جاء من دعوة مفتوحة لمشاريع تنظيم المعارض حول تاريخ البحر وبيئته وحركة الناس والأفكار عبره.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_salt_kissed_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "أقام حي جميل عام 2024 معرضا جماعيا ينطلق من قصص ثماني سفن أبحرت في البحر الأحمر.",
+        "title": "معرض حكايات سفن البحر الأحمر في حي جميل"
+      }
+    },
+    {
+      "anchor": "article:jeddah",
+      "article": {
+        "art": "globe",
+        "category": "الفنون والثقافة",
+        "eras": [
+          "modern"
+        ],
+        "id": "hist_exhibition_silent_hands",
+        "keywords": "معرض أيد صامتة في حي جميل",
+        "location": [
+          39.19,
+          21.49
+        ],
+        "related": [
+          "jeddah"
+        ],
+        "sections": [
+          {
+            "text": "ويذكر المنظم أن الأعمال تناولت أماكن العمل المادية والافتراضية وصلتها بالهجرة والاستقلال المالي والحراك الاجتماعي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_exhibition_silent_hands_ref"
+        ],
+        "subtitle": "الفنون والثقافة",
+        "summary": "استضاف حي جميل في جدة معرض أيد صامتة بين مايو وأكتوبر 2023 حول العمل وأوقات الفراغ في آسيا وأوساطها المهاجرة.",
+        "title": "معرض أيد صامتة في حي جميل"
+      }
+    },
+    {
+      "anchor": "article:faw",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_faw_limestone_ibex_brazier",
+        "keywords": "مبخرة الفاو الحجرية المزينة بوعل ونخلة",
+        "location": [
+          45.17,
+          19.77
+        ],
+        "related": [
+          "faw"
+        ],
+        "sections": [
+          {
+            "text": "يصف سجل المتحف كتابة بالمسند ورموزًا فلكية فوق نقش لوعل ونخلة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_faw_limestone_ibex_brazier_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "تظهر على مبخرة من الحجر الجيري عثر عليها في قرية الفاو نافذات مؤطرة على واجهتها.",
+        "title": "مبخرة الفاو الحجرية المزينة بوعل ونخلة"
+      }
+    },
+    {
+      "anchor": "article:faw",
+      "article": {
+        "art": "industry",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_faw_silver_folded_arms_coins",
+        "keywords": "عملات الفاو الفضية المصوّرة بشخص مطوي الذراعين",
+        "location": [
+          45.17,
+          19.77
+        ],
+        "related": [
+          "faw"
+        ],
+        "sections": [
+          {
+            "text": "يذكر سجل المجموعة وجود نقوش بخط المسند مصاحبة للصورة، من دون تعيين صاحبها في هذا الوصف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_faw_silver_folded_arms_coins_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يعرض المتحف الوطني عملات فضية من قرية الفاو تحمل صورة شخص مطوي الذراعين.",
+        "title": "عملات الفاو الفضية المصوّرة بشخص مطوي الذراعين"
+      }
+    },
+    {
+      "anchor": "article:prophets_mosque_origin",
+      "article": {
+        "art": "industry",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_madinah_murad_iv_mother_censer",
+        "keywords": "مبخرة مهداة لوالدة السلطان مراد الرابع في مجموعة المسجد النبوي",
+        "location": [
+          39.60908,
+          24.47782
+        ],
+        "related": [
+          "prophets_mosque_origin"
+        ],
+        "sections": [
+          {
+            "text": "يذكر السجل زخارف من الذهب والفضة وإهداء القطعة لوالدة السلطان مراد الرابع، دون تحديد تاريخ صنعها في بطاقة العرض.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_madinah_murad_iv_mother_censer_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يعرض المتحف الوطني مبخرة معدنية مضلعة ذات مقبض تنسب بطاقتها إلى المسجد النبوي.",
+        "title": "مبخرة مهداة لوالدة السلطان مراد الرابع في مجموعة المسجد النبوي"
+      }
+    },
+    {
+      "anchor": "article:frankincense_dhofar",
+      "article": {
+        "art": "port",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_oman_albalid_islamic_ceramic_project",
+        "keywords": "تأريخ خزف البليد الإسلامي ودراسة تجارة الميناء",
+        "location": [
+          55.43,
+          17.04
+        ],
+        "related": [
+          "frankincense_dhofar"
+        ],
+        "sections": [
+          {
+            "text": "يعرض مشروع الدراسة الخزف مادةً لتأريخ مراحل الموقع ومقارنة صلاته التجارية، لا مجرد شاهد على اشتهار ظفار باللبان؛ وعلامة ظفار على الخريطة للسياق الإقليمي لا لموقع التنقيب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_oman_albalid_islamic_ceramic_project_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "تدرس بعثة بحثية خزف موقع البليد قرب صلالة لفهم التجارة بعيدة المدى في المحيط الهندي خلال العصر الإسلامي.",
+        "title": "تأريخ خزف البليد الإسلامي ودراسة تجارة الميناء"
+      }
+    },
+    {
+      "anchor": "article:frankincense_dhofar",
+      "article": {
+        "art": "port",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_oman_khor_barr_closure_proxy",
+        "keywords": "إغلاق الممرات البحرية في خور البليد وخور روري: سجل الرواسب",
+        "location": [
+          55.43,
+          17.04
+        ],
+        "related": [
+          "frankincense_dhofar"
+        ],
+        "sections": [
+          {
+            "text": "يرجّح تحليل خور البليد انغلاق ذراعه الشرقية نحو القرن الثاني عشر والغربية نحو القرن الخامس عشر الميلادي، وهو تأريخ لتغير الاتصال البحري لا لتوقف التجارة؛ وعلامة ظفار للسياق الإقليمي فقط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_oman_khor_barr_closure_proxy_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "درست ورقة جيولوجية تغير اتصال خور البليد وخور روري بالبحر في ظفار باستخدام عينات رسوبية من الخورين.",
+        "title": "إغلاق الممرات البحرية في خور البليد وخور روري: سجل الرواسب"
+      }
+    },
+    {
+      "anchor": "article:frankincense_dhofar",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_oman_khor_rori_mosque_archaeology",
+        "keywords": "مسجد خور روري وقرائن النشاط الإسلامي في ساحل ظفار",
+        "location": [
+          55.43,
+          17.04
+        ],
+        "related": [
+          "frankincense_dhofar"
+        ],
+        "sections": [
+          {
+            "text": "يعدّه تقرير الحفر دليلًا على نشاط إسلامي محلي لكنه لا يجزم بتاريخ بنائه، وعلامة ظفار على الخريطة للسياق الإقليمي لا لموقع التنقيب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_oman_khor_rori_mosque_archaeology_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "وثّقت بعثة آثار إيطالية بقايا مسجد على ضفة بحيرة وادي دربات قرب خور روري بساحل ظفار.",
+        "title": "مسجد خور روري وقرائن النشاط الإسلامي في ساحل ظفار"
+      }
+    },
+    {
+      "anchor": "article:qalhat_port",
+      "article": {
+        "art": "port",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "islamic"
+        ],
+        "id": "hist_oman_qalhat_natural_harbour_nomination",
+        "keywords": "المرفأ الطبيعي لقلهات وحدود الدليل على أرصفته",
+        "location": [
+          59.37811111111111,
+          22.695222222222224
+        ],
+        "related": [
+          "qalhat_port"
+        ],
+        "sections": [
+          {
+            "text": "ينقل تقييم الترشيح توضيح سلطنة عُمان بأن المرفأ لا يضم منشآت مرفئية مبنية من نمط مواقع المتوسط.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_oman_qalhat_natural_harbour_nomination_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "كانت قلهات مدينة مينائية، ووُصف مرفؤها في وثائق الترشيح بأنه مرفأ طبيعي.",
+        "title": "المرفأ الطبيعي لقلهات وحدود الدليل على أرصفته"
+      }
+    },
+    {
+      "anchor": "article:bisya_salut_oasis_landscape",
+      "article": {
+        "art": "industry",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_oman_salut_ironage_remelting",
+        "keywords": "قرائن إعادة صهر النحاس والبرونز في سلوت خلال العصر الحديدي",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "bisya_salut_oasis_landscape"
+        ],
+        "sections": [
+          {
+            "text": "اقترحت الدراسة إعادة صهر النحاس أو البرونز على نطاق صغير، ولم تعدّ قطعة الخبث وحدها دليلًا كافيًا على استخلاص النحاس من الخام.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_oman_salut_ironage_remelting_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "جمع المنقبون في سلوت قرب بسيا قطعًا معدنية ومخلفات تصنيع خلال حفريات 2004–2014 في سياقات من العصر الحديدي.",
+        "title": "قرائن إعادة صهر النحاس والبرونز في سلوت خلال العصر الحديدي"
+      }
+    },
+    {
+      "anchor": "article:bisya_salut_oasis_landscape",
+      "article": {
+        "art": "dam",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_oman_salut_st1_circular_ditch",
+        "keywords": "الخنادق المحيطة بالبناء الدائري في سلوت ST1",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "bisya_salut_oasis_landscape"
+        ],
+        "sections": [
+          {
+            "text": "استند تحليلهم إلى الرواسب المحفوظة داخل الحفر لربط تاريخ المنشآت المائية بتغيرات البيئة المحلية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_oman_salut_st1_circular_ditch_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "درس باحثون قنوات محفورة تحيط بمنشأة حجرية دائرية من العصر البرونزي المبكر في سلوت بوسط عُمان.",
+        "title": "الخنادق المحيطة بالبناء الدائري في سلوت ST1"
+      }
+    },
+    {
+      "anchor": "article:bisya_salut_oasis_landscape",
+      "article": {
+        "art": "oasis",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_oman_salut_st1_vessel_food",
+        "keywords": "بقايا الطعام في أواني سلوت خلال فترة أم النار",
+        "location": [
+          56.745,
+          23.269859999999998
+        ],
+        "related": [
+          "bisya_salut_oasis_landscape"
+        ],
+        "sections": [
+          {
+            "text": "تربط الدراسة تحليل بقايا الأوعية بسياقاتها الأثرية في الموقع بدل استنتاج وظيفتها من الشكل وحده.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_oman_salut_st1_vessel_food_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "بحثت دراسة أواني موقع سلوت ST1 في ممارسات إعداد الطعام واستعمال الأوعية في فترة أم النار.",
+        "title": "بقايا الطعام في أواني سلوت خلال فترة أم النار"
+      }
+    },
+    {
+      "anchor": "article:frankincense_dhofar",
+      "article": {
+        "art": "port",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_oman_sumhuram_bronze_coin_sequence",
+        "keywords": "عملات سمهرم البرونزية في تأريخ المدينة",
+        "location": [
+          55.43,
+          17.04
+        ],
+        "related": [
+          "frankincense_dhofar"
+        ],
+        "sections": [
+          {
+            "text": "استخدم الباحثون العملات والفخار معًا لإعادة بناء التسلسل الزمني للمدينة من القرن الثاني قبل الميلاد إلى القرن الخامس الميلادي؛ وعلامة ظفار على الخريطة للسياق الإقليمي لا لموقع التنقيب.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_oman_sumhuram_bronze_coin_sequence_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "وثّق التقرير الرابع لتنقيبات خور روري عددًا كبيرًا من العملات البرونزية المكتشفة في سمهرم.",
+        "title": "عملات سمهرم البرونزية في تأريخ المدينة"
+      }
+    },
+    {
+      "anchor": "article:oasis_tayma",
+      "article": {
+        "art": "rock",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_tayma_lapis_human_figurine",
+        "keywords": "تمثال اللازورد الصغير من تيماء",
+        "location": [
+          38.549847,
+          27.627411
+        ],
+        "related": [
+          "oasis_tayma"
+        ],
+        "sections": [
+          {
+            "text": "تظهر القطعة إنسانًا طويل الشعر في لباس منسدل، ولا يسمي الوصف الشخص المصوَّر ولا يحدد أصل الحجر.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_tayma_lapis_human_figurine_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "سجل المتحف الوطني من تيماء تمثالًا صغيرًا منحوتًا من اللازورد.",
+        "title": "تمثال اللازورد الصغير من تيماء"
+      }
+    },
+    {
+      "anchor": "article:thaj_city",
+      "article": {
+        "art": "tomb",
+        "category": "الآثار والتاريخ",
+        "eras": [
+          "ancient"
+        ],
+        "id": "hist_thaj_gold_bird_panel",
+        "keywords": "الصفيحة الذهبية المصوّرة بطائر من ثاج",
+        "location": [
+          48.75,
+          26.83
+        ],
+        "related": [
+          "thaj_city"
+        ],
+        "sections": [
+          {
+            "text": "ينسب المتحف الوطني القطعة إلى تل الزاير في ثاج، ويعرضها بوصفها جزءًا من مجموعة الكنز.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "hist_thaj_gold_bird_panel_ref"
+        ],
+        "subtitle": "الآثار والتاريخ",
+        "summary": "يضم كنز ثاج صفيحة ذهبية مستديرة تحمل صورة طائر.",
+        "title": "الصفيحة الذهبية المصوّرة بطائر من ثاج"
+      }
+    },
+    {
+      "anchor": "article:al_kharj_local",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "kharj_carrot_yield_satellite_timing",
+        "keywords": "توقيت رصد محصول الجزر بالأقمار الصناعية جنوب شرق الرياض",
+        "location": [
+          47.327,
+          24.1587
+        ],
+        "related": [
+          "al_kharj_local"
+        ],
+        "sections": [
+          {
+            "text": "قارنت الدراسة المؤشرات المستخرجة من الصور ببيانات ثلاثة حقول مروية محوريًا، ولا تمثل العلامة موقع الحقول نفسها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "kharj_carrot_yield_satellite_timing_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "اختبرت دراسة متى تكون صور سنتينل أكثر فائدة لتقدير محصول الجزر المزروع بين الخرج وحرض.",
+        "title": "توقيت رصد محصول الجزر بالأقمار الصناعية جنوب شرق الرياض"
+      }
+    },
+    {
+      "anchor": "article:al_kharj_local",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "kharj_crop_diurnal_thermal_uav",
+        "keywords": "الخرج: متابعة حرارة السطح الزراعي على مدار اليوم",
+        "location": [
+          47.327,
+          24.1587
+        ],
+        "related": [
+          "al_kharj_local"
+        ],
+        "sections": [
+          {
+            "text": "موضوع القياس هو تغير حرارة السطح خلال ساعات النهار في الحقول المدروسة، وهو مختلف عن قياس ارتفاع النبات بين مراحل الموسم.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "kharj_crop_diurnal_thermal_uav_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "استخدمت دراسة في نطاق الخرج التصوير الحراري بطائرة مسيّرة لرصد تغير حرارة السطح الزراعي خلال اليوم.",
+        "title": "الخرج: متابعة حرارة السطح الزراعي على مدار اليوم"
+      }
+    },
+    {
+      "anchor": "article:al_kharj_local",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "kharj_crop_height_uav",
+        "keywords": "الخرج: قياس اختلاف ارتفاع المحاصيل خلال الموسم",
+        "location": [
+          47.327,
+          24.1587
+        ],
+        "related": [
+          "al_kharj_local"
+        ],
+        "sections": [
+          {
+            "text": "أتاحت حملات تصوير متكررة تتبع تغير ارتفاع الغطاء النباتي على مستوى الحقول، بدل الاكتفاء بصورة واحدة عند اكتمال النمو.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "kharj_crop_height_uav_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "رصدت دراسة تباين ارتفاع المزروعات خلال موسم النمو في منطقة الخرج بطائرة مسيّرة ثابتة الجناح.",
+        "title": "الخرج: قياس اختلاف ارتفاع المحاصيل خلال الموسم"
+      }
+    },
+    {
+      "anchor": "article:al_kharj_local",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "kharj_irrigation_satellite_events",
+        "keywords": "الخرج: رصد مواعيد الري ببيانات سنتينل",
+        "location": [
+          47.327,
+          24.1587
+        ],
+        "related": [
+          "al_kharj_local"
+        ],
+        "sections": [
+          {
+            "text": "قارن الباحثون تغير الإشارة عبر الزمن بسجلات الري والبذر والحصاد لفصل أثر الري عن نمو المحصول.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "kharj_irrigation_satellite_events_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "جمعت دراسة من الخرج مشاهد رادارية وبصرية لمتابعة حقول الري المحوري.",
+        "title": "الخرج: رصد مواعيد الري ببيانات سنتينل"
+      }
+    },
+    {
+      "anchor": "article:frankincense_dhofar",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_dhofar_dracaena_population_health_landscape_survey",
+        "keywords": "تقييم حالة أشجار الدراسينا المسننة في جبال ظفار",
+        "location": [
+          55.43,
+          17.04
+        ],
+        "related": [
+          "frankincense_dhofar"
+        ],
+        "sections": [
+          {
+            "text": "رسمت الدراسة نطاق توزع التجمعات وقيّمت حالة الأشجار في إطار جهود حفظ هذا النوع، دون تعميم النتائج خارج الجبال التي شملها المسح.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_dhofar_dracaena_population_health_landscape_survey_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "أعد باحثون مسحًا لتوزع أشجار الدراسينا المسننة وحالة تجمعاتها على نطاق جبال ظفار.",
+        "title": "تقييم حالة أشجار الدراسينا المسننة في جبال ظفار"
+      }
+    },
+    {
+      "anchor": "article:frankincense_dhofar",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_dhofar_estuaries_modern_pollen_surface_samples",
+        "keywords": "حبوب اللقاح الحديثة في مصبات أودية ظفار",
+        "location": [
+          55.43,
+          17.04
+        ],
+        "related": [
+          "frankincense_dhofar"
+        ],
+        "sections": [
+          {
+            "text": "توفّر العينات الحديثة مرجعًا لفهم ما يمكن أن تمثله حبوب اللقاح التي تُستخرج من الرواسب القديمة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_dhofar_estuaries_modern_pollen_surface_samples_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "درس باحثون حبوب اللقاح الحديثة في بيئات المصبات بساحل ظفار لمقارنتها بالغطاء النباتي.",
+        "title": "حبوب اللقاح الحديثة في مصبات أودية ظفار"
+      }
+    },
+    {
+      "anchor": "article:region_eastern",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_eastern_saudi_wastewater_plant_plot_comparison",
+        "keywords": "مقارنة الغطاء النباتي بين مواقع متأثرة بالصرف وأخرى غير متأثرة شرقي السعودية",
+        "location": [
+          50.1092,
+          26.442
+        ],
+        "related": [
+          "region_eastern"
+        ],
+        "sections": [
+          {
+            "text": "فحصوا تركيب المجتمعات النباتية وتركيز معادن في النباتات والتربة، ولا تعمم المقارنة على جميع مراعي المنطقة الشرقية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_eastern_saudi_wastewater_plant_plot_comparison_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قارن باحثون الغطاء النباتي في 28 وحدة عينة موزعة بين مواقع متأثرة بتصريف المياه وأخرى غير متأثرة في شرق السعودية.",
+        "title": "مقارنة الغطاء النباتي بين مواقع متأثرة بالصرف وأخرى غير متأثرة شرقي السعودية"
+      }
+    },
+    {
+      "anchor": "article:region_jazan",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jazan_coastal_fog_and_vegetation_distribution",
+        "keywords": "دراسة العلاقة بين الضباب الساحلي والنبات في جازان",
+        "location": [
+          42.5536,
+          16.8967
+        ],
+        "related": [
+          "region_jazan"
+        ],
+        "sections": [
+          {
+            "text": "يفيد المسح في تفسير اختلاف البيئات داخل المنطقة، ولا يقدّم قياسًا عامًا لكمية المياه المتاحة لكل نوع نباتي.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jazan_coastal_fog_and_vegetation_distribution_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "بحثت دراسة العلاقة بين ظهور الضباب الساحلي والظروف التي ينمو فيها النبات في منطقة جازان.",
+        "title": "دراسة العلاقة بين الضباب الساحلي والنبات في جازان"
+      }
+    },
+    {
+      "anchor": "article:jumum_governorate",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_jumum_medicinal_flora_survey",
+        "keywords": "مسح النباتات الطبية في محافظة الجموم",
+        "location": [
+          39.8435,
+          21.4272
+        ],
+        "related": [
+          "jumum_governorate"
+        ],
+        "sections": [
+          {
+            "text": "وصف الباحثون تنوعها عبر موائل مختلفة؛ وتسجيل استعمال نبات لا يثبت فعاليته العلاجية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_jumum_medicinal_flora_survey_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "وثّق مسح ميداني النباتات البرية ذات الاستعمالات الطبية المعروفة في الجموم.",
+        "title": "مسح النباتات الطبية في محافظة الجموم"
+      }
+    },
+    {
+      "anchor": "article:oman_aflaj_irrigation",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_oman_terrestrial_reptile_range_richness",
+        "keywords": "توزع تنوع الزواحف البرية على مستوى عُمان",
+        "location": [
+          56.69086,
+          24.35205
+        ],
+        "related": [
+          "oman_aflaj_irrigation"
+        ],
+        "sections": [
+          {
+            "text": "ساعد التحليل المكاني على التمييز بين غنى الأنواع ومدى توطّنها وتقدير أثر المحميات؛ والعلامة تمثل موقعًا مرجعيًا في عُمان لا موضع أخذ العينات.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_oman_terrestrial_reptile_range_richness_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "حللت دراسة على مستوى عُمان 5359 سجلًا تخص 101 نوع من الزواحف البرية.",
+        "title": "توزع تنوع الزواحف البرية على مستوى عُمان"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "dune",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_riyadh_sand_boa_field_ecology",
+        "keywords": "دراسة بيئة الأفعى الرملية في منطقة الرياض",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "جمعت الدراسة بين وصف بعض جوانب بيئتها وتناول جوانبها الحيوية في نطاق إقليمي محدد.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_riyadh_sand_boa_field_ecology_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "درست ورقة بحثية الأفعى الرملية المعروفة علميًا باسم إريكس جياكاري في منطقة الرياض.",
+        "title": "دراسة بيئة الأفعى الرملية في منطقة الرياض"
+      }
+    },
+    {
+      "anchor": "article:raydah_reserve",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_saudi_carnivore_regional_richness_map",
+        "keywords": "تحديث خريطة توزّع اللواحم البرية في السعودية",
+        "location": [
+          42.385614,
+          18.196561
+        ],
+        "related": [
+          "raydah_reserve"
+        ],
+        "sections": [
+          {
+            "text": "جمعوا السجلات السابقة ومشاهدات كاميرات الرصد لإعداد خريطة توزّع، لا لحساب أعداد الأفراد؛ ومحمية ريدة أحد نطاقات الرصد في الدراسة الوطنية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_saudi_carnivore_regional_richness_map_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "حدّث باحثون بيانات التوزع الجغرافي لأربعة عشر نوعًا من اللواحم البرية في السعودية.",
+        "title": "تحديث خريطة توزّع اللواحم البرية في السعودية"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_saudi_pseudotrapelus_multilocus_taxonomic_inference",
+        "keywords": "مقارنة مؤشرات جينية في تصنيف سحالي سودوترابيلوس السعودية",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "أضافت الدراسة عينتين من جوار الرياض لتحليل التنوع التصنيفي في منطقة لم تشملها دراسات سابقة عن القرابة التطورية للمجموعة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_saudi_pseudotrapelus_multilocus_taxonomic_inference_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "حلّل باحثون عدة مواضع جينية لدراسة التنوع التصنيفي غير الظاهر في مجموعة سحالي سودوترابيلوس بالسعودية.",
+        "title": "مقارنة مؤشرات جينية في تصنيف سحالي سودوترابيلوس السعودية"
+      }
+    },
+    {
+      "anchor": "article:thadiq_governorate",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_saudi_rangeland_fertilizer_thadiq_multisite_trial",
+        "keywords": "تجارب تسميد لاستعادة نباتات المراعي بمشاركة موقع في ثادق",
+        "location": [
+          46.7333,
+          24.7
+        ],
+        "related": [
+          "thadiq_governorate"
+        ],
+        "sections": [
+          {
+            "text": "علامة الخريطة للسياق الإقليمي لأحد المواقع، ولا تعني أن نتائج المواقع الأخرى قيست في ثادق.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_saudi_rangeland_fertilizer_thadiq_multisite_trial_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "قارنت دراسة ميدانية أثر السماد العضوي وغير العضوي في استعادة المراعي شبه الجافة بمواقع شملت نطاق ثادق.",
+        "title": "تجارب تسميد لاستعادة نباتات المراعي بمشاركة موقع في ثادق"
+      }
+    },
+    {
+      "anchor": "article:region_najran",
+      "article": {
+        "art": "dune",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_saudi_rubkhali_najran_wild_plants_identification",
+        "keywords": "مقارنة وسائل تعريف نباتات برية بعينات تشمل أطراف الربع الخالي",
+        "location": [
+          44.2664,
+          17.5409
+        ],
+        "related": [
+          "region_najran"
+        ],
+        "sections": [
+          {
+            "text": "جمعت الدراسة بين التعرف المظهري وبيانات جزيئية وكيميائية، ولم تكن حصرًا لجميع نباتات النطاقات الثلاثة.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_saudi_rubkhali_najran_wild_plants_identification_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "جمع باحثون ثمانية أنواع نباتية برية من ثلاثة نطاقات جافة، أحدها حافة الربع الخالي في منطقة نجران.",
+        "title": "مقارنة وسائل تعريف نباتات برية بعينات تشمل أطراف الربع الخالي"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_saudi_thorictinae_beetles_taxonomic_study",
+        "keywords": "مراجعة تصنيفية لخنافس ثوريكتيناي في السعودية",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "وصف الباحثون أربعة أنواع من جنس ثوريكتوس وقارنوها بأنواع قريبة؛ ولا تقدم الدراسة تقديرًا لوفرة الأنواع في السعودية.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_saudi_thorictinae_beetles_taxonomic_study_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "تناولت دراسة تصنيفية خنافس مجموعة ثوريكتيناي ضمن فصيلة خنافس الجلد في السعودية.",
+        "title": "مراجعة تصنيفية لخنافس ثوريكتيناي في السعودية"
+      }
+    },
+    {
+      "anchor": "article:sharaan_reserve",
+      "article": {
+        "art": "globe",
+        "category": "الطبيعة والبيئة",
+        "eras": [
+          "modern"
+        ],
+        "id": "nat_sharaan_microtopography_restoration_trial",
+        "keywords": "تجربة تغيير تضاريس سطح التربة لاستعادة النبات في شرعان",
+        "location": [
+          37.9099,
+          26.6348
+        ],
+        "related": [
+          "sharaan_reserve"
+        ],
+        "sections": [
+          {
+            "text": "تتناول الدراسة نتائج تجربة استعادة محددة، وليس تقدير تعافي الغطاء النباتي في المحمية كلها.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "nat_sharaan_microtopography_restoration_trial_ref"
+        ],
+        "subtitle": "الطبيعة والبيئة",
+        "summary": "اختبرت دراسة ميدانية في شرعان الجمع بين تعديل التضاريس الدقيقة لسطح التربة وتنوع صفات النباتات المحلية.",
+        "title": "تجربة تغيير تضاريس سطح التربة لاستعادة النبات في شرعان"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "qassim_date_fruit_skin_separation",
+        "keywords": "القصيم: اختبار انفصال قشرة التمر في معاملات زراعية مختلفة",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "تابعت الدراسة صفات الثمرة وإنتاجها تحت معاملات مختلفة في البستان المدروس، ولا تبرر تعميم النتيجة على جميع الأصناف.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "qassim_date_fruit_skin_separation_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "بحثت تجربة بستانية في القصيم انفصال القشرة عن الثمرة وعلاقته بالري والتسميد والخف.",
+        "title": "القصيم: اختبار انفصال قشرة التمر في معاملات زراعية مختلفة"
+      }
+    },
+    {
+      "anchor": "article:riyadh",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "saudi_agriculture_multidecade_maps",
+        "keywords": "تحول مساحة الحقول الزراعية في السعودية بين 1990 و2021",
+        "location": [
+          46.72,
+          24.64
+        ],
+        "related": [
+          "riyadh"
+        ],
+        "sections": [
+          {
+            "text": "قارنت الدراسة مراحل التوسع والانكماش وربطت تغيراتها بتحولات إنتاج القمح والأعلاف، وتمثل الرياض مرساة لسياق الدراسة الوطني.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "saudi_agriculture_multidecade_maps_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "رسمت دراسة بأثر رجعي تطور امتداد الحقول الزراعية في السعودية بين 1990 و2021.",
+        "title": "تحول مساحة الحقول الزراعية في السعودية بين 1990 و2021"
+      }
+    },
+    {
+      "anchor": "article:region_qassim",
+      "article": {
+        "art": "oasis",
+        "category": "الزراعة والمياه",
+        "eras": [
+          "modern"
+        ],
+        "id": "saudi_pivot_water_uniformity_experiment",
+        "keywords": "اختبار تجانس توزيع الماء في أنظمة الري المحوري السعودية",
+        "location": [
+          43.9744,
+          26.3303
+        ],
+        "related": [
+          "region_qassim"
+        ],
+        "sections": [
+          {
+            "text": "شملت المقارنة ستة عشر جهازًا في أربع مناطق بينها القصيم، وليست العلامة موقع جهاز بعينه.",
+            "title": "ما الذي يثبت المصدر؟"
+          }
+        ],
+        "sources": [
+          "saudi_pivot_water_uniformity_experiment_ref"
+        ],
+        "subtitle": "الزراعة والمياه",
+        "summary": "قارنت دراسة ميدانية توزيع الماء بين أنظمة ري محوري قياسية وأخرى عدّلها المزارعون.",
+        "title": "اختبار تجانس توزيع الماء في أنظمة الري المحوري السعودية"
+      }
+    }
+  ],
+  "collection": "دراسات الجزيرة العربية في البيئة والتاريخ والثقافة",
+  "sources": {
+    "ahsa_campus_xeriscaping_water_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2073-4441/14/11/1681"
+    ],
+    "ahsa_controlled_date_palm_irrigation_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2077-0472/12/3/343"
+    ],
+    "ahsa_organic_mineralization_irrigation_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2571-8789/2/2/28"
+    ],
+    "ahsa_public_acceptance_irrigation_reuse_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2071-1050/15/21/15434"
+    ],
+    "dawasir_potato_water_footprint_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2071-1050/15/16/12201"
+    ],
+    "dawasir_wheat_potato_thermal_stress_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2077-0472/16/22/2555"
+    ],
+    "geo_arabian_shield_four_magmatic_episodes_zircon_ref": [
+      "دراسة جيولوجية أصلية: أربع مراحل لنشاط الصهارة سجلها زركون الدرع العربي",
+      "https://www.sciencedirect.com/science/article/pii/S0012821X14006311"
+    ],
+    "geo_east_shield_airborne_magnetic_terrane_mapping_ref": [
+      "دراسة جيولوجية أصلية: استخدام المغناطيسية الجوية لقراءة بنية شرق الدرع العربي",
+      "https://www.sciencedirect.com/science/article/pii/S1367912026002786"
+    ],
+    "geo_jabal_qarah_southern_najd_precambrian_rock_types_ref": [
+      "دراسة جيولوجية أصلية: تنوّع صخور ما قبل الكامبري في مربع جبل القارة جنوبي نجد",
+      "https://pubs.usgs.gov/publication/70251230"
+    ],
+    "geo_riyadh_spot4_dune_motion_ref": [
+      "دراسة جيولوجية أصلية: تتبّع حركة كثبان شمال الرياض بين صور سبوت-4",
+      "https://www.sciencedirect.com/science/article/pii/S1464343X16303284"
+    ],
+    "geo_sirhan_graben_rift_interpretation_ref": [
+      "دراسة جيولوجية أصلية: تفسير الحوض الانهدامي في وادي السرحان",
+      "https://pubs.usgs.gov/publication/ofr90263"
+    ],
+    "geo_tabuk_qusaiba_upper_variegated_shale_ref": [
+      "دراسة جيولوجية أصلية: الجزء العلوي متعدد الألوان في مكشف صخر القصيباء",
+      "https://www.sciencedirect.com/science/article/pii/S0264817219301928"
+    ],
+    "geo_tabuk_sarah_turbidite_channels_ref": [
+      "دراسة جيولوجية أصلية: قنوات ومراوح الرواسب المرتبطة بالجليد في تكوين سارة",
+      "https://www.sciencedirect.com/science/article/pii/S1464343X16300528"
+    ],
+    "geo_tuwaiq_hanifa_8_facies_ref": [
+      "دراسة جيولوجية أصلية: السحنات الثماني في مكاشف تكوين حنيفة",
+      "https://www.sciencedirect.com/science/article/pii/S0037073817302270"
+    ],
+    "geo_wajid_sandstone_fracture_host_rock_ref": [
+      "دراسة جيولوجية أصلية: تغيّر الكسور الطبيعية باختلاف طبقات حجر الوجيد",
+      "https://www.sciencedirect.com/science/article/pii/S0920410518311082"
+    ],
+    "geo_wajid_sandstone_shallow_marine_north_outcrop_ref": [
+      "دراسة جيولوجية أصلية: شواهد ترسيب بحري ضحل في شمال نطاق انكشاف حجر الوجيد",
+      "https://www.sciencedirect.com/science/article/pii/0899536283900313"
+    ],
+    "geo_wassat_igneous_differentiation_ref": [
+      "دراسة جيولوجية أصلية: التدرج التركيبي للصخور النارية الجوفية في وادي وساط",
+      "https://pubs.usgs.gov/publication/ofr70248"
+    ],
+    "hist_bahrain_alhajjar_rockcut_ref": [
+      "هيئة البحرين للثقافة والآثار: الحجر",
+      "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/Destinations/Name%2C19550%2Cen.php"
+    ],
+    "hist_bahrain_diraz_temple_british_dig_ref": [
+      "هيئة البحرين للثقافة والآثار: الدراز",
+      "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/Destinations/Name%2C10346%2Cen.php"
+    ],
+    "hist_bahrain_early_dilmun_southwall_ref": [
+      "مونوغراف بعثة موسغورد: تحصينات قلعة البحرين",
+      "https://www.jstor.org/stable/jj.35529143.5"
+    ],
+    "hist_bahrain_hilla_2025_collective_ref": [
+      "تقرير حفريات الحلة في وقائع ندوة الدراسات العربية",
+      "https://archaeopresspublishing.com/ojs/index.php/PSAS/article/view/3718"
+    ],
+    "hist_bahrain_jannusan_tylos_dig1969_ref": [
+      "هيئة البحرين للثقافة والآثار: جنوسان",
+      "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/Destinations/Name%2C19551%2Cen.php"
+    ],
+    "hist_bahrain_shakhura_children_jars_ref": [
+      "هيئة البحرين للثقافة والآثار: الشاخورة",
+      "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/Destinations/Name%2C19564%2Cen.php"
+    ],
+    "hist_bahrain_umm_sujur_spring_structures_ref": [
+      "هيئة البحرين للثقافة والآثار: عين أم السجور",
+      "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/Destinations/Name%2C10318%2Cen.php"
+    ],
+    "hist_dadan_black_basalt_bowl_base_ref": [
+      "الهيئة الملكية لمحافظة العلا: مجموعة دادان ولحيان، صفحة 92",
+      "https://www.rcu.gov.sa/getcontentasset/3c60095a-1337-4ce8-b6fd-7d06426c1905/c251bdf4-01ab-406a-bb85-93e966a2691d/alula-collections-dadan.pdf?language=zh#page=92"
+    ],
+    "hist_dadan_black_ceramic_lid_relief_ref": [
+      "الهيئة الملكية لمحافظة العلا: مجموعة دادان ولحيان، صفحة 83",
+      "https://www.rcu.gov.sa/getcontentasset/3c60095a-1337-4ce8-b6fd-7d06426c1905/c251bdf4-01ab-406a-bb85-93e966a2691d/alula-collections-dadan.pdf?language=zh#page=83"
+    ],
+    "hist_dadan_overfired_clay_horse_ref": [
+      "الهيئة الملكية لمحافظة العلا: مجموعة دادان ولحيان، صفحة 1",
+      "https://www.rcu.gov.sa/getcontentasset/3c60095a-1337-4ce8-b6fd-7d06426c1905/c251bdf4-01ab-406a-bb85-93e966a2691d/alula-collections-dadan.pdf?language=zh#page=1"
+    ],
+    "hist_dadan_sandstone_double_censer_ref": [
+      "الهيئة الملكية لمحافظة العلا: مجموعة دادان ولحيان، صفحة 91",
+      "https://www.rcu.gov.sa/getcontentasset/3c60095a-1337-4ce8-b6fd-7d06426c1905/c251bdf4-01ab-406a-bb85-93e966a2691d/alula-collections-dadan.pdf?language=zh#page=91"
+    ],
+    "hist_dhahran_incised_sherd_ref": [
+      "متحف المتروبوليتان للفنون: سجل القطعة",
+      "https://www.metmuseum.org/art/collection/search/451601"
+    ],
+    "hist_dhahran_splash_glazed_sherd_ref": [
+      "متحف المتروبوليتان للفنون: سجل القطعة",
+      "https://www.metmuseum.org/art/collection/search/451539"
+    ],
+    "hist_dhahran_unglazed_cup_fragment_ref": [
+      "متحف المتروبوليتان للفنون: سجل القطعة",
+      "https://www.metmuseum.org/art/collection/search/451498"
+    ],
+    "hist_exhibition_beginnings_saudi_art_ref": [
+      "مجلة إثرائيات، مركز إثراء",
+      "https://ithraeyat.ithra.com/editions/roots/the-soil-and-soul-of-saudi-art"
+    ],
+    "hist_exhibition_camel_ages_ref": [
+      "برنامج مركز إثراء",
+      "https://www.ithra.com/en/programme/2024/ithra-museum/camel-through-ages-exhibition"
+    ],
+    "hist_exhibition_downtown_riyadh_ref": [
+      "تقرير مشاركة مركز إثراء",
+      "https://www.ithra.com/en/news/ithra-showcases-its-impact-saudi-creative-ecosystem-inaugural-downtown-design-riyadh"
+    ],
+    "hist_exhibition_edge_of_land_ref": [
+      "برنامج حي جميل",
+      "https://hayyjameel.org/whats-on/at-the-edge-of-land-group-exhibition/"
+    ],
+    "hist_exhibition_endless_cycle_ref": [
+      "برنامج حي جميل",
+      "https://hayyjameel.org/whats-on/we-saw-an-endless-cycle/"
+    ],
+    "hist_exhibition_etel_adnan_ref": [
+      "برنامج مركز إثراء",
+      "https://www.ithra.com/en/programme/2024/etel-adnan-exhibition"
+    ],
+    "hist_exhibition_eternal_manuscript_ref": [
+      "برنامج مركز إثراء",
+      "https://www.ithra.com/en/programme/2025/eternal-crafts-art-manuscript"
+    ],
+    "hist_exhibition_eternal_weaving_ref": [
+      "برنامج مركز إثراء",
+      "https://www.ithra.com/en/programme/2026/ithra-museum/eternal-crafts-communal-weaving"
+    ],
+    "hist_exhibition_from_earth_ref": [
+      "بيان افتتاح مركز إثراء",
+      "https://www.ithra.com/en/news/earth-exhibition"
+    ],
+    "hist_exhibition_horizon_women_ref": [
+      "بيان افتتاح مركز إثراء",
+      "https://www.ithra.com/en/news/ithra-launches-horizon-their-hands-women-artists-arab-world-1960s-1980s"
+    ],
+    "hist_exhibition_moving_mountains_ref": [
+      "برنامج ختام المعرض، حي جميل",
+      "https://hayyjameel.org/whats-on/moving-mountains-ahaad-alamoudi-closing-conversations/"
+    ],
+    "hist_exhibition_net_zero_ref": [
+      "بيان افتتاح مركز إثراء",
+      "https://www.ithra.com/en/news/saudi-arabias-leading-cultural-center-ithra-launches-exhibit-future-forward-sustainable-approach-museums-and-exhibitions"
+    ],
+    "hist_exhibition_redrawing_khaleej_ref": [
+      "برنامج حي جميل",
+      "https://hayyjameel.org/whats-on/redrawing-the-boundaries-artists-and-collectives-in-the-20th-century-khaleej/"
+    ],
+    "hist_exhibition_salt_kissed_ref": [
+      "برنامج حي جميل",
+      "https://hayyjameel.org/whats-on/salt-kissed-of-vessels-that-have-sailed-the-red-sea/"
+    ],
+    "hist_exhibition_silent_hands_ref": [
+      "برنامج حي جميل",
+      "https://hayyjameel.org/whats-on/group-exhibition-silent-hands/"
+    ],
+    "hist_faw_limestone_ibex_brazier_ref": [
+      "المتحف الوطني السعودي: سجل المقتنيات",
+      "https://engage.moc.gov.sa/national_museum/collections/#wrap_popup3"
+    ],
+    "hist_faw_silver_folded_arms_coins_ref": [
+      "المتحف الوطني السعودي: سجل المقتنيات",
+      "https://engage.moc.gov.sa/national_museum/collections/#wrap_popup2"
+    ],
+    "hist_madinah_murad_iv_mother_censer_ref": [
+      "المتحف الوطني السعودي: سجل المقتنيات",
+      "https://engage.moc.gov.sa/national_museum/collections/#wrap_popup9"
+    ],
+    "hist_oman_albalid_islamic_ceramic_project_ref": [
+      "المشروع البحثي لخزف البليد، مؤسسة ماكس فان برشم",
+      "https://maxvanberchem.org/en/scientific-activities/projects/archeology/11-archeologie/167-islamic-ceramics-from-al-balid-oman-3"
+    ],
+    "hist_oman_khor_barr_closure_proxy_ref": [
+      "بحث أصلي في Marine Geology",
+      "https://www.sciencedirect.com/science/article/pii/S0025322724000665"
+    ],
+    "hist_oman_khor_rori_mosque_archaeology_ref": [
+      "تقرير مديرة الحفر في مستودع جامعة نابولي",
+      "https://unora.unior.it/retrieve/handle/11574/251401/254369/Pavan%202025%20Archeologie.pdf"
+    ],
+    "hist_oman_qalhat_natural_harbour_nomination_ref": [
+      "تقييم ترشيح قلهات: توضيح سلطنة عمان بشأن المرفأ الطبيعي",
+      "https://whc.unesco.org/document/167857#page=72"
+    ],
+    "hist_oman_salut_ironage_remelting_ref": [
+      "تقرير أولي في وقائع ندوة الدراسات العربية",
+      "https://discovery.ucl.ac.uk/id/eprint/1549701/1/Esposti%20et%20al%202016%20Iron%20Age%20metallurgy%20Salut%20Oman%20PSAS%2046%20sm.pdf"
+    ],
+    "hist_oman_salut_st1_circular_ditch_ref": [
+      "دراسة جيولوجية أثرية في The Holocene",
+      "https://journals.sagepub.com/doi/10.1177/09596836241285781"
+    ],
+    "hist_oman_salut_st1_vessel_food_ref": [
+      "دراسة استعمال الأواني في Arabian Archaeology and Epigraphy",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/aae.12247"
+    ],
+    "hist_oman_sumhuram_bronze_coin_sequence_ref": [
+      "التقرير الرابع لتنقيبات خور روري",
+      "https://www.torrossa.com/en/resources/an/4634224"
+    ],
+    "hist_tayma_lapis_human_figurine_ref": [
+      "المتحف الوطني السعودي: سجل المقتنيات",
+      "https://engage.moc.gov.sa/national_museum/collections/#wrap_popup10"
+    ],
+    "hist_thaj_gold_bird_panel_ref": [
+      "المتحف الوطني السعودي: سجل المقتنيات",
+      "https://engage.moc.gov.sa/national_museum/collections/#wrap_popup1"
+    ],
+    "kharj_carrot_yield_satellite_timing_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2076-3417/14/9/3636"
+    ],
+    "kharj_crop_diurnal_thermal_uav_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2072-4292/10/9/1407"
+    ],
+    "kharj_crop_height_uav_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2072-4292/10/12/2007"
+    ],
+    "kharj_irrigation_satellite_events_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2072-4292/14/5/1205"
+    ],
+    "nat_dhofar_dracaena_population_health_landscape_survey_ref": [
+      "دراسة مسحية منشورة في Forests",
+      "https://www.mdpi.com/1999-4907/11/3/322"
+    ],
+    "nat_dhofar_estuaries_modern_pollen_surface_samples_ref": [
+      "دراسة حبوب اللقاح في Sustainability",
+      "https://www.mdpi.com/2071-1050/14/17/11038"
+    ],
+    "nat_eastern_saudi_wastewater_plant_plot_comparison_ref": [
+      "بحث ميداني في المجلة السعودية للعلوم البيولوجية",
+      "https://pubmed.ncbi.nlm.nih.gov/34867039/"
+    ],
+    "nat_jazan_coastal_fog_and_vegetation_distribution_ref": [
+      "دراسة منشورة في المجلة السعودية للعلوم البيولوجية",
+      "https://pubmed.ncbi.nlm.nih.gov/36419925/"
+    ],
+    "nat_jumum_medicinal_flora_survey_ref": [
+      "دراسة ميدانية في Applied Sciences",
+      "https://www.mdpi.com/2076-3417/11/16/7620"
+    ],
+    "nat_oman_terrestrial_reptile_range_richness_ref": [
+      "دراسة أصلية عن زواحف عُمان في PLOS ONE",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0190389"
+    ],
+    "nat_riyadh_sand_boa_field_ecology_ref": [
+      "بحث ميداني متاح في PubMed Central",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191620/"
+    ],
+    "nat_saudi_carnivore_regional_richness_map_ref": [
+      "دراسة وطنية منشورة في Diversity",
+      "https://www.mdpi.com/1424-2818/17/1/6"
+    ],
+    "nat_saudi_pseudotrapelus_multilocus_taxonomic_inference_ref": [
+      "دراسة تصنيفية منشورة في PeerJ",
+      "https://pubmed.ncbi.nlm.nih.gov/31762607/"
+    ],
+    "nat_saudi_rangeland_fertilizer_thadiq_multisite_trial_ref": [
+      "تجربة ميدانية متعددة المواقع في Sustainability",
+      "https://www.mdpi.com/2071-1050/17/20/9253"
+    ],
+    "nat_saudi_rubkhali_najran_wild_plants_identification_ref": [
+      "دراسة عينات نباتية نشرت في Plants",
+      "https://www.mdpi.com/2223-7747/15/2/295"
+    ],
+    "nat_saudi_thorictinae_beetles_taxonomic_study_ref": [
+      "دراسة أصلية في ZooKeys",
+      "https://pubmed.ncbi.nlm.nih.gov/33935554/"
+    ],
+    "nat_sharaan_microtopography_restoration_trial_ref": [
+      "بحث تجريبي منشور في Land",
+      "https://www.mdpi.com/2073-445X/14/12/2445"
+    ],
+    "qassim_date_fruit_skin_separation_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2223-7747/12/5/1003"
+    ],
+    "saudi_agriculture_multidecade_maps_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2072-4292/15/3/731"
+    ],
+    "saudi_pivot_water_uniformity_experiment_ref": [
+      "الدراسة الأصلية، منصة الناشر",
+      "https://www.mdpi.com/2073-4395/11/8/1675"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format": "satac-pangaea-940746-row-candidate-v1",
+  "checked": "2026-12-15",
+  "article": "al_wajh_carbonate_lagoon",
+  "doi": "10.1594/PANGAEA.940746",
+  "citation": "Petrovic, Alexander; Vahrenkamp, Volker (2022): Total organic carbon contents (Al Wajh carbonate platform lagoon) [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.940746",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_urls": [
+    "https://doi.pangaea.de/10.1594/PANGAEA.940746?format=textfile",
+    "https://doi.pangaea.de/10.1594/PANGAEA.940746?format=html"
+  ],
+  "acquisition": "TinyFish markdown extraction; parsed all rows from both representations and compared string fields; precise event metadata extracted from textfile description. Normalized TSV, not original bytes.",
+  "rows": 157,
+  "measurements": 314,
+  "reported_abstract_toc_range_pct": [
+    "0.09",
+    "0.64"
+  ],
+  "reported_article_count": 155,
+  "reported_dataset_count": 157,
+  "campaign_metadata": "March 2019 as reported in repository event metadata; individual dates and reconciliation with cruise dates in related paper not established.",
+  "scope": "source_row_candidates_not_canonical_observations",
+  "publication_decision": null
+}
