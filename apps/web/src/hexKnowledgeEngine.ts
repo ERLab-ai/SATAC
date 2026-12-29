@@ -8,6 +8,10 @@ import {
   LAT_MIN,
   LON_MAX,
   LON_MIN,
+  WORLD_LAT_MAX,
+  WORLD_LAT_MIN,
+  WORLD_LON_MAX,
+  WORLD_LON_MIN,
   latLonToWorld,
   type HexEraId,
   type HexTile,
@@ -284,6 +288,35 @@ function inPeninsulaBounds(lat: number, lon: number): boolean {
   );
 }
 
+function inWorldBounds(lat: number, lon: number): boolean {
+  return (
+    Number.isFinite(lat) &&
+    Number.isFinite(lon) &&
+    lat >= WORLD_LAT_MIN &&
+    lat <= WORLD_LAT_MAX &&
+    lon >= WORLD_LON_MIN &&
+    lon <= WORLD_LON_MAX
+  );
+}
+
+function resolveKnowledgeTile(
+  lat: number,
+  lon: number,
+  tileMap: Map<string, HexTile>
+): {worldX: number; worldY: number; tileC: number; tileR: number; tileKey: string} | null {
+  if (inPeninsulaBounds(lat, lon)) {
+    const wp = latLonToWorld(lat, lon);
+    const tile = snapWorldToHexTile(wp.x, wp.y, tileMap);
+    if (!tile) return null;
+    return {worldX: wp.x, worldY: wp.y, tileC: tile.c, tileR: tile.r, tileKey: `${tile.c},${tile.r}`};
+  }
+  if (!inWorldBounds(lat, lon)) return null;
+  const wp = latLonToWorld(lat, lon);
+  const r = Math.round(wp.y / HEX_H);
+  const c = Math.round((wp.x - ((r & 1) !== 0 ? HEX_W * 0.5 : 0)) / HEX_W);
+  return {worldX: wp.x, worldY: wp.y, tileC: c, tileR: r, tileKey: `w:${c},${r}`};
+}
+
 export function normalizeKnowledgeRecords(params: {
   articles: ArticleSummary[];
   directory: DirectoryEntry[];
@@ -299,14 +332,11 @@ export function normalizeKnowledgeRecords(params: {
     if (!a.location || a.location.length < 2) continue;
     const lon = Number(a.location[0]);
     const lat = Number(a.location[1]);
-    if (!inPeninsulaBounds(lat, lon)) continue;
+    const resolved = resolveKnowledgeTile(lat, lon, tileMap);
+    if (!resolved) continue;
     const key = `article:${a.id}`;
     if (seen.has(key)) continue;
     seen.add(key);
-
-    const wp = latLonToWorld(lat, lon);
-    const tile = snapWorldToHexTile(wp.x, wp.y, tileMap);
-    if (!tile) continue;
 
     const isHeritage = Boolean(a.heritage_status);
     const rawTitle = a.short_name || a.title;
@@ -325,11 +355,11 @@ export function normalizeKnowledgeRecords(params: {
       articleId: a.id,
       summary: a.summary,
       sourceMeta: a.heritage_status || a.category,
-      worldX: wp.x,
-      worldY: wp.y,
-      tileC: tile.c,
-      tileR: tile.r,
-      tileKey: `${tile.c},${tile.r}`
+      worldX: resolved.worldX,
+      worldY: resolved.worldY,
+      tileC: resolved.tileC,
+      tileR: resolved.tileR,
+      tileKey: resolved.tileKey
     });
   }
 
@@ -339,14 +369,11 @@ export function normalizeKnowledgeRecords(params: {
     if (!rec) continue;
     const lon = Number(rec.lon);
     const lat = Number(rec.lat);
-    if (!inPeninsulaBounds(lat, lon)) continue;
+    const resolved = resolveKnowledgeTile(lat, lon, tileMap);
+    if (!resolved) continue;
     const key = `historical:${d.entity_id || rec.id}`;
     if (seen.has(key)) continue;
     seen.add(key);
-
-    const wp = latLonToWorld(lat, lon);
-    const tile = snapWorldToHexTile(wp.x, wp.y, tileMap);
-    if (!tile) continue;
 
     const isTown = rec.kind === 'towns' || rec.kind === 'cities';
     const isWaystation = rec.kind === 'waystations' || rec.kind === 'wells';
@@ -373,11 +400,11 @@ export function normalizeKnowledgeRecords(params: {
       priority: isTown ? 72 : 58,
       summary: `موضع موثق في المعجم التاريخي (${d.region_label || rec.region || 'الجزيرة العربية'}).`,
       sourceMeta: rec.kind || d.collection,
-      worldX: wp.x,
-      worldY: wp.y,
-      tileC: tile.c,
-      tileR: tile.r,
-      tileKey: `${tile.c},${tile.r}`
+      worldX: resolved.worldX,
+      worldY: resolved.worldY,
+      tileC: resolved.tileC,
+      tileR: resolved.tileR,
+      tileKey: resolved.tileKey
     });
   }
 
@@ -388,13 +415,11 @@ export function normalizeKnowledgeRecords(params: {
         const v = g.record;
         const lon = Number(v.lon);
         const lat = Number(v.lat);
-        if (!inPeninsulaBounds(lat, lon)) continue;
+        const resolved = resolveKnowledgeTile(lat, lon, tileMap);
+        if (!resolved) continue;
         const key = `geology:v:${v.id}`;
         if (seen.has(key)) continue;
         seen.add(key);
-        const wp = latLonToWorld(lat, lon);
-        const tile = snapWorldToHexTile(wp.x, wp.y, tileMap);
-        if (!tile) continue;
         items.push({
           id: `volcano-${v.id}`,
           kind: 'geology',
@@ -407,24 +432,22 @@ export function normalizeKnowledgeRecords(params: {
           priority: 74,
           summary: v.summary || 'حقل بركاني ضمن الإقليم الجيولوجي للجزيرة العربية.',
           sourceMeta: v.last ? `آخر نشاط: ${v.last}` : v.period,
-          worldX: wp.x,
-          worldY: wp.y,
-          tileC: tile.c,
-          tileR: tile.r,
-          tileKey: `${tile.c},${tile.r}`
+          worldX: resolved.worldX,
+          worldY: resolved.worldY,
+          tileC: resolved.tileC,
+          tileR: resolved.tileR,
+          tileKey: resolved.tileKey
         });
       } else if (g.type === 'province') {
         const p = g.record;
         if (!p.anchor || p.anchor.length < 2) continue;
         const lon = Number(p.anchor[0]);
         const lat = Number(p.anchor[1]);
-        if (!inPeninsulaBounds(lat, lon)) continue;
+        const resolved = resolveKnowledgeTile(lat, lon, tileMap);
+        if (!resolved) continue;
         const key = `geology:p:${p.id}`;
         if (seen.has(key)) continue;
         seen.add(key);
-        const wp = latLonToWorld(lat, lon);
-        const tile = snapWorldToHexTile(wp.x, wp.y, tileMap);
-        if (!tile) continue;
         items.push({
           id: `province-${p.id}`,
           kind: 'geology',
@@ -444,11 +467,11 @@ export function normalizeKnowledgeRecords(params: {
           priority: 52,
           summary: `إقليم جيولوجي (${p.en}) وفق خريطة المسح الجيولوجي للجزيرة العربية.`,
           sourceMeta: p.kind,
-          worldX: wp.x,
-          worldY: wp.y,
-          tileC: tile.c,
-          tileR: tile.r,
-          tileKey: `${tile.c},${tile.r}`
+          worldX: resolved.worldX,
+          worldY: resolved.worldY,
+          tileC: resolved.tileC,
+          tileR: resolved.tileR,
+          tileKey: resolved.tileKey
         });
       }
     }
@@ -480,9 +503,16 @@ export function aggregateHexKnowledge(params: {
       continue;
     }
     filteredCount++;
-    const key = useSuperHex
-      ? `s:${Math.floor(item.tileC / 2)},${Math.floor(item.tileR / 2)}`
-      : item.tileKey;
+    const isWorld = item.tileKey.startsWith('w:');
+    const key = isWorld
+      ? zoomRatio < 0.72
+        ? `ws4:${Math.floor(item.tileC / 4)},${Math.floor(item.tileR / 4)}`
+        : useSuperHex
+          ? `ws2:${Math.floor(item.tileC / 2)},${Math.floor(item.tileR / 2)}`
+          : item.tileKey
+      : useSuperHex
+        ? `s:${Math.floor(item.tileC / 2)},${Math.floor(item.tileR / 2)}`
+        : item.tileKey;
     let list = bucketMap.get(key);
     if (!list) {
       list = [];
@@ -495,7 +525,25 @@ export function aggregateHexKnowledge(params: {
   for (const [key, list] of bucketMap.entries()) {
     list.sort((a, b) => b.priority - a.priority || a.title.localeCompare(b.title, 'ar'));
     const leadItem = list[0];
-    const anchorTile = tileMap.get(leadItem.tileKey);
+    const anchorTile: HexTile | undefined =
+      tileMap.get(leadItem.tileKey) ??
+      (leadItem.tileKey.startsWith('w:')
+        ? {
+            c: leadItem.tileC,
+            r: leadItem.tileR,
+            x: leadItem.worldX,
+            y: leadItem.worldY,
+            lat: leadItem.lat,
+            lon: leadItem.lon,
+            biome: 'neighbor',
+            region: leadItem.subtitle || 'الامتداد القاري والعالمي',
+            biomeAr: 'امتداد عالمي',
+            elevationM: 0,
+            seed: 0,
+            isCoastal: false,
+            siteId: null
+          }
+        : undefined);
     if (!anchorTile) continue;
 
     let article = 0;

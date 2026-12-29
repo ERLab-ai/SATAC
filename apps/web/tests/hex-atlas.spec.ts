@@ -431,3 +431,119 @@ test('URL view routing: discovery, H3, article, and invalid context links bypass
   await expect(page.getByTestId('illustrated-hex-atlas')).toHaveCount(0);
   await expect(page.locator('#atlas-search').getByRole('alert')).toContainText('رابط المقال غير صالح');
 });
+
+test('Illustrated Hex Atlas: retains transcontinental world articles without label overlaps', async ({page}) => {
+  await page.route('**/api/v1/releases*', async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        releases: [{release_id: 'rel-world-001', created_at: '2026-12-29T00:00:00Z', is_current: true}],
+        next_after: null
+      })
+    });
+  });
+  await page.route('**/api/v1/articles*', async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        release_id: 'rel-world-001',
+        articles: [
+          {
+            id: 'riyadh_anchor',
+            title: 'الرياض',
+            subtitle: 'نجد',
+            category: 'المدن التاريخية',
+            art: 'fort',
+            eras: ['modern'],
+            location: [46.72, 24.69],
+            summary: 'مرجع داخل الجزيرة العربية.'
+          },
+          {
+            id: 'san_francisco_port',
+            title: 'سان فرانسيسكو',
+            subtitle: 'أمريكا الشمالية',
+            category: 'الموانئ التاريخية',
+            art: 'port',
+            eras: ['modern'],
+            location: [-122.4, 37.77],
+            summary: 'سجل عابر للقارات في نصف الكرة الغربي.'
+          },
+          {
+            id: 'malacca_strait',
+            title: 'ملقا',
+            subtitle: 'جنوب شرق آسيا',
+            category: 'الموانئ التاريخية',
+            art: 'port',
+            eras: ['islamic'],
+            location: [102.26, 2.19],
+            summary: 'سجل عابر للقارات على طريق التوابل.'
+          }
+        ]
+      })
+    });
+  });
+  await page.route('**/api/v1/directory*', async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        entries: [
+          {
+            entity_id: 'world-dir-1',
+            collection: 'historical',
+            region_label: 'نجد',
+            record: {id: 'DIR_W1', name: 'الدرعية', lon: 46.57, lat: 24.73, region: 'Najd', kind: 'towns'},
+            references: []
+          }
+        ],
+        truncated: false
+      })
+    });
+  });
+  await page.route('**/api/v1/geology*', async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        release_id: 'rel-world-001',
+        records: [
+          {
+            type: 'volcano',
+            record: {
+              id: 'v-world-1',
+              name: 'حرة رهط',
+              en: 'Harrat Rahat',
+              lon: 39.78,
+              lat: 23.08,
+              elevation: 1744,
+              period: 'holocene',
+              last: '1256 CE',
+              summary: 'حقل بركاني.'
+            }
+          }
+        ],
+        volcano_provinces: {}
+      })
+    });
+  });
+  await page.route('**/api/v1/routes*', async (route) => {
+    await route.fulfill({status: 200, contentType: 'application/json', body: JSON.stringify({release_id: 'rel-world-001', nodes: [], segments: []})});
+  });
+
+  await page.goto('/');
+  const root = page.getByTestId('illustrated-hex-atlas');
+  await expect(root).toBeVisible();
+
+  await page.waitForFunction(() => {
+    const m = (window as unknown as {__SATAC_HEX_METRICS__?: {totalRecords: number; sourceMode: string; breakdown?: {article: number}}}).__SATAC_HEX_METRICS__;
+    return Boolean(m && m.sourceMode === 'live' && m.totalRecords === 5 && m.breakdown?.article === 3);
+  });
+
+  const metrics = await page.evaluate(() => (window as unknown as {__SATAC_HEX_METRICS__: {totalRecords: number; clusterCount: number; labelOverlaps: number; breakdown: {article: number}}}).__SATAC_HEX_METRICS__);
+  expect(metrics.totalRecords).toBe(5);
+  expect(metrics.breakdown.article).toBe(3);
+  expect(metrics.clusterCount).toBeGreaterThanOrEqual(4);
+  expect(metrics.labelOverlaps).toBe(0);
+});

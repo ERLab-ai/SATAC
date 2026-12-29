@@ -218,7 +218,7 @@ export default function AtlasMap({data,selected,onSelect,physical,geoLabels,date
  const markers=articles.map(a=>{
  const el=document.createElement('button');el.type='button';el.className='article-marker';const icon=categoryIcon(a.category);if(icon){const img=document.createElement('img');img.src=icon;img.alt='';el.append(img);}else el.textContent=symbols[a.art]??'◆';el.title=a.title;el.setAttribute('aria-label','مقال '+a.title);
  el.addEventListener('click',e=>{e.stopPropagation();articleSelect.current(a.id);});
- const key=a.location.join(',');const i=seen.get(key)??0;seen.set(key,i+1);return new maplibregl.Marker({element:el,anchor:'center',offset:[i*12,i*10]}).setLngLat(a.location).addTo(m);
+ const key=a.location.join(',');const i=seen.get(key)??0;seen.set(key,i+1);const offset:[number,number]=i===0?[0,0]:(()=>{const r=Math.min(20,4.5*Math.sqrt(i));const theta=i*2.39996;return [Math.round(r*Math.cos(theta)),Math.round(r*Math.sin(theta))];})();return new maplibregl.Marker({element:el,anchor:'center',offset}).setLngLat(a.location).addTo(m);
  });
  return ()=>markers.forEach(x=>x.remove());
  },[ready,articles]);
