@@ -46,7 +46,7 @@ function App(){
  async function toggleFull(){setFullError('');try{if(document.fullscreenElement===appRef.current){await document.exitFullscreen();}else if(appRef.current?.requestFullscreen&&document.fullscreenEnabled){await appRef.current.requestFullscreen();}else{setFullError('ملء الشاشة غير متاح في هذا المتصفح.');}}catch{setFullError('تعذر تفعيل ملء الشاشة في هذا المتصفح.');}}
 
  const [allReleases,setAllReleases]=useState<Release[]>([]),[release,setRelease]=useState(''),[releaseError,setReleaseError]=useState('');
- const [panel,setPanel]=useState<'search'|'detail'|'encyclopedia'|'network'|'directory'|'routes'|'territories'|'geology'|'cells'|'extended'|'layers'|'h3'|'discovery'|'hex-atlas'|null>(()=>{const v=new URLSearchParams(location.search).get('view');return v==='gis'||v==='research'?null:'hex-atlas';});
+ const [panel,setPanel]=useState<'search'|'detail'|'encyclopedia'|'network'|'directory'|'routes'|'territories'|'geology'|'cells'|'extended'|'layers'|'h3'|'discovery'|'hex-atlas'|null>(()=>{const p=new URLSearchParams(location.search),v=p.get('view');return v==='gis'||v==='research'||v==='discovery'||v==='h3'||v==='atlas'||v==='network'||p.has('article')?null:'hex-atlas';});
  const [discoveryScene,setDiscoveryScene]=useState<DiscoveryScene>('all');
  const [discoveryWindow,setDiscoveryWindow]=useState<DiscoveryWindow>('');
  const [discoveryReading,setDiscoveryReading]=useState<string|null>(null);
@@ -185,6 +185,7 @@ function App(){
    contextUrlActive.current=false;lastContextKey.current='';
    const p=new URLSearchParams({release});
    if(panel==='encyclopedia'&&articleSelected)p.set('article',articleSelected);
+   else if(panel!=='hex-atlas')p.set('view','gis');
    history.pushState(state,'',location.pathname+'?'+p.toString()+location.hash);
   }
  },[contextReady,release,contextQuery,contextKey,panel,articleSelected]);

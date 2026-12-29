@@ -399,3 +399,35 @@ test('Illustrated Hex Atlas: 3-tier density benchmark (50 / 240 / 620 live recor
 
   console.log('DENSITY_BENCHMARK_JSON=' + JSON.stringify(report));
 });
+
+test('URL view routing: discovery, H3, article, and invalid context links bypass Hex Atlas shell immediately', async ({page}) => {
+  await page.route(/\/api\/v1\//, async (route) => {
+    await route.fulfill({status: 503, contentType: 'application/json', body: '{}'});
+  });
+  await page.route(/\/api\/v1\/releases/, async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        releases: [{release_id: 'rel-route-001', created_at: '2026-12-26T00:00:00Z', is_current: true}],
+        next_after: null
+      })
+    });
+  });
+
+  // Invalid H3 discovery context must surface role="alert" directly in GIS shell (not hidden under Hex Atlas)
+  await page.goto('/?view=h3&release=rel-route-001&cell=invalid');
+  await expect(page.getByTestId('illustrated-hex-atlas')).toHaveCount(0);
+  await expect(page.locator('#atlas-search').getByRole('alert')).toContainText('رابط سياق الاكتشاف غير صالح');
+
+  // Discovery link mounts main-map at full viewport width immediately (no 400x300 hidden fallback)
+  await page.goto('/?view=discovery&release=rel-route-001&scene=all');
+  await expect(page.getByTestId('illustrated-hex-atlas')).toHaveCount(0);
+  const mapWidth = await page.locator('section.main-map').evaluate((el) => el.getBoundingClientRect().width);
+  expect(mapWidth).toBeGreaterThan(600);
+
+  // Article deep link also opens GIS/reader shell directly
+  await page.goto('/?release=rel-route-001&article=invalid..slug');
+  await expect(page.getByTestId('illustrated-hex-atlas')).toHaveCount(0);
+  await expect(page.locator('#atlas-search').getByRole('alert')).toContainText('رابط المقال غير صالح');
+});
