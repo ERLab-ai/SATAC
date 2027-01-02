@@ -149,7 +149,7 @@
 
 .hm-search {
   flex: 1;
-  min-width: 155px;
+  min-width: 218px;
   background: rgba(24, 20, 15, 0.88);
   border: 1px solid rgba(226, 186, 114, 0.38);
   color: #f7eedb;
@@ -818,6 +818,436 @@
 
 .hm-era-pill.active small {
   display: inline;
+}
+
+/* ============================================================
+   EXPERIENCE-FIRST FOLIO, STORY THEATRE & LANDMARK PLATES
+   ============================================================ */
+.hm-brand-calm {
+  padding: 10px 14px;
+}
+
+.hm-search-drop {
+  width: 100%;
+  background: rgba(248, 241, 226, 0.97);
+  border: 1.5px solid #b88a44;
+  border-radius: 12px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  box-shadow: 0 12px 30px rgba(10, 14, 20, 0.45);
+}
+
+.hm-search-drop button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  padding: 6px 9px;
+  color: #261d14;
+  font-size: 11.5px;
+  cursor: pointer;
+  text-align: start;
+}
+
+.hm-search-drop button:hover {
+  background: #efe0c0;
+}
+
+.hm-search-drop button small {
+  color: #7c5625;
+  font-size: 10px;
+}
+
+/* Hub Experience Folio (Right Parchment Card — Strictly Separates Stories / Landmarks / Quiet Archive) */
+.hm-folio {
+  position: fixed;
+  top: 86px;
+  bottom: 66px;
+  right: 12px;
+  z-index: 16;
+  width: min(370px, 34vw);
+  overflow: auto;
+  background: linear-gradient(180deg, rgba(249, 242, 228, 0.97) 0%, rgba(241, 231, 209, 0.97) 100%);
+  color: #2a2016;
+  border: 1.5px solid #b88a44;
+  border-radius: 16px;
+  padding: 14px 15px;
+  box-shadow: 0 18px 46px rgba(8, 12, 18, 0.56);
+}
+
+.hm-folio-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.hm-folio-head h2 {
+  margin: 2px 0 4px;
+  font-size: 18px;
+  color: #221910;
+}
+
+.hm-folio-tag {
+  margin: 0;
+  font-size: 11.5px;
+  color: #5a4936;
+  line-height: 1.5;
+}
+
+.hm-editorial-rule {
+  margin: 10px 0;
+  padding: 7px 10px;
+  background: rgba(184, 132, 53, 0.13);
+  border-inline-start: 3px solid #b88435;
+  border-radius: 6px;
+  font-size: 10.8px;
+  color: #5b3e1b;
+  line-height: 1.5;
+}
+
+.hm-folio-sec {
+  margin-top: 12px;
+}
+
+.hm-folio-sec h3 {
+  margin: 0 0 7px;
+  font-size: 11.5px;
+  color: #7c4c16;
+  font-weight: 700;
+}
+
+.hm-story-cards,
+.hm-landmark-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.hm-story-card {
+  width: 100%;
+  text-align: start;
+  background: #fbf6eb;
+  border: 1px solid #d1ba92;
+  border-inline-start: 5px solid var(--st-accent, #b88435);
+  border-radius: 10px;
+  padding: 9px 11px;
+  cursor: pointer;
+  color: #261d14;
+  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+}
+
+.hm-story-card:hover {
+  background: #f4e6c7;
+  border-color: #b85d3b;
+  transform: translateX(-2px);
+}
+
+.hm-sc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.hm-sc-era {
+  color: #fff9ec;
+  border-radius: 99px;
+  padding: 1px 8px;
+  font-size: 9.8px;
+  font-weight: 700;
+}
+
+.hm-sc-count {
+  font-size: 10px;
+  color: #7c6244;
+  font-weight: 600;
+}
+
+.hm-story-card strong {
+  display: block;
+  font-size: 13px;
+  color: #221910;
+  margin-bottom: 2px;
+}
+
+.hm-story-card p {
+  margin: 0;
+  font-size: 11px;
+  color: #5a4936;
+  line-height: 1.48;
+}
+
+.hm-lm-card {
+  width: 100%;
+  text-align: start;
+  background: #faf3e4;
+  border: 1px solid #d2bc95;
+  border-radius: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+  color: #261d14;
+}
+
+.hm-lm-card:hover,
+.hm-lm-card.active {
+  background: #efe0bf;
+  border-color: #9e542e;
+}
+
+.hm-lm-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.hm-lm-head strong {
+  font-size: 12.5px;
+  color: #241b12;
+}
+
+.hm-lm-head span {
+  font-size: 9.8px;
+  color: #25677c;
+  background: rgba(37, 103, 124, 0.12);
+  padding: 1px 7px;
+  border-radius: 99px;
+  font-weight: 600;
+}
+
+.hm-lm-card p {
+  margin: 0;
+  font-size: 10.8px;
+  color: #594937;
+  line-height: 1.45;
+}
+
+/* Quiet Collapsible Archive Section */
+.hm-folio-archive {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px dashed #cdb791;
+}
+
+.hm-archive-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(43, 34, 24, 0.06);
+  border: 1px solid #ccb68f;
+  color: #54422f;
+  border-radius: 9px;
+  padding: 7px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hm-archive-toggle em {
+  font-style: normal;
+  color: #7c5c34;
+}
+
+.hm-archive-body {
+  margin-top: 8px;
+}
+
+.hm-peel-mini span {
+  display: block;
+  font-size: 10.5px;
+  color: #6b563e;
+  margin-bottom: 5px;
+}
+
+.hm-peel-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.hm-peel-chip {
+  background: #fbf5e8;
+  border: 1px solid #cdb68d;
+  border-inline-start: 4px solid var(--slab-color, #b88435);
+  color: #2c2116;
+  border-radius: 99px;
+  padding: 2px 8px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.hm-peel-chip.peeled {
+  opacity: 0.4;
+  text-decoration: line-through;
+}
+
+.hm-archive-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hm-arch-item {
+  width: 100%;
+  text-align: start;
+  background: #fbf5e8;
+  border: 1px solid #d5c19c;
+  color: #2b2218;
+  border-radius: 7px;
+  padding: 5px 8px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.hm-arch-item:hover {
+  background: #efe0c0;
+}
+
+.hm-uncertainty-box {
+  background: rgba(37, 103, 124, 0.09);
+  border: 1px solid rgba(37, 103, 124, 0.32);
+  border-radius: 8px;
+  padding: 6px 9px;
+  font-size: 10.5px;
+  color: #245060;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* Cinema-Grade On-Map Story Theatre Bar */
+.hm-story-theatre {
+  position: fixed;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1160px, calc(100vw - 28px));
+  z-index: 20;
+  background: rgba(249, 242, 227, 0.97);
+  color: #261d14;
+  border: 2px solid #b88435;
+  border-radius: 18px;
+  padding: 12px 15px;
+  display: grid;
+  grid-template-columns: 184px minmax(0, 1.8fr) auto auto;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 20px 52px rgba(8, 12, 18, 0.62);
+}
+
+.hm-st-vignette {
+  width: 184px;
+  height: 98px;
+  border-radius: 11px;
+  overflow: hidden;
+  border: 1.5px solid #c9ab78;
+  background: #efe2c4;
+}
+
+.hm-vig-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  direction: ltr;
+}
+
+.hm-st-body h2 {
+  margin: 0;
+  font-size: 16.5px;
+  color: #221910;
+}
+
+.hm-st-body p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #4a3b2a;
+  line-height: 1.55;
+}
+
+.hm-st-note {
+  margin-top: 5px;
+  font-size: 10.2px;
+  color: #776042;
+}
+
+/* Bottom Calm Curated Stories Ribbon */
+.hm-stories-ribbon {
+  position: fixed;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 12;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 6px;
+  background: rgba(24, 20, 15, 0.9);
+  border: 1px solid rgba(226, 186, 114, 0.46);
+  border-radius: 999px;
+  padding: 6px 12px;
+  backdrop-filter: blur(10px);
+  max-width: calc(100vw - 24px);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.hm-ribbon-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #f3cf88;
+  padding-inline-end: 4px;
+}
+
+.hm-ribbon-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 246, 224, 0.08);
+  border: 1px solid rgba(226, 186, 114, 0.28);
+  color: #f4e8cd;
+  border-radius: 999px;
+  padding: 4px 11px;
+  min-height: 28px;
+  font-size: 11.2px;
+  cursor: pointer;
+  flex: none;
+}
+
+.hm-ribbon-pill:hover {
+  background: rgba(212, 160, 74, 0.3);
+  border-color: #f3cf88;
+  color: #fffaf0;
+}
+
+.hm-ribbon-pill i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+@media (max-width: 960px) {
+  .hm-folio {
+    width: calc(100vw - 24px);
+    top: auto;
+    bottom: 66px;
+    max-height: 45dvh;
+  }
+  .hm-story-theatre {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .hm-st-vignette {
+    display: none;
+  }
 }
 
 @media (max-width: 920px) {

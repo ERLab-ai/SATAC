@@ -191,7 +191,7 @@ export interface HexMorphCutawayProps {
   relatedRecords: readonly ApertureRecord[];
   peerList: readonly ApertureRecord[];
   onSelectRecord: (rec: ApertureRecord) => void;
-  onStartStory: () => void;
+  onStartStory?: () => void;
   onClose: () => void;
 }
 
@@ -611,12 +611,14 @@ export default function HexMorphCutaway({
         </button>
       </div>
 
-      {/* Direct launch into On-Map GeoGlobeTales Story Morph! */}
-      <div className="hm-cut-actions">
-        <button type="button" className="hm-story-launch-btn" onClick={onStartStory}>
-          ▶ شاهد قصة «{clusterLabel}» حيّة فوق البلاطات
-        </button>
-      </div>
+      {/* Show story launch ONLY if an authentic curated story exists for this record */}
+      {onStartStory && (
+        <div className="hm-cut-actions">
+          <button type="button" className="hm-story-launch-btn" onClick={onStartStory}>
+            ▶ شاهد القصة المرويّة المرتبطة
+          </button>
+        </div>
+      )}
 
       {/* Cross-Lens Switcher (same record, any visual archetype!) */}
       <div className="hm-lens-strip" role="group" aria-label="تبديل العدسة البصرية">
