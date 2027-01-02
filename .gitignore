@@ -8,3 +8,4 @@ __pycache__/
 Microsoft/
 artifacts/
 SATAC_H3_HydroBASINS_candidate.json
+apps/web/public/lab/
